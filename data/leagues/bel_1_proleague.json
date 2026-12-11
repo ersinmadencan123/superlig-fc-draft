@@ -1,0 +1,5908 @@
+{
+  "league": {
+    "id": "BEL_1",
+    "name": "Belgian Pro League",
+    "country": "BEL",
+    "tier": 1,
+    "uefaSpots": {
+      "ucl": 2,
+      "uel": 2,
+      "uecl": 1
+    }
+  },
+  "clubs": [
+    {
+      "code": "BEL_CLB",
+      "name": "Club Brugge",
+      "short": "CLB",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#0055A4",
+      "secondary": "#000000",
+      "uefaCoeff": 64.0,
+      "budget": 36.0,
+      "players": [
+        {
+          "id": "bel_clb_sommer",
+          "name": "Yann Sommer",
+          "ovr": 82,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CH",
+          "age": 37,
+          "value": 6.5,
+          "prevClub": "Inter Milan",
+          "career": [
+            "Inter Milan",
+            "Club Brugge"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 47,
+            "PAS": 70,
+            "DRI": 64,
+            "DEF": 52,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "bel_clb_jackers",
+          "name": "Nordin Jackers",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "BE",
+          "age": 29,
+          "value": 3.2,
+          "prevClub": "OH Leuven",
+          "career": [
+            "OH Leuven",
+            "Club Brugge"
+          ],
+          "stats": {
+            "PAC": 52,
+            "SHO": 39,
+            "PAS": 62,
+            "DRI": 56,
+            "DEF": 44,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "bel_clb_ordonez",
+          "name": "Joel Ordóñez",
+          "ovr": 80,
+          "pos": "CB",
+          "alt": [],
+          "nation": "EC",
+          "age": 22,
+          "value": 19.5,
+          "prevClub": "Independiente del Valle",
+          "career": [
+            "Independiente del Valle",
+            "Club Brugge"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 66,
+            "DEF": 82,
+            "PHY": 83
+          }
+        },
+        {
+          "id": "bel_clb_mechele",
+          "name": "Brandon Mechele",
+          "ovr": 78,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BE",
+          "age": 33,
+          "value": 5.2,
+          "prevClub": "Brugge Academy",
+          "career": [
+            "Brugge Academy",
+            "Club Brugge"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 64,
+            "DEF": 80,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "bel_clb_spileers",
+          "name": "Jorne Spileers",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BE",
+          "age": 21,
+          "value": 6.9,
+          "prevClub": "Brugge Academy",
+          "career": [
+            "Brugge Academy",
+            "Club Brugge"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 49,
+            "PAS": 63,
+            "DRI": 61,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "bel_clb_seys",
+          "name": "Joaquin Seys",
+          "ovr": 77,
+          "pos": "LB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "BE",
+          "age": 21,
+          "value": 11.2,
+          "prevClub": "Brugge Academy",
+          "career": [
+            "Brugge Academy",
+            "Club Brugge"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 59,
+            "PAS": 73,
+            "DRI": 75,
+            "DEF": 75,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bel_clb_sabbe",
+          "name": "Kyriani Sabbe",
+          "ovr": 76,
+          "pos": "RB",
+          "alt": [],
+          "nation": "BE",
+          "age": 21,
+          "value": 8.8,
+          "prevClub": "Brugge Academy",
+          "career": [
+            "Brugge Academy",
+            "Club Brugge"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 58,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 74,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "bel_clb_siquet",
+          "name": "Hugo Siquet",
+          "ovr": 75,
+          "pos": "RB",
+          "alt": [],
+          "nation": "BE",
+          "age": 24,
+          "value": 6.3,
+          "prevClub": "SC Freiburg",
+          "career": [
+            "SC Freiburg",
+            "Club Brugge"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 57,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "bel_clb_dams",
+          "name": "Matteo Dams",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "BE",
+          "age": 22,
+          "value": 6.3,
+          "prevClub": "Al-Ahli",
+          "career": [
+            "Al-Ahli",
+            "Club Brugge"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 57,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "bel_clb_vanaken",
+          "name": "Hans Vanaken",
+          "ovr": 81,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BE",
+          "age": 34,
+          "value": 5.2,
+          "prevClub": "Sporting Lokeren",
+          "career": [
+            "Sporting Lokeren",
+            "Club Brugge"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 79,
+            "PAS": 84,
+            "DRI": 85,
+            "DEF": 59,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "bel_clb_vetlesen",
+          "name": "Hugo Vetlesen",
+          "ovr": 77,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 26,
+          "value": 9.0,
+          "prevClub": "Bodø/Glimt",
+          "career": [
+            "Bodø/Glimt",
+            "Club Brugge"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 71,
+            "PAS": 79,
+            "DRI": 78,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bel_clb_potts",
+          "name": "Freddie Potts",
+          "ovr": 76,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ENG",
+          "age": 23,
+          "value": 8.0,
+          "prevClub": "West Ham",
+          "career": [
+            "West Ham",
+            "Club Brugge"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 64,
+            "PAS": 75,
+            "DRI": 73,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "bel_clb_lemarechal",
+          "name": "Félix Lemaréchal",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 23,
+          "value": 8.0,
+          "prevClub": "RC Strasbourg",
+          "career": [
+            "RC Strasbourg",
+            "Club Brugge"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 70,
+            "PAS": 78,
+            "DRI": 77,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "bel_clb_forbs",
+          "name": "Carlos Forbs",
+          "ovr": 76,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "PT",
+          "age": 22,
+          "value": 8.0,
+          "prevClub": "AFC Ajax",
+          "career": [
+            "AFC Ajax",
+            "Club Brugge"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 73,
+            "PAS": 74,
+            "DRI": 80,
+            "DEF": 48,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "bel_clb_virgili",
+          "name": "Jan Virgili",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "ES",
+          "age": 20,
+          "value": 6.9,
+          "prevClub": "RCD Mallorca",
+          "career": [
+            "RCD Mallorca",
+            "Club Brugge"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 72,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 47,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "bel_clb_tresoldi",
+          "name": "Nicolò Tresoldi",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 22,
+          "value": 8.0,
+          "prevClub": "Hannover 96",
+          "career": [
+            "Hannover 96",
+            "Club Brugge"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 79,
+            "PAS": 67,
+            "DRI": 75,
+            "DEF": 42,
+            "PHY": 77
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_USG",
+      "name": "Union Saint-Gilloise",
+      "short": "USG",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#FFD100",
+      "secondary": "#004B87",
+      "uefaCoeff": 54.0,
+      "budget": 24.0,
+      "players": [
+        {
+          "id": "bel_usg_scherpen",
+          "name": "Kjell Scherpen",
+          "ovr": 77,
+          "pos": "GK",
+          "alt": [],
+          "nation": "NL",
+          "age": 26,
+          "value": 9.0,
+          "prevClub": "Ipswich Town",
+          "career": [
+            "Ipswich Town",
+            "Union Saint-Gilloise"
+          ],
+          "stats": {
+            "PAC": 55,
+            "SHO": 42,
+            "PAS": 65,
+            "DRI": 59,
+            "DEF": 47,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "bel_usg_koffi",
+          "name": "Hervé Koffi",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "BF",
+          "age": 30,
+          "value": 4.1,
+          "prevClub": "RC Lens",
+          "career": [
+            "RC Lens",
+            "Union Saint-Gilloise"
+          ],
+          "stats": {
+            "PAC": 53,
+            "SHO": 40,
+            "PAS": 63,
+            "DRI": 57,
+            "DEF": 45,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "bel_usg_allister",
+          "name": "Kevin Mac Allister",
+          "ovr": 79,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "AR",
+          "age": 29,
+          "value": 10.5,
+          "prevClub": "Argentinos Juniors",
+          "career": [
+            "Argentinos Juniors",
+            "Union Saint-Gilloise"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 65,
+            "DEF": 81,
+            "PHY": 82
+          }
+        },
+        {
+          "id": "bel_usg_sykes",
+          "name": "Ross Sykes",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ENG",
+          "age": 27,
+          "value": 7.0,
+          "prevClub": "Accrington Stanley",
+          "career": [
+            "Accrington Stanley",
+            "Union Saint-Gilloise"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 50,
+            "PAS": 64,
+            "DRI": 62,
+            "DEF": 78,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "bel_usg_leysen",
+          "name": "Fedde Leysen",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "BE",
+          "age": 23,
+          "value": 8.0,
+          "prevClub": "Jong PSV",
+          "career": [
+            "Jong PSV",
+            "Union Saint-Gilloise"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 50,
+            "PAS": 64,
+            "DRI": 62,
+            "DEF": 78,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "bel_usg_patris",
+          "name": "Louis Patris",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "BE",
+          "age": 25,
+          "value": 4.2,
+          "prevClub": "RSC Anderlecht",
+          "career": [
+            "RSC Anderlecht",
+            "Union Saint-Gilloise"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "bel_usg_kricfalusi",
+          "name": "Ondřej Kričfaluši",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "CZ",
+          "age": 22,
+          "value": 3.7,
+          "prevClub": "Baník Ostrava",
+          "career": [
+            "Baník Ostrava",
+            "Union Saint-Gilloise"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 47,
+            "PAS": 61,
+            "DRI": 59,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_usg_zorgane",
+          "name": "Adem Zorgane",
+          "ovr": 78,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DZ",
+          "age": 26,
+          "value": 11.5,
+          "prevClub": "Sporting Charleroi",
+          "career": [
+            "Sporting Charleroi",
+            "Union Saint-Gilloise"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 72,
+            "PAS": 80,
+            "DRI": 79,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "bel_usg_olaru",
+          "name": "Darius Olaru",
+          "ovr": 78,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RO",
+          "age": 28,
+          "value": 8.6,
+          "prevClub": "FCSB",
+          "career": [
+            "FCSB",
+            "Union Saint-Gilloise"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 76,
+            "PAS": 81,
+            "DRI": 82,
+            "DEF": 56,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "bel_usg_perre",
+          "name": "Kamiel Van de Perre",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BE",
+          "age": 22,
+          "value": 4.8,
+          "prevClub": "Jong Genk",
+          "career": [
+            "Jong Genk",
+            "Union Saint-Gilloise"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 62,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_usg_hadj",
+          "name": "Anouar Ait El Hadj",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "BE",
+          "age": 24,
+          "value": 6.3,
+          "prevClub": "KRC Genk",
+          "career": [
+            "KRC Genk",
+            "Union Saint-Gilloise"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 73,
+            "PAS": 78,
+            "DRI": 79,
+            "DEF": 53,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "bel_usg_zeneli",
+          "name": "Besfort Zeneli",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "SE",
+          "age": 24,
+          "value": 4.8,
+          "prevClub": "IF Elfsborg",
+          "career": [
+            "IF Elfsborg",
+            "Union Saint-Gilloise"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 68,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 68,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "bel_usg_aquino",
+          "name": "Dylan Aquino",
+          "ovr": 76,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "AR",
+          "age": 21,
+          "value": 8.8,
+          "prevClub": "CA Lanús",
+          "career": [
+            "CA Lanús",
+            "Union Saint-Gilloise"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 73,
+            "PAS": 74,
+            "DRI": 80,
+            "DEF": 48,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "bel_usg_florucz",
+          "name": "Raul Florucz",
+          "ovr": 76,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "AT",
+          "age": 25,
+          "value": 7.0,
+          "prevClub": "Olimpija Ljubljana",
+          "career": [
+            "Olimpija Ljubljana",
+            "Union Saint-Gilloise"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 73,
+            "PAS": 74,
+            "DRI": 80,
+            "DEF": 48,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "bel_usg_mofokeng",
+          "name": "Relebohile Mofokeng",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ZA",
+          "age": 22,
+          "value": 6.3,
+          "prevClub": "Orlando Pirates",
+          "career": [
+            "Orlando Pirates",
+            "Union Saint-Gilloise"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 72,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 47,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "bel_usg_rodriguez",
+          "name": "Kevin Rodríguez",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "EC",
+          "age": 26,
+          "value": 7.0,
+          "prevClub": "Independiente del Valle",
+          "career": [
+            "Independiente del Valle",
+            "Union Saint-Gilloise"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 79,
+            "PAS": 67,
+            "DRI": 75,
+            "DEF": 42,
+            "PHY": 77
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_AND",
+      "name": "RSC Anderlecht",
+      "short": "AND",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#4B2E83",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 46.0,
+      "budget": 26.0,
+      "players": [
+        {
+          "id": "bel_and_coosemans",
+          "name": "Colin Coosemans",
+          "ovr": 77,
+          "pos": "GK",
+          "alt": [],
+          "nation": "BE",
+          "age": 34,
+          "value": 2.2,
+          "prevClub": "KAA Gent",
+          "career": [
+            "KAA Gent",
+            "RSC Anderlecht"
+          ],
+          "stats": {
+            "PAC": 55,
+            "SHO": 42,
+            "PAS": 65,
+            "DRI": 59,
+            "DEF": 47,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "bel_and_hey",
+          "name": "Lucas Hey",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DK",
+          "age": 23,
+          "value": 8.0,
+          "prevClub": "FC Nordsjælland",
+          "career": [
+            "FC Nordsjælland",
+            "RSC Anderlecht"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 50,
+            "PAS": 64,
+            "DRI": 62,
+            "DEF": 78,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "bel_and_omobamidele",
+          "name": "Andrew Omobamidele",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IE",
+          "age": 24,
+          "value": 6.3,
+          "prevClub": "Nottingham Forest",
+          "career": [
+            "Nottingham Forest",
+            "RSC Anderlecht"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 49,
+            "PAS": 63,
+            "DRI": 61,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "bel_and_biancone",
+          "name": "Giulian Biancone",
+          "ovr": 75,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "FR",
+          "age": 26,
+          "value": 5.5,
+          "prevClub": "Olympiacos",
+          "career": [
+            "Olympiacos",
+            "RSC Anderlecht"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 57,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "bel_and_augustinsson",
+          "name": "Ludwig Augustinsson",
+          "ovr": 76,
+          "pos": "LB",
+          "alt": [],
+          "nation": "SE",
+          "age": 32,
+          "value": 3.1,
+          "prevClub": "Sevilla FC",
+          "career": [
+            "Sevilla FC",
+            "RSC Anderlecht"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 58,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 74,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "bel_and_reabciuk",
+          "name": "Oleg Reabciuk",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [],
+          "nation": "RO",
+          "age": 28,
+          "value": 4.1,
+          "prevClub": "Spartak Moscow",
+          "career": [
+            "Spartak Moscow",
+            "RSC Anderlecht"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 57,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "bel_and_stroeykens",
+          "name": "Mario Stroeykens",
+          "ovr": 78,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BE",
+          "age": 22,
+          "value": 13.2,
+          "prevClub": "Anderlecht Academy",
+          "career": [
+            "Anderlecht Academy",
+            "RSC Anderlecht"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 76,
+            "PAS": 81,
+            "DRI": 82,
+            "DEF": 56,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "bel_and_amane",
+          "name": "Romeo Amane",
+          "ovr": 77,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "CI",
+          "age": 23,
+          "value": 10.3,
+          "prevClub": "SK Rapid Wien",
+          "career": [
+            "SK Rapid Wien",
+            "RSC Anderlecht"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 71,
+            "PAS": 79,
+            "DRI": 78,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bel_and_ambros",
+          "name": "Lukáš Ambros",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "CZ",
+          "age": 22,
+          "value": 4.8,
+          "prevClub": "Górnik Zabrze",
+          "career": [
+            "Górnik Zabrze",
+            "RSC Anderlecht"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 68,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 68,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "bel_and_degreef",
+          "name": "Tristan Degreef",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "BE",
+          "age": 21,
+          "value": 5.2,
+          "prevClub": "Anderlecht Academy",
+          "career": [
+            "Anderlecht Academy",
+            "RSC Anderlecht"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 72,
+            "PAS": 77,
+            "DRI": 78,
+            "DEF": 52,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "bel_and_antman",
+          "name": "Oliver Antman",
+          "ovr": 76,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "FI",
+          "age": 25,
+          "value": 7.0,
+          "prevClub": "Go Ahead Eagles",
+          "career": [
+            "Go Ahead Eagles",
+            "RSC Anderlecht"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 73,
+            "PAS": 74,
+            "DRI": 80,
+            "DEF": 48,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "bel_and_winkler",
+          "name": "Marten Winkler",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "DE",
+          "age": 24,
+          "value": 6.3,
+          "prevClub": "Hertha BSC",
+          "career": [
+            "Hertha BSC",
+            "RSC Anderlecht"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 72,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 47,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "bel_and_sikan",
+          "name": "Danylo Sikan",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "UA",
+          "age": 25,
+          "value": 7.0,
+          "prevClub": "Trabzonspor",
+          "career": [
+            "Trabzonspor",
+            "RSC Anderlecht"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 79,
+            "PAS": 67,
+            "DRI": 75,
+            "DEF": 42,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "bel_and_cvetkovic",
+          "name": "Mihajlo Cvetković",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "RS",
+          "age": 19,
+          "value": 5.2,
+          "prevClub": "Čukarički",
+          "career": [
+            "Čukarički",
+            "RSC Anderlecht"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 77,
+            "PAS": 65,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "bel_and_bentayeb",
+          "name": "Tawfik Bentayeb",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "MA",
+          "age": 24,
+          "value": 4.8,
+          "prevClub": "Rodez AF",
+          "career": [
+            "Rodez AF",
+            "RSC Anderlecht"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 77,
+            "PAS": 65,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 75
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_GNK",
+      "name": "KRC Genk",
+      "short": "GNK",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#00479E",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 42.0,
+      "budget": 23.0,
+      "players": [
+        {
+          "id": "bel_gnk_lawal",
+          "name": "Tobias Lawal",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 26,
+          "value": 5.5,
+          "prevClub": "LASK",
+          "career": [
+            "LASK",
+            "KRC Genk"
+          ],
+          "stats": {
+            "PAC": 53,
+            "SHO": 40,
+            "PAS": 63,
+            "DRI": 57,
+            "DEF": 45,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "bel_gnk_crombrugge",
+          "name": "Hendrik Van Crombrugge",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "BE",
+          "age": 33,
+          "value": 1.4,
+          "prevClub": "RSC Anderlecht",
+          "career": [
+            "RSC Anderlecht",
+            "KRC Genk"
+          ],
+          "stats": {
+            "PAC": 51,
+            "SHO": 38,
+            "PAS": 61,
+            "DRI": 55,
+            "DEF": 43,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_gnk_smets",
+          "name": "Matte Smets",
+          "ovr": 79,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BE",
+          "age": 22,
+          "value": 16.1,
+          "prevClub": "Sint-Truiden",
+          "career": [
+            "Sint-Truiden",
+            "KRC Genk"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 65,
+            "DEF": 81,
+            "PHY": 82
+          }
+        },
+        {
+          "id": "bel_gnk_ravych",
+          "name": "Christiaan Ravych",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BE",
+          "age": 24,
+          "value": 8.0,
+          "prevClub": "Cercle Brugge",
+          "career": [
+            "Cercle Brugge",
+            "KRC Genk"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 50,
+            "PAS": 64,
+            "DRI": 62,
+            "DEF": 78,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "bel_gnk_kayembe",
+          "name": "Joris Kayembe",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [],
+          "nation": "CD",
+          "age": 32,
+          "value": 2.5,
+          "prevClub": "Sporting Charleroi",
+          "career": [
+            "Sporting Charleroi",
+            "KRC Genk"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 57,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "bel_gnk_roganovic",
+          "name": "Milan Roganović",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ME",
+          "age": 21,
+          "value": 5.2,
+          "prevClub": "Partizan",
+          "career": [
+            "Partizan",
+            "KRC Genk"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "bel_gnk_nkuba",
+          "name": "Ken Nkuba",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "BE",
+          "age": 24,
+          "value": 4.8,
+          "prevClub": "Sporting Charleroi",
+          "career": [
+            "Sporting Charleroi",
+            "KRC Genk"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "bel_gnk_heynen",
+          "name": "Bryan Heynen",
+          "ovr": 79,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "BE",
+          "age": 29,
+          "value": 10.5,
+          "prevClub": "Genk Academy",
+          "career": [
+            "Genk Academy",
+            "KRC Genk"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 73,
+            "PAS": 81,
+            "DRI": 80,
+            "DEF": 73,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_gnk_sattlberger",
+          "name": "Nikolas Sattlberger",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AT",
+          "age": 22,
+          "value": 6.3,
+          "prevClub": "SK Rapid Wien",
+          "career": [
+            "SK Rapid Wien",
+            "KRC Genk"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 63,
+            "PAS": 74,
+            "DRI": 72,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "bel_gnk_bangoura",
+          "name": "Ibrahima Sory Bangoura",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "GN",
+          "age": 22,
+          "value": 6.3,
+          "prevClub": "Genk Academy",
+          "career": [
+            "Genk Academy",
+            "KRC Genk"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 63,
+            "PAS": 74,
+            "DRI": 72,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "bel_gnk_tahirovic",
+          "name": "Benjamin Tahirović",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BA",
+          "age": 23,
+          "value": 4.8,
+          "prevClub": "Brøndby IF",
+          "career": [
+            "Brøndby IF",
+            "KRC Genk"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 62,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_gnk_ito",
+          "name": "Junya Ito",
+          "ovr": 78,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "JP",
+          "age": 33,
+          "value": 5.2,
+          "prevClub": "Stade de Reims",
+          "career": [
+            "Stade de Reims",
+            "KRC Genk"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 75,
+            "PAS": 76,
+            "DRI": 82,
+            "DEF": 50,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "bel_gnk_sternberg",
+          "name": "Noah Adedeji-Sternberg",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [],
+          "nation": "BE",
+          "age": 21,
+          "value": 5.2,
+          "prevClub": "Borussia M'gladbach",
+          "career": [
+            "Borussia M'gladbach",
+            "KRC Genk"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 46,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "bel_gnk_durosinmi",
+          "name": "Rafiu Durosinmi",
+          "ovr": 77,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NG",
+          "age": 23,
+          "value": 10.3,
+          "prevClub": "Viktoria Plzeň",
+          "career": [
+            "Viktoria Plzeň",
+            "KRC Genk"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 80,
+            "PAS": 68,
+            "DRI": 76,
+            "DEF": 43,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "bel_gnk_afriyie",
+          "name": "Jerry Afriyie",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "GH",
+          "age": 20,
+          "value": 4.0,
+          "prevClub": "Al-Qadsiah",
+          "career": [
+            "Al-Qadsiah",
+            "KRC Genk"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 76,
+            "PAS": 64,
+            "DRI": 72,
+            "DEF": 39,
+            "PHY": 74
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_ANT",
+      "name": "Royal Antwerp",
+      "short": "ANT",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#D4001A",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 36.0,
+      "budget": 18.0,
+      "players": [
+        {
+          "id": "bel_ant_nozawa",
+          "name": "Taishi Brandon Nozawa",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "JP",
+          "age": 23,
+          "value": 4.8,
+          "prevClub": "FC Tokyo",
+          "career": [
+            "FC Tokyo",
+            "Royal Antwerp"
+          ],
+          "stats": {
+            "PAC": 52,
+            "SHO": 39,
+            "PAS": 62,
+            "DRI": 56,
+            "DEF": 44,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "bel_ant_thoelen",
+          "name": "Yannick Thoelen",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "BE",
+          "age": 36,
+          "value": 0.5,
+          "prevClub": "KV Mechelen",
+          "career": [
+            "KV Mechelen",
+            "Royal Antwerp"
+          ],
+          "stats": {
+            "PAC": 49,
+            "SHO": 36,
+            "PAS": 59,
+            "DRI": 53,
+            "DEF": 41,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "bel_ant_helden",
+          "name": "Rein Van Helden",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BE",
+          "age": 24,
+          "value": 6.3,
+          "prevClub": "Sint-Truiden",
+          "career": [
+            "Sint-Truiden",
+            "Royal Antwerp"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 49,
+            "PAS": 63,
+            "DRI": 61,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "bel_ant_busi",
+          "name": "Maxime Busi",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [],
+          "nation": "BE",
+          "age": 27,
+          "value": 4.2,
+          "prevClub": "Stade de Reims",
+          "career": [
+            "Stade de Reims",
+            "Royal Antwerp"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "bel_ant_bijl",
+          "name": "Glenn Bijl",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "NL",
+          "age": 31,
+          "value": 1.4,
+          "prevClub": "Krylia Sovetov",
+          "career": [
+            "Krylia Sovetov",
+            "Royal Antwerp"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "bel_ant_tsunashima",
+          "name": "Yuto Tsunashima",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "JP",
+          "age": 26,
+          "value": 3.2,
+          "prevClub": "Tokyo Verdy",
+          "career": [
+            "Tokyo Verdy",
+            "Royal Antwerp"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 47,
+            "PAS": 61,
+            "DRI": 59,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_ant_cortes",
+          "name": "Álvaro Cortés",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "ES",
+          "age": 21,
+          "value": 3.1,
+          "prevClub": "Barcelona Atlètic",
+          "career": [
+            "Barcelona Atlètic",
+            "Royal Antwerp"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 46,
+            "PAS": 60,
+            "DRI": 58,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "bel_ant_vermeeren",
+          "name": "Arthur Vermeeren",
+          "ovr": 78,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "BE",
+          "age": 21,
+          "value": 14.4,
+          "prevClub": "RB Leipzig",
+          "career": [
+            "RB Leipzig",
+            "Royal Antwerp"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 72,
+            "PAS": 80,
+            "DRI": 79,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "bel_ant_benitez",
+          "name": "Mauricio Benítez",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AR",
+          "age": 22,
+          "value": 4.8,
+          "prevClub": "Boca Juniors",
+          "career": [
+            "Boca Juniors",
+            "Royal Antwerp"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 62,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_ant_scott",
+          "name": "Christopher Scott",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "DE",
+          "age": 24,
+          "value": 3.7,
+          "prevClub": "Hannover 96",
+          "career": [
+            "Hannover 96",
+            "Royal Antwerp"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 76,
+            "DRI": 77,
+            "DEF": 51,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "bel_ant_hamdaoui",
+          "name": "Youssef Hamdaoui",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "BE",
+          "age": 18,
+          "value": 2.4,
+          "prevClub": "Antwerp Academy",
+          "career": [
+            "Antwerp Academy",
+            "Royal Antwerp"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 65,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "bel_ant_somers",
+          "name": "Thibo Somers",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "BE",
+          "age": 27,
+          "value": 4.2,
+          "prevClub": "Cercle Brugge",
+          "career": [
+            "Cercle Brugge",
+            "Royal Antwerp"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 46,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "bel_ant_salah",
+          "name": "Ibrahim Salah",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [],
+          "nation": "MA",
+          "age": 25,
+          "value": 4.2,
+          "prevClub": "Stade Rennais",
+          "career": [
+            "Stade Rennais",
+            "Royal Antwerp"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 46,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "bel_ant_frey",
+          "name": "Michael Frey",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CH",
+          "age": 32,
+          "value": 1.4,
+          "prevClub": "QPR",
+          "career": [
+            "QPR",
+            "Royal Antwerp"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 76,
+            "PAS": 64,
+            "DRI": 72,
+            "DEF": 39,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bel_ant_corbanie",
+          "name": "Kobe Corbanie",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BE",
+          "age": 21,
+          "value": 3.1,
+          "prevClub": "Antwerp Academy",
+          "career": [
+            "Antwerp Academy",
+            "Royal Antwerp"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_GNT",
+      "name": "KAA Gent",
+      "short": "GNT",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#00479E",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 44.0,
+      "budget": 17.0,
+      "players": [
+        {
+          "id": "bel_gnt_roef",
+          "name": "Davy Roef",
+          "ovr": 76,
+          "pos": "GK",
+          "alt": [],
+          "nation": "BE",
+          "age": 32,
+          "value": 3.1,
+          "prevClub": "RSC Anderlecht",
+          "career": [
+            "RSC Anderlecht",
+            "KAA Gent"
+          ],
+          "stats": {
+            "PAC": 54,
+            "SHO": 41,
+            "PAS": 64,
+            "DRI": 58,
+            "DEF": 46,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "bel_gnt_burgess",
+          "name": "Christian Burgess",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ENG",
+          "age": 35,
+          "value": 1.8,
+          "prevClub": "Union SG",
+          "career": [
+            "Union SG",
+            "KAA Gent"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 50,
+            "PAS": 64,
+            "DRI": 62,
+            "DEF": 78,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "bel_gnt_heyden",
+          "name": "Siebe Van der Heyden",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BE",
+          "age": 28,
+          "value": 4.1,
+          "prevClub": "RCD Mallorca",
+          "career": [
+            "RCD Mallorca",
+            "KAA Gent"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 49,
+            "PAS": 63,
+            "DRI": 61,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "bel_gnt_meyer",
+          "name": "Gilles De Meyer",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "BE",
+          "age": 20,
+          "value": 3.1,
+          "prevClub": "Gent Academy",
+          "career": [
+            "Gent Academy",
+            "KAA Gent"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_gnt_araujo",
+          "name": "Tiago Araújo",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "PT",
+          "age": 25,
+          "value": 4.2,
+          "prevClub": "Estoril",
+          "career": [
+            "Estoril",
+            "KAA Gent"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "bel_gnt_delorge",
+          "name": "Mathias Delorge",
+          "ovr": 76,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BE",
+          "age": 22,
+          "value": 8.0,
+          "prevClub": "Sint-Truiden",
+          "career": [
+            "Sint-Truiden",
+            "KAA Gent"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 64,
+            "PAS": 75,
+            "DRI": 73,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "bel_gnt_samoise",
+          "name": "Matisse Samoise",
+          "ovr": 75,
+          "pos": "RM",
+          "alt": [
+            "RB",
+            "CM"
+          ],
+          "nation": "BE",
+          "age": 25,
+          "value": 5.5,
+          "prevClub": "Gent Academy",
+          "career": [
+            "Gent Academy",
+            "KAA Gent"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 72,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 47,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "bel_gnt_benes",
+          "name": "László Bénes",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "SK",
+          "age": 29,
+          "value": 4.1,
+          "prevClub": "Union Berlin",
+          "career": [
+            "Union Berlin",
+            "KAA Gent"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 69,
+            "PAS": 77,
+            "DRI": 76,
+            "DEF": 69,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "bel_gnt_kadri",
+          "name": "Abdelkahar Kadri",
+          "ovr": 76,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DZ",
+          "age": 26,
+          "value": 7.0,
+          "prevClub": "KV Kortrijk",
+          "career": [
+            "KV Kortrijk",
+            "KAA Gent"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 74,
+            "PAS": 79,
+            "DRI": 80,
+            "DEF": 54,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "bel_gnt_omgba",
+          "name": "Aimé Omgba",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NL",
+          "age": 24,
+          "value": 3.7,
+          "prevClub": "NAC Breda",
+          "career": [
+            "NAC Breda",
+            "KAA Gent"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 76,
+            "DRI": 77,
+            "DEF": 51,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "bel_gnt_sonko",
+          "name": "Momodou Sonko",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "SE",
+          "age": 21,
+          "value": 5.2,
+          "prevClub": "BK Häcken",
+          "career": [
+            "BK Häcken",
+            "KAA Gent"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 46,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "bel_gnt_balikwisha",
+          "name": "Michel-Ange Balikwisha",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "BE",
+          "age": 25,
+          "value": 5.5,
+          "prevClub": "Royal Antwerp",
+          "career": [
+            "Royal Antwerp",
+            "KAA Gent"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 72,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 47,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "bel_gnt_dean",
+          "name": "Max Dean",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ENG",
+          "age": 22,
+          "value": 6.3,
+          "prevClub": "MK Dons",
+          "career": [
+            "MK Dons",
+            "KAA Gent"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 78,
+            "PAS": 66,
+            "DRI": 74,
+            "DEF": 41,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_gnt_diop",
+          "name": "Moctar Diop",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SN",
+          "age": 22,
+          "value": 2.9,
+          "prevClub": "Lillestrøm SK",
+          "career": [
+            "Lillestrøm SK",
+            "KAA Gent"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 73
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_STA",
+      "name": "Standard Liège",
+      "short": "STA",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 18.0,
+      "budget": 12.0,
+      "players": [
+        {
+          "id": "bel_sta_epolo",
+          "name": "Matthieu Epolo",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "BE",
+          "age": 21,
+          "value": 5.2,
+          "prevClub": "Standard Academy",
+          "career": [
+            "Standard Academy",
+            "Standard Liège"
+          ],
+          "stats": {
+            "PAC": 52,
+            "SHO": 39,
+            "PAS": 62,
+            "DRI": 56,
+            "DEF": 44,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "bel_sta_hautekiet",
+          "name": "Ibe Hautekiet",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BE",
+          "age": 24,
+          "value": 4.8,
+          "prevClub": "Club Brugge",
+          "career": [
+            "Club Brugge",
+            "Standard Liège"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 48,
+            "PAS": 62,
+            "DRI": 60,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "bel_sta_lavalee",
+          "name": "Dimitri Lavalée",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BE",
+          "age": 29,
+          "value": 2.4,
+          "prevClub": "KV Mechelen",
+          "career": [
+            "KV Mechelen",
+            "Standard Liège"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 47,
+            "PAS": 61,
+            "DRI": 59,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_sta_fossey",
+          "name": "Marlon Fossey",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "US",
+          "age": 28,
+          "value": 3.2,
+          "prevClub": "Fulham",
+          "career": [
+            "Fulham",
+            "Standard Liège"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "bel_sta_lawrence",
+          "name": "Henry Lawrence",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "ENG",
+          "age": 25,
+          "value": 2.5,
+          "prevClub": "Chelsea",
+          "career": [
+            "Chelsea",
+            "Standard Liège"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_sta_nielsen",
+          "name": "Casper Nielsen",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DK",
+          "age": 32,
+          "value": 2.5,
+          "prevClub": "Club Brugge",
+          "career": [
+            "Club Brugge",
+            "Standard Liège"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 69,
+            "PAS": 77,
+            "DRI": 76,
+            "DEF": 69,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "bel_sta_ilaimaharitra",
+          "name": "Marco Ilaimaharitra",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 31,
+          "value": 1.9,
+          "prevClub": "KV Kortrijk",
+          "career": [
+            "KV Kortrijk",
+            "Standard Liège"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 62,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_sta_trouillet",
+          "name": "Alexis Trouillet",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 25,
+          "value": 2.5,
+          "prevClub": "Panathinaikos",
+          "career": [
+            "Panathinaikos",
+            "Standard Liège"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_sta_mohr",
+          "name": "Tobias Mohr",
+          "ovr": 73,
+          "pos": "LM",
+          "alt": [
+            "LW",
+            "LB"
+          ],
+          "nation": "DE",
+          "age": 31,
+          "value": 1.4,
+          "prevClub": "Schalke 04",
+          "career": [
+            "Schalke 04",
+            "Standard Liège"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 45,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "bel_sta_abid",
+          "name": "Adnane Abid",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "BE",
+          "age": 23,
+          "value": 2.9,
+          "prevClub": "Patro Eisden",
+          "career": [
+            "Patro Eisden",
+            "Standard Liège"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 44,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "bel_sta_zeqiri",
+          "name": "Andi Zeqiri",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CH",
+          "age": 27,
+          "value": 5.5,
+          "prevClub": "KRC Genk",
+          "career": [
+            "KRC Genk",
+            "Standard Liège"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 78,
+            "PAS": 66,
+            "DRI": 74,
+            "DEF": 41,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_sta_ayensa",
+          "name": "Dennis Eckert Ayensa",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DE",
+          "age": 29,
+          "value": 3.2,
+          "prevClub": "Union SG",
+          "career": [
+            "Union SG",
+            "Standard Liège"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 77,
+            "PAS": 65,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 75
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_CER",
+      "name": "Cercle Brugge",
+      "short": "CER",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#00853E",
+      "secondary": "#000000",
+      "uefaCoeff": 21.0,
+      "budget": 11.0,
+      "players": [
+        {
+          "id": "bel_cer_coucke",
+          "name": "Gaëtan Coucke",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "BE",
+          "age": 28,
+          "value": 3.2,
+          "prevClub": "Al-Orobah",
+          "career": [
+            "Al-Orobah",
+            "Cercle Brugge"
+          ],
+          "stats": {
+            "PAC": 52,
+            "SHO": 39,
+            "PAS": 62,
+            "DRI": 56,
+            "DEF": 44,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "bel_cer_daland",
+          "name": "Jesper Daland",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 26,
+          "value": 4.2,
+          "prevClub": "Cardiff City",
+          "career": [
+            "Cardiff City",
+            "Cercle Brugge"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 48,
+            "PAS": 62,
+            "DRI": 60,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "bel_cer_kakou",
+          "name": "Emmanuel Kakou",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CI",
+          "age": 21,
+          "value": 3.1,
+          "prevClub": "Cercle Academy",
+          "career": [
+            "Cercle Academy",
+            "Cercle Brugge"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 46,
+            "PAS": 60,
+            "DRI": 58,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "bel_cer_magnee",
+          "name": "Gary Magnée",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "BE",
+          "age": 27,
+          "value": 3.2,
+          "prevClub": "KAS Eupen",
+          "career": [
+            "KAS Eupen",
+            "Cercle Brugge"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "bel_cer_diakite",
+          "name": "Ibrahim Diakité",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "GN",
+          "age": 23,
+          "value": 2.9,
+          "prevClub": "Stade de Reims",
+          "career": [
+            "Stade de Reims",
+            "Cercle Brugge"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_cer_francis",
+          "name": "Abu Francis",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "GH",
+          "age": 25,
+          "value": 4.2,
+          "prevClub": "FC Nordsjælland",
+          "career": [
+            "FC Nordsjælland",
+            "Cercle Brugge"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 62,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_cer_agyekum",
+          "name": "Lawrence Agyekum",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "GH",
+          "age": 23,
+          "value": 3.7,
+          "prevClub": "RB Salzburg",
+          "career": [
+            "RB Salzburg",
+            "Cercle Brugge"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 67,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "bel_cer_wilde",
+          "name": "Nils De Wilde",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "BE",
+          "age": 23,
+          "value": 2.2,
+          "prevClub": "RSC Anderlecht",
+          "career": [
+            "RSC Anderlecht",
+            "Cercle Brugge"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 65,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "bel_cer_minda",
+          "name": "Alan Minda",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "EC",
+          "age": 23,
+          "value": 6.3,
+          "prevClub": "Independiente del Valle",
+          "career": [
+            "Independiente del Valle",
+            "Cercle Brugge"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 72,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 47,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "bel_cer_olaigbe",
+          "name": "Kazeem Olaigbe",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [],
+          "nation": "BE",
+          "age": 23,
+          "value": 4.8,
+          "prevClub": "Stade Rennais",
+          "career": [
+            "Stade Rennais",
+            "Cercle Brugge"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 46,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "bel_cer_efekele",
+          "name": "Malamine Efekele",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "FR",
+          "age": 22,
+          "value": 2.2,
+          "prevClub": "AS Monaco",
+          "career": [
+            "AS Monaco",
+            "Cercle Brugge"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 68,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 43,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "bel_cer_ouattara",
+          "name": "Abdoul Ouattara",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "CI",
+          "age": 21,
+          "value": 2.4,
+          "prevClub": "RC Strasbourg",
+          "career": [
+            "RC Strasbourg",
+            "Cercle Brugge"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 37,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_CHA",
+      "name": "Sporting Charleroi",
+      "short": "CHA",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#000000",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 16.0,
+      "budget": 10.5,
+      "players": [
+        {
+          "id": "bel_cha_kone",
+          "name": "Mohamed Koné",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CI",
+          "age": 24,
+          "value": 3.7,
+          "prevClub": "Le Havre",
+          "career": [
+            "Le Havre",
+            "Sporting Charleroi"
+          ],
+          "stats": {
+            "PAC": 51,
+            "SHO": 38,
+            "PAS": 61,
+            "DRI": 55,
+            "DEF": 43,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_cha_ousou",
+          "name": "Aiham Ousou",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SE",
+          "age": 26,
+          "value": 4.2,
+          "prevClub": "Slavia Prague",
+          "career": [
+            "Slavia Prague",
+            "Sporting Charleroi"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 48,
+            "PAS": 62,
+            "DRI": 60,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "bel_cha_keita",
+          "name": "Cheick Keita",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "FR",
+          "age": 23,
+          "value": 3.7,
+          "prevClub": "Stade de Reims",
+          "career": [
+            "Stade de Reims",
+            "Sporting Charleroi"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 47,
+            "PAS": 61,
+            "DRI": 59,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_cha_petris",
+          "name": "Jeremy Petris",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "FR",
+          "age": 28,
+          "value": 2.4,
+          "prevClub": "Levski Sofia",
+          "career": [
+            "Levski Sofia",
+            "Sporting Charleroi"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "bel_cha_nzita",
+          "name": "Mardochee Nzita",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [],
+          "nation": "BE",
+          "age": 26,
+          "value": 2.5,
+          "prevClub": "Beerschot",
+          "career": [
+            "Beerschot",
+            "Sporting Charleroi"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_cha_titraoui",
+          "name": "Yacine Titraoui",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DZ",
+          "age": 23,
+          "value": 4.8,
+          "prevClub": "Paradou AC",
+          "career": [
+            "Paradou AC",
+            "Sporting Charleroi"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 68,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 68,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "bel_cha_heymans",
+          "name": "Daan Heymans",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BE",
+          "age": 27,
+          "value": 5.5,
+          "prevClub": "Venezia FC",
+          "career": [
+            "Venezia FC",
+            "Sporting Charleroi"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 73,
+            "PAS": 78,
+            "DRI": 79,
+            "DEF": 53,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "bel_cha_guiagon",
+          "name": "Parfait Guiagon",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "CI",
+          "age": 25,
+          "value": 5.5,
+          "prevClub": "Maccabi Tel Aviv",
+          "career": [
+            "Maccabi Tel Aviv",
+            "Sporting Charleroi"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 73,
+            "PAS": 78,
+            "DRI": 79,
+            "DEF": 53,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "bel_cha_bernier",
+          "name": "Antoine Bernier",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "BE",
+          "age": 29,
+          "value": 2.4,
+          "prevClub": "RFC Seraing",
+          "career": [
+            "RFC Seraing",
+            "Sporting Charleroi"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 45,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "bel_cha_mbenza",
+          "name": "Isaac Mbenza",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [],
+          "nation": "BE",
+          "age": 30,
+          "value": 1.9,
+          "prevClub": "Qatar SC",
+          "career": [
+            "Qatar SC",
+            "Sporting Charleroi"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 44,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "bel_cha_stulic",
+          "name": "Nikola Štulić",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "RS",
+          "age": 25,
+          "value": 5.5,
+          "prevClub": "Radnički Niš",
+          "career": [
+            "Radnički Niš",
+            "Sporting Charleroi"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 78,
+            "PAS": 66,
+            "DRI": 74,
+            "DEF": 41,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_cha_asante",
+          "name": "Raymond Asante",
+          "ovr": 71,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "GH",
+          "age": 22,
+          "value": 2.2,
+          "prevClub": "Udinese",
+          "career": [
+            "Udinese",
+            "Sporting Charleroi"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 68,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 43,
+            "PHY": 61
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_KVM",
+      "name": "KV Mechelen",
+      "short": "KVM",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#FFD100",
+      "secondary": "#E30613",
+      "uefaCoeff": 15.0,
+      "budget": 9.5,
+      "players": [
+        {
+          "id": "bel_kvm_wolf",
+          "name": "Ortwin De Wolf",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "BE",
+          "age": 29,
+          "value": 3.2,
+          "prevClub": "Zulte Waregem",
+          "career": [
+            "Zulte Waregem",
+            "KV Mechelen"
+          ],
+          "stats": {
+            "PAC": 52,
+            "SHO": 39,
+            "PAS": 62,
+            "DRI": 56,
+            "DEF": 44,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "bel_kvm_touba",
+          "name": "Ahmed Touba",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DZ",
+          "age": 28,
+          "value": 4.1,
+          "prevClub": "İstanbul Başakşehir",
+          "career": [
+            "İstanbul Başakşehir",
+            "KV Mechelen"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 49,
+            "PAS": 63,
+            "DRI": 61,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "bel_kvm_foulon",
+          "name": "Daam Foulon",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [],
+          "nation": "BE",
+          "age": 27,
+          "value": 4.2,
+          "prevClub": "Benevento",
+          "career": [
+            "Benevento",
+            "KV Mechelen"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "bel_kvm_marsa",
+          "name": "José Marsà",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "ES",
+          "age": 24,
+          "value": 2.9,
+          "prevClub": "FC Andorra",
+          "career": [
+            "FC Andorra",
+            "KV Mechelen"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 46,
+            "PAS": 60,
+            "DRI": 58,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "bel_kvm_walsh",
+          "name": "Sandy Walsh",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "NL",
+          "age": 31,
+          "value": 1.1,
+          "prevClub": "Yokohama F. Marinos",
+          "career": [
+            "Yokohama F. Marinos",
+            "KV Mechelen"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_kvm_schoofs",
+          "name": "Rob Schoofs",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "BE",
+          "age": 32,
+          "value": 3.1,
+          "prevClub": "KAA Gent",
+          "career": [
+            "KAA Gent",
+            "KV Mechelen"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 70,
+            "PAS": 78,
+            "DRI": 77,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "bel_kvm_mrabti",
+          "name": "Kerim Mrabti",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "ST"
+          ],
+          "nation": "SE",
+          "age": 32,
+          "value": 2.5,
+          "prevClub": "Birmingham City",
+          "career": [
+            "Birmingham City",
+            "KV Mechelen"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 73,
+            "PAS": 78,
+            "DRI": 79,
+            "DEF": 53,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "bel_kvm_hairemans",
+          "name": "Geoffry Hairemans",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "BE",
+          "age": 35,
+          "value": 0.8,
+          "prevClub": "Royal Antwerp",
+          "career": [
+            "Royal Antwerp",
+            "KV Mechelen"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 76,
+            "DRI": 77,
+            "DEF": 51,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "bel_kvm_konate",
+          "name": "Mory Konaté",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "GN",
+          "age": 33,
+          "value": 1.1,
+          "prevClub": "Sint-Truiden",
+          "career": [
+            "Sint-Truiden",
+            "KV Mechelen"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 60,
+            "PAS": 71,
+            "DRI": 69,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bel_kvm_pflucke",
+          "name": "Patrick Pflücke",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DE",
+          "age": 30,
+          "value": 2.4,
+          "prevClub": "Servette FC",
+          "career": [
+            "Servette FC",
+            "KV Mechelen"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 45,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "bel_kvm_raman",
+          "name": "Benito Raman",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "BE",
+          "age": 32,
+          "value": 1.4,
+          "prevClub": "Samsunspor",
+          "career": [
+            "Samsunspor",
+            "KV Mechelen"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 76,
+            "PAS": 64,
+            "DRI": 72,
+            "DEF": 39,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bel_kvm_lauberbach",
+          "name": "Lion Lauberbach",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DE",
+          "age": 28,
+          "value": 1.9,
+          "prevClub": "Eintracht Braunschweig",
+          "career": [
+            "Eintracht Braunschweig",
+            "KV Mechelen"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 73
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_STV",
+      "name": "Sint-Truidense VV",
+      "short": "STV",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#FFD100",
+      "secondary": "#0055A4",
+      "uefaCoeff": 14.0,
+      "budget": 8.5,
+      "players": [
+        {
+          "id": "bel_stv_kokubo",
+          "name": "Leo Kokubo",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "JP",
+          "age": 25,
+          "value": 4.2,
+          "prevClub": "SL Benfica",
+          "career": [
+            "SL Benfica",
+            "Sint-Truidense VV"
+          ],
+          "stats": {
+            "PAC": 52,
+            "SHO": 39,
+            "PAS": 62,
+            "DRI": 56,
+            "DEF": 44,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "bel_stv_taniguchi",
+          "name": "Shogo Taniguchi",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "JP",
+          "age": 35,
+          "value": 1.4,
+          "prevClub": "Al-Rayyan",
+          "career": [
+            "Al-Rayyan",
+            "Sint-Truidense VV"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 49,
+            "PAS": 63,
+            "DRI": 61,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "bel_stv_musliu",
+          "name": "Visar Musliu",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "MK",
+          "age": 32,
+          "value": 1.4,
+          "prevClub": "SC Paderborn",
+          "career": [
+            "SC Paderborn",
+            "Sint-Truidense VV"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 47,
+            "PAS": 61,
+            "DRI": 59,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_stv_hata",
+          "name": "Taiga Hata",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "JP",
+          "age": 24,
+          "value": 2.9,
+          "prevClub": "Shonan Bellmare",
+          "career": [
+            "Shonan Bellmare",
+            "Sint-Truidense VV"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_stv_vanwesemael",
+          "name": "Robert-Jan Vanwesemael",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "BE",
+          "age": 24,
+          "value": 2.9,
+          "prevClub": "STVV Academy",
+          "career": [
+            "STVV Academy",
+            "Sint-Truidense VV"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_stv_fujita",
+          "name": "Joel Chima Fujita",
+          "ovr": 76,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "JP",
+          "age": 24,
+          "value": 8.0,
+          "prevClub": "Yokohama F. Marinos",
+          "career": [
+            "Yokohama F. Marinos",
+            "Sint-Truidense VV"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 64,
+            "PAS": 75,
+            "DRI": 73,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "bel_stv_ito",
+          "name": "Ryotaro Ito",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "JP",
+          "age": 28,
+          "value": 4.1,
+          "prevClub": "Albirex Niigata",
+          "career": [
+            "Albirex Niigata",
+            "Sint-Truidense VV"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 73,
+            "PAS": 78,
+            "DRI": 79,
+            "DEF": 53,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "bel_stv_yamamoto",
+          "name": "Rihito Yamamoto",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "JP",
+          "age": 24,
+          "value": 3.7,
+          "prevClub": "Gamba Osaka",
+          "career": [
+            "Gamba Osaka",
+            "Sint-Truidense VV"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 67,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "bel_stv_dumont",
+          "name": "Olivier Dumont",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "BE",
+          "age": 24,
+          "value": 2.2,
+          "prevClub": "Standard Liège",
+          "career": [
+            "Standard Liège",
+            "Sint-Truidense VV"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 65,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "bel_stv_homma",
+          "name": "Shion Homma",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "JP",
+          "age": 26,
+          "value": 2.5,
+          "prevClub": "Club Brugge",
+          "career": [
+            "Club Brugge",
+            "Sint-Truidense VV"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 44,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "bel_stv_bertaccini",
+          "name": "Adriano Bertaccini",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BE",
+          "age": 26,
+          "value": 5.5,
+          "prevClub": "RFC Liège",
+          "career": [
+            "RFC Liège",
+            "Sint-Truidense VV"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 78,
+            "PAS": 66,
+            "DRI": 74,
+            "DEF": 41,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_stv_zahiroleslam",
+          "name": "Kahveh Zahiroleslam",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "US",
+          "age": 24,
+          "value": 2.2,
+          "prevClub": "Yale Bulldogs",
+          "career": [
+            "Yale Bulldogs",
+            "Sint-Truidense VV"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 37,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_WES",
+      "name": "KVC Westerlo",
+      "short": "WES",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#FFD100",
+      "secondary": "#00479E",
+      "uefaCoeff": 14.0,
+      "budget": 10.0,
+      "players": [
+        {
+          "id": "bel_wes_jungdal",
+          "name": "Andreas Jungdal",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DK",
+          "age": 24,
+          "value": 3.7,
+          "prevClub": "Cremonese",
+          "career": [
+            "Cremonese",
+            "KVC Westerlo"
+          ],
+          "stats": {
+            "PAC": 51,
+            "SHO": 38,
+            "PAS": 61,
+            "DRI": 55,
+            "DEF": 43,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_wes_balogh",
+          "name": "Botond Balogh",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "HU",
+          "age": 24,
+          "value": 3.7,
+          "prevClub": "Parma",
+          "career": [
+            "Parma",
+            "KVC Westerlo"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 47,
+            "PAS": 61,
+            "DRI": 59,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_wes_lapage",
+          "name": "Amando Lapage",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BE",
+          "age": 22,
+          "value": 2.2,
+          "prevClub": "RSC Anderlecht",
+          "career": [
+            "RSC Anderlecht",
+            "KVC Westerlo"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 45,
+            "PAS": 59,
+            "DRI": 57,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bel_wes_kimura",
+          "name": "Seiji Kimura",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "JP",
+          "age": 25,
+          "value": 1.9,
+          "prevClub": "FC Tokyo",
+          "career": [
+            "FC Tokyo",
+            "KVC Westerlo"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 45,
+            "PAS": 59,
+            "DRI": 57,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bel_wes_ourega",
+          "name": "Dylan Ourega",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "FR",
+          "age": 22,
+          "value": 2.2,
+          "prevClub": "EA Guingamp",
+          "career": [
+            "EA Guingamp",
+            "KVC Westerlo"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "bel_wes_haspolat",
+          "name": "Doğucan Haspolat",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "TR",
+          "age": 26,
+          "value": 4.2,
+          "prevClub": "Trabzonspor",
+          "career": [
+            "Trabzonspor",
+            "KVC Westerlo"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 62,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_wes_sydorchuk",
+          "name": "Serhiy Sydorchuk",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "UA",
+          "age": 35,
+          "value": 0.8,
+          "prevClub": "Dynamo Kyiv",
+          "career": [
+            "Dynamo Kyiv",
+            "KVC Westerlo"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 61,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "bel_wes_keybus",
+          "name": "Thomas Van den Keybus",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [],
+          "nation": "BE",
+          "age": 25,
+          "value": 2.5,
+          "prevClub": "Club Brugge",
+          "career": [
+            "Club Brugge",
+            "KVC Westerlo"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_wes_sandra",
+          "name": "Cisse Sandra",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BE",
+          "age": 22,
+          "value": 2.9,
+          "prevClub": "Club Brugge",
+          "career": [
+            "Club Brugge",
+            "KVC Westerlo"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 50,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "bel_wes_storm",
+          "name": "Nikola Storm",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "BE",
+          "age": 32,
+          "value": 1.9,
+          "prevClub": "KV Mechelen",
+          "career": [
+            "KV Mechelen",
+            "KVC Westerlo"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 46,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "bel_wes_sakamoto",
+          "name": "Isa Sakamoto",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "JP",
+          "age": 23,
+          "value": 3.7,
+          "prevClub": "Gamba Osaka",
+          "career": [
+            "Gamba Osaka",
+            "KVC Westerlo"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 76,
+            "PAS": 64,
+            "DRI": 72,
+            "DEF": 39,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bel_wes_bassette",
+          "name": "Norman Bassette",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BE",
+          "age": 22,
+          "value": 2.9,
+          "prevClub": "Coventry City",
+          "career": [
+            "Coventry City",
+            "KVC Westerlo"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 73
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_OHL",
+      "name": "OH Leuven",
+      "short": "OHL",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#FFFFFF",
+      "secondary": "#000000",
+      "uefaCoeff": 13.5,
+      "budget": 9.0,
+      "players": [
+        {
+          "id": "bel_ohl_heuvel",
+          "name": "Dani van den Heuvel",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "NL",
+          "age": 23,
+          "value": 2.9,
+          "prevClub": "Club Brugge",
+          "career": [
+            "Club Brugge",
+            "OH Leuven"
+          ],
+          "stats": {
+            "PAC": 50,
+            "SHO": 37,
+            "PAS": 60,
+            "DRI": 54,
+            "DEF": 42,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "bel_ohl_pletinckx",
+          "name": "Ewoud Pletinckx",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BE",
+          "age": 26,
+          "value": 4.2,
+          "prevClub": "Zulte Waregem",
+          "career": [
+            "Zulte Waregem",
+            "OH Leuven"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 48,
+            "PAS": 62,
+            "DRI": 60,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "bel_ohl_dussenne",
+          "name": "Noë Dussenne",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BE",
+          "age": 34,
+          "value": 0.8,
+          "prevClub": "Lausanne-Sport",
+          "career": [
+            "Lausanne-Sport",
+            "OH Leuven"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 47,
+            "PAS": 61,
+            "DRI": 59,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_ohl_gil",
+          "name": "Óscar Gil",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ES",
+          "age": 28,
+          "value": 2.4,
+          "prevClub": "RCD Espanyol",
+          "career": [
+            "RCD Espanyol",
+            "OH Leuven"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "bel_ohl_ogiwara",
+          "name": "Takuya Ogiwara",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [],
+          "nation": "JP",
+          "age": 27,
+          "value": 2.5,
+          "prevClub": "Urawa Red Diamonds",
+          "career": [
+            "Urawa Red Diamonds",
+            "OH Leuven"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_ohl_schrijvers",
+          "name": "Siebe Schrijvers",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "BE",
+          "age": 30,
+          "value": 3.2,
+          "prevClub": "Club Brugge",
+          "career": [
+            "Club Brugge",
+            "OH Leuven"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 68,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 68,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "bel_ohl_verstraete",
+          "name": "Birger Verstraete",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BE",
+          "age": 32,
+          "value": 1.9,
+          "prevClub": "Aris Thessaloniki",
+          "career": [
+            "Aris Thessaloniki",
+            "OH Leuven"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 62,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bel_ohl_akomy",
+          "name": "Łukasz Łakomy",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "PL",
+          "age": 25,
+          "value": 3.2,
+          "prevClub": "BSC Young Boys",
+          "career": [
+            "BSC Young Boys",
+            "OH Leuven"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 67,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "bel_ohl_balikwisha",
+          "name": "William Balikwisha",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "CD",
+          "age": 27,
+          "value": 3.2,
+          "prevClub": "Standard Liège",
+          "career": [
+            "Standard Liège",
+            "OH Leuven"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 76,
+            "DRI": 77,
+            "DEF": 51,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "bel_ohl_verlinden",
+          "name": "Thibaud Verlinden",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "BE",
+          "age": 27,
+          "value": 4.2,
+          "prevClub": "Beerschot",
+          "career": [
+            "Beerschot",
+            "OH Leuven"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 46,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "bel_ohl_ikwuemesi",
+          "name": "Chukwubuikem Ikwuemesi",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NG",
+          "age": 25,
+          "value": 2.5,
+          "prevClub": "Salernitana",
+          "career": [
+            "Salernitana",
+            "OH Leuven"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "bel_ohl_vaesen",
+          "name": "Kyan Vaesen",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BE",
+          "age": 25,
+          "value": 1.9,
+          "prevClub": "Westerlo",
+          "career": [
+            "Westerlo",
+            "OH Leuven"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 37,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_KVK",
+      "name": "KV Kortrijk",
+      "short": "KVK",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 12.0,
+      "budget": 7.0,
+      "players": [
+        {
+          "id": "bel_kvk_gunnarsson",
+          "name": "Patrik Gunnarsson",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IS",
+          "age": 26,
+          "value": 2.5,
+          "prevClub": "Viking FK",
+          "career": [
+            "Viking FK",
+            "KV Kortrijk"
+          ],
+          "stats": {
+            "PAC": 50,
+            "SHO": 37,
+            "PAS": 60,
+            "DRI": 54,
+            "DEF": 42,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "bel_kvk_ruyssen",
+          "name": "Gilles Ruyssen",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BE",
+          "age": 32,
+          "value": 0.9,
+          "prevClub": "FCV Dender",
+          "career": [
+            "FCV Dender",
+            "KV Kortrijk"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 45,
+            "PAS": 59,
+            "DRI": 57,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bel_kvk_drouhin",
+          "name": "Axel Drouhin",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "Dijon FCO",
+          "career": [
+            "Dijon FCO",
+            "KV Kortrijk"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 44,
+            "PAS": 58,
+            "DRI": 56,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "bel_kvk_anderson",
+          "name": "Matthew Anderson",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 22,
+          "value": 1.7,
+          "prevClub": "Celtic",
+          "career": [
+            "Celtic",
+            "KV Kortrijk"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "bel_kvk_ndjeungoue",
+          "name": "James Ndjeungoue",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CM",
+          "age": 23,
+          "value": 2.2,
+          "prevClub": "MŠK Žilina",
+          "career": [
+            "MŠK Žilina",
+            "KV Kortrijk"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 45,
+            "PAS": 59,
+            "DRI": 57,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bel_kvk_dejaegere",
+          "name": "Brecht Dejaegere",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "BE",
+          "age": 35,
+          "value": 0.8,
+          "prevClub": "Charlotte FC",
+          "career": [
+            "Charlotte FC",
+            "KV Kortrijk"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 67,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "bel_kvk_mehssatou",
+          "name": "Nayel Mehssatou",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "CM"
+          ],
+          "nation": "CL",
+          "age": 24,
+          "value": 2.9,
+          "prevClub": "KVK Academy",
+          "career": [
+            "KVK Academy",
+            "KV Kortrijk"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_kvk_smet",
+          "name": "Liam De Smet",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BE",
+          "age": 22,
+          "value": 1.7,
+          "prevClub": "Club Brugge",
+          "career": [
+            "Club Brugge",
+            "KV Kortrijk"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 58,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "bel_kvk_ambrose",
+          "name": "Thierry Ambrose",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "FR",
+          "age": 29,
+          "value": 1.4,
+          "prevClub": "KV Oostende",
+          "career": [
+            "KV Oostende",
+            "KV Kortrijk"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 37,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "bel_kvk_koyalipou",
+          "name": "Goduine Koyalipou",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FR",
+          "age": 26,
+          "value": 3.2,
+          "prevClub": "RC Lens",
+          "career": [
+            "RC Lens",
+            "KV Kortrijk"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 76,
+            "PAS": 64,
+            "DRI": 72,
+            "DEF": 39,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bel_kvk_podgoreanu",
+          "name": "Suf Podgoreanu",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "IL",
+          "age": 24,
+          "value": 1.7,
+          "prevClub": "Maccabi Haifa",
+          "career": [
+            "Maccabi Haifa",
+            "KV Kortrijk"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 67,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 42,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "bel_kvk_campbell",
+          "name": "Shandre Campbell",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [],
+          "nation": "ZA",
+          "age": 21,
+          "value": 1.9,
+          "prevClub": "Club Brugge",
+          "career": [
+            "Club Brugge",
+            "KV Kortrijk"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 67,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 42,
+            "PHY": 60
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_ZUL",
+      "name": "SV Zulte Waregem",
+      "short": "ZUL",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#E30613",
+      "secondary": "#00843D",
+      "uefaCoeff": 12.0,
+      "budget": 7.0,
+      "players": [
+        {
+          "id": "bel_zul_bostyn",
+          "name": "Louis Bostyn",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "BE",
+          "age": 33,
+          "value": 0.9,
+          "prevClub": "KSV Roeselare",
+          "career": [
+            "KSV Roeselare",
+            "SV Zulte Waregem"
+          ],
+          "stats": {
+            "PAC": 49,
+            "SHO": 36,
+            "PAS": 59,
+            "DRI": 53,
+            "DEF": 41,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "bel_zul_tanghe",
+          "name": "Anton Tanghe",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BE",
+          "age": 27,
+          "value": 2.5,
+          "prevClub": "KV Oostende",
+          "career": [
+            "KV Oostende",
+            "SV Zulte Waregem"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 46,
+            "PAS": 60,
+            "DRI": 58,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "bel_zul_kiilerich",
+          "name": "Jakob Kiilerich",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DK",
+          "age": 26,
+          "value": 1.9,
+          "prevClub": "Mjällby AIF",
+          "career": [
+            "Mjällby AIF",
+            "SV Zulte Waregem"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 45,
+            "PAS": 59,
+            "DRI": 57,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bel_zul_diakite",
+          "name": "Salim Diakité",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "ML",
+          "age": 26,
+          "value": 2.5,
+          "prevClub": "Palermo",
+          "career": [
+            "Palermo",
+            "SV Zulte Waregem"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_zul_cappelle",
+          "name": "Yannick Cappelle",
+          "ovr": 69,
+          "pos": "LB",
+          "alt": [],
+          "nation": "BE",
+          "age": 23,
+          "value": 1.4,
+          "prevClub": "Zulte Academy",
+          "career": [
+            "Zulte Academy",
+            "SV Zulte Waregem"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 51,
+            "PAS": 65,
+            "DRI": 67,
+            "DEF": 67,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "bel_zul_claes",
+          "name": "Thomas Claes",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "BE",
+          "age": 22,
+          "value": 2.2,
+          "prevClub": "KRC Genk",
+          "career": [
+            "KRC Genk",
+            "SV Zulte Waregem"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 65,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "bel_zul_lofolomo",
+          "name": "Enrique Lofolomo",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "Viktoria Köln",
+          "career": [
+            "Viktoria Köln",
+            "SV Zulte Waregem"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 58,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "bel_zul_ujka",
+          "name": "Serxho Ujka",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AL",
+          "age": 28,
+          "value": 1.1,
+          "prevClub": "KF Egnatia",
+          "career": [
+            "KF Egnatia",
+            "SV Zulte Waregem"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 58,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "bel_zul_niang",
+          "name": "Ousseynou Niang",
+          "ovr": 71,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "SN",
+          "age": 25,
+          "value": 1.9,
+          "prevClub": "Riga FC",
+          "career": [
+            "Riga FC",
+            "SV Zulte Waregem"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 68,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 43,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "bel_zul_ake",
+          "name": "Marley Aké",
+          "ovr": 71,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "FR",
+          "age": 25,
+          "value": 1.9,
+          "prevClub": "Yverdon-Sport",
+          "career": [
+            "Yverdon-Sport",
+            "SV Zulte Waregem"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 68,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 43,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "bel_zul_ementa",
+          "name": "Anosike Ementa",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DK",
+          "age": 24,
+          "value": 2.9,
+          "prevClub": "Viborg FF",
+          "career": [
+            "Viborg FF",
+            "SV Zulte Waregem"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "bel_zul_hedl",
+          "name": "Tobias Hedl",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AT",
+          "age": 23,
+          "value": 1.7,
+          "prevClub": "SK Rapid Wien",
+          "career": [
+            "SK Rapid Wien",
+            "SV Zulte Waregem"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 61,
+            "DRI": 69,
+            "DEF": 36,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_LAL",
+      "name": "RAAL La Louvière",
+      "short": "LAL",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#00843D",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 11.0,
+      "budget": 6.0,
+      "players": [
+        {
+          "id": "bel_lal_peano",
+          "name": "Marcos Peano",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AR",
+          "age": 28,
+          "value": 1.1,
+          "prevClub": "Instituto",
+          "career": [
+            "Instituto",
+            "RAAL La Louvière"
+          ],
+          "stats": {
+            "PAC": 48,
+            "SHO": 35,
+            "PAS": 58,
+            "DRI": 52,
+            "DEF": 40,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "bel_lal_faye",
+          "name": "Wagane Faye",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SN",
+          "age": 32,
+          "value": 0.7,
+          "prevClub": "RFC Seraing",
+          "career": [
+            "RFC Seraing",
+            "RAAL La Louvière"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 44,
+            "PAS": 58,
+            "DRI": 56,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "bel_lal_lutonda",
+          "name": "Thierry Lutonda",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "BE",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "PEC Zwolle",
+          "career": [
+            "PEC Zwolle",
+            "RAAL La Louvière"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "bel_lal_boukamir",
+          "name": "Mehdi Boukamir",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "MA",
+          "age": 22,
+          "value": 2.2,
+          "prevClub": "Sporting Charleroi",
+          "career": [
+            "Sporting Charleroi",
+            "RAAL La Louvière"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 45,
+            "PAS": 59,
+            "DRI": 57,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bel_lal_okou",
+          "name": "Yllan Okou",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 23,
+          "value": 2.2,
+          "prevClub": "SC Bastia",
+          "career": [
+            "SC Bastia",
+            "RAAL La Louvière"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 45,
+            "PAS": 59,
+            "DRI": 57,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bel_lal_coulibaly",
+          "name": "Ismaila Coulibaly",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ML",
+          "age": 25,
+          "value": 2.5,
+          "prevClub": "Sheffield United",
+          "career": [
+            "Sheffield United",
+            "RAAL La Louvière"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_lal_soumare",
+          "name": "Bryan Soumaré",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 27,
+          "value": 1.9,
+          "prevClub": "Dijon FCO",
+          "career": [
+            "Dijon FCO",
+            "RAAL La Louvière"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 74,
+            "DRI": 75,
+            "DEF": 49,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "bel_lal_ito",
+          "name": "Joël Ito",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "BE",
+          "age": 28,
+          "value": 1.1,
+          "prevClub": "RAAL Academy",
+          "career": [
+            "RAAL Academy",
+            "RAAL La Louvière"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 64,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "bel_lal_kovacs",
+          "name": "Mátyás Kovács",
+          "ovr": 70,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "HU",
+          "age": 23,
+          "value": 1.7,
+          "prevClub": "MTK Budapest",
+          "career": [
+            "MTK Budapest",
+            "RAAL La Louvière"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 48,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "bel_lal_gruber",
+          "name": "Zsombor Gruber",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "HU",
+          "age": 22,
+          "value": 2.2,
+          "prevClub": "Ferencváros",
+          "career": [
+            "Ferencváros",
+            "RAAL La Louvière"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 37,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "bel_lal_belkheir",
+          "name": "Mouhamed Belkheir",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "DZ",
+          "age": 27,
+          "value": 1.9,
+          "prevClub": "Fortuna Sittard",
+          "career": [
+            "Fortuna Sittard",
+            "RAAL La Louvière"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 37,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "bel_lal_filet",
+          "name": "Elias Filet",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FR",
+          "age": 24,
+          "value": 1.4,
+          "prevClub": "FC Sochaux",
+          "career": [
+            "FC Sochaux",
+            "RAAL La Louvière"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 72,
+            "PAS": 60,
+            "DRI": 68,
+            "DEF": 35,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_BEV",
+      "name": "SK Beveren",
+      "short": "BEV",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#FFD100",
+      "secondary": "#00479E",
+      "uefaCoeff": 11.0,
+      "budget": 6.0,
+      "players": [
+        {
+          "id": "bel_bev_schenk",
+          "name": "Johannes Schenk",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 23,
+          "value": 1.7,
+          "prevClub": "Preussen Münster",
+          "career": [
+            "Preussen Münster",
+            "SK Beveren"
+          ],
+          "stats": {
+            "PAC": 48,
+            "SHO": 35,
+            "PAS": 58,
+            "DRI": 52,
+            "DEF": 40,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "bel_bev_jans",
+          "name": "Laurent Jans",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [],
+          "nation": "BE",
+          "age": 34,
+          "value": 0.5,
+          "prevClub": "Waldhof Mannheim",
+          "career": [
+            "Waldhof Mannheim",
+            "SK Beveren"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "bel_bev_godeau",
+          "name": "Bruno Godeau",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BE",
+          "age": 34,
+          "value": 0.5,
+          "prevClub": "Sint-Truiden",
+          "career": [
+            "Sint-Truiden",
+            "SK Beveren"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 45,
+            "PAS": 59,
+            "DRI": 57,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bel_bev_janssens",
+          "name": "Christophe Janssens",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "BE",
+          "age": 28,
+          "value": 1.1,
+          "prevClub": "KMSK Deinze",
+          "career": [
+            "KMSK Deinze",
+            "SK Beveren"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 44,
+            "PAS": 58,
+            "DRI": 56,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "bel_bev_thompson",
+          "name": "Dominic Thompson",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ENG",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "Blackpool",
+          "career": [
+            "Blackpool",
+            "SK Beveren"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "bel_bev_verschueren",
+          "name": "Arno Verschueren",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "BE",
+          "age": 29,
+          "value": 1.9,
+          "prevClub": "Sparta Rotterdam",
+          "career": [
+            "Sparta Rotterdam",
+            "SK Beveren"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "bel_bev_bruls",
+          "name": "Christian Brüls",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BE",
+          "age": 38,
+          "value": 0.5,
+          "prevClub": "Zulte Waregem",
+          "career": [
+            "Zulte Waregem",
+            "SK Beveren"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 74,
+            "DRI": 75,
+            "DEF": 49,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "bel_bev_schryver",
+          "name": "Guillaume De Schryver",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "BE",
+          "age": 30,
+          "value": 1.1,
+          "prevClub": "KMSK Deinze",
+          "career": [
+            "KMSK Deinze",
+            "SK Beveren"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 64,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "bel_bev_kuavita",
+          "name": "Léandre Kuavita",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BE",
+          "age": 22,
+          "value": 1.7,
+          "prevClub": "Standard Liège",
+          "career": [
+            "Standard Liège",
+            "SK Beveren"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 58,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "bel_bev_margaritha",
+          "name": "Jearl Margaritha",
+          "ovr": 71,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "NL",
+          "age": 26,
+          "value": 1.9,
+          "prevClub": "Phoenix Rising",
+          "career": [
+            "Phoenix Rising",
+            "SK Beveren"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 68,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 43,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "bel_bev_lokesa",
+          "name": "Chris Lokesa",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "BE",
+          "age": 22,
+          "value": 1.7,
+          "prevClub": "RKC Waalwijk",
+          "career": [
+            "RKC Waalwijk",
+            "SK Beveren"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 67,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 42,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "bel_bev_kabore",
+          "name": "Elohim Kaboré",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BF",
+          "age": 20,
+          "value": 1.5,
+          "prevClub": "ASEC Mimosas",
+          "career": [
+            "ASEC Mimosas",
+            "SK Beveren"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 72,
+            "PAS": 60,
+            "DRI": 68,
+            "DEF": 35,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "BEL_LOM",
+      "name": "Lommel SK",
+      "short": "LOM",
+      "league": "BEL_1",
+      "country": "BEL",
+      "primary": "#00853E",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 11.0,
+      "budget": 6.5,
+      "players": [
+        {
+          "id": "bel_lom_pieklak",
+          "name": "Matthias Pieklak",
+          "ovr": 69,
+          "pos": "GK",
+          "alt": [],
+          "nation": "BE",
+          "age": 20,
+          "value": 1.5,
+          "prevClub": "KRC Genk",
+          "career": [
+            "KRC Genk",
+            "Lommel SK"
+          ],
+          "stats": {
+            "PAC": 47,
+            "SHO": 34,
+            "PAS": 57,
+            "DRI": 51,
+            "DEF": 39,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "bel_lom_eyoma",
+          "name": "Oluwafemi Eyoma",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "ENG",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "Lincoln City",
+          "career": [
+            "Lincoln City",
+            "Lommel SK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "bel_lom_grand",
+          "name": "Sam De Grand",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "NL",
+          "age": 22,
+          "value": 1.7,
+          "prevClub": "KRC Genk",
+          "career": [
+            "KRC Genk",
+            "Lommel SK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "bel_lom_wouters",
+          "name": "Luuk Wouters",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "NL",
+          "age": 27,
+          "value": 1.2,
+          "prevClub": "RKC Waalwijk",
+          "career": [
+            "RKC Waalwijk",
+            "Lommel SK"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 43,
+            "PAS": 57,
+            "DRI": 55,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "bel_lom_dries_wouters",
+          "name": "Dries Wouters",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "BE",
+          "age": 29,
+          "value": 1.1,
+          "prevClub": "Schalke 04",
+          "career": [
+            "Schalke 04",
+            "Lommel SK"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 44,
+            "PAS": 58,
+            "DRI": 56,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "bel_lom_schoofs",
+          "name": "Lucas Schoofs",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "BE",
+          "age": 29,
+          "value": 1.4,
+          "prevClub": "Heracles Almelo",
+          "career": [
+            "Heracles Almelo",
+            "Lommel SK"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 65,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "bel_lom_rommens",
+          "name": "Nicolas Rommens",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "BE",
+          "age": 32,
+          "value": 0.7,
+          "prevClub": "Zulte Waregem",
+          "career": [
+            "Zulte Waregem",
+            "Lommel SK"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 64,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "bel_lom_vancsa",
+          "name": "Zalán Vancsa",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "HU",
+          "age": 22,
+          "value": 2.9,
+          "prevClub": "KAA Gent",
+          "career": [
+            "KAA Gent",
+            "Lommel SK"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 44,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "bel_lom_talvitie",
+          "name": "Juho Talvitie",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "FI",
+          "age": 21,
+          "value": 3.1,
+          "prevClub": "Heracles Almelo",
+          "career": [
+            "Heracles Almelo",
+            "Lommel SK"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 44,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "bel_lom_reyners",
+          "name": "Tom Reyners",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "BE",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "Beerschot",
+          "career": [
+            "Beerschot",
+            "Lommel SK"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 67,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 42,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "bel_lom_duiven",
+          "name": "Jason van Duiven",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NL",
+          "age": 21,
+          "value": 3.1,
+          "prevClub": "PSV Eindhoven",
+          "career": [
+            "PSV Eindhoven",
+            "Lommel SK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "bel_lom_konadu",
+          "name": "Don-Angelo Konadu",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NL",
+          "age": 20,
+          "value": 1.9,
+          "prevClub": "AFC Ajax",
+          "career": [
+            "AFC Ajax",
+            "Lommel SK"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 61,
+            "DRI": 69,
+            "DEF": 36,
+            "PHY": 71
+          }
+        }
+      ]
+    }
+  ]
+}

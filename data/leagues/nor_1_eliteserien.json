@@ -1,0 +1,5301 @@
+{
+  "league": {
+    "id": "NOR_1",
+    "name": "Eliteserien",
+    "country": "NOR",
+    "tier": 1,
+    "uefaSpots": {
+      "ucl": 1,
+      "uel": 1,
+      "uecl": 2
+    }
+  },
+  "clubs": [
+    {
+      "code": "NOR_BOD",
+      "name": "FK Bodø/Glimt",
+      "short": "BOD",
+      "league": "NOR_1",
+      "country": "NOR",
+      "primary": "#FFD100",
+      "secondary": "#000000",
+      "uefaCoeff": 44.0,
+      "budget": 22.0,
+      "players": [
+        {
+          "id": "nor_bod_haikin",
+          "name": "Nikita Haikin",
+          "ovr": 77,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RU",
+          "age": 31,
+          "value": 4.0,
+          "prevClub": "Bristol City",
+          "career": [
+            "Bristol City",
+            "FK Bodø/Glimt"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 75,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 46,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "nor_bod_lund",
+          "name": "Julian Faye Lund",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "NO",
+          "age": 27,
+          "value": 2.1,
+          "prevClub": "Rosenborg BK",
+          "career": [
+            "Rosenborg BK",
+            "FK Bodø/Glimt"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 67,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 45,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "nor_bod_bjorkan",
+          "name": "Fredrik André Bjørkan",
+          "ovr": 77,
+          "pos": "LB",
+          "alt": [],
+          "nation": "NO",
+          "age": 28,
+          "value": 8.8,
+          "prevClub": "Hertha BSC",
+          "career": [
+            "Hertha BSC",
+            "FK Bodø/Glimt"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 60,
+            "PAS": 74,
+            "DRI": 76,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "nor_bod_gundersen",
+          "name": "Jostein Gundersen",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 30,
+          "value": 6.8,
+          "prevClub": "Tromsø IL",
+          "career": [
+            "Tromsø IL",
+            "FK Bodø/Glimt"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 46,
+            "PAS": 67,
+            "DRI": 62,
+            "DEF": 77,
+            "PHY": 83
+          }
+        },
+        {
+          "id": "nor_bod_bjortuft",
+          "name": "Odin Bjørtuft",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 27,
+          "value": 6.8,
+          "prevClub": "Odd",
+          "career": [
+            "Odd",
+            "FK Bodø/Glimt"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 49,
+            "PAS": 62,
+            "DRI": 65,
+            "DEF": 76,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "nor_bod_sjovold",
+          "name": "Fredrik Sjøvold",
+          "ovr": 76,
+          "pos": "RB",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NO",
+          "age": 23,
+          "value": 10.2,
+          "prevClub": "Tiller IL",
+          "career": [
+            "Tiller IL",
+            "FK Bodø/Glimt"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 58,
+            "PAS": 74,
+            "DRI": 74,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "nor_bod_aleesami",
+          "name": "Haitam Aleesami",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "NO",
+          "age": 35,
+          "value": 0.8,
+          "prevClub": "KFUM Oslo",
+          "career": [
+            "KFUM Oslo",
+            "FK Bodø/Glimt"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 44,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 73,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "nor_bod_berg",
+          "name": "Patrick Berg",
+          "ovr": 79,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NO",
+          "age": 29,
+          "value": 14.4,
+          "prevClub": "RC Lens",
+          "career": [
+            "RC Lens",
+            "FK Bodø/Glimt"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 69,
+            "PAS": 76,
+            "DRI": 78,
+            "DEF": 79,
+            "PHY": 83
+          }
+        },
+        {
+          "id": "nor_bod_evjen",
+          "name": "Håkon Evjen",
+          "ovr": 77,
+          "pos": "CM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "NO",
+          "age": 26,
+          "value": 11.6,
+          "prevClub": "Brøndby IF",
+          "career": [
+            "Brøndby IF",
+            "FK Bodø/Glimt"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 73,
+            "PAS": 76,
+            "DRI": 80,
+            "DEF": 68,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "nor_bod_saltnes",
+          "name": "Ulrik Saltnes",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 34,
+          "value": 1.6,
+          "prevClub": "Brønnøysund IL",
+          "career": [
+            "Brønnøysund IL",
+            "FK Bodø/Glimt"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 77,
+            "DEF": 67,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "nor_bod_fet",
+          "name": "Sondre Fet",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [],
+          "nation": "NO",
+          "age": 29,
+          "value": 5.2,
+          "prevClub": "Aalesunds FK",
+          "career": [
+            "Aalesunds FK",
+            "FK Bodø/Glimt"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 68,
+            "PAS": 77,
+            "DRI": 75,
+            "DEF": 69,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "nor_bod_auklend",
+          "name": "Sondre Auklend",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 23,
+          "value": 4.8,
+          "prevClub": "Viking FK",
+          "career": [
+            "Viking FK",
+            "FK Bodø/Glimt"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 65,
+            "PAS": 76,
+            "DRI": 72,
+            "DEF": 68,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_bod_hauge",
+          "name": "Jens Petter Hauge",
+          "ovr": 78,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "NO",
+          "age": 27,
+          "value": 16.5,
+          "prevClub": "Eintracht Frankfurt",
+          "career": [
+            "Eintracht Frankfurt",
+            "FK Bodø/Glimt"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 76,
+            "PAS": 75,
+            "DRI": 83,
+            "DEF": 50,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "nor_bod_brynhildsen",
+          "name": "Ola Brynhildsen",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "NO",
+          "age": 27,
+          "value": 7.6,
+          "prevClub": "FC Midtjylland",
+          "career": [
+            "FC Midtjylland",
+            "FK Bodø/Glimt"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 79,
+            "PAS": 64,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "nor_bod_blomberg",
+          "name": "Ole Didrik Blomberg",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "NO",
+          "age": 26,
+          "value": 7.6,
+          "prevClub": "SK Brann",
+          "career": [
+            "SK Brann",
+            "FK Bodø/Glimt"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 73,
+            "PAS": 72,
+            "DRI": 80,
+            "DEF": 47,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "nor_bod_helmersen",
+          "name": "Andreas Helmersen",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 28,
+          "value": 3.6,
+          "prevClub": "Egersunds IK",
+          "career": [
+            "Egersunds IK",
+            "FK Bodø/Glimt"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 75,
+            "PAS": 64,
+            "DRI": 72,
+            "DEF": 39,
+            "PHY": 75
+          }
+        }
+      ]
+    },
+    {
+      "code": "NOR_VIK",
+      "name": "Viking FK",
+      "short": "VIK",
+      "league": "NOR_1",
+      "country": "NOR",
+      "primary": "#002654",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 16.0,
+      "budget": 11.0,
+      "players": [
+        {
+          "id": "nor_vik_ostbo",
+          "name": "Arild Østbø",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "NO",
+          "age": 35,
+          "value": 0.6,
+          "prevClub": "Rosenborg BK",
+          "career": [
+            "Rosenborg BK",
+            "Viking FK"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 71,
+            "PAS": 67,
+            "DRI": 75,
+            "DEF": 43,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_vik_belko",
+          "name": "Ľubomír Belko",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SK",
+          "age": 24,
+          "value": 3.8,
+          "prevClub": "MŠK Žilina",
+          "career": [
+            "MŠK Žilina",
+            "Viking FK"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 73,
+            "PAS": 67,
+            "DRI": 77,
+            "DEF": 47,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "nor_vik_bjorshol",
+          "name": "Sondre Bjørshol",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "NO",
+          "age": 32,
+          "value": 2.2,
+          "prevClub": "Åsane",
+          "career": [
+            "Åsane",
+            "Viking FK"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 57,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "nor_vik_heggheim",
+          "name": "Henrik Heggheim",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 25,
+          "value": 5.2,
+          "prevClub": "Brøndby IF",
+          "career": [
+            "Brøndby IF",
+            "Viking FK"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 65,
+            "DRI": 60,
+            "DEF": 75,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "nor_vik_daland",
+          "name": "Jesper Daland",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 26,
+          "value": 6.8,
+          "prevClub": "Cardiff City",
+          "career": [
+            "Cardiff City",
+            "Viking FK"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 47,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 76,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "nor_vik_vevatne",
+          "name": "Viljar Vevatne",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "NO",
+          "age": 31,
+          "value": 1.4,
+          "prevClub": "SK Brann",
+          "career": [
+            "SK Brann",
+            "Viking FK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 56,
+            "PAS": 68,
+            "DRI": 72,
+            "DEF": 70,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_vik_haugen",
+          "name": "Herman Haugen",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "NO",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "FK Vidar",
+          "career": [
+            "FK Vidar",
+            "Viking FK"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_vik_bell",
+          "name": "Joe Bell",
+          "ovr": 76,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AU",
+          "age": 27,
+          "value": 8.9,
+          "prevClub": "Brøndby IF",
+          "career": [
+            "Brøndby IF",
+            "Viking FK"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 73,
+            "DRI": 75,
+            "DEF": 76,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "nor_vik_askildsen",
+          "name": "Kristoffer Askildsen",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "NO",
+          "age": 25,
+          "value": 4.2,
+          "prevClub": "Sampdoria",
+          "career": [
+            "Sampdoria",
+            "Viking FK"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 66,
+            "PAS": 75,
+            "DRI": 73,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_vik_bjordal",
+          "name": "Henrik Bjørdal",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "RM"
+          ],
+          "nation": "NO",
+          "age": 29,
+          "value": 3.2,
+          "prevClub": "Vålerenga",
+          "career": [
+            "Vålerenga",
+            "Viking FK"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 65,
+            "PAS": 76,
+            "DRI": 72,
+            "DEF": 68,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_vik_egeskog",
+          "name": "Simen Kvia-Egeskog",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NO",
+          "age": 23,
+          "value": 5.4,
+          "prevClub": "Viking Youth",
+          "career": [
+            "Viking Youth",
+            "Viking FK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 74,
+            "DRI": 77,
+            "DEF": 50,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "nor_vik_tripic",
+          "name": "Zlatko Tripić",
+          "ovr": 77,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "NO",
+          "age": 34,
+          "value": 3.1,
+          "prevClub": "Göztepe",
+          "career": [
+            "Göztepe",
+            "Viking FK"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 75,
+            "PAS": 74,
+            "DRI": 82,
+            "DEF": 49,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_vik_botheim",
+          "name": "Erik Botheim",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 26,
+          "value": 7.6,
+          "prevClub": "Malmö FF",
+          "career": [
+            "Malmö FF",
+            "Viking FK"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 75,
+            "PAS": 68,
+            "DRI": 72,
+            "DEF": 43,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "nor_vik_agostino",
+          "name": "Nicholas D'Agostino",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AU",
+          "age": 28,
+          "value": 3.6,
+          "prevClub": "Melbourne Victory",
+          "career": [
+            "Melbourne Victory",
+            "Viking FK"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 74,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 40,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "nor_vik_christiansen",
+          "name": "Peter Christiansen",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "DK",
+          "age": 27,
+          "value": 4.7,
+          "prevClub": "SønderjyskE",
+          "career": [
+            "SønderjyskE",
+            "Viking FK"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 76,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 38,
+            "PHY": 74
+          }
+        }
+      ]
+    },
+    {
+      "code": "NOR_MOL",
+      "name": "Molde FK",
+      "short": "MOL",
+      "league": "NOR_1",
+      "country": "NOR",
+      "primary": "#005BAC",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 33.0,
+      "budget": 16.0,
+      "players": [
+        {
+          "id": "nor_mol_posiadala",
+          "name": "Albert Posiadała",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 23,
+          "value": 4.8,
+          "prevClub": "Radomiak Radom",
+          "career": [
+            "Radomiak Radom",
+            "Molde FK"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 74,
+            "PAS": 68,
+            "DRI": 78,
+            "DEF": 47,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_mol_kikkenborg",
+          "name": "Mads Kikkenborg",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DK",
+          "age": 27,
+          "value": 3.4,
+          "prevClub": "RSC Anderlecht",
+          "career": [
+            "RSC Anderlecht",
+            "Molde FK"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 72,
+            "PAS": 68,
+            "DRI": 76,
+            "DEF": 46,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "nor_mol_haugan",
+          "name": "Eirik Haugan",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 29,
+          "value": 4.0,
+          "prevClub": "Östersunds FK",
+          "career": [
+            "Östersunds FK",
+            "Molde FK"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 45,
+            "PAS": 64,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "nor_mol_risa",
+          "name": "Birk Risa",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "NO",
+          "age": 28,
+          "value": 4.0,
+          "prevClub": "New York City FC",
+          "career": [
+            "New York City FC",
+            "Molde FK"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 48,
+            "PAS": 61,
+            "DRI": 64,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "nor_mol_linnes",
+          "name": "Martin Linnes",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "NO",
+          "age": 35,
+          "value": 1.2,
+          "prevClub": "Galatasaray",
+          "career": [
+            "Galatasaray",
+            "Molde FK"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 57,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "nor_mol_lovik",
+          "name": "Mathias Løvik",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "NO",
+          "age": 23,
+          "value": 6.0,
+          "prevClub": "Molde Youth",
+          "career": [
+            "Molde Youth",
+            "Molde FK"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 57,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "nor_mol_kabini",
+          "name": "Samukele Kabini",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "ZA",
+          "age": 22,
+          "value": 3.8,
+          "prevClub": "TS Galaxy",
+          "career": [
+            "TS Galaxy",
+            "Molde FK"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 57,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 70,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "nor_mol_breivik",
+          "name": "Emil Breivik",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "NO",
+          "age": 26,
+          "value": 8.9,
+          "prevClub": "Raufoss IL",
+          "career": [
+            "Raufoss IL",
+            "Molde FK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 71,
+            "PAS": 76,
+            "DRI": 78,
+            "DEF": 68,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "nor_mol_daehli",
+          "name": "Mats Møller Dæhli",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "NO",
+          "age": 31,
+          "value": 3.8,
+          "prevClub": "1. FC Nürnberg",
+          "career": [
+            "1. FC Nürnberg",
+            "Molde FK"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 69,
+            "PAS": 78,
+            "DRI": 76,
+            "DEF": 70,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "nor_mol_stenevik",
+          "name": "Halldor Stenevik",
+          "ovr": 73,
+          "pos": "RM",
+          "alt": [
+            "RB"
+          ],
+          "nation": "NO",
+          "age": 26,
+          "value": 4.2,
+          "prevClub": "Strømsgodset",
+          "career": [
+            "Strømsgodset",
+            "Molde FK"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 71,
+            "PAS": 70,
+            "DRI": 78,
+            "DEF": 45,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "nor_mol_hestad",
+          "name": "Eirik Hestad",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NO",
+          "age": 31,
+          "value": 2.5,
+          "prevClub": "Pafos FC",
+          "career": [
+            "Pafos FC",
+            "Molde FK"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 75,
+            "DRI": 78,
+            "DEF": 51,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "nor_mol_odegard",
+          "name": "Niklas Ødegård",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 22,
+          "value": 3.8,
+          "prevClub": "Molde Youth",
+          "career": [
+            "Molde Youth",
+            "Molde FK"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 64,
+            "PAS": 75,
+            "DRI": 71,
+            "DEF": 67,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_mol_hoff",
+          "name": "Vebjørn Hoff",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [],
+          "nation": "NO",
+          "age": 30,
+          "value": 2.6,
+          "prevClub": "Rosenborg BK",
+          "career": [
+            "Rosenborg BK",
+            "Molde FK"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 60,
+            "PAS": 71,
+            "DRI": 69,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "nor_mol_eriksen",
+          "name": "Kristian Eriksen",
+          "ovr": 76,
+          "pos": "CAM",
+          "alt": [
+            "ST"
+          ],
+          "nation": "NO",
+          "age": 31,
+          "value": 4.3,
+          "prevClub": "HamKam",
+          "career": [
+            "HamKam",
+            "Molde FK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 77,
+            "DRI": 80,
+            "DEF": 53,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_mol_abdullai",
+          "name": "Jalal Abdullai",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "GH",
+          "age": 21,
+          "value": 6.0,
+          "prevClub": "IF Elfsborg",
+          "career": [
+            "IF Elfsborg",
+            "Molde FK"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 74,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 40,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "nor_mol_kilen",
+          "name": "Sander Kilen",
+          "ovr": 71,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "NO",
+          "age": 21,
+          "value": 3.8,
+          "prevClub": "Aalesunds FK",
+          "career": [
+            "Aalesunds FK",
+            "Molde FK"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 66,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 46,
+            "PHY": 63
+          }
+        }
+      ]
+    },
+    {
+      "code": "NOR_BRA",
+      "name": "SK Brann",
+      "short": "BRA",
+      "league": "NOR_1",
+      "country": "NOR",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 17.5,
+      "budget": 12.0,
+      "players": [
+        {
+          "id": "nor_bra_dyngeland",
+          "name": "Mathias Dyngeland",
+          "ovr": 76,
+          "pos": "GK",
+          "alt": [],
+          "nation": "NO",
+          "age": 31,
+          "value": 3.1,
+          "prevClub": "IF Elfsborg",
+          "career": [
+            "IF Elfsborg",
+            "SK Brann"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 72,
+            "PAS": 74,
+            "DRI": 76,
+            "DEF": 45,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "nor_bra_knudsen",
+          "name": "Fredrik Pallesen Knudsen",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 30,
+          "value": 4.0,
+          "prevClub": "FK Haugesund",
+          "career": [
+            "FK Haugesund",
+            "SK Brann"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 48,
+            "PAS": 61,
+            "DRI": 64,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "nor_bra_soltvedt",
+          "name": "Joachim Soltvedt",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [],
+          "nation": "NO",
+          "age": 31,
+          "value": 2.2,
+          "prevClub": "Sarpsborg 08",
+          "career": [
+            "Sarpsborg 08",
+            "SK Brann"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 55,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "nor_bra_kasanwirjo",
+          "name": "Neraysho Kasanwirjo",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "NL",
+          "age": 24,
+          "value": 4.8,
+          "prevClub": "Feyenoord",
+          "career": [
+            "Feyenoord",
+            "SK Brann"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 58,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 71,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "nor_bra_pedersen",
+          "name": "Thore Pedersen",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "NO",
+          "age": 30,
+          "value": 2.6,
+          "prevClub": "FK Haugesund",
+          "career": [
+            "FK Haugesund",
+            "SK Brann"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 54,
+            "PAS": 70,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_bra_dragsnes",
+          "name": "Vetle Dragsnes",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [],
+          "nation": "NO",
+          "age": 32,
+          "value": 1.4,
+          "prevClub": "Sporting Charleroi",
+          "career": [
+            "Sporting Charleroi",
+            "SK Brann"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 53,
+            "PAS": 71,
+            "DRI": 69,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "nor_bra_tronstad",
+          "name": "Sondre Tronstad",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NO",
+          "age": 31,
+          "value": 2.9,
+          "prevClub": "Blackburn Rovers",
+          "career": [
+            "Blackburn Rovers",
+            "SK Brann"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 62,
+            "PAS": 75,
+            "DRI": 71,
+            "DEF": 75,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "nor_bra_sorensen",
+          "name": "Jacob Sørensen",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DK",
+          "age": 28,
+          "value": 3.2,
+          "prevClub": "Norwich City",
+          "career": [
+            "Norwich City",
+            "SK Brann"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 62,
+            "PAS": 71,
+            "DRI": 71,
+            "DEF": 73,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "nor_bra_wassberg",
+          "name": "Niklas Jensen Wassberg",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 22,
+          "value": 3.8,
+          "prevClub": "SK Brann Youth",
+          "career": [
+            "SK Brann Youth",
+            "SK Brann"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 67,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 64,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_bra_myhre",
+          "name": "Felix Horn Myhre",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 27,
+          "value": 8.9,
+          "prevClub": "Vålerenga",
+          "career": [
+            "Vålerenga",
+            "SK Brann"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 69,
+            "PAS": 78,
+            "DRI": 76,
+            "DEF": 70,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "nor_bra_finne",
+          "name": "Bård Finne",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 31,
+          "value": 3.3,
+          "prevClub": "SønderjyskE",
+          "career": [
+            "SønderjyskE",
+            "SK Brann"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 77,
+            "PAS": 66,
+            "DRI": 74,
+            "DEF": 41,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "nor_bra_castro",
+          "name": "Niklas Castro",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "CL",
+          "age": 30,
+          "value": 5.8,
+          "prevClub": "Aalesunds FK",
+          "career": [
+            "Aalesunds FK",
+            "SK Brann"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 73,
+            "PAS": 72,
+            "DRI": 80,
+            "DEF": 47,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "nor_bra_matondo",
+          "name": "Rabbi Matondo",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "WAL",
+          "age": 26,
+          "value": 5.9,
+          "prevClub": "Rangers",
+          "career": [
+            "Rangers",
+            "SK Brann"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 70,
+            "PAS": 73,
+            "DRI": 77,
+            "DEF": 48,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "nor_bra_thorsteinsson",
+          "name": "Jón Dagur Þorsteinsson",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "IS",
+          "age": 28,
+          "value": 4.5,
+          "prevClub": "Hertha BSC",
+          "career": [
+            "Hertha BSC",
+            "SK Brann"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 47,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "nor_bra_holm",
+          "name": "Noah Jean Holm",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 25,
+          "value": 3.8,
+          "prevClub": "Rosenborg BK",
+          "career": [
+            "Rosenborg BK",
+            "SK Brann"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 75,
+            "PAS": 62,
+            "DRI": 72,
+            "DEF": 37,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "NOR_RBK",
+      "name": "Rosenborg BK",
+      "short": "RBK",
+      "league": "NOR_1",
+      "country": "NOR",
+      "primary": "#000000",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 15.0,
+      "budget": 12.0,
+      "players": [
+        {
+          "id": "nor_rbk_wahlstedt",
+          "name": "Leopold Wahlstedt",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SE",
+          "age": 27,
+          "value": 3.4,
+          "prevClub": "AGF",
+          "career": [
+            "AGF",
+            "Rosenborg BK"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 73,
+            "PAS": 67,
+            "DRI": 77,
+            "DEF": 46,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "nor_rbk_sandberg",
+          "name": "Rasmus Sandberg",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "NO",
+          "age": 25,
+          "value": 2.7,
+          "prevClub": "Stjørdals-Blink",
+          "career": [
+            "Stjørdals-Blink",
+            "Rosenborg BK"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 46,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_rbk_nemcik",
+          "name": "Tomáš Nemčík",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SK",
+          "age": 25,
+          "value": 5.2,
+          "prevClub": "MŠK Žilina",
+          "career": [
+            "MŠK Žilina",
+            "Rosenborg BK"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 65,
+            "DRI": 60,
+            "DEF": 75,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "nor_rbk_ceide",
+          "name": "Mikkel Konradsen Ceïde",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "NO",
+          "age": 25,
+          "value": 4.2,
+          "prevClub": "Kristiansund BK",
+          "career": [
+            "Kristiansund BK",
+            "Rosenborg BK"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 58,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 71,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "nor_rbk_pereira",
+          "name": "Adrian Pereira",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "NO",
+          "age": 27,
+          "value": 4.2,
+          "prevClub": "PAOK",
+          "career": [
+            "PAOK",
+            "Rosenborg BK"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 55,
+            "PAS": 71,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "nor_rbk_witry",
+          "name": "Aslak Fonn Witry",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "NO",
+          "age": 30,
+          "value": 4.0,
+          "prevClub": "Ludogorets",
+          "career": [
+            "Ludogorets",
+            "Rosenborg BK"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 55,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "nor_rbk_svensson",
+          "name": "Jonas Svensson",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [],
+          "nation": "NO",
+          "age": 33,
+          "value": 2.2,
+          "prevClub": "Beşiktaş",
+          "career": [
+            "Beşiktaş",
+            "Rosenborg BK"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 55,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "nor_rbk_selnaes",
+          "name": "Ole Selnæs",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NO",
+          "age": 32,
+          "value": 2.9,
+          "prevClub": "FC Zürich",
+          "career": [
+            "FC Zürich",
+            "Rosenborg BK"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 73,
+            "DRI": 73,
+            "DEF": 75,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "nor_rbk_kjolo",
+          "name": "Mathias Kjølø",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "NO",
+          "age": 25,
+          "value": 5.2,
+          "prevClub": "FC Twente",
+          "career": [
+            "FC Twente",
+            "Rosenborg BK"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 68,
+            "PAS": 75,
+            "DRI": 75,
+            "DEF": 67,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "nor_rbk_fossum",
+          "name": "Iver Fossum",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 30,
+          "value": 3.2,
+          "prevClub": "KV Kortrijk",
+          "career": [
+            "KV Kortrijk",
+            "Rosenborg BK"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 66,
+            "PAS": 75,
+            "DRI": 73,
+            "DEF": 67,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_rbk_nordli",
+          "name": "Simen Bolkan Nordli",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "LW",
+            "RW"
+          ],
+          "nation": "NO",
+          "age": 26,
+          "value": 7.6,
+          "prevClub": "Randers FC",
+          "career": [
+            "Randers FC",
+            "Rosenborg BK"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 73,
+            "PAS": 77,
+            "DRI": 78,
+            "DEF": 53,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "nor_rbk_bomholt",
+          "name": "Mads Bomholt",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [],
+          "nation": "NO",
+          "age": 20,
+          "value": 4.3,
+          "prevClub": "Rosenborg Youth",
+          "career": [
+            "Rosenborg Youth",
+            "Rosenborg BK"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 67,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "nor_rbk_emil_konradsen_ceide",
+          "name": "Emil Konradsen Ceïde",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [],
+          "nation": "NO",
+          "age": 25,
+          "value": 7.6,
+          "prevClub": "Sassuolo",
+          "career": [
+            "Sassuolo",
+            "Rosenborg BK"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 71,
+            "PAS": 74,
+            "DRI": 78,
+            "DEF": 49,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "nor_rbk_islamovic",
+          "name": "Dino Islamović",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ME",
+          "age": 32,
+          "value": 2.0,
+          "prevClub": "Kalmar FF",
+          "career": [
+            "Kalmar FF",
+            "Rosenborg BK"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 76,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 38,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "nor_rbk_chiakha",
+          "name": "Amin Chiakha",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DZ",
+          "age": 20,
+          "value": 4.8,
+          "prevClub": "FC København",
+          "career": [
+            "FC København",
+            "Rosenborg BK"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "NOR_LSK",
+      "name": "Lillestrøm SK",
+      "short": "LSK",
+      "league": "NOR_1",
+      "country": "NOR",
+      "primary": "#FFD100",
+      "secondary": "#000000",
+      "uefaCoeff": 8.5,
+      "budget": 6.5,
+      "players": [
+        {
+          "id": "nor_lsk_dahlberg",
+          "name": "Pontus Dahlberg",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SE",
+          "age": 27,
+          "value": 2.7,
+          "prevClub": "IFK Göteborg",
+          "career": [
+            "IFK Göteborg",
+            "Lillestrøm SK"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 72,
+            "PAS": 66,
+            "DRI": 76,
+            "DEF": 45,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_lsk_gabrielsen",
+          "name": "Ruben Gabrielsen",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 34,
+          "value": 1.0,
+          "prevClub": "Austin FC",
+          "career": [
+            "Austin FC",
+            "Lillestrøm SK"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 45,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 74,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "nor_lsk_garnas",
+          "name": "Espen Garnås",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 31,
+          "value": 1.4,
+          "prevClub": "Ull/Kisa",
+          "career": [
+            "Ull/Kisa",
+            "Lillestrøm SK"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 43,
+            "PAS": 62,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "nor_lsk_ranger",
+          "name": "Lars Ranger",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "NO",
+          "age": 27,
+          "value": 2.1,
+          "prevClub": "Ull/Kisa",
+          "career": [
+            "Ull/Kisa",
+            "Lillestrøm SK"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 51,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 68,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "nor_lsk_kitolano",
+          "name": "John Kitolano",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "NO",
+          "age": 27,
+          "value": 2.6,
+          "prevClub": "Aalesunds FK",
+          "career": [
+            "Aalesunds FK",
+            "Lillestrøm SK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 56,
+            "PAS": 66,
+            "DRI": 72,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "nor_lsk_krygard",
+          "name": "Kevin Krygård",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "NO",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "Casa Pia",
+          "career": [
+            "Casa Pia",
+            "Lillestrøm SK"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 64,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_lsk_eric_kitolano",
+          "name": "Eric Kitolano",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NO",
+          "age": 29,
+          "value": 2.9,
+          "prevClub": "Molde FK",
+          "career": [
+            "Molde FK",
+            "Lillestrøm SK"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 68,
+            "PAS": 76,
+            "DRI": 73,
+            "DEF": 52,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "nor_lsk_ibrahimaj",
+          "name": "Ylldren Ibrahimaj",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "XK",
+          "age": 30,
+          "value": 2.9,
+          "prevClub": "Mladá Boleslav",
+          "career": [
+            "Mladá Boleslav",
+            "Lillestrøm SK"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 72,
+            "PAS": 72,
+            "DRI": 77,
+            "DEF": 48,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "nor_lsk_asen",
+          "name": "Gjermund Åsen",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NO",
+          "age": 35,
+          "value": 0.9,
+          "prevClub": "Rosenborg BK",
+          "career": [
+            "Rosenborg BK",
+            "Lillestrøm SK"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 69,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 51,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "nor_lsk_olsen",
+          "name": "Thomas Lehne Olsen",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 35,
+          "value": 1.1,
+          "prevClub": "Shabab Al-Ahli",
+          "career": [
+            "Shabab Al-Ahli",
+            "Lillestrøm SK"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 77,
+            "PAS": 62,
+            "DRI": 74,
+            "DEF": 37,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_lsk_gulbrandsen",
+          "name": "Fredrik Gulbrandsen",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "NO",
+          "age": 34,
+          "value": 0.9,
+          "prevClub": "Molde FK",
+          "career": [
+            "Molde FK",
+            "Lillestrøm SK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 73,
+            "PAS": 64,
+            "DRI": 70,
+            "DEF": 39,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "nor_lsk_bassi",
+          "name": "Daniel Bassi",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "NO",
+          "age": 22,
+          "value": 4.3,
+          "prevClub": "FK Bodø/Glimt",
+          "career": [
+            "FK Bodø/Glimt",
+            "Lillestrøm SK"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 71,
+            "PAS": 68,
+            "DRI": 78,
+            "DEF": 43,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "nor_lsk_jebara",
+          "name": "Camil Jebara",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "SE",
+          "age": 23,
+          "value": 3.4,
+          "prevClub": "IF Elfsborg",
+          "career": [
+            "IF Elfsborg",
+            "Lillestrøm SK"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 67,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 45,
+            "PHY": 63
+          }
+        }
+      ]
+    },
+    {
+      "code": "NOR_TIL",
+      "name": "Tromsø IL",
+      "short": "TIL",
+      "league": "NOR_1",
+      "country": "NOR",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 9.0,
+      "budget": 6.0,
+      "players": [
+        {
+          "id": "nor_til_haugaard",
+          "name": "Jakob Haugaard",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DK",
+          "age": 34,
+          "value": 0.6,
+          "prevClub": "AIK",
+          "career": [
+            "AIK",
+            "Tromsø IL"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 43,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_til_skjaervik",
+          "name": "Vetle Skjærvik",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "HamKam",
+          "career": [
+            "HamKam",
+            "Tromsø IL"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 46,
+            "PAS": 59,
+            "DRI": 62,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_til_oyvann",
+          "name": "Casper Øyvann",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "Molde FK",
+          "career": [
+            "Molde FK",
+            "Tromsø IL"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 43,
+            "PAS": 62,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "nor_til_vadebu",
+          "name": "Isak Vådebu",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 23,
+          "value": 3.0,
+          "prevClub": "Tromsdalen",
+          "career": [
+            "Tromsdalen",
+            "Tromsø IL"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 41,
+            "PAS": 62,
+            "DRI": 57,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "nor_til_cornic",
+          "name": "Leo Cornic",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "NO",
+          "age": 25,
+          "value": 3.4,
+          "prevClub": "Rosenborg BK",
+          "career": [
+            "Rosenborg BK",
+            "Tromsø IL"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_til_jenssen",
+          "name": "Ruben Yttergård Jenssen",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NO",
+          "age": 38,
+          "value": 1.0,
+          "prevClub": "SK Brann",
+          "career": [
+            "SK Brann",
+            "Tromsø IL"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 61,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "nor_til_edvardsson",
+          "name": "David Edvardsson",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "SE",
+          "age": 24,
+          "value": 3.8,
+          "prevClub": "Malmö FF",
+          "career": [
+            "Malmö FF",
+            "Tromsø IL"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 71,
+            "DRI": 75,
+            "DEF": 63,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_til_bjorlo",
+          "name": "Morten Bjørlo",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 31,
+          "value": 1.4,
+          "prevClub": "Fredrikstad FK",
+          "career": [
+            "Fredrikstad FK",
+            "Tromsø IL"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 73,
+            "DRI": 73,
+            "DEF": 65,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "nor_til_grundt",
+          "name": "Jesper Grundt",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "NO",
+          "age": 22,
+          "value": 3.0,
+          "prevClub": "Kongsvinger",
+          "career": [
+            "Kongsvinger",
+            "Tromsø IL"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 63,
+            "PAS": 74,
+            "DRI": 70,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "nor_til_romsaas",
+          "name": "Jakob Napoleon Romsaas",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "ST"
+          ],
+          "nation": "NO",
+          "age": 22,
+          "value": 5.4,
+          "prevClub": "Skeid",
+          "career": [
+            "Skeid",
+            "Tromsø IL"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 71,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 51,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "nor_til_erlien",
+          "name": "Vegard Erlien",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "NO",
+          "age": 28,
+          "value": 3.6,
+          "prevClub": "Ranheim",
+          "career": [
+            "Ranheim",
+            "Tromsø IL"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 74,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 40,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "nor_til_larsen",
+          "name": "Lars Olden Larsen",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "NO",
+          "age": 28,
+          "value": 2.9,
+          "prevClub": "NEC Nijmegen",
+          "career": [
+            "NEC Nijmegen",
+            "Tromsø IL"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 67,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 47,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "nor_til_nordas",
+          "name": "Lasse Nordås",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 24,
+          "value": 5.4,
+          "prevClub": "FK Bodø/Glimt",
+          "career": [
+            "FK Bodø/Glimt",
+            "Tromsø IL"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 76,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 38,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "NOR_FFK",
+      "name": "Fredrikstad FK",
+      "short": "FFK",
+      "league": "NOR_1",
+      "country": "NOR",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 8.0,
+      "budget": 5.5,
+      "players": [
+        {
+          "id": "nor_ffk_borsheim",
+          "name": "Martin Børsheim",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "NO",
+          "age": 21,
+          "value": 2.7,
+          "prevClub": "SK Brann",
+          "career": [
+            "SK Brann",
+            "Fredrikstad FK"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 68,
+            "PAS": 68,
+            "DRI": 72,
+            "DEF": 48,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_ffk_kvile",
+          "name": "Sigurd Kvile",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "FK Bodø/Glimt",
+          "career": [
+            "FK Bodø/Glimt",
+            "Fredrikstad FK"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 42,
+            "PAS": 63,
+            "DRI": 58,
+            "DEF": 73,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "nor_ffk_fredriksen",
+          "name": "Ulrik Fredriksen",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 27,
+          "value": 2.6,
+          "prevClub": "FK Haugesund",
+          "career": [
+            "FK Haugesund",
+            "Fredrikstad FK"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 41,
+            "PAS": 62,
+            "DRI": 57,
+            "DEF": 72,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "nor_ffk_rafn",
+          "name": "Simen Rafn",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "NO",
+          "age": 34,
+          "value": 0.6,
+          "prevClub": "Aalesunds FK",
+          "career": [
+            "Aalesunds FK",
+            "Fredrikstad FK"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 52,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 69,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_ffk_eid",
+          "name": "Daniel Eid",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "NO",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "IFK Norrköping",
+          "career": [
+            "IFK Norrköping",
+            "Fredrikstad FK"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_ffk_owusu",
+          "name": "Solomon Owusu",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "NO",
+          "age": 31,
+          "value": 1.4,
+          "prevClub": "Odd",
+          "career": [
+            "Odd",
+            "Fredrikstad FK"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 62,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "nor_ffk_leonard_owusu",
+          "name": "Leonard Owusu",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "GH",
+          "age": 29,
+          "value": 2.6,
+          "prevClub": "Partizan",
+          "career": [
+            "Partizan",
+            "Fredrikstad FK"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 61,
+            "PAS": 70,
+            "DRI": 70,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "nor_ffk_holm",
+          "name": "Samuel Leach Holm",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "SE",
+          "age": 29,
+          "value": 2.6,
+          "prevClub": "Djurgårdens IF",
+          "career": [
+            "Djurgårdens IF",
+            "Fredrikstad FK"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 65,
+            "PAS": 74,
+            "DRI": 72,
+            "DEF": 66,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "nor_ffk_sorlokk",
+          "name": "Sondre Sørløkk",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "NO",
+          "age": 29,
+          "value": 2.6,
+          "prevClub": "Ull/Kisa",
+          "career": [
+            "Ull/Kisa",
+            "Fredrikstad FK"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 64,
+            "PAS": 75,
+            "DRI": 71,
+            "DEF": 67,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "nor_ffk_fiabema",
+          "name": "Bryan Fiabema",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "NO",
+          "age": 23,
+          "value": 2.7,
+          "prevClub": "Lech Poznań",
+          "career": [
+            "Lech Poznań",
+            "Fredrikstad FK"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 74,
+            "PAS": 59,
+            "DRI": 71,
+            "DEF": 34,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "nor_ffk_skogvold",
+          "name": "Henrik Skogvold",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 22,
+          "value": 3.4,
+          "prevClub": "Lillestrøm SK",
+          "career": [
+            "Lillestrøm SK",
+            "Fredrikstad FK"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 71,
+            "PAS": 64,
+            "DRI": 68,
+            "DEF": 39,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_ffk_bjartalid",
+          "name": "Jóannes Bjartalíð",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "DK",
+          "age": 30,
+          "value": 2.2,
+          "prevClub": "KÍ Klaksvík",
+          "career": [
+            "KÍ Klaksvík",
+            "Fredrikstad FK"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 69,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 49,
+            "PHY": 65
+          }
+        }
+      ]
+    },
+    {
+      "code": "NOR_VIF",
+      "name": "Vålerenga",
+      "short": "VIF",
+      "league": "NOR_1",
+      "country": "NOR",
+      "primary": "#0033A0",
+      "secondary": "#E30613",
+      "uefaCoeff": 8.5,
+      "budget": 6.5,
+      "players": [
+        {
+          "id": "nor_vif_sjoeng",
+          "name": "Magnus Sjøeng",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "NO",
+          "age": 24,
+          "value": 2.4,
+          "prevClub": "Vålerenga Youth",
+          "career": [
+            "Vålerenga Youth",
+            "Vålerenga"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 70,
+            "PAS": 66,
+            "DRI": 74,
+            "DEF": 46,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_vif_tshiembe",
+          "name": "Kevin Tshiembe",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DK",
+          "age": 29,
+          "value": 2.6,
+          "prevClub": "Brøndby IF",
+          "career": [
+            "Brøndby IF",
+            "Vålerenga"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 46,
+            "PAS": 59,
+            "DRI": 62,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "nor_vif_olsen",
+          "name": "Aaron Kiil Olsen",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 25,
+          "value": 3.4,
+          "prevClub": "KFUM Oslo",
+          "career": [
+            "KFUM Oslo",
+            "Vålerenga"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 42,
+            "PAS": 63,
+            "DRI": 58,
+            "DEF": 73,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "nor_vif_finnsson",
+          "name": "Kolbeinn Finnsson",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "IS",
+          "age": 27,
+          "value": 3.4,
+          "prevClub": "FC Utrecht",
+          "career": [
+            "FC Utrecht",
+            "Vålerenga"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 54,
+            "PAS": 70,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_vif_hedenstad",
+          "name": "Vegar Eggen Hedenstad",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [],
+          "nation": "NO",
+          "age": 35,
+          "value": 0.6,
+          "prevClub": "Fatih Karagümrük",
+          "career": [
+            "Fatih Karagümrük",
+            "Vålerenga"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 52,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 69,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_vif_holm",
+          "name": "Odin Thiago Holm",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 23,
+          "value": 4.8,
+          "prevClub": "Celtic",
+          "career": [
+            "Celtic",
+            "Vålerenga"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 67,
+            "PAS": 74,
+            "DRI": 74,
+            "DEF": 66,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_vif_zahid",
+          "name": "Ghayas Zahid",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NO",
+          "age": 32,
+          "value": 2.5,
+          "prevClub": "Partizan",
+          "career": [
+            "Partizan",
+            "Vålerenga"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 71,
+            "PAS": 77,
+            "DRI": 76,
+            "DEF": 53,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "nor_vif_strand",
+          "name": "Petter Strand",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "RM"
+          ],
+          "nation": "NO",
+          "age": 32,
+          "value": 1.4,
+          "prevClub": "SK Brann",
+          "career": [
+            "SK Brann",
+            "Vålerenga"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 73,
+            "DRI": 73,
+            "DEF": 65,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "nor_vif_ambina",
+          "name": "Brice Ambina",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "CM",
+          "age": 25,
+          "value": 2.6,
+          "prevClub": "Cape Town City",
+          "career": [
+            "Cape Town City",
+            "Vålerenga"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 60,
+            "PAS": 69,
+            "DRI": 69,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_vif_gjengaar",
+          "name": "Dennis Gjengaar",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "NO",
+          "age": 22,
+          "value": 4.3,
+          "prevClub": "New York Red Bulls",
+          "career": [
+            "New York Red Bulls",
+            "Vålerenga"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 70,
+            "PAS": 69,
+            "DRI": 77,
+            "DEF": 44,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "nor_vif_nielsen",
+          "name": "Håvard Nielsen",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 33,
+          "value": 1.6,
+          "prevClub": "Hannover 96",
+          "career": [
+            "Hannover 96",
+            "Vålerenga"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 76,
+            "PAS": 61,
+            "DRI": 73,
+            "DEF": 36,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "nor_vif_saeter",
+          "name": "Ole Christian Sæter",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 30,
+          "value": 2.9,
+          "prevClub": "Rosenborg BK",
+          "career": [
+            "Rosenborg BK",
+            "Vålerenga"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 72,
+            "PAS": 65,
+            "DRI": 69,
+            "DEF": 40,
+            "PHY": 76
+          }
+        }
+      ]
+    },
+    {
+      "code": "NOR_S08",
+      "name": "Sarpsborg 08",
+      "short": "S08",
+      "league": "NOR_1",
+      "country": "NOR",
+      "primary": "#005BAC",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 7.5,
+      "budget": 5.2,
+      "players": [
+        {
+          "id": "nor_s08_ndiaye",
+          "name": "Mamour Ndiaye",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SN",
+          "age": 21,
+          "value": 2.2,
+          "prevClub": "Oslo FA",
+          "career": [
+            "Oslo FA",
+            "Sarpsborg 08"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 67,
+            "PAS": 67,
+            "DRI": 71,
+            "DEF": 47,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "nor_s08_koch",
+          "name": "Menno Koch",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NL",
+          "age": 32,
+          "value": 1.1,
+          "prevClub": "CSKA Sofia",
+          "career": [
+            "CSKA Sofia",
+            "Sarpsborg 08"
+          ],
+          "stats": {
+            "PAC": 58,
+            "SHO": 41,
+            "PAS": 62,
+            "DRI": 57,
+            "DEF": 72,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "nor_s08_uchenna",
+          "name": "Franklin Tebo Uchenna",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NG",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "BK Häcken",
+          "career": [
+            "BK Häcken",
+            "Sarpsborg 08"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "nor_s08_wichne",
+          "name": "Eirik Wichne",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "NO",
+          "age": 29,
+          "value": 1.6,
+          "prevClub": "IK Start",
+          "career": [
+            "IK Start",
+            "Sarpsborg 08"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_s08_hiim",
+          "name": "Anders Hiim",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "NO",
+          "age": 24,
+          "value": 3.0,
+          "prevClub": "Sandnes Ulf",
+          "career": [
+            "Sandnes Ulf",
+            "Sarpsborg 08"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "nor_s08_sher",
+          "name": "Aimar Sher",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "SE",
+          "age": 23,
+          "value": 3.0,
+          "prevClub": "Spezia",
+          "career": [
+            "Spezia",
+            "Sarpsborg 08"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 58,
+            "PAS": 71,
+            "DRI": 67,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_s08_halvorsen",
+          "name": "Victor Halvorsen",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [],
+          "nation": "NO",
+          "age": 22,
+          "value": 2.4,
+          "prevClub": "Kjelsås",
+          "career": [
+            "Kjelsås",
+            "Sarpsborg 08"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 64,
+            "PAS": 71,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "nor_s08_johansen",
+          "name": "Stefan Johansen",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NO",
+          "age": 35,
+          "value": 0.8,
+          "prevClub": "Queens Park Rangers",
+          "career": [
+            "Queens Park Rangers",
+            "Sarpsborg 08"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 59,
+            "PAS": 72,
+            "DRI": 68,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "nor_s08_orjasaeter",
+          "name": "Sondre Ørjasæter",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 23,
+          "value": 6.7,
+          "prevClub": "Sogndal",
+          "career": [
+            "Sogndal",
+            "Sarpsborg 08"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 72,
+            "PAS": 71,
+            "DRI": 79,
+            "DEF": 46,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "nor_s08_sandberg",
+          "name": "Niklas Sandberg",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 31,
+          "value": 1.6,
+          "prevClub": "Viking FK",
+          "career": [
+            "Viking FK",
+            "Sarpsborg 08"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 45,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "nor_s08_berget",
+          "name": "Jo Inge Berget",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 36,
+          "value": 0.7,
+          "prevClub": "Malmö FF",
+          "career": [
+            "Malmö FF",
+            "Sarpsborg 08"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 37,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_s08_karlsbakk",
+          "name": "Daniel Karlsbakk",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 23,
+          "value": 4.3,
+          "prevClub": "SC Heerenveen",
+          "career": [
+            "SC Heerenveen",
+            "Sarpsborg 08"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 72,
+            "PAS": 65,
+            "DRI": 69,
+            "DEF": 40,
+            "PHY": 74
+          }
+        }
+      ]
+    },
+    {
+      "code": "NOR_HAM",
+      "name": "HamKam",
+      "short": "HAM",
+      "league": "NOR_1",
+      "country": "NOR",
+      "primary": "#007A3D",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 6.5,
+      "budget": 4.2,
+      "players": [
+        {
+          "id": "nor_ham_sandberg",
+          "name": "Marcus Sandberg",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SE",
+          "age": 36,
+          "value": 0.5,
+          "prevClub": "Stabæk",
+          "career": [
+            "Stabæk",
+            "HamKam"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 68,
+            "PAS": 68,
+            "DRI": 72,
+            "DEF": 43,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "nor_ham_mares",
+          "name": "Luc Mares",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NL",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "IK Start",
+          "career": [
+            "IK Start",
+            "HamKam"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 42,
+            "PAS": 61,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "nor_ham_sjolstad",
+          "name": "Fredrik Sjølstad",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "NO",
+          "age": 32,
+          "value": 0.9,
+          "prevClub": "Kongsvinger",
+          "career": [
+            "Kongsvinger",
+            "HamKam"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 43,
+            "PAS": 58,
+            "DRI": 59,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "nor_ham_norheim",
+          "name": "John Olav Norheim",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 31,
+          "value": 0.9,
+          "prevClub": "Jerv",
+          "career": [
+            "Jerv",
+            "HamKam"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 44,
+            "PAS": 57,
+            "DRI": 60,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_ham_nilsen",
+          "name": "Snorre Strand Nilsen",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "NO",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "Kristiansund BK",
+          "career": [
+            "Kristiansund BK",
+            "HamKam"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 52,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 69,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_ham_kongsro",
+          "name": "Vegard Kongsro",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "NO",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "Ull/Kisa",
+          "career": [
+            "Ull/Kisa",
+            "HamKam"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 55,
+            "PAS": 67,
+            "DRI": 71,
+            "DEF": 69,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_ham_soras",
+          "name": "Tore André Sørås",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NO",
+          "age": 28,
+          "value": 1.6,
+          "prevClub": "KFUM Oslo",
+          "career": [
+            "KFUM Oslo",
+            "HamKam"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 58,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "nor_ham_kurtovic",
+          "name": "William Kurtovic",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "SE",
+          "age": 30,
+          "value": 1.6,
+          "prevClub": "Sandefjord",
+          "career": [
+            "Sandefjord",
+            "HamKam"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 64,
+            "PAS": 71,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_ham_simenstad",
+          "name": "Gard Simenstad",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "RM"
+          ],
+          "nation": "NO",
+          "age": 27,
+          "value": 2.6,
+          "prevClub": "Raufoss IL",
+          "career": [
+            "Raufoss IL",
+            "HamKam"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 64,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 65,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_ham_lien",
+          "name": "Kristian Lien",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 25,
+          "value": 2.9,
+          "prevClub": "FC Groningen",
+          "career": [
+            "FC Groningen",
+            "HamKam"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 71,
+            "PAS": 64,
+            "DRI": 68,
+            "DEF": 39,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_ham_mawa",
+          "name": "Moses Mawa",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "NO",
+          "age": 30,
+          "value": 1.8,
+          "prevClub": "Kristiansund BK",
+          "career": [
+            "Kristiansund BK",
+            "HamKam"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 72,
+            "PAS": 61,
+            "DRI": 69,
+            "DEF": 36,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "nor_ham_kirkevold",
+          "name": "Pål Alexander Kirkevold",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 36,
+          "value": 0.6,
+          "prevClub": "Stabæk",
+          "career": [
+            "Stabæk",
+            "HamKam"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 70,
+            "DEF": 35,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "NOR_KFU",
+      "name": "KFUM Oslo",
+      "short": "KFU",
+      "league": "NOR_1",
+      "country": "NOR",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 6.5,
+      "budget": 4.0,
+      "players": [
+        {
+          "id": "nor_kfu_odegaard",
+          "name": "Emil Ødegaard",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "NO",
+          "age": 27,
+          "value": 1.7,
+          "prevClub": "Lillestrøm SK",
+          "career": [
+            "Lillestrøm SK",
+            "KFUM Oslo"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 66,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 44,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_kfu_aleesami",
+          "name": "Ayoub Aleesami",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 30,
+          "value": 1.6,
+          "prevClub": "Fredrikstad FK",
+          "career": [
+            "Fredrikstad FK",
+            "KFUM Oslo"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 44,
+            "PAS": 57,
+            "DRI": 60,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_kfu_njie",
+          "name": "Momodou Lion Njie",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 25,
+          "value": 2.6,
+          "prevClub": "Moss FK",
+          "career": [
+            "Moss FK",
+            "KFUM Oslo"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 59,
+            "DRI": 60,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_kfu_tonnessen",
+          "name": "Mathias Tønnessen",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 23,
+          "value": 2.4,
+          "prevClub": "Skeid",
+          "career": [
+            "Skeid",
+            "KFUM Oslo"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 40,
+            "PAS": 61,
+            "DRI": 56,
+            "DEF": 71,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "nor_kfu_nouri",
+          "name": "Amin Nouri",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [],
+          "nation": "NO",
+          "age": 36,
+          "value": 0.5,
+          "prevClub": "HamKam",
+          "career": [
+            "HamKam",
+            "KFUM Oslo"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 68,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_kfu_hoseth",
+          "name": "Håkon Hoseth",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "NO",
+          "age": 27,
+          "value": 2.1,
+          "prevClub": "Ullern",
+          "career": [
+            "Ullern",
+            "KFUM Oslo"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_kfu_rasch",
+          "name": "Robin Rasch",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NO",
+          "age": 32,
+          "value": 1.4,
+          "prevClub": "Follo FK",
+          "career": [
+            "Follo FK",
+            "KFUM Oslo"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 62,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "nor_kfu_hestnes",
+          "name": "Simen Hestnes",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "NO",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "Skeid",
+          "career": [
+            "Skeid",
+            "KFUM Oslo"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 64,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 65,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_kfu_sandal",
+          "name": "Sverre Sandal",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [],
+          "nation": "NO",
+          "age": 23,
+          "value": 2.4,
+          "prevClub": "KFUM Youth",
+          "career": [
+            "KFUM Youth",
+            "KFUM Oslo"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 63,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "nor_kfu_nunez",
+          "name": "Johannes Nuñez",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 29,
+          "value": 2.9,
+          "prevClub": "Sandnes Ulf",
+          "career": [
+            "Sandnes Ulf",
+            "KFUM Oslo"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 62,
+            "DRI": 72,
+            "DEF": 37,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_kfu_moussa_njie",
+          "name": "Moussa Njie",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "NO",
+          "age": 31,
+          "value": 1.0,
+          "prevClub": "Sandefjord",
+          "career": [
+            "Sandefjord",
+            "KFUM Oslo"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 67,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 43,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "nor_kfu_okeke",
+          "name": "Obilor Okeke",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "NO",
+          "age": 24,
+          "value": 3.4,
+          "prevClub": "Fredrikstad FK",
+          "career": [
+            "Fredrikstad FK",
+            "KFUM Oslo"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 67,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 45,
+            "PHY": 63
+          }
+        }
+      ]
+    },
+    {
+      "code": "NOR_SAN",
+      "name": "Sandefjord",
+      "short": "SAN",
+      "league": "NOR_1",
+      "country": "NOR",
+      "primary": "#0033A0",
+      "secondary": "#E30613",
+      "uefaCoeff": 6.2,
+      "budget": 4.0,
+      "players": [
+        {
+          "id": "nor_san_keto",
+          "name": "Hugo Keto",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FI",
+          "age": 28,
+          "value": 1.3,
+          "prevClub": "HJK Helsinki",
+          "career": [
+            "HJK Helsinki",
+            "Sandefjord"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 66,
+            "DRI": 72,
+            "DEF": 44,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_san_kristiansen",
+          "name": "Stian Kristiansen",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 27,
+          "value": 2.1,
+          "prevClub": "FK Bodø/Glimt",
+          "career": [
+            "FK Bodø/Glimt",
+            "Sandefjord"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 42,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 71,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "nor_san_gjone",
+          "name": "Martin Gjone",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 21,
+          "value": 2.7,
+          "prevClub": "Sandefjord Youth",
+          "career": [
+            "Sandefjord Youth",
+            "Sandefjord"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 43,
+            "PAS": 58,
+            "DRI": 59,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "nor_san_cheng",
+          "name": "Christopher Cheng",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "NO",
+          "age": 25,
+          "value": 2.6,
+          "prevClub": "Arendal",
+          "career": [
+            "Arendal",
+            "Sandefjord"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 52,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 69,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_san_pedersen",
+          "name": "Fredrik Carson Pedersen",
+          "ovr": 69,
+          "pos": "RB",
+          "alt": [],
+          "nation": "NO",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "Grorud IL",
+          "career": [
+            "Grorud IL",
+            "Sandefjord"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 53,
+            "PAS": 65,
+            "DRI": 69,
+            "DEF": 67,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "nor_san_mettler",
+          "name": "Loris Mettler",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "CH",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "Raufoss IL",
+          "career": [
+            "Raufoss IL",
+            "Sandefjord"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 65,
+            "PAS": 72,
+            "DRI": 72,
+            "DEF": 64,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_san_melchior",
+          "name": "Marcus Melchior",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [],
+          "nation": "NO",
+          "age": 25,
+          "value": 2.1,
+          "prevClub": "Skeid",
+          "career": [
+            "Skeid",
+            "Sandefjord"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 63,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "nor_san_nilsson",
+          "name": "Aleksander Damnjanovic Nilsson",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "SE",
+          "age": 24,
+          "value": 2.4,
+          "prevClub": "Malmö FF",
+          "career": [
+            "Malmö FF",
+            "Sandefjord"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 59,
+            "PAS": 68,
+            "DRI": 68,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "nor_san_dunsby",
+          "name": "Jakob Dunsby",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "NO",
+          "age": 26,
+          "value": 2.9,
+          "prevClub": "Egersunds IK",
+          "career": [
+            "Egersunds IK",
+            "Sandefjord"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 67,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 45,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "nor_san_markovic",
+          "name": "Eman Markovic",
+          "ovr": 71,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "NO",
+          "age": 27,
+          "value": 2.9,
+          "prevClub": "IFK Göteborg",
+          "career": [
+            "IFK Göteborg",
+            "Sandefjord"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 68,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 44,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "nor_san_sigurdarson",
+          "name": "Stefán Ingi Sigurðarson",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IS",
+          "age": 25,
+          "value": 3.8,
+          "prevClub": "Breiðablik",
+          "career": [
+            "Breiðablik",
+            "Sandefjord"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 73,
+            "PAS": 64,
+            "DRI": 70,
+            "DEF": 39,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_san_tibell",
+          "name": "Darrell Tibell",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "SE",
+          "age": 24,
+          "value": 2.2,
+          "prevClub": "IFK Norrköping",
+          "career": [
+            "IFK Norrköping",
+            "Sandefjord"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 61,
+            "DRI": 67,
+            "DEF": 36,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "NOR_KBK",
+      "name": "Kristiansund BK",
+      "short": "KBK",
+      "league": "NOR_1",
+      "country": "NOR",
+      "primary": "#002654",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 6.0,
+      "budget": 3.8,
+      "players": [
+        {
+          "id": "nor_kbk_lansing",
+          "name": "Michael Lansing",
+          "ovr": 69,
+          "pos": "GK",
+          "alt": [],
+          "nation": "US",
+          "age": 32,
+          "value": 0.6,
+          "prevClub": "Aalesunds FK",
+          "career": [
+            "Aalesunds FK",
+            "Kristiansund BK"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 69,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 42,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_kbk_olsen",
+          "name": "Marius Olsen",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 25,
+          "value": 2.1,
+          "prevClub": "Levanger",
+          "career": [
+            "Levanger",
+            "Kristiansund BK"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 42,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_kbk_ulvestad",
+          "name": "Dan Peter Ulvestad",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 37,
+          "value": 0.5,
+          "prevClub": "Herd",
+          "career": [
+            "Herd",
+            "Kristiansund BK"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 44,
+            "PAS": 57,
+            "DRI": 60,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_kbk_rakneberg",
+          "name": "Mikkel Rakneberg",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "NO",
+          "age": 24,
+          "value": 2.4,
+          "prevClub": "Ull/Kisa",
+          "career": [
+            "Ull/Kisa",
+            "Kristiansund BK"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "nor_kbk_hoffmann",
+          "name": "Ian Hoffmann",
+          "ovr": 69,
+          "pos": "RB",
+          "alt": [],
+          "nation": "US",
+          "age": 25,
+          "value": 1.7,
+          "prevClub": "Lech Poznań II",
+          "career": [
+            "Lech Poznań II",
+            "Kristiansund BK"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 67,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "nor_kbk_igor",
+          "name": "Wilfred George Igor",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NG",
+          "age": 21,
+          "value": 2.7,
+          "prevClub": "HB Køge",
+          "career": [
+            "HB Køge",
+            "Kristiansund BK"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 60,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "nor_kbk_alte",
+          "name": "Ruben Alte",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "Ranheim",
+          "career": [
+            "Ranheim",
+            "Kristiansund BK"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 64,
+            "PAS": 75,
+            "DRI": 71,
+            "DEF": 67,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_kbk_isaksen",
+          "name": "Jesper Isaksen",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "NO",
+          "age": 27,
+          "value": 2.1,
+          "prevClub": "Stabæk",
+          "career": [
+            "Stabæk",
+            "Kristiansund BK"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 64,
+            "PAS": 71,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_kbk_bruseth",
+          "name": "Heine Bruseth",
+          "ovr": 70,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NO",
+          "age": 22,
+          "value": 2.7,
+          "prevClub": "Levanger",
+          "career": [
+            "Levanger",
+            "Kristiansund BK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 68,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 48,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "nor_kbk_tufekcic",
+          "name": "David Tufekcic",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 22,
+          "value": 2.7,
+          "prevClub": "Kristiansund Youth",
+          "career": [
+            "Kristiansund Youth",
+            "Kristiansund BK"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 66,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 44,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "nor_kbk_isah",
+          "name": "Mustapha Isah",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [],
+          "nation": "NG",
+          "age": 22,
+          "value": 2.7,
+          "prevClub": "Randers FC",
+          "career": [
+            "Randers FC",
+            "Kristiansund BK"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 66,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 44,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "nor_kbk_ndour",
+          "name": "Alioune Ndour",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SN",
+          "age": 29,
+          "value": 1.8,
+          "prevClub": "Zulte Waregem",
+          "career": [
+            "Zulte Waregem",
+            "Kristiansund BK"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 70,
+            "PAS": 63,
+            "DRI": 67,
+            "DEF": 38,
+            "PHY": 74
+          }
+        }
+      ]
+    },
+    {
+      "code": "NOR_AAL",
+      "name": "Aalesunds FK",
+      "short": "AAL",
+      "league": "NOR_1",
+      "country": "NOR",
+      "primary": "#F36F21",
+      "secondary": "#0033A0",
+      "uefaCoeff": 5.8,
+      "budget": 4.0,
+      "players": [
+        {
+          "id": "nor_aal_grytebust",
+          "name": "Sten Grytebust",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "NO",
+          "age": 37,
+          "value": 0.4,
+          "prevClub": "FC København",
+          "career": [
+            "FC København",
+            "Aalesunds FK"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 67,
+            "PAS": 67,
+            "DRI": 71,
+            "DEF": 42,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_aal_fallman",
+          "name": "David Fällman",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SE",
+          "age": 36,
+          "value": 0.4,
+          "prevClub": "Hammarby IF",
+          "career": [
+            "Hammarby IF",
+            "Aalesunds FK"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 42,
+            "PAS": 57,
+            "DRI": 58,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_aal_hopland",
+          "name": "Nikolai Hopland",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 22,
+          "value": 2.4,
+          "prevClub": "SC Heerenveen",
+          "career": [
+            "SC Heerenveen",
+            "Aalesunds FK"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 57,
+            "DRI": 60,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_aal_andersen",
+          "name": "Alexander Juel Andersen",
+          "ovr": 69,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "DK",
+          "age": 35,
+          "value": 0.4,
+          "prevClub": "OB",
+          "career": [
+            "OB",
+            "Aalesunds FK"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 54,
+            "PAS": 64,
+            "DRI": 70,
+            "DEF": 67,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "nor_aal_haram",
+          "name": "Simen Vatne Haram",
+          "ovr": 68,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 21,
+          "value": 1.8,
+          "prevClub": "Aalesund Youth",
+          "career": [
+            "Aalesund Youth",
+            "Aalesunds FK"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 41,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 69,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_aal_diop",
+          "name": "Amidou Diop",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "SN",
+          "age": 34,
+          "value": 0.5,
+          "prevClub": "Sarpsborg 08",
+          "career": [
+            "Sarpsborg 08",
+            "Aalesunds FK"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 60,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "nor_aal_hammer",
+          "name": "Håkon Butli Hammer",
+          "ovr": 69,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "NO",
+          "age": 25,
+          "value": 1.7,
+          "prevClub": "Raufoss IL",
+          "career": [
+            "Raufoss IL",
+            "Aalesunds FK"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 58,
+            "PAS": 67,
+            "DRI": 67,
+            "DEF": 69,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_aal_johannsson",
+          "name": "Davíð Jóhannsson",
+          "ovr": 69,
+          "pos": "CM",
+          "alt": [
+            "LB"
+          ],
+          "nation": "IS",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "FH",
+          "career": [
+            "FH",
+            "Aalesunds FK"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 64,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 61,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "nor_aal_rafferty",
+          "name": "Marcus Rafferty",
+          "ovr": 70,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "SE",
+          "age": 22,
+          "value": 2.7,
+          "prevClub": "Hammarby IF",
+          "career": [
+            "Hammarby IF",
+            "Aalesunds FK"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 71,
+            "DEF": 50,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "nor_aal_atanga",
+          "name": "Isaac Atanga",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "GH",
+          "age": 26,
+          "value": 2.4,
+          "prevClub": "FC Cincinnati",
+          "career": [
+            "FC Cincinnati",
+            "Aalesunds FK"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 67,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 43,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "nor_aal_ramsland",
+          "name": "Martin Ramsland",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 33,
+          "value": 0.8,
+          "prevClub": "Sandnes Ulf",
+          "career": [
+            "Sandnes Ulf",
+            "Aalesunds FK"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 71,
+            "PAS": 60,
+            "DRI": 68,
+            "DEF": 35,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "nor_aal_ngongo",
+          "name": "Paul Ngongo",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DK",
+          "age": 26,
+          "value": 1.9,
+          "prevClub": "Kolding IF",
+          "career": [
+            "Kolding IF",
+            "Aalesunds FK"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 73,
+            "PAS": 58,
+            "DRI": 70,
+            "DEF": 33,
+            "PHY": 67
+          }
+        }
+      ]
+    },
+    {
+      "code": "NOR_STA",
+      "name": "IK Start",
+      "short": "STA",
+      "league": "NOR_1",
+      "country": "NOR",
+      "primary": "#FFD100",
+      "secondary": "#000000",
+      "uefaCoeff": 5.5,
+      "budget": 3.8,
+      "players": [
+        {
+          "id": "nor_sta_torkildsen",
+          "name": "Jasper Silva Torkildsen",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "NO",
+          "age": 23,
+          "value": 1.9,
+          "prevClub": "FK Haugesund",
+          "career": [
+            "FK Haugesund",
+            "IK Start"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 70,
+            "PAS": 64,
+            "DRI": 74,
+            "DEF": 45,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "nor_sta_jenssen",
+          "name": "Nicolas Pignatel Jenssen",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "Stabæk",
+          "career": [
+            "Stabæk",
+            "IK Start"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 40,
+            "PAS": 59,
+            "DRI": 56,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_sta_hansen",
+          "name": "Sivert Sira Hansen",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NO",
+          "age": 24,
+          "value": 2.4,
+          "prevClub": "Mandalskameratene",
+          "career": [
+            "Mandalskameratene",
+            "IK Start"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 40,
+            "PAS": 61,
+            "DRI": 56,
+            "DEF": 71,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "nor_sta_ujkani",
+          "name": "Altin Ujkani",
+          "ovr": 68,
+          "pos": "RB",
+          "alt": [],
+          "nation": "NO",
+          "age": 21,
+          "value": 1.8,
+          "prevClub": "IK Start Youth",
+          "career": [
+            "IK Start Youth",
+            "IK Start"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 53,
+            "PAS": 63,
+            "DRI": 69,
+            "DEF": 66,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "nor_sta_tonnessen",
+          "name": "Kristoffer Tønnessen",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "NO",
+          "age": 29,
+          "value": 1.6,
+          "prevClub": "Lillestrøm SK",
+          "career": [
+            "Lillestrøm SK",
+            "IK Start"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_sta_schulze",
+          "name": "Eirik Schulze",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 33,
+          "value": 0.9,
+          "prevClub": "Viking FK",
+          "career": [
+            "Viking FK",
+            "IK Start"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 62,
+            "PAS": 73,
+            "DRI": 69,
+            "DEF": 65,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_sta_sakor",
+          "name": "Vajebah Sakor",
+          "ovr": 69,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NO",
+          "age": 30,
+          "value": 1.3,
+          "prevClub": "Triestina",
+          "career": [
+            "Triestina",
+            "IK Start"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 57,
+            "PAS": 68,
+            "DRI": 66,
+            "DEF": 69,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "nor_sta_grundetjern",
+          "name": "Mathias Grundetjern",
+          "ovr": 70,
+          "pos": "CAM",
+          "alt": [
+            "ST"
+          ],
+          "nation": "NO",
+          "age": 26,
+          "value": 2.4,
+          "prevClub": "Flekkerøy IL",
+          "career": [
+            "Flekkerøy IL",
+            "IK Start"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 75,
+            "DEF": 46,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "nor_sta_sjokvist",
+          "name": "Sander Sjøkvist",
+          "ovr": 69,
+          "pos": "RM",
+          "alt": [
+            "LM"
+          ],
+          "nation": "NO",
+          "age": 27,
+          "value": 1.7,
+          "prevClub": "Flekkerøy IL",
+          "career": [
+            "Flekkerøy IL",
+            "IK Start"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 67,
+            "PAS": 66,
+            "DRI": 74,
+            "DEF": 41,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "nor_sta_sanyang",
+          "name": "Alagie Sanyang",
+          "ovr": 69,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "NO",
+          "age": 30,
+          "value": 1.4,
+          "prevClub": "KFUM Oslo",
+          "career": [
+            "KFUM Oslo",
+            "IK Start"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 67,
+            "PAS": 66,
+            "DRI": 74,
+            "DEF": 41,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "nor_sta_adebayo",
+          "name": "Mustapha Adebayo",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NG",
+          "age": 22,
+          "value": 2.2,
+          "prevClub": "HB Køge",
+          "career": [
+            "HB Køge",
+            "IK Start"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 70,
+            "PAS": 61,
+            "DRI": 67,
+            "DEF": 36,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "nor_sta_lorentzen",
+          "name": "Håkon Lorentzen",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 29,
+          "value": 1.4,
+          "prevClub": "Helmond Sport",
+          "career": [
+            "Helmond Sport",
+            "IK Start"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 72,
+            "PAS": 59,
+            "DRI": 69,
+            "DEF": 34,
+            "PHY": 70
+          }
+        }
+      ]
+    }
+  ]
+}

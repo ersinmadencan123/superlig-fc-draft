@@ -1,0 +1,3978 @@
+{
+  "league": {
+    "id": "SCO_1",
+    "name": "Scottish Premiership",
+    "country": "SCO",
+    "tier": 1,
+    "uefaSpots": {
+      "ucl": 1,
+      "uel": 2,
+      "uecl": 2
+    }
+  },
+  "clubs": [
+    {
+      "code": "SCO_CEL",
+      "name": "Celtic",
+      "short": "CEL",
+      "league": "SCO_1",
+      "country": "SCO",
+      "primary": "#018749",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 38.0,
+      "budget": 32.0,
+      "players": [
+        {
+          "id": "sco_cel_johnstone",
+          "name": "Sam Johnstone",
+          "ovr": 76,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ENG",
+          "age": 33,
+          "value": 3.1,
+          "prevClub": "Wolverhampton Wanderers",
+          "career": [
+            "Wolverhampton Wanderers",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 74,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 45,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sco_cel_sinisalo",
+          "name": "Viljami Sinisalo",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FI",
+          "age": 25,
+          "value": 3.4,
+          "prevClub": "Aston Villa",
+          "career": [
+            "Aston Villa",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 69,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 47,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sco_cel_vickers",
+          "name": "Cameron Carter-Vickers",
+          "ovr": 79,
+          "pos": "CB",
+          "alt": [],
+          "nation": "US",
+          "age": 28,
+          "value": 14.4,
+          "prevClub": "Tottenham Hotspur",
+          "career": [
+            "Tottenham Hotspur",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 51,
+            "PAS": 68,
+            "DRI": 67,
+            "DEF": 80,
+            "PHY": 84
+          }
+        },
+        {
+          "id": "sco_cel_tierney",
+          "name": "Kieran Tierney",
+          "ovr": 79,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "SCO",
+          "age": 29,
+          "value": 14.4,
+          "prevClub": "Arsenal",
+          "career": [
+            "Arsenal",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 63,
+            "PAS": 75,
+            "DRI": 79,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "sco_cel_johnston",
+          "name": "Alistair Johnston",
+          "ovr": 78,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "CA",
+          "age": 28,
+          "value": 11.2,
+          "prevClub": "CF Montréal",
+          "career": [
+            "CF Montréal",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 62,
+            "PAS": 74,
+            "DRI": 78,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sco_cel_trusty",
+          "name": "Auston Trusty",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "US",
+          "age": 28,
+          "value": 6.8,
+          "prevClub": "Sheffield United",
+          "career": [
+            "Sheffield United",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 48,
+            "PAS": 65,
+            "DRI": 64,
+            "DEF": 77,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "sco_cel_scales",
+          "name": "Liam Scales",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "IE",
+          "age": 28,
+          "value": 5.2,
+          "prevClub": "Aberdeen",
+          "career": [
+            "Aberdeen",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 64,
+            "DEF": 76,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "sco_cel_lotomba",
+          "name": "Jordan Lotomba",
+          "ovr": 75,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "CH",
+          "age": 28,
+          "value": 5.2,
+          "prevClub": "OGC Nice",
+          "career": [
+            "OGC Nice",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 57,
+            "PAS": 73,
+            "DRI": 73,
+            "DEF": 73,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sco_cel_mcgregor",
+          "name": "Callum McGregor",
+          "ovr": 79,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "SCO",
+          "age": 33,
+          "value": 8.1,
+          "prevClub": "Notts County",
+          "career": [
+            "Notts County",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 67,
+            "PAS": 78,
+            "DRI": 76,
+            "DEF": 79,
+            "PHY": 83
+          }
+        },
+        {
+          "id": "sco_cel_engels",
+          "name": "Arne Engels",
+          "ovr": 78,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "BE",
+          "age": 23,
+          "value": 16.8,
+          "prevClub": "FC Augsburg",
+          "career": [
+            "FC Augsburg",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 73,
+            "PAS": 78,
+            "DRI": 80,
+            "DEF": 70,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sco_cel_sorensen",
+          "name": "Oliver Sørensen",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DK",
+          "age": 24,
+          "value": 10.2,
+          "prevClub": "FC Midtjylland",
+          "career": [
+            "FC Midtjylland",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 72,
+            "PAS": 75,
+            "DRI": 79,
+            "DEF": 67,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sco_cel_mccowan",
+          "name": "Luke McCowan",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "SCO",
+          "age": 28,
+          "value": 4.0,
+          "prevClub": "Dundee",
+          "career": [
+            "Dundee",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 68,
+            "PAS": 75,
+            "DRI": 75,
+            "DEF": 67,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sco_cel_chamberlain",
+          "name": "Alex Oxlade-Chamberlain",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "ENG",
+          "age": 33,
+          "value": 2.2,
+          "prevClub": "Beşiktaş",
+          "career": [
+            "Beşiktaş",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 70,
+            "PAS": 73,
+            "DRI": 77,
+            "DEF": 65,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sco_cel_jota",
+          "name": "Jota",
+          "ovr": 78,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "PT",
+          "age": 27,
+          "value": 16.5,
+          "prevClub": "Rennes",
+          "career": [
+            "Rennes",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 87,
+            "SHO": 74,
+            "PAS": 77,
+            "DRI": 81,
+            "DEF": 52,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sco_cel_nygren",
+          "name": "Benjamin Nygren",
+          "ovr": 76,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "SE",
+          "age": 25,
+          "value": 10.0,
+          "prevClub": "FC Nordsjælland",
+          "career": [
+            "FC Nordsjælland",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 73,
+            "PAS": 74,
+            "DRI": 80,
+            "DEF": 49,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "sco_cel_hogh",
+          "name": "Kasper Høgh",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DK",
+          "age": 26,
+          "value": 10.0,
+          "prevClub": "FK Bodø/Glimt",
+          "career": [
+            "FK Bodø/Glimt",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 80,
+            "PAS": 65,
+            "DRI": 77,
+            "DEF": 40,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sco_cel_tounekti",
+          "name": "Sebastian Tounekti",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "NO",
+          "age": 24,
+          "value": 6.7,
+          "prevClub": "Hammarby IF",
+          "career": [
+            "Hammarby IF",
+            "Celtic"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 72,
+            "PAS": 71,
+            "DRI": 79,
+            "DEF": 46,
+            "PHY": 66
+          }
+        }
+      ]
+    },
+    {
+      "code": "SCO_RAN",
+      "name": "Rangers",
+      "short": "RAN",
+      "league": "SCO_1",
+      "country": "SCO",
+      "primary": "#1B458F",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 41.0,
+      "budget": 24.0,
+      "players": [
+        {
+          "id": "sco_ran_pandur",
+          "name": "Ivor Pandur",
+          "ovr": 76,
+          "pos": "GK",
+          "alt": [],
+          "nation": "HR",
+          "age": 26,
+          "value": 7.1,
+          "prevClub": "Hull City",
+          "career": [
+            "Hull City",
+            "Rangers"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 75,
+            "PAS": 71,
+            "DRI": 79,
+            "DEF": 48,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sco_ran_kelly",
+          "name": "Liam Kelly",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SCO",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "Motherwell",
+          "career": [
+            "Motherwell",
+            "Rangers"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 71,
+            "PAS": 67,
+            "DRI": 75,
+            "DEF": 45,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sco_ran_godfrey",
+          "name": "Ben Godfrey",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "ENG",
+          "age": 28,
+          "value": 6.8,
+          "prevClub": "Atalanta",
+          "career": [
+            "Atalanta",
+            "Rangers"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 49,
+            "PAS": 64,
+            "DRI": 65,
+            "DEF": 77,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "sco_ran_sterling",
+          "name": "Dujon Sterling",
+          "ovr": 75,
+          "pos": "RB",
+          "alt": [
+            "CB",
+            "CDM"
+          ],
+          "nation": "ENG",
+          "age": 27,
+          "value": 6.8,
+          "prevClub": "Chelsea",
+          "career": [
+            "Chelsea",
+            "Rangers"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 57,
+            "PAS": 73,
+            "DRI": 73,
+            "DEF": 73,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sco_ran_penrice",
+          "name": "James Penrice",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "SCO",
+          "age": 27,
+          "value": 6.8,
+          "prevClub": "Heart of Midlothian",
+          "career": [
+            "Heart of Midlothian",
+            "Rangers"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 57,
+            "PAS": 73,
+            "DRI": 73,
+            "DEF": 73,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sco_ran_rommens",
+          "name": "Tuur Rommens",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [],
+          "nation": "BE",
+          "age": 23,
+          "value": 6.0,
+          "prevClub": "Westerlo",
+          "career": [
+            "Westerlo",
+            "Rangers"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 59,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 72,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sco_ran_mccrorie",
+          "name": "Ross McCrorie",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "SCO",
+          "age": 28,
+          "value": 4.0,
+          "prevClub": "Bristol City",
+          "career": [
+            "Bristol City",
+            "Rangers"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 56,
+            "PAS": 72,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sco_ran_raskin",
+          "name": "Nicolas Raskin",
+          "ovr": 78,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BE",
+          "age": 25,
+          "value": 14.7,
+          "prevClub": "Standard Liège",
+          "career": [
+            "Standard Liège",
+            "Rangers"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 64,
+            "PAS": 79,
+            "DRI": 73,
+            "DEF": 78,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "sco_ran_diomande",
+          "name": "Mohamed Diomandé",
+          "ovr": 77,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "CI",
+          "age": 25,
+          "value": 11.6,
+          "prevClub": "FC Nordsjælland",
+          "career": [
+            "FC Nordsjælland",
+            "Rangers"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 80,
+            "DRI": 76,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sco_ran_neil",
+          "name": "Dan Neil",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ENG",
+          "age": 25,
+          "value": 8.9,
+          "prevClub": "Sunderland",
+          "career": [
+            "Sunderland",
+            "Rangers"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 72,
+            "PAS": 75,
+            "DRI": 79,
+            "DEF": 67,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sco_ran_barron",
+          "name": "Connor Barron",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "SCO",
+          "age": 24,
+          "value": 7.8,
+          "prevClub": "Aberdeen",
+          "career": [
+            "Aberdeen",
+            "Rangers"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 65,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sco_ran_chukwuani",
+          "name": "Tochi Chukwuani",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DK",
+          "age": 23,
+          "value": 6.0,
+          "prevClub": "Sturm Graz",
+          "career": [
+            "Sturm Graz",
+            "Rangers"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 69,
+            "PAS": 74,
+            "DRI": 76,
+            "DEF": 66,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sco_ran_miovski",
+          "name": "Bojan Miovski",
+          "ovr": 77,
+          "pos": "ST",
+          "alt": [],
+          "nation": "MK",
+          "age": 27,
+          "value": 12.9,
+          "prevClub": "Girona",
+          "career": [
+            "Girona",
+            "Rangers"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 80,
+            "PAS": 67,
+            "DRI": 77,
+            "DEF": 42,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "sco_ran_shankland",
+          "name": "Lawrence Shankland",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SCO",
+          "age": 31,
+          "value": 4.3,
+          "prevClub": "Heart of Midlothian",
+          "career": [
+            "Heart of Midlothian",
+            "Rangers"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 76,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 44,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "sco_ran_gassama",
+          "name": "Djeidi Gassama",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "FR",
+          "age": 23,
+          "value": 8.7,
+          "prevClub": "Sheffield Wednesday",
+          "career": [
+            "Sheffield Wednesday",
+            "Rangers"
+          ],
+          "stats": {
+            "PAC": 86,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 77,
+            "DEF": 50,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "sco_ran_yokota",
+          "name": "Daisuke Yokota",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "JP",
+          "age": 26,
+          "value": 5.9,
+          "prevClub": "AA Gent",
+          "career": [
+            "AA Gent",
+            "Rangers"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 69,
+            "PAS": 74,
+            "DRI": 76,
+            "DEF": 49,
+            "PHY": 66
+          }
+        }
+      ]
+    },
+    {
+      "code": "SCO_ABE",
+      "name": "Aberdeen",
+      "short": "ABE",
+      "league": "SCO_1",
+      "country": "SCO",
+      "primary": "#E2001A",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 11.5,
+      "budget": 7.5,
+      "players": [
+        {
+          "id": "sco_abe_mitov",
+          "name": "Dimitar Mitov",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "BG",
+          "age": 29,
+          "value": 2.6,
+          "prevClub": "St Johnstone",
+          "career": [
+            "St Johnstone",
+            "Aberdeen"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 73,
+            "PAS": 67,
+            "DRI": 77,
+            "DEF": 46,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sco_abe_muller",
+          "name": "Marius Müller",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 33,
+          "value": 0.9,
+          "prevClub": "VfL Wolfsburg",
+          "career": [
+            "VfL Wolfsburg",
+            "Aberdeen"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 68,
+            "PAS": 68,
+            "DRI": 72,
+            "DEF": 43,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sco_abe_knoester",
+          "name": "Mats Knoester",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NL",
+          "age": 28,
+          "value": 2.6,
+          "prevClub": "Ferencváros",
+          "career": [
+            "Ferencváros",
+            "Aberdeen"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 43,
+            "PAS": 62,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "sco_abe_molloy",
+          "name": "Gavin Molloy",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "IE",
+          "age": 25,
+          "value": 3.4,
+          "prevClub": "Shelbourne",
+          "career": [
+            "Shelbourne",
+            "Aberdeen"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 46,
+            "PAS": 59,
+            "DRI": 62,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sco_abe_devlin",
+          "name": "Nicky Devlin",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 33,
+          "value": 1.1,
+          "prevClub": "Livingston",
+          "career": [
+            "Livingston",
+            "Aberdeen"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 69,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sco_abe_mayo",
+          "name": "Lewis Mayo",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 26,
+          "value": 2.6,
+          "prevClub": "Kilmarnock",
+          "career": [
+            "Kilmarnock",
+            "Aberdeen"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 58,
+            "DRI": 61,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sco_abe_milne",
+          "name": "Jack Milne",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 23,
+          "value": 2.4,
+          "prevClub": "Aberdeen Youth",
+          "career": [
+            "Aberdeen Youth",
+            "Aberdeen"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 57,
+            "DRI": 60,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sco_abe_nilsen",
+          "name": "Sivert Heltne Nilsen",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NO",
+          "age": 35,
+          "value": 0.8,
+          "prevClub": "SK Brann",
+          "career": [
+            "SK Brann",
+            "Aberdeen"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 62,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sco_abe_cadden",
+          "name": "Chris Cadden",
+          "ovr": 71,
+          "pos": "RM",
+          "alt": [
+            "RB"
+          ],
+          "nation": "SCO",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "Hibernian",
+          "career": [
+            "Hibernian",
+            "Aberdeen"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 67,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 45,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "sco_abe_palaversa",
+          "name": "Ante Palaversa",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "HR",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "Troyes",
+          "career": [
+            "Troyes",
+            "Aberdeen"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 71,
+            "DRI": 75,
+            "DEF": 63,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sco_abe_clarkson",
+          "name": "Leighton Clarkson",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ENG",
+          "age": 25,
+          "value": 4.7,
+          "prevClub": "Liverpool",
+          "career": [
+            "Liverpool",
+            "Aberdeen"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 71,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 51,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "sco_abe_keskinen",
+          "name": "Topi Keskinen",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "FI",
+          "age": 23,
+          "value": 5.4,
+          "prevClub": "HJK Helsinki",
+          "career": [
+            "HJK Helsinki",
+            "Aberdeen"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 46,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "sco_abe_nisbet",
+          "name": "Kevin Nisbet",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SCO",
+          "age": 29,
+          "value": 2.9,
+          "prevClub": "Millwall",
+          "career": [
+            "Millwall",
+            "Aberdeen"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 62,
+            "DRI": 72,
+            "DEF": 37,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sco_abe_morris",
+          "name": "Shayden Morris",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [],
+          "nation": "ENG",
+          "age": 25,
+          "value": 2.9,
+          "prevClub": "Fleetwood Town",
+          "career": [
+            "Fleetwood Town",
+            "Aberdeen"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 66,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 46,
+            "PHY": 63
+          }
+        }
+      ]
+    },
+    {
+      "code": "SCO_HEA",
+      "name": "Heart of Midlothian",
+      "short": "HEA",
+      "league": "SCO_1",
+      "country": "SCO",
+      "primary": "#800020",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 12.0,
+      "budget": 8.0,
+      "players": [
+        {
+          "id": "sco_hea_clark",
+          "name": "Zander Clark",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SCO",
+          "age": 34,
+          "value": 0.6,
+          "prevClub": "St Johnstone",
+          "career": [
+            "St Johnstone",
+            "Heart of Midlothian"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 43,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sco_hea_findlay",
+          "name": "Stuart Findlay",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 31,
+          "value": 1.4,
+          "prevClub": "Oxford United",
+          "career": [
+            "Oxford United",
+            "Heart of Midlothian"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 42,
+            "PAS": 63,
+            "DRI": 58,
+            "DEF": 73,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "sco_hea_kingsley",
+          "name": "Stephen Kingsley",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "SCO",
+          "age": 32,
+          "value": 1.4,
+          "prevClub": "Hull City",
+          "career": [
+            "Hull City",
+            "Heart of Midlothian"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sco_hea_mccart",
+          "name": "Jamie McCart",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "Rotherham United",
+          "career": [
+            "Rotherham United",
+            "Heart of Midlothian"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 42,
+            "PAS": 61,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sco_hea_borchgrevink",
+          "name": "Christian Borchgrevink",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [],
+          "nation": "NO",
+          "age": 27,
+          "value": 2.6,
+          "prevClub": "Vålerenga",
+          "career": [
+            "Vålerenga",
+            "Heart of Midlothian"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 55,
+            "PAS": 67,
+            "DRI": 71,
+            "DEF": 69,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sco_hea_milne",
+          "name": "Harry Milne",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 30,
+          "value": 1.6,
+          "prevClub": "Partick Thistle",
+          "career": [
+            "Partick Thistle",
+            "Heart of Midlothian"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 55,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "sco_hea_spittal",
+          "name": "Blair Spittal",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "LM"
+          ],
+          "nation": "SCO",
+          "age": 30,
+          "value": 3.6,
+          "prevClub": "Motherwell",
+          "career": [
+            "Motherwell",
+            "Heart of Midlothian"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 72,
+            "PAS": 74,
+            "DRI": 77,
+            "DEF": 50,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "sco_hea_dhanda",
+          "name": "Yan Dhanda",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "ENG",
+          "age": 27,
+          "value": 3.8,
+          "prevClub": "Ross County",
+          "career": [
+            "Ross County",
+            "Heart of Midlothian"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 72,
+            "PAS": 72,
+            "DRI": 77,
+            "DEF": 48,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "sco_hea_mcentee",
+          "name": "Oisín McEntee",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "IE",
+          "age": 25,
+          "value": 2.6,
+          "prevClub": "Walsall",
+          "career": [
+            "Walsall",
+            "Heart of Midlothian"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 57,
+            "PAS": 72,
+            "DRI": 66,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sco_hea_magnusson",
+          "name": "Tómas Bent Magnússon",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IS",
+          "age": 24,
+          "value": 3.0,
+          "prevClub": "Valur",
+          "career": [
+            "Valur",
+            "Heart of Midlothian"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 63,
+            "PAS": 74,
+            "DRI": 70,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sco_hea_pollock",
+          "name": "Finlay Pollock",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "SCO",
+          "age": 22,
+          "value": 2.7,
+          "prevClub": "Hearts Youth",
+          "career": [
+            "Hearts Youth",
+            "Heart of Midlothian"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 66,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 44,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "sco_hea_wilson",
+          "name": "James Wilson",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SCO",
+          "age": 19,
+          "value": 4.8,
+          "prevClub": "Hearts Youth",
+          "career": [
+            "Hearts Youth",
+            "Heart of Midlothian"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 76,
+            "PAS": 61,
+            "DRI": 73,
+            "DEF": 36,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "sco_hea_braga",
+          "name": "Cláudio Braga",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "PT",
+          "age": 27,
+          "value": 2.9,
+          "prevClub": "Aalesunds FK",
+          "career": [
+            "Aalesunds FK",
+            "Heart of Midlothian"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 61,
+            "DRI": 71,
+            "DEF": 36,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sco_hea_mcpake",
+          "name": "Josh McPake",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [],
+          "nation": "SCO",
+          "age": 25,
+          "value": 2.4,
+          "prevClub": "Stirling Albion",
+          "career": [
+            "Stirling Albion",
+            "Heart of Midlothian"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 67,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 43,
+            "PHY": 62
+          }
+        }
+      ]
+    },
+    {
+      "code": "SCO_HIB",
+      "name": "Hibernian",
+      "short": "HIB",
+      "league": "SCO_1",
+      "country": "SCO",
+      "primary": "#007749",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 9.0,
+      "budget": 7.0,
+      "players": [
+        {
+          "id": "sco_hib_sallinger",
+          "name": "Raphael Sallinger",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 31,
+          "value": 1.2,
+          "prevClub": "TSV Hartberg",
+          "career": [
+            "TSV Hartberg",
+            "Hibernian"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 43,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sco_hib_passlack",
+          "name": "Felix Passlack",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "DE",
+          "age": 28,
+          "value": 2.6,
+          "prevClub": "VfL Bochum",
+          "career": [
+            "VfL Bochum",
+            "Hibernian"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sco_hib_obita",
+          "name": "Jordan Obita",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "ENG",
+          "age": 33,
+          "value": 1.4,
+          "prevClub": "Wycombe Wanderers",
+          "career": [
+            "Wycombe Wanderers",
+            "Hibernian"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 53,
+            "PAS": 71,
+            "DRI": 69,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sco_hib_iredale",
+          "name": "Jack Iredale",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "AU",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "Bolton Wanderers",
+          "career": [
+            "Bolton Wanderers",
+            "Hibernian"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 44,
+            "PAS": 59,
+            "DRI": 60,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sco_hib_hanley",
+          "name": "Grant Hanley",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 35,
+          "value": 0.6,
+          "prevClub": "Norwich City",
+          "career": [
+            "Norwich City",
+            "Hibernian"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 44,
+            "PAS": 59,
+            "DRI": 60,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sco_hib_kerr",
+          "name": "Jason Kerr",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "Wigan Athletic",
+          "career": [
+            "Wigan Athletic",
+            "Hibernian"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 44,
+            "PAS": 59,
+            "DRI": 60,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sco_hib_newell",
+          "name": "Joe Newell",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ENG",
+          "age": 33,
+          "value": 1.4,
+          "prevClub": "Rotherham United",
+          "career": [
+            "Rotherham United",
+            "Hibernian"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 64,
+            "PAS": 75,
+            "DRI": 71,
+            "DEF": 67,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sco_hib_mcgrath",
+          "name": "Jamie McGrath",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "IE",
+          "age": 30,
+          "value": 3.6,
+          "prevClub": "Aberdeen",
+          "career": [
+            "Aberdeen",
+            "Hibernian"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 69,
+            "PAS": 77,
+            "DRI": 74,
+            "DEF": 53,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "sco_hib_mulligan",
+          "name": "Josh Mulligan",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "RM"
+          ],
+          "nation": "SCO",
+          "age": 24,
+          "value": 3.0,
+          "prevClub": "Dundee",
+          "career": [
+            "Dundee",
+            "Hibernian"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 63,
+            "PAS": 74,
+            "DRI": 70,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sco_hib_wright",
+          "name": "Callum Wright",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ENG",
+          "age": 26,
+          "value": 2.9,
+          "prevClub": "Plymouth Argyle",
+          "career": [
+            "Plymouth Argyle",
+            "Hibernian"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 68,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 50,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "sco_hib_boyle",
+          "name": "Martin Boyle",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "AU",
+          "age": 33,
+          "value": 2.0,
+          "prevClub": "Al-Faisaly",
+          "career": [
+            "Al-Faisaly",
+            "Hibernian"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 71,
+            "PAS": 70,
+            "DRI": 78,
+            "DEF": 45,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "sco_hib_klidje",
+          "name": "Thibault Klidjé",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "FR",
+          "age": 25,
+          "value": 3.8,
+          "prevClub": "FC Luzern",
+          "career": [
+            "FC Luzern",
+            "Hibernian"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 72,
+            "PAS": 65,
+            "DRI": 69,
+            "DEF": 40,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sco_hib_lowe",
+          "name": "Nathan Lowe",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ENG",
+          "age": 21,
+          "value": 3.8,
+          "prevClub": "Stoke City",
+          "career": [
+            "Stoke City",
+            "Hibernian"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 74,
+            "PAS": 61,
+            "DRI": 71,
+            "DEF": 36,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "SCO_KIL",
+      "name": "Kilmarnock",
+      "short": "KIL",
+      "league": "SCO_1",
+      "country": "SCO",
+      "primary": "#003399",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 7.5,
+      "budget": 4.0,
+      "players": [
+        {
+          "id": "sco_kil_stryjek",
+          "name": "Maksymilian Stryjek",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 30,
+          "value": 1.3,
+          "prevClub": "Jagiellonia Białystok",
+          "career": [
+            "Jagiellonia Białystok",
+            "Kilmarnock"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 70,
+            "PAS": 64,
+            "DRI": 74,
+            "DEF": 44,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sco_kil_wright",
+          "name": "Joe Wright",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "WAL",
+          "age": 31,
+          "value": 1.1,
+          "prevClub": "Doncaster Rovers",
+          "career": [
+            "Doncaster Rovers",
+            "Kilmarnock"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 42,
+            "PAS": 61,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sco_kil_deas",
+          "name": "Robbie Deas",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "SCO",
+          "age": 26,
+          "value": 2.6,
+          "prevClub": "Inverness CT",
+          "career": [
+            "Inverness CT",
+            "Kilmarnock"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 59,
+            "DRI": 60,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sco_kil_ndaba",
+          "name": "Corrie Ndaba",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "IE",
+          "age": 27,
+          "value": 2.6,
+          "prevClub": "Ipswich Town",
+          "career": [
+            "Ipswich Town",
+            "Kilmarnock"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sco_kil_coulson",
+          "name": "Hayden Coulson",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ENG",
+          "age": 28,
+          "value": 1.6,
+          "prevClub": "Middlesbrough",
+          "career": [
+            "Middlesbrough",
+            "Kilmarnock"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 54,
+            "PAS": 66,
+            "DRI": 70,
+            "DEF": 68,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sco_kil_watson",
+          "name": "David Watson",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "SCO",
+          "age": 21,
+          "value": 5.4,
+          "prevClub": "Kilmarnock Youth",
+          "career": [
+            "Kilmarnock Youth",
+            "Kilmarnock"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 66,
+            "PAS": 75,
+            "DRI": 73,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sco_kil_lyons",
+          "name": "Brad Lyons",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "NIR",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "Blackburn Rovers",
+          "career": [
+            "Blackburn Rovers",
+            "Kilmarnock"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 67,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 62,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sco_kil_polworth",
+          "name": "Liam Polworth",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [],
+          "nation": "SCO",
+          "age": 32,
+          "value": 0.9,
+          "prevClub": "Motherwell",
+          "career": [
+            "Motherwell",
+            "Kilmarnock"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 66,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 61,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sco_kil_kiltie",
+          "name": "Greg Kiltie",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "LM"
+          ],
+          "nation": "SCO",
+          "age": 29,
+          "value": 2.2,
+          "prevClub": "St Mirren",
+          "career": [
+            "St Mirren",
+            "Kilmarnock"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 69,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 49,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "sco_kil_kennedy",
+          "name": "Matthew Kennedy",
+          "ovr": 71,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "SCO",
+          "age": 32,
+          "value": 1.3,
+          "prevClub": "Aberdeen",
+          "career": [
+            "Aberdeen",
+            "Kilmarnock"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 70,
+            "PAS": 67,
+            "DRI": 77,
+            "DEF": 42,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "sco_kil_hugill",
+          "name": "Joe Hugill",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ENG",
+          "age": 23,
+          "value": 2.7,
+          "prevClub": "Manchester United",
+          "career": [
+            "Manchester United",
+            "Kilmarnock"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 74,
+            "PAS": 59,
+            "DRI": 71,
+            "DEF": 34,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "sco_kil_anderson",
+          "name": "Bruce Anderson",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SCO",
+          "age": 28,
+          "value": 1.8,
+          "prevClub": "Livingston",
+          "career": [
+            "Livingston",
+            "Kilmarnock"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 71,
+            "PAS": 62,
+            "DRI": 68,
+            "DEF": 37,
+            "PHY": 73
+          }
+        }
+      ]
+    },
+    {
+      "code": "SCO_MOT",
+      "name": "Motherwell",
+      "short": "MOT",
+      "league": "SCO_1",
+      "country": "SCO",
+      "primary": "#FDB913",
+      "secondary": "#7A1C1C",
+      "uefaCoeff": 6.5,
+      "budget": 3.8,
+      "players": [
+        {
+          "id": "sco_mot_oxborough",
+          "name": "Aston Oxborough",
+          "ovr": 69,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ENG",
+          "age": 28,
+          "value": 1.0,
+          "prevClub": "Norwich City",
+          "career": [
+            "Norwich City",
+            "Motherwell"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 69,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 44,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sco_mot_donnell",
+          "name": "Stephen O'Donnell",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "SCO",
+          "age": 34,
+          "value": 0.5,
+          "prevClub": "Kilmarnock",
+          "career": [
+            "Kilmarnock",
+            "Motherwell"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 51,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 68,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sco_mot_casey",
+          "name": "Dan Casey",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IE",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "Sacramento Republic",
+          "career": [
+            "Sacramento Republic",
+            "Motherwell"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 45,
+            "PAS": 58,
+            "DRI": 61,
+            "DEF": 72,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sco_mot_moormann",
+          "name": "Martin Moormann",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "AT",
+          "age": 25,
+          "value": 2.1,
+          "prevClub": "Rapid Wien",
+          "career": [
+            "Rapid Wien",
+            "Motherwell"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 42,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sco_mot_wilson",
+          "name": "Ewan Wilson",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "SCO",
+          "age": 22,
+          "value": 2.4,
+          "prevClub": "Motherwell Youth",
+          "career": [
+            "Motherwell Youth",
+            "Motherwell"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 51,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 68,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sco_mot_miller",
+          "name": "Lennon Miller",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "SCO",
+          "age": 20,
+          "value": 8.8,
+          "prevClub": "Motherwell Youth",
+          "career": [
+            "Motherwell Youth",
+            "Motherwell"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 77,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sco_mot_fadinger",
+          "name": "Lukas Fadinger",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "RM"
+          ],
+          "nation": "AT",
+          "age": 26,
+          "value": 2.1,
+          "prevClub": "SCR Altach",
+          "career": [
+            "SCR Altach",
+            "Motherwell"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 63,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "sco_mot_halliday",
+          "name": "Andy Halliday",
+          "ovr": 69,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "SCO",
+          "age": 35,
+          "value": 0.4,
+          "prevClub": "Heart of Midlothian",
+          "career": [
+            "Heart of Midlothian",
+            "Motherwell"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 64,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 61,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sco_mot_sparrow",
+          "name": "Tom Sparrow",
+          "ovr": 69,
+          "pos": "RM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "WAL",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "Stoke City",
+          "career": [
+            "Stoke City",
+            "Motherwell"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 65,
+            "PAS": 68,
+            "DRI": 72,
+            "DEF": 43,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "sco_mot_lowry",
+          "name": "Alex Lowry",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "SCO",
+          "age": 23,
+          "value": 3.4,
+          "prevClub": "Rangers",
+          "career": [
+            "Rangers",
+            "Motherwell"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 72,
+            "DEF": 51,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "sco_mot_stamatelopoulos",
+          "name": "Apostolos Stamatelopoulos",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AU",
+          "age": 27,
+          "value": 2.9,
+          "prevClub": "Newcastle Jets",
+          "career": [
+            "Newcastle Jets",
+            "Motherwell"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 75,
+            "PAS": 60,
+            "DRI": 72,
+            "DEF": 35,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sco_mot_ebiye",
+          "name": "Moses Ebiye",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "NG",
+          "age": 29,
+          "value": 1.4,
+          "prevClub": "Aalesunds FK",
+          "career": [
+            "Aalesunds FK",
+            "Motherwell"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 60,
+            "DRI": 68,
+            "DEF": 35,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "SCO_STM",
+      "name": "St Mirren",
+      "short": "STM",
+      "league": "SCO_1",
+      "country": "SCO",
+      "primary": "#000000",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 7.0,
+      "budget": 3.5,
+      "players": [
+        {
+          "id": "sco_stm_urminsky",
+          "name": "Peter Urminský",
+          "ovr": 68,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SK",
+          "age": 27,
+          "value": 1.1,
+          "prevClub": "Spartak Trnava",
+          "career": [
+            "Spartak Trnava",
+            "St Mirren"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 65,
+            "PAS": 65,
+            "DRI": 69,
+            "DEF": 43,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sco_stm_fraser",
+          "name": "Marcus Fraser",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "SCO",
+          "age": 32,
+          "value": 0.9,
+          "prevClub": "Ross County",
+          "career": [
+            "Ross County",
+            "St Mirren"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 43,
+            "PAS": 58,
+            "DRI": 59,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sco_stm_john",
+          "name": "Declan John",
+          "ovr": 69,
+          "pos": "LB",
+          "alt": [],
+          "nation": "WAL",
+          "age": 31,
+          "value": 0.7,
+          "prevClub": "Bolton Wanderers",
+          "career": [
+            "Bolton Wanderers",
+            "St Mirren"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 53,
+            "PAS": 65,
+            "DRI": 69,
+            "DEF": 67,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "sco_stm_ramsay",
+          "name": "Calvin Ramsay",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 23,
+          "value": 2.4,
+          "prevClub": "Liverpool",
+          "career": [
+            "Liverpool",
+            "St Mirren"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 52,
+            "PAS": 68,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sco_stm_richardson",
+          "name": "Jayden Richardson",
+          "ovr": 69,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "ENG",
+          "age": 26,
+          "value": 1.7,
+          "prevClub": "Aberdeen",
+          "career": [
+            "Aberdeen",
+            "St Mirren"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 50,
+            "PAS": 68,
+            "DRI": 66,
+            "DEF": 67,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sco_stm_phillips",
+          "name": "Killian Phillips",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "IE",
+          "age": 24,
+          "value": 3.0,
+          "prevClub": "Crystal Palace",
+          "career": [
+            "Crystal Palace",
+            "St Mirren"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 63,
+            "PAS": 74,
+            "DRI": 70,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sco_stm_donnelly",
+          "name": "Liam Donnelly",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "NIR",
+          "age": 30,
+          "value": 1.6,
+          "prevClub": "Kilmarnock",
+          "career": [
+            "Kilmarnock",
+            "St Mirren"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 56,
+            "PAS": 71,
+            "DRI": 65,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sco_stm_mochrie",
+          "name": "Chris Mochrie",
+          "ovr": 69,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "SCO",
+          "age": 23,
+          "value": 2.2,
+          "prevClub": "Dundee United",
+          "career": [
+            "Dundee United",
+            "St Mirren"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 66,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 48,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "sco_stm_thomas",
+          "name": "Luke Thomas",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ENG",
+          "age": 27,
+          "value": 2.4,
+          "prevClub": "Bristol Rovers",
+          "career": [
+            "Bristol Rovers",
+            "St Mirren"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 67,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 43,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "sco_stm_ayunga",
+          "name": "Jonah Ayunga",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ENG",
+          "age": 29,
+          "value": 1.8,
+          "prevClub": "Morecambe",
+          "career": [
+            "Morecambe",
+            "St Mirren"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 74,
+            "PAS": 59,
+            "DRI": 71,
+            "DEF": 34,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sco_stm_young",
+          "name": "Jake Young",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ENG",
+          "age": 25,
+          "value": 1.9,
+          "prevClub": "Stevenage",
+          "career": [
+            "Stevenage",
+            "St Mirren"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 71,
+            "PAS": 60,
+            "DRI": 68,
+            "DEF": 35,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sco_stm_agrafiotis",
+          "name": "Nikolas Agrafiotis",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NL",
+          "age": 26,
+          "value": 1.9,
+          "prevClub": "Wehen Wiesbaden",
+          "career": [
+            "Wehen Wiesbaden",
+            "St Mirren"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 73,
+            "PAS": 58,
+            "DRI": 70,
+            "DEF": 33,
+            "PHY": 67
+          }
+        }
+      ]
+    },
+    {
+      "code": "SCO_DUU",
+      "name": "Dundee United",
+      "short": "DUU",
+      "league": "SCO_1",
+      "country": "SCO",
+      "primary": "#F36F21",
+      "secondary": "#000000",
+      "uefaCoeff": 6.5,
+      "budget": 4.0,
+      "players": [
+        {
+          "id": "sco_duu_walton",
+          "name": "Jack Walton",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ENG",
+          "age": 28,
+          "value": 1.3,
+          "prevClub": "Luton Town",
+          "career": [
+            "Luton Town",
+            "Dundee United"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 70,
+            "PAS": 64,
+            "DRI": 74,
+            "DEF": 44,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sco_duu_graham",
+          "name": "Ross Graham",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 25,
+          "value": 2.6,
+          "prevClub": "Dundee United Youth",
+          "career": [
+            "Dundee United Youth",
+            "Dundee United"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 59,
+            "DRI": 60,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sco_duu_ferry",
+          "name": "Will Ferry",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "IE",
+          "age": 26,
+          "value": 2.6,
+          "prevClub": "Cheltenham Town",
+          "career": [
+            "Cheltenham Town",
+            "Dundee United"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 67,
+            "DRI": 71,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "sco_duu_naamo",
+          "name": "Dario Naamo",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [],
+          "nation": "FI",
+          "age": 21,
+          "value": 2.7,
+          "prevClub": "SJK",
+          "career": [
+            "SJK",
+            "Dundee United"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 52,
+            "PAS": 68,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sco_duu_esselink",
+          "name": "Bert Esselink",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NL",
+          "age": 27,
+          "value": 2.1,
+          "prevClub": "Stal Mielec",
+          "career": [
+            "Stal Mielec",
+            "Dundee United"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 41,
+            "PAS": 60,
+            "DRI": 57,
+            "DEF": 71,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sco_duu_sevelj",
+          "name": "Vicko Ševelj",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "HR",
+          "age": 26,
+          "value": 2.6,
+          "prevClub": "Radomlje",
+          "career": [
+            "Radomlje",
+            "Dundee United"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 58,
+            "PAS": 71,
+            "DRI": 67,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sco_duu_cameron",
+          "name": "Lyall Cameron",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "SCO",
+          "age": 24,
+          "value": 3.8,
+          "prevClub": "Dundee",
+          "career": [
+            "Dundee",
+            "Dundee United"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 71,
+            "DRI": 75,
+            "DEF": 63,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sco_duu_iqbal",
+          "name": "Zidane Iqbal",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ENG",
+          "age": 23,
+          "value": 4.8,
+          "prevClub": "FC Utrecht",
+          "career": [
+            "FC Utrecht",
+            "Dundee United"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 64,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sco_duu_eskesen",
+          "name": "Julius Eskesen",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [],
+          "nation": "DK",
+          "age": 27,
+          "value": 2.1,
+          "prevClub": "FK Haugesund",
+          "career": [
+            "FK Haugesund",
+            "Dundee United"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 62,
+            "PAS": 73,
+            "DRI": 69,
+            "DEF": 65,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sco_duu_farrugia",
+          "name": "Neil Farrugia",
+          "ovr": 70,
+          "pos": "LM",
+          "alt": [
+            "LB"
+          ],
+          "nation": "IE",
+          "age": 27,
+          "value": 2.1,
+          "prevClub": "Shamrock Rovers",
+          "career": [
+            "Shamrock Rovers",
+            "Dundee United"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 66,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 44,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "sco_duu_bennie",
+          "name": "Daniel Bennie",
+          "ovr": 69,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "AU",
+          "age": 20,
+          "value": 2.4,
+          "prevClub": "Queens Park Rangers",
+          "career": [
+            "Queens Park Rangers",
+            "Dundee United"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 64,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 44,
+            "PHY": 59
+          }
+        },
+        {
+          "id": "sco_duu_rose",
+          "name": "Lachlan Rose",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AU",
+          "age": 27,
+          "value": 1.9,
+          "prevClub": "Macarthur FC",
+          "career": [
+            "Macarthur FC",
+            "Dundee United"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 73,
+            "PAS": 58,
+            "DRI": 70,
+            "DEF": 33,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "SCO_DUN",
+      "name": "Dundee",
+      "short": "DUN",
+      "league": "SCO_1",
+      "country": "SCO",
+      "primary": "#1C2C5B",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 5.5,
+      "budget": 3.2,
+      "players": [
+        {
+          "id": "sco_dun_mccracken",
+          "name": "Jon McCracken",
+          "ovr": 69,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SCO",
+          "age": 26,
+          "value": 1.3,
+          "prevClub": "Norwich City",
+          "career": [
+            "Norwich City",
+            "Dundee"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 45,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "sco_dun_mcghee",
+          "name": "Jordan McGhee",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "SCO",
+          "age": 30,
+          "value": 1.6,
+          "prevClub": "Falkirk",
+          "career": [
+            "Falkirk",
+            "Dundee"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 44,
+            "PAS": 57,
+            "DRI": 60,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sco_dun_robertson",
+          "name": "Clark Robertson",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 33,
+          "value": 0.9,
+          "prevClub": "FC Ashdod",
+          "career": [
+            "FC Ashdod",
+            "Dundee"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 42,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 71,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sco_dun_larkeche",
+          "name": "Ziyad Larkeche",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "FR",
+          "age": 24,
+          "value": 2.4,
+          "prevClub": "Queens Park Rangers",
+          "career": [
+            "Queens Park Rangers",
+            "Dundee"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 52,
+            "PAS": 68,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sco_dun_ingram",
+          "name": "Ethan Ingram",
+          "ovr": 69,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ENG",
+          "age": 23,
+          "value": 1.9,
+          "prevClub": "West Bromwich Albion",
+          "career": [
+            "West Bromwich Albion",
+            "Dundee"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 54,
+            "PAS": 64,
+            "DRI": 70,
+            "DEF": 67,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "sco_dun_sylla",
+          "name": "Mohamad Sylla",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 33,
+          "value": 0.9,
+          "prevClub": "Hartlepool United",
+          "career": [
+            "Hartlepool United",
+            "Dundee"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 59,
+            "PAS": 68,
+            "DRI": 68,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sco_dun_finlay_robertson",
+          "name": "Finlay Robertson",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [],
+          "nation": "SCO",
+          "age": 24,
+          "value": 2.4,
+          "prevClub": "Dundee Youth",
+          "career": [
+            "Dundee Youth",
+            "Dundee"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 66,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 61,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "sco_dun_garza",
+          "name": "Cesar Garza",
+          "ovr": 69,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "MX",
+          "age": 21,
+          "value": 2.2,
+          "prevClub": "Monterrey",
+          "career": [
+            "Monterrey",
+            "Dundee"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 65,
+            "PAS": 68,
+            "DRI": 72,
+            "DEF": 60,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "sco_dun_fraser",
+          "name": "Scott Fraser",
+          "ovr": 70,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "SCO",
+          "age": 31,
+          "value": 1.0,
+          "prevClub": "Charlton Athletic",
+          "career": [
+            "Charlton Athletic",
+            "Dundee"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 75,
+            "DEF": 46,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "sco_dun_murray",
+          "name": "Simon Murray",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SCO",
+          "age": 34,
+          "value": 0.7,
+          "prevClub": "Ross County",
+          "career": [
+            "Ross County",
+            "Dundee"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 71,
+            "PAS": 64,
+            "DRI": 68,
+            "DEF": 39,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sco_dun_houlden",
+          "name": "Seb Palmer-Houlden",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ENG",
+          "age": 22,
+          "value": 2.2,
+          "prevClub": "Bristol City",
+          "career": [
+            "Bristol City",
+            "Dundee"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 70,
+            "PAS": 61,
+            "DRI": 67,
+            "DEF": 36,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sco_dun_tiffoney",
+          "name": "Scott Tiffoney",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [],
+          "nation": "SCO",
+          "age": 28,
+          "value": 1.8,
+          "prevClub": "Partick Thistle",
+          "career": [
+            "Partick Thistle",
+            "Dundee"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 69,
+            "PAS": 66,
+            "DRI": 76,
+            "DEF": 41,
+            "PHY": 64
+          }
+        }
+      ]
+    },
+    {
+      "code": "SCO_FAL",
+      "name": "Falkirk",
+      "short": "FAL",
+      "league": "SCO_1",
+      "country": "SCO",
+      "primary": "#002B5C",
+      "secondary": "#E30613",
+      "uefaCoeff": 5.0,
+      "budget": 2.8,
+      "players": [
+        {
+          "id": "sco_fal_hogarth",
+          "name": "Nicky Hogarth",
+          "ovr": 68,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SCO",
+          "age": 25,
+          "value": 1.1,
+          "prevClub": "Rangers",
+          "career": [
+            "Rangers",
+            "Falkirk"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 67,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 44,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "sco_fal_donaldson",
+          "name": "Coll Donaldson",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 31,
+          "value": 0.7,
+          "prevClub": "Ross County",
+          "career": [
+            "Ross County",
+            "Falkirk"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 43,
+            "PAS": 56,
+            "DRI": 59,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sco_fal_henderson",
+          "name": "Liam Henderson",
+          "ovr": 68,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "SCO",
+          "age": 30,
+          "value": 1.0,
+          "prevClub": "Arbroath",
+          "career": [
+            "Arbroath",
+            "Falkirk"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 41,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 69,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sco_fal_mccann",
+          "name": "Leon McCann",
+          "ovr": 69,
+          "pos": "LB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 26,
+          "value": 1.7,
+          "prevClub": "Airdrieonians",
+          "career": [
+            "Airdrieonians",
+            "Falkirk"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 53,
+            "PAS": 65,
+            "DRI": 69,
+            "DEF": 67,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "sco_fal_adams",
+          "name": "Keelan Adams",
+          "ovr": 68,
+          "pos": "RB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 25,
+          "value": 1.4,
+          "prevClub": "Cumbernauld Colts",
+          "career": [
+            "Cumbernauld Colts",
+            "Falkirk"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 53,
+            "PAS": 63,
+            "DRI": 69,
+            "DEF": 66,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "sco_fal_spencer",
+          "name": "Brad Spencer",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "SCO",
+          "age": 30,
+          "value": 1.6,
+          "prevClub": "Raith Rovers",
+          "career": [
+            "Raith Rovers",
+            "Falkirk"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 56,
+            "PAS": 71,
+            "DRI": 65,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sco_fal_tait",
+          "name": "Dylan Tait",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "SCO",
+          "age": 25,
+          "value": 2.1,
+          "prevClub": "Hibernian",
+          "career": [
+            "Hibernian",
+            "Falkirk"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 65,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 62,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "sco_fal_miller",
+          "name": "Calvin Miller",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "SCO",
+          "age": 28,
+          "value": 2.2,
+          "prevClub": "Greenock Morton",
+          "career": [
+            "Greenock Morton",
+            "Falkirk"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 68,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 44,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "sco_fal_ross",
+          "name": "Ethan Ross",
+          "ovr": 69,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "SCO",
+          "age": 25,
+          "value": 1.9,
+          "prevClub": "Raith Rovers",
+          "career": [
+            "Raith Rovers",
+            "Falkirk"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 66,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 42,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "sco_fal_agyeman",
+          "name": "Alfredo Agyeman",
+          "ovr": 68,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "GH",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "Kelty Hearts",
+          "career": [
+            "Kelty Hearts",
+            "Falkirk"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 67,
+            "PAS": 64,
+            "DRI": 74,
+            "DEF": 39,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "sco_fal_maciver",
+          "name": "Ross MacIver",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SCO",
+          "age": 27,
+          "value": 1.9,
+          "prevClub": "Alloa Athletic",
+          "career": [
+            "Alloa Athletic",
+            "Falkirk"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 73,
+            "PAS": 58,
+            "DRI": 70,
+            "DEF": 33,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sco_fal_oliver",
+          "name": "Gary Oliver",
+          "ovr": 68,
+          "pos": "ST",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "SCO",
+          "age": 31,
+          "value": 0.7,
+          "prevClub": "Greenock Morton",
+          "career": [
+            "Greenock Morton",
+            "Falkirk"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 68,
+            "PAS": 61,
+            "DRI": 65,
+            "DEF": 36,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "SCO_STJ",
+      "name": "St Johnstone",
+      "short": "STJ",
+      "league": "SCO_1",
+      "country": "SCO",
+      "primary": "#0038A8",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 5.2,
+      "budget": 3.0,
+      "players": [
+        {
+          "id": "sco_stj_rae",
+          "name": "Josh Rae",
+          "ovr": 68,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SCO",
+          "age": 26,
+          "value": 1.1,
+          "prevClub": "Airdrieonians",
+          "career": [
+            "Airdrieonians",
+            "St Johnstone"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 64,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 44,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "sco_stj_sanders",
+          "name": "Jack Sanders",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ENG",
+          "age": 27,
+          "value": 1.7,
+          "prevClub": "Kilmarnock",
+          "career": [
+            "Kilmarnock",
+            "St Johnstone"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 43,
+            "PAS": 56,
+            "DRI": 59,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sco_stj_cameron",
+          "name": "Kyle Cameron",
+          "ovr": 68,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 29,
+          "value": 1.0,
+          "prevClub": "Notts County",
+          "career": [
+            "Notts County",
+            "St Johnstone"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 41,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 69,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sco_stj_raymond",
+          "name": "Andre Raymond",
+          "ovr": 68,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ENG",
+          "age": 26,
+          "value": 1.4,
+          "prevClub": "Vilar de Perdizes",
+          "career": [
+            "Vilar de Perdizes",
+            "St Johnstone"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 49,
+            "PAS": 67,
+            "DRI": 65,
+            "DEF": 66,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "sco_stj_wright",
+          "name": "Drey Wright",
+          "ovr": 69,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "ENG",
+          "age": 31,
+          "value": 0.7,
+          "prevClub": "Hibernian",
+          "career": [
+            "Hibernian",
+            "St Johnstone"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 51,
+            "PAS": 67,
+            "DRI": 67,
+            "DEF": 67,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sco_stj_sprangler",
+          "name": "Sven Sprangler",
+          "ovr": 69,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AT",
+          "age": 31,
+          "value": 0.7,
+          "prevClub": "Vorwärts Steyr",
+          "career": [
+            "Vorwärts Steyr",
+            "St Johnstone"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 58,
+            "PAS": 67,
+            "DRI": 67,
+            "DEF": 69,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sco_stj_smith",
+          "name": "Matt Smith",
+          "ovr": 69,
+          "pos": "CM",
+          "alt": [],
+          "nation": "WAL",
+          "age": 27,
+          "value": 1.7,
+          "prevClub": "MK Dons",
+          "career": [
+            "MK Dons",
+            "St Johnstone"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 61,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sco_stj_holt",
+          "name": "Jason Holt",
+          "ovr": 69,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "SCO",
+          "age": 33,
+          "value": 0.7,
+          "prevClub": "Livingston",
+          "career": [
+            "Livingston",
+            "St Johnstone"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 64,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 61,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sco_stj_carey",
+          "name": "Graham Carey",
+          "ovr": 69,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "IE",
+          "age": 37,
+          "value": 0.4,
+          "prevClub": "CSKA Sofia",
+          "career": [
+            "CSKA Sofia",
+            "St Johnstone"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 70,
+            "DEF": 49,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "sco_stj_kimpioka",
+          "name": "Benjamin Kimpioka",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "SE",
+          "age": 26,
+          "value": 1.9,
+          "prevClub": "AIK",
+          "career": [
+            "AIK",
+            "St Johnstone"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 73,
+            "PAS": 58,
+            "DRI": 70,
+            "DEF": 33,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "sco_stj_sidibeh",
+          "name": "Adama Sidibeh",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ENG",
+          "age": 28,
+          "value": 1.8,
+          "prevClub": "Warrington Rylands",
+          "career": [
+            "Warrington Rylands",
+            "St Johnstone"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 74,
+            "PAS": 59,
+            "DRI": 71,
+            "DEF": 34,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sco_stj_kirk",
+          "name": "Makenzie Kirk",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NIR",
+          "age": 22,
+          "value": 2.2,
+          "prevClub": "Heart of Midlothian",
+          "career": [
+            "Heart of Midlothian",
+            "St Johnstone"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 73,
+            "PAS": 58,
+            "DRI": 70,
+            "DEF": 33,
+            "PHY": 67
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6014 @@
+{
+  "league": {
+    "id": "POL_1",
+    "name": "PKO BP Ekstraklasa",
+    "country": "POL",
+    "tier": 1,
+    "uefaSpots": {
+      "ucl": 1,
+      "uel": 1,
+      "uecl": 2
+    }
+  },
+  "clubs": [
+    {
+      "code": "POL_LEC",
+      "name": "Lech Poznań",
+      "short": "LEC",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#005CA9",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 24.5,
+      "budget": 18.0,
+      "players": [
+        {
+          "id": "pol_lec_mateusz_lis",
+          "name": "Mateusz Lis",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 29,
+          "value": 2.5,
+          "prevClub": "Göztepe",
+          "career": [
+            "Göztepe",
+            "Lech Poznań"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 69,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 44,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_lec_filip_bednarek",
+          "name": "Filip Bednarek",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 34,
+          "value": 0.5,
+          "prevClub": "Heerenveen",
+          "career": [
+            "Heerenveen",
+            "Lech Poznań"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 63,
+            "DRI": 72,
+            "DEF": 46,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_lec_joel_pereira",
+          "name": "Joel Pereira",
+          "ovr": 75,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "PT",
+          "age": 30,
+          "value": 4.1,
+          "prevClub": "Omonia Nicosia",
+          "career": [
+            "Omonia Nicosia",
+            "Lech Poznań"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 58,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_lec_bartosz_salamon",
+          "name": "Bartosz Salamon",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 35,
+          "value": 1.0,
+          "prevClub": "SPAL",
+          "career": [
+            "SPAL",
+            "Lech Poznań"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 59,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "pol_lec_alex_douglas",
+          "name": "Alex Douglas",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SE",
+          "age": 25,
+          "value": 3.2,
+          "prevClub": "Västerås SK",
+          "career": [
+            "Västerås SK",
+            "Lech Poznań"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 51,
+            "PAS": 60,
+            "DRI": 61,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_lec_michal_gurgul",
+          "name": "Michał Gurgul",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "PL",
+          "age": 20,
+          "value": 3.1,
+          "prevClub": "Lech Poznań II",
+          "career": [
+            "Lech Poznań II",
+            "Lech Poznań"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 69,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "pol_lec_terry_yegbe",
+          "name": "Terry Yegbe",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "GH",
+          "age": 25,
+          "value": 2.4,
+          "prevClub": "IF Elfsborg",
+          "career": [
+            "IF Elfsborg",
+            "Lech Poznań"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 50,
+            "PAS": 59,
+            "DRI": 60,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_lec_radoslaw_murawski",
+          "name": "Radosław Murawski",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PL",
+          "age": 32,
+          "value": 2.1,
+          "prevClub": "Denizlispor",
+          "career": [
+            "Denizlispor",
+            "Lech Poznań"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 63,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "pol_lec_gustav_berggren",
+          "name": "Gustav Berggren",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "SE",
+          "age": 29,
+          "value": 3.2,
+          "prevClub": "Raków Częstochowa",
+          "career": [
+            "Raków Częstochowa",
+            "Lech Poznań"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 68,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "pol_lec_antoni_kozubal",
+          "name": "Antoni Kozubal",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "PL",
+          "age": 22,
+          "value": 4.6,
+          "prevClub": "GKS Katowice",
+          "career": [
+            "GKS Katowice",
+            "Lech Poznań"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 68,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "pol_lec_afonso_sousa",
+          "name": "Afonso Sousa",
+          "ovr": 77,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PT",
+          "age": 26,
+          "value": 7.9,
+          "prevClub": "Belenenses SAD",
+          "career": [
+            "Belenenses SAD",
+            "Lech Poznań"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 76,
+            "PAS": 79,
+            "DRI": 80,
+            "DEF": 57,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "pol_lec_filip_jagiello",
+          "name": "Filip Jagiełło",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "PL",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "Genoa",
+          "career": [
+            "Genoa",
+            "Lech Poznań"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_lec_ali_gholizadeh",
+          "name": "Ali Gholizadeh",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "IR",
+          "age": 30,
+          "value": 4.1,
+          "prevClub": "Charleroi",
+          "career": [
+            "Charleroi",
+            "Lech Poznań"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 71,
+            "PAS": 73,
+            "DRI": 78,
+            "DEF": 45,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_lec_patrik_walemark",
+          "name": "Patrik Wålemark",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "SE",
+          "age": 25,
+          "value": 4.0,
+          "prevClub": "Feyenoord",
+          "career": [
+            "Feyenoord",
+            "Lech Poznań"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 70,
+            "PAS": 72,
+            "DRI": 77,
+            "DEF": 45,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "pol_lec_luis_palma",
+          "name": "Luis Palma",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "US",
+          "age": 26,
+          "value": 5.0,
+          "prevClub": "Celtic",
+          "career": [
+            "Celtic",
+            "Lech Poznań"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 71,
+            "PAS": 73,
+            "DRI": 78,
+            "DEF": 45,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_lec_mikael_ishak",
+          "name": "Mikael Ishak",
+          "ovr": 77,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SE",
+          "age": 33,
+          "value": 4.1,
+          "prevClub": "1. FC Nürnberg",
+          "career": [
+            "1. FC Nürnberg",
+            "Lech Poznań"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 79,
+            "PAS": 67,
+            "DRI": 77,
+            "DEF": 43,
+            "PHY": 76
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_LEG",
+      "name": "Legia Warszawa",
+      "short": "LEG",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#006837",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 26.0,
+      "budget": 20.0,
+      "players": [
+        {
+          "id": "pol_leg_ivan_brkic",
+          "name": "Ivan Brkić",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "HR",
+          "age": 31,
+          "value": 1.3,
+          "prevClub": "Motor Lublin",
+          "career": [
+            "Motor Lublin",
+            "Legia Warszawa"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 67,
+            "PAS": 69,
+            "DRI": 72,
+            "DEF": 38,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_leg_otto_hindrich",
+          "name": "Ottó Hindrich",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RO",
+          "age": 24,
+          "value": 2.2,
+          "prevClub": "CFR Cluj",
+          "career": [
+            "CFR Cluj",
+            "Legia Warszawa"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 67,
+            "DRI": 71,
+            "DEF": 40,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_leg_kamil_piatkowski",
+          "name": "Kamil Piątkowski",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 26,
+          "value": 5.0,
+          "prevClub": "RB Salzburg",
+          "career": [
+            "RB Salzburg",
+            "Legia Warszawa"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 53,
+            "PAS": 62,
+            "DRI": 63,
+            "DEF": 76,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "pol_leg_zoran_arsenic",
+          "name": "Zoran Arsenić",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "HR",
+          "age": 32,
+          "value": 1.7,
+          "prevClub": "Raków Częstochowa",
+          "career": [
+            "Raków Częstochowa",
+            "Legia Warszawa"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 47,
+            "PAS": 64,
+            "DRI": 59,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "pol_leg_rafal_augustyniak",
+          "name": "Rafał Augustyniak",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "PL",
+          "age": 33,
+          "value": 1.7,
+          "prevClub": "Ural Yekaterinburg",
+          "career": [
+            "Ural Yekaterinburg",
+            "Legia Warszawa"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 51,
+            "PAS": 60,
+            "DRI": 61,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_leg_arkadiusz_reca",
+          "name": "Arkadiusz Reca",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "PL",
+          "age": 31,
+          "value": 1.7,
+          "prevClub": "Spezia",
+          "career": [
+            "Spezia",
+            "Legia Warszawa"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 59,
+            "PAS": 69,
+            "DRI": 72,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "pol_leg_ruben_vinagre",
+          "name": "Ruben Vinagre",
+          "ovr": 76,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "PT",
+          "age": 27,
+          "value": 6.3,
+          "prevClub": "Sporting CP",
+          "career": [
+            "Sporting CP",
+            "Legia Warszawa"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 61,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_leg_pawel_wszolek",
+          "name": "Paweł Wszołek",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "PL",
+          "age": 34,
+          "value": 1.3,
+          "prevClub": "Union Berlin",
+          "career": [
+            "Union Berlin",
+            "Legia Warszawa"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 60,
+            "PAS": 70,
+            "DRI": 73,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_leg_damian_szymanski",
+          "name": "Damian Szymański",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PL",
+          "age": 31,
+          "value": 2.6,
+          "prevClub": "AEK Athens",
+          "career": [
+            "AEK Athens",
+            "Legia Warszawa"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 65,
+            "PAS": 72,
+            "DRI": 72,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "pol_leg_bartosz_kapustka",
+          "name": "Bartosz Kapustka",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "PL",
+          "age": 29,
+          "value": 4.1,
+          "prevClub": "Leicester City",
+          "career": [
+            "Leicester City",
+            "Legia Warszawa"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 70,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 68,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_leg_vahan_bichakhchyan",
+          "name": "Vahan Bichakhchyan",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "AM",
+          "age": 27,
+          "value": 4.0,
+          "prevClub": "Pogoń Szczecin",
+          "career": [
+            "Pogoń Szczecin",
+            "Legia Warszawa"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 73,
+            "PAS": 76,
+            "DRI": 77,
+            "DEF": 54,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "pol_leg_wojciech_urbanski",
+          "name": "Wojciech Urbański",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PL",
+          "age": 21,
+          "value": 2.4,
+          "prevClub": "Wisła Kraków",
+          "career": [
+            "Wisła Kraków",
+            "Legia Warszawa"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 68,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 47,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "pol_leg_kacper_chodyna",
+          "name": "Kacper Chodyna",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "PL",
+          "age": 27,
+          "value": 3.2,
+          "prevClub": "Zagłębie Lubin",
+          "career": [
+            "Zagłębie Lubin",
+            "Legia Warszawa"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 45,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "pol_leg_jan_kuchta",
+          "name": "Jan Kuchta",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CZ",
+          "age": 29,
+          "value": 5.1,
+          "prevClub": "Sparta Praha",
+          "career": [
+            "Sparta Praha",
+            "Legia Warszawa"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 78,
+            "PAS": 67,
+            "DRI": 77,
+            "DEF": 43,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_leg_antonio_mirko_colak",
+          "name": "Antonio-Mirko Čolak",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "HR",
+          "age": 33,
+          "value": 1.7,
+          "prevClub": "Spezia",
+          "career": [
+            "Spezia",
+            "Legia Warszawa"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 64,
+            "DRI": 74,
+            "DEF": 40,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_leg_bohdan_vyunnyk",
+          "name": "Bohdan Vyunnyk",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "UA",
+          "age": 24,
+          "value": 2.2,
+          "prevClub": "Lechia Gdańsk",
+          "career": [
+            "Lechia Gdańsk",
+            "Legia Warszawa"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 73,
+            "PAS": 61,
+            "DRI": 70,
+            "DEF": 36,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_JAG",
+      "name": "Jagiellonia Białystok",
+      "short": "JAG",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#FCD116",
+      "secondary": "#DA291C",
+      "uefaCoeff": 21.0,
+      "budget": 14.0,
+      "players": [
+        {
+          "id": "pol_jag_slawomir_abramowicz",
+          "name": "Sławomir Abramowicz",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 22,
+          "value": 4.6,
+          "prevClub": "Polonia Warszawa",
+          "career": [
+            "Polonia Warszawa",
+            "Jagiellonia Białystok"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 40,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_jag_dusan_stojinovic",
+          "name": "Dušan Stojinović",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "SI",
+          "age": 26,
+          "value": 3.2,
+          "prevClub": "Celje",
+          "career": [
+            "Celje",
+            "Jagiellonia Białystok"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 59,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "pol_jag_bernardo_vital",
+          "name": "Bernardo Vital",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PT",
+          "age": 25,
+          "value": 3.2,
+          "prevClub": "Real Zaragoza",
+          "career": [
+            "Real Zaragoza",
+            "Jagiellonia Białystok"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 51,
+            "PAS": 60,
+            "DRI": 61,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_jag_yuki_kobayashi",
+          "name": "Yuki Kobayashi",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "JP",
+          "age": 26,
+          "value": 2.4,
+          "prevClub": "Portimonense",
+          "career": [
+            "Portimonense",
+            "Jagiellonia Białystok"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 47,
+            "PAS": 62,
+            "DRI": 58,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "pol_jag_bartlomiej_wdowik",
+          "name": "Bartłomiej Wdowik",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "PL",
+          "age": 26,
+          "value": 3.2,
+          "prevClub": "Braga",
+          "career": [
+            "Braga",
+            "Jagiellonia Białystok"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 58,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "pol_jag_rodrigo_conceicao",
+          "name": "Rodrigo Conceição",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "RW"
+          ],
+          "nation": "PT",
+          "age": 26,
+          "value": 2.4,
+          "prevClub": "FC Zürich",
+          "career": [
+            "FC Zürich",
+            "Jagiellonia Białystok"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 68,
+            "DEF": 69,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "pol_jag_taras_romanczuk",
+          "name": "Taras Romanczuk",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PL",
+          "age": 35,
+          "value": 1.3,
+          "prevClub": "Legionovia",
+          "career": [
+            "Legionovia",
+            "Jagiellonia Białystok"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 64,
+            "PAS": 71,
+            "DRI": 71,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "pol_jag_anders_klynge",
+          "name": "Anders Klynge",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [],
+          "nation": "DK",
+          "age": 26,
+          "value": 2.4,
+          "prevClub": "Silkeborg IF",
+          "career": [
+            "Silkeborg IF",
+            "Jagiellonia Białystok"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 66,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_jag_hampus_finndell",
+          "name": "Hampus Finndell",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "SE",
+          "age": 26,
+          "value": 2.4,
+          "prevClub": "Viking FK",
+          "career": [
+            "Viking FK",
+            "Jagiellonia Białystok"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 68,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 64,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "pol_jag_jesus_imaz",
+          "name": "Jesús Imaz",
+          "ovr": 76,
+          "pos": "CAM",
+          "alt": [
+            "ST"
+          ],
+          "nation": "ES",
+          "age": 36,
+          "value": 2.1,
+          "prevClub": "Wisła Kraków",
+          "career": [
+            "Wisła Kraków",
+            "Jagiellonia Białystok"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 74,
+            "PAS": 78,
+            "DRI": 79,
+            "DEF": 54,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "pol_jag_dawid_drachal",
+          "name": "Dawid Drachal",
+          "ovr": 70,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "PL",
+          "age": 21,
+          "value": 1.9,
+          "prevClub": "Raków Częstochowa",
+          "career": [
+            "Raków Częstochowa",
+            "Jagiellonia Białystok"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 68,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 49,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "pol_jag_kamil_jozwiak",
+          "name": "Kamil Jóźwiak",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "PL",
+          "age": 28,
+          "value": 2.5,
+          "prevClub": "Granada",
+          "career": [
+            "Granada",
+            "Jagiellonia Białystok"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 71,
+            "DRI": 76,
+            "DEF": 43,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "pol_jag_ousmane_sow",
+          "name": "Ousmane Sow",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "FR",
+          "age": 26,
+          "value": 2.4,
+          "prevClub": "Górnik Łęczna",
+          "career": [
+            "Górnik Łęczna",
+            "Jagiellonia Białystok"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 68,
+            "PAS": 70,
+            "DRI": 75,
+            "DEF": 42,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "pol_jag_nik_prelec",
+          "name": "Nik Prelec",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SI",
+          "age": 25,
+          "value": 3.2,
+          "prevClub": "Cagliari",
+          "career": [
+            "Cagliari",
+            "Jagiellonia Białystok"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 75,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 39,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_jag_dimitris_rallis",
+          "name": "Dimitris Rallis",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "GR",
+          "age": 21,
+          "value": 2.4,
+          "prevClub": "Heerenveen",
+          "career": [
+            "Heerenveen",
+            "Jagiellonia Białystok"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 73,
+            "PAS": 61,
+            "DRI": 71,
+            "DEF": 37,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_RAK",
+      "name": "Raków Częstochowa",
+      "short": "RAK",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#D71920",
+      "secondary": "#004B87",
+      "uefaCoeff": 19.5,
+      "budget": 15.0,
+      "players": [
+        {
+          "id": "pol_rak_kacper_trelowski",
+          "name": "Kacper Trelowski",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 23,
+          "value": 4.6,
+          "prevClub": "Śląsk Wrocław",
+          "career": [
+            "Śląsk Wrocław",
+            "Raków Częstochowa"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 71,
+            "PAS": 67,
+            "DRI": 76,
+            "DEF": 46,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_rak_fran_tudor",
+          "name": "Fran Tudor",
+          "ovr": 75,
+          "pos": "RB",
+          "alt": [
+            "CB",
+            "RM"
+          ],
+          "nation": "HR",
+          "age": 31,
+          "value": 2.6,
+          "prevClub": "Hajduk Split",
+          "career": [
+            "Hajduk Split",
+            "Raków Częstochowa"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 58,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_rak_stratos_svarnas",
+          "name": "Stratos Svarnas",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "GR",
+          "age": 29,
+          "value": 3.2,
+          "prevClub": "AEK Athens",
+          "career": [
+            "AEK Athens",
+            "Raków Częstochowa"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 48,
+            "PAS": 65,
+            "DRI": 60,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "pol_rak_bogdan_racovitan",
+          "name": "Bogdan Racovițan",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RO",
+          "age": 26,
+          "value": 4.0,
+          "prevClub": "FC Botoșani",
+          "career": [
+            "FC Botoșani",
+            "Raków Częstochowa"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 48,
+            "PAS": 65,
+            "DRI": 60,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "pol_rak_nils_zatterstrom",
+          "name": "Nils Zätterström",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SE",
+          "age": 21,
+          "value": 3.1,
+          "prevClub": "Malmö FF",
+          "career": [
+            "Malmö FF",
+            "Raków Częstochowa"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 48,
+            "PAS": 61,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_rak_erick_otieno",
+          "name": "Erick Otieno",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "GH",
+          "age": 30,
+          "value": 2.5,
+          "prevClub": "AIK",
+          "career": [
+            "AIK",
+            "Raków Częstochowa"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 59,
+            "PAS": 69,
+            "DRI": 72,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "pol_rak_vladyslav_kochergin",
+          "name": "Vladyslav Kochergin",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "UA",
+          "age": 30,
+          "value": 4.1,
+          "prevClub": "Zorya Luhansk",
+          "career": [
+            "Zorya Luhansk",
+            "Raków Częstochowa"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 69,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_rak_marko_bulat",
+          "name": "Marko Bulat",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "HR",
+          "age": 25,
+          "value": 4.0,
+          "prevClub": "Dinamo Zagreb",
+          "career": [
+            "Dinamo Zagreb",
+            "Raków Częstochowa"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 66,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_rak_karol_struski",
+          "name": "Karol Struski",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [],
+          "nation": "PL",
+          "age": 25,
+          "value": 2.4,
+          "prevClub": "Aris Limassol",
+          "career": [
+            "Aris Limassol",
+            "Raków Częstochowa"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 66,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_rak_oskar_repka",
+          "name": "Oskar Repka",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PL",
+          "age": 27,
+          "value": 1.9,
+          "prevClub": "GKS Katowice",
+          "career": [
+            "GKS Katowice",
+            "Raków Częstochowa"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 59,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_rak_jean_carlos_silva",
+          "name": "Jean Carlos Silva",
+          "ovr": 74,
+          "pos": "LM",
+          "alt": [
+            "RM",
+            "LB"
+          ],
+          "nation": "ES",
+          "age": 30,
+          "value": 3.2,
+          "prevClub": "Pogoń Szczecin",
+          "career": [
+            "Pogoń Szczecin",
+            "Raków Częstochowa"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 72,
+            "PAS": 70,
+            "DRI": 77,
+            "DEF": 48,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "pol_rak_tomasz_pienko",
+          "name": "Tomasz Pieńko",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "PL",
+          "age": 22,
+          "value": 3.6,
+          "prevClub": "Zagłębie Lubin",
+          "career": [
+            "Zagłębie Lubin",
+            "Raków Częstochowa"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 72,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 53,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "pol_rak_adriano_amorim",
+          "name": "Adriano Amorim",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "BR",
+          "age": 24,
+          "value": 2.8,
+          "prevClub": "Coimbra",
+          "career": [
+            "Coimbra",
+            "Raków Częstochowa"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 70,
+            "PAS": 68,
+            "DRI": 75,
+            "DEF": 46,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "pol_rak_patryk_makuch",
+          "name": "Patryk Makuch",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "PL",
+          "age": 27,
+          "value": 2.4,
+          "prevClub": "Cracovia",
+          "career": [
+            "Cracovia",
+            "Raków Częstochowa"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 74,
+            "PAS": 61,
+            "DRI": 70,
+            "DEF": 36,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_rak_mahir_emreli",
+          "name": "Mahir Emreli",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AZ",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "1. FC Nürnberg",
+          "career": [
+            "1. FC Nürnberg",
+            "Raków Częstochowa"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 39,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_GOR",
+      "name": "Górnik Zabrze",
+      "short": "GOR",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#FFFFFF",
+      "secondary": "#004A99",
+      "uefaCoeff": 11.0,
+      "budget": 10.0,
+      "players": [
+        {
+          "id": "pol_gor_michal_szromnik",
+          "name": "Michał Szromnik",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 33,
+          "value": 1.3,
+          "prevClub": "Śląsk Wrocław",
+          "career": [
+            "Śląsk Wrocław",
+            "Górnik Zabrze"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 42,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_gor_rafal_janicki",
+          "name": "Rafał Janicki",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 34,
+          "value": 0.8,
+          "prevClub": "Podbeskidzie",
+          "career": [
+            "Podbeskidzie",
+            "Górnik Zabrze"
+          ],
+          "stats": {
+            "PAC": 58,
+            "SHO": 46,
+            "PAS": 63,
+            "DRI": 58,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "pol_gor_dominik_szala",
+          "name": "Dominik Szala",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 20,
+          "value": 2.4,
+          "prevClub": "Legia Warszawa Youth",
+          "career": [
+            "Legia Warszawa Youth",
+            "Górnik Zabrze"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 46,
+            "PAS": 61,
+            "DRI": 57,
+            "DEF": 72,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_gor_josema",
+          "name": "Josema",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "ES",
+          "age": 30,
+          "value": 1.5,
+          "prevClub": "Ruch Chorzów",
+          "career": [
+            "Ruch Chorzów",
+            "Górnik Zabrze"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 45,
+            "PAS": 62,
+            "DRI": 57,
+            "DEF": 72,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_gor_erik_janza",
+          "name": "Erik Janža",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "SI",
+          "age": 33,
+          "value": 2.6,
+          "prevClub": "NK Osijek",
+          "career": [
+            "NK Osijek",
+            "Górnik Zabrze"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 59,
+            "PAS": 72,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_gor_michal_sacek",
+          "name": "Michal Sáček",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "CM"
+          ],
+          "nation": "CZ",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "Jagiellonia Białystok",
+          "career": [
+            "Jagiellonia Białystok",
+            "Górnik Zabrze"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 57,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_gor_damian_rasak",
+          "name": "Damian Rasak",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PL",
+          "age": 30,
+          "value": 2.5,
+          "prevClub": "Wisła Płock",
+          "career": [
+            "Wisła Płock",
+            "Górnik Zabrze"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 61,
+            "PAS": 71,
+            "DRI": 69,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "pol_gor_lukas_sadilek",
+          "name": "Lukáš Sadílek",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "CZ",
+          "age": 30,
+          "value": 3.2,
+          "prevClub": "Sparta Praha",
+          "career": [
+            "Sparta Praha",
+            "Górnik Zabrze"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 66,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 68,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "pol_gor_patrik_hellebrand",
+          "name": "Patrik Hellebrand",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "CZ",
+          "age": 27,
+          "value": 3.2,
+          "prevClub": "Dynamo České Budějovice",
+          "career": [
+            "Dynamo České Budějovice",
+            "Górnik Zabrze"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 68,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "pol_gor_filipe_nascimento",
+          "name": "Filipe Nascimento",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "PT",
+          "age": 31,
+          "value": 1.0,
+          "prevClub": "Radomiak Radom",
+          "career": [
+            "Radomiak Radom",
+            "Górnik Zabrze"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 66,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_gor_yvan_ikia_dimi",
+          "name": "Yvan Ikia Dimi",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "FR",
+          "age": 22,
+          "value": 1.7,
+          "prevClub": "Amiens SC",
+          "career": [
+            "Amiens SC",
+            "Górnik Zabrze"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 67,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 42,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "pol_gor_luka_zahovic",
+          "name": "Luka Zahovič",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "SI",
+          "age": 31,
+          "value": 1.3,
+          "prevClub": "Pogoń Szczecin",
+          "career": [
+            "Pogoń Szczecin",
+            "Górnik Zabrze"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 39,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "pol_gor_sinan_baks",
+          "name": "Sinan Bakış",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "TR",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "Real Zaragoza",
+          "career": [
+            "Real Zaragoza",
+            "Górnik Zabrze"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 68,
+            "DEF": 34,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_POG",
+      "name": "Pogoń Szczecin",
+      "short": "POG",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#0F2B5B",
+      "secondary": "#8B1D2C",
+      "uefaCoeff": 13.0,
+      "budget": 11.0,
+      "players": [
+        {
+          "id": "pol_pog_valentin_cojocaru",
+          "name": "Valentin Cojocaru",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RO",
+          "age": 31,
+          "value": 2.1,
+          "prevClub": "OH Leuven",
+          "career": [
+            "OH Leuven",
+            "Pogoń Szczecin"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 42,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_pog_linus_wahlqvist",
+          "name": "Linus Wahlqvist",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "SE",
+          "age": 30,
+          "value": 3.2,
+          "prevClub": "IFK Norrköping",
+          "career": [
+            "IFK Norrköping",
+            "Pogoń Szczecin"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 61,
+            "PAS": 69,
+            "DRI": 74,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "pol_pog_danijel_loncar",
+          "name": "Danijel Lončar",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "HR",
+          "age": 29,
+          "value": 1.5,
+          "prevClub": "NK Osijek",
+          "career": [
+            "NK Osijek",
+            "Pogoń Szczecin"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 46,
+            "PAS": 61,
+            "DRI": 57,
+            "DEF": 72,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_pog_dimitrios_keramitsis",
+          "name": "Dimitrios Keramitsis",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "GR",
+          "age": 22,
+          "value": 1.7,
+          "prevClub": "AS Roma Youth",
+          "career": [
+            "AS Roma Youth",
+            "Pogoń Szczecin"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 44,
+            "PAS": 61,
+            "DRI": 56,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_pog_leonardo_koutris",
+          "name": "Leonardo Koutris",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "GR",
+          "age": 31,
+          "value": 1.7,
+          "prevClub": "Olympiacos",
+          "career": [
+            "Olympiacos",
+            "Pogoń Szczecin"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 60,
+            "PAS": 68,
+            "DRI": 73,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_pog_fredrik_ulvestad",
+          "name": "Fredrik Ulvestad",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "NO",
+          "age": 34,
+          "value": 1.3,
+          "prevClub": "Sivasspor",
+          "career": [
+            "Sivasspor",
+            "Pogoń Szczecin"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 69,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_pog_joao_gamboa",
+          "name": "João Gamboa",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PT",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "OH Leuven",
+          "career": [
+            "OH Leuven",
+            "Pogoń Szczecin"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 62,
+            "PAS": 69,
+            "DRI": 69,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_pog_patryk_dziczek",
+          "name": "Patryk Dziczek",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "PL",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "Piast Gliwice",
+          "career": [
+            "Piast Gliwice",
+            "Pogoń Szczecin"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 61,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_pog_kellyn_acosta",
+          "name": "Kellyn Acosta",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "US",
+          "age": 31,
+          "value": 1.7,
+          "prevClub": "Chicago Fire",
+          "career": [
+            "Chicago Fire",
+            "Pogoń Szczecin"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 67,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_pog_alexander_gorgon",
+          "name": "Alexander Gorgon",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AT",
+          "age": 38,
+          "value": 0.6,
+          "prevClub": "HNK Rijeka",
+          "career": [
+            "HNK Rijeka",
+            "Pogoń Szczecin"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 69,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 49,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "pol_pog_kamil_grosicki",
+          "name": "Kamil Grosicki",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "PL",
+          "age": 38,
+          "value": 1.7,
+          "prevClub": "West Bromwich Albion",
+          "career": [
+            "West Bromwich Albion",
+            "Pogoń Szczecin"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 72,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 48,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "pol_pog_darko_churlinov",
+          "name": "Darko Churlinov",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "MK",
+          "age": 26,
+          "value": 2.4,
+          "prevClub": "Burnley",
+          "career": [
+            "Burnley",
+            "Pogoń Szczecin"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 70,
+            "PAS": 68,
+            "DRI": 75,
+            "DEF": 46,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "pol_pog_efthymios_koulouris",
+          "name": "Efthymios Koulouris",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "GR",
+          "age": 30,
+          "value": 5.1,
+          "prevClub": "LASK",
+          "career": [
+            "LASK",
+            "Pogoń Szczecin"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 78,
+            "PAS": 67,
+            "DRI": 77,
+            "DEF": 43,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_pog_jean_pierre_nsame",
+          "name": "Jean-Pierre Nsame",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CM",
+          "age": 33,
+          "value": 1.7,
+          "prevClub": "Como",
+          "career": [
+            "Como",
+            "Pogoń Szczecin"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 75,
+            "PAS": 63,
+            "DRI": 72,
+            "DEF": 38,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_WID",
+      "name": "Widzew Łódź",
+      "short": "WID",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#D81E28",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 9.5,
+      "budget": 11.5,
+      "players": [
+        {
+          "id": "pol_wid_bartlomiej_dragowski",
+          "name": "Bartłomiej Drągowski",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 29,
+          "value": 4.1,
+          "prevClub": "Panathinaikos",
+          "career": [
+            "Panathinaikos",
+            "Widzew Łódź"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 71,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 42,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_wid_mateusz_zyro",
+          "name": "Mateusz Żyro",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 28,
+          "value": 1.5,
+          "prevClub": "Stal Mielec",
+          "career": [
+            "Stal Mielec",
+            "Widzew Łódź"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 48,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_wid_steve_kapuadi",
+          "name": "Steve Kapuadi",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 28,
+          "value": 2.5,
+          "prevClub": "Legia Warszawa",
+          "career": [
+            "Legia Warszawa",
+            "Widzew Łódź"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 59,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "pol_wid_luis_silva",
+          "name": "Luis Silva",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "PT",
+          "age": 27,
+          "value": 1.9,
+          "prevClub": "Enosis Neon Paralimni",
+          "career": [
+            "Enosis Neon Paralimni",
+            "Widzew Łódź"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 49,
+            "PAS": 58,
+            "DRI": 59,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_wid_ahmed_gazibegovic",
+          "name": "Ahmed Gazibegović",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "BA",
+          "age": 26,
+          "value": 4.0,
+          "prevClub": "1. FC Köln",
+          "career": [
+            "1. FC Köln",
+            "Widzew Łódź"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 61,
+            "PAS": 69,
+            "DRI": 74,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "pol_wid_lindon_selahi",
+          "name": "Lindon Selahi",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AL",
+          "age": 27,
+          "value": 3.2,
+          "prevClub": "HNK Rijeka",
+          "career": [
+            "HNK Rijeka",
+            "Widzew Łódź"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 61,
+            "PAS": 71,
+            "DRI": 69,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "pol_wid_fran_alvarez",
+          "name": "Fran Álvarez",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 28,
+          "value": 3.2,
+          "prevClub": "Albacete",
+          "career": [
+            "Albacete",
+            "Widzew Łódź"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 68,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_wid_emil_kornvig",
+          "name": "Emil Kornvig",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [],
+          "nation": "DK",
+          "age": 26,
+          "value": 2.4,
+          "prevClub": "SK Brann",
+          "career": [
+            "SK Brann",
+            "Widzew Łódź"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 66,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_wid_szymon_czyz",
+          "name": "Szymon Czyż",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "PL",
+          "age": 25,
+          "value": 1.5,
+          "prevClub": "Raków Częstochowa",
+          "career": [
+            "Raków Częstochowa",
+            "Widzew Łódź"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 63,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 64,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "pol_wid_mariusz_fornalczyk",
+          "name": "Mariusz Fornalczyk",
+          "ovr": 71,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "PL",
+          "age": 23,
+          "value": 2.2,
+          "prevClub": "Korona Kielce",
+          "career": [
+            "Korona Kielce",
+            "Widzew Łódź"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 68,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 43,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "pol_wid_karol_swiderski",
+          "name": "Karol Świderski",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "PL",
+          "age": 29,
+          "value": 5.1,
+          "prevClub": "Panathinaikos",
+          "career": [
+            "Panathinaikos",
+            "Widzew Łódź"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 78,
+            "PAS": 67,
+            "DRI": 77,
+            "DEF": 43,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_wid_andi_zeqiri",
+          "name": "Andi Zeqiri",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CH",
+          "age": 27,
+          "value": 3.2,
+          "prevClub": "Genk",
+          "career": [
+            "Genk",
+            "Widzew Łódź"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 75,
+            "PAS": 62,
+            "DRI": 71,
+            "DEF": 37,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_wid_imad_rondic",
+          "name": "Imad Rondić",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BA",
+          "age": 27,
+          "value": 2.4,
+          "prevClub": "Slovan Liberec",
+          "career": [
+            "Slovan Liberec",
+            "Widzew Łódź"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 39,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_CRA",
+      "name": "Cracovia",
+      "short": "CRA",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 9.0,
+      "budget": 9.5,
+      "players": [
+        {
+          "id": "pol_cra_henrich_ravas",
+          "name": "Henrich Ravas",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SK",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "New England Revolution",
+          "career": [
+            "New England Revolution",
+            "Cracovia"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 68,
+            "DRI": 72,
+            "DEF": 40,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_cra_jakub_jugas",
+          "name": "Jakub Jugas",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CZ",
+          "age": 34,
+          "value": 0.6,
+          "prevClub": "Slavia Praha",
+          "career": [
+            "Slavia Praha",
+            "Cracovia"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 47,
+            "PAS": 60,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_cra_gustav_henriksson",
+          "name": "Gustav Henriksson",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SE",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "IF Elfsborg",
+          "career": [
+            "IF Elfsborg",
+            "Cracovia"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 49,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_cra_mauro_perkovic",
+          "name": "Mauro Perković",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "HR",
+          "age": 23,
+          "value": 2.8,
+          "prevClub": "Dinamo Zagreb",
+          "career": [
+            "Dinamo Zagreb",
+            "Cracovia"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 46,
+            "PAS": 63,
+            "DRI": 58,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "pol_cra_otar_kakabadze",
+          "name": "Otar Kakabadze",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "GE",
+          "age": 31,
+          "value": 1.7,
+          "prevClub": "Tenerife",
+          "career": [
+            "Tenerife",
+            "Cracovia"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 57,
+            "PAS": 70,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_cra_davi_kristjan_olafsson",
+          "name": "Davíð Kristján Ólafsson",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "IS",
+          "age": 31,
+          "value": 1.0,
+          "prevClub": "Kalmar FF",
+          "career": [
+            "Kalmar FF",
+            "Cracovia"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 58,
+            "PAS": 66,
+            "DRI": 71,
+            "DEF": 68,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "pol_cra_amir_al_ammari",
+          "name": "Amir Al-Ammari",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "SE",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "Halmstads BK",
+          "career": [
+            "Halmstads BK",
+            "Cracovia"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_cra_mateusz_klich",
+          "name": "Mateusz Klich",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "PL",
+          "age": 36,
+          "value": 1.0,
+          "prevClub": "Atlanta United",
+          "career": [
+            "Atlanta United",
+            "Cracovia"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 65,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 67,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_cra_filip_marchwinski",
+          "name": "Filip Marchwiński",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "ST"
+          ],
+          "nation": "PL",
+          "age": 24,
+          "value": 2.8,
+          "prevClub": "Lecce",
+          "career": [
+            "Lecce",
+            "Cracovia"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 69,
+            "PAS": 74,
+            "DRI": 75,
+            "DEF": 49,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "pol_cra_ajdin_hasic",
+          "name": "Ajdin Hasić",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "BA",
+          "age": 25,
+          "value": 3.2,
+          "prevClub": "Beşiktaş",
+          "career": [
+            "Beşiktaş",
+            "Cracovia"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 71,
+            "PAS": 69,
+            "DRI": 76,
+            "DEF": 47,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "pol_cra_sayfallah_ltaief",
+          "name": "Sayfallah Ltaief",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "CH",
+          "age": 26,
+          "value": 2.4,
+          "prevClub": "FC Twente",
+          "career": [
+            "FC Twente",
+            "Cracovia"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 68,
+            "PAS": 70,
+            "DRI": 75,
+            "DEF": 43,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "pol_cra_martin_minchev",
+          "name": "Martin Minchev",
+          "ovr": 71,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "BG",
+          "age": 25,
+          "value": 1.9,
+          "prevClub": "Çaykur Rizespor",
+          "career": [
+            "Çaykur Rizespor",
+            "Cracovia"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 67,
+            "PAS": 69,
+            "DRI": 74,
+            "DEF": 42,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "pol_cra_lasse_nordas",
+          "name": "Lasse Nordås",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 24,
+          "value": 2.8,
+          "prevClub": "Tromsø IL",
+          "career": [
+            "Tromsø IL",
+            "Cracovia"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 61,
+            "DRI": 69,
+            "DEF": 35,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_ZAG",
+      "name": "Zagłębie Lubin",
+      "short": "ZAG",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#F37021",
+      "secondary": "#006837",
+      "uefaCoeff": 8.5,
+      "budget": 9.0,
+      "players": [
+        {
+          "id": "pol_zag_dominik_hladun",
+          "name": "Dominik Hładun",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 31,
+          "value": 1.0,
+          "prevClub": "Legia Warszawa",
+          "career": [
+            "Legia Warszawa",
+            "Zagłębie Lubin"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 66,
+            "PAS": 68,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_zag_aleks_lawniczak",
+          "name": "Aleks Ławniczak",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 27,
+          "value": 2.4,
+          "prevClub": "Warta Poznań",
+          "career": [
+            "Warta Poznań",
+            "Zagłębie Lubin"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 47,
+            "PAS": 62,
+            "DRI": 58,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "pol_zag_damian_michalski",
+          "name": "Damian Michalski",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 28,
+          "value": 1.5,
+          "prevClub": "Greuther Fürth",
+          "career": [
+            "Greuther Fürth",
+            "Zagłębie Lubin"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 47,
+            "PAS": 60,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_zag_igor_orlikowski",
+          "name": "Igor Orlikowski",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 20,
+          "value": 1.9,
+          "prevClub": "Zagłębie Lubin II",
+          "career": [
+            "Zagłębie Lubin II",
+            "Zagłębie Lubin"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 45,
+            "PAS": 60,
+            "DRI": 56,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_zag_mateusz_grzybek",
+          "name": "Mateusz Grzybek",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "PL",
+          "age": 30,
+          "value": 1.5,
+          "prevClub": "Radomiak Radom",
+          "career": [
+            "Radomiak Radom",
+            "Zagłębie Lubin"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 67,
+            "DEF": 68,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_zag_josip_corluka",
+          "name": "Josip Ćorluka",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [],
+          "nation": "BA",
+          "age": 31,
+          "value": 1.0,
+          "prevClub": "Zrinjski Mostar",
+          "career": [
+            "Zrinjski Mostar",
+            "Zagłębie Lubin"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 67,
+            "DEF": 68,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_zag_damian_dabrowski",
+          "name": "Damian Dąbrowski",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PL",
+          "age": 34,
+          "value": 0.8,
+          "prevClub": "Cracovia",
+          "career": [
+            "Cracovia",
+            "Zagłębie Lubin"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 60,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_zag_tomasz_makowski",
+          "name": "Tomasz Makowski",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "PL",
+          "age": 27,
+          "value": 1.5,
+          "prevClub": "Lechia Gdańsk",
+          "career": [
+            "Lechia Gdańsk",
+            "Zagłębie Lubin"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 62,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 64,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "pol_zag_sebastian_kerk",
+          "name": "Sebastian Kerk",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 32,
+          "value": 1.3,
+          "prevClub": "Widzew Łódź",
+          "career": [
+            "Widzew Łódź",
+            "Zagłębie Lubin"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 74,
+            "DRI": 75,
+            "DEF": 52,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "pol_zag_kajetan_szmyt",
+          "name": "Kajetan Szmyt",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "PL",
+          "age": 24,
+          "value": 3.6,
+          "prevClub": "Warta Poznań",
+          "career": [
+            "Warta Poznań",
+            "Zagłębie Lubin"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 71,
+            "PAS": 69,
+            "DRI": 76,
+            "DEF": 47,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "pol_zag_jakub_sypek",
+          "name": "Jakub Sypek",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "PL",
+          "age": 25,
+          "value": 1.5,
+          "prevClub": "Widzew Łódź",
+          "career": [
+            "Widzew Łódź",
+            "Zagłębie Lubin"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 68,
+            "PAS": 66,
+            "DRI": 73,
+            "DEF": 44,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "pol_zag_leonardo_rocha",
+          "name": "Leonardo Rocha",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "PT",
+          "age": 29,
+          "value": 2.5,
+          "prevClub": "Radomiak Radom",
+          "career": [
+            "Radomiak Radom",
+            "Zagłębie Lubin"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 62,
+            "DRI": 71,
+            "DEF": 37,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_zag_filip_szymczak",
+          "name": "Filip Szymczak",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "PL",
+          "age": 24,
+          "value": 2.2,
+          "prevClub": "Lech Poznań",
+          "career": [
+            "Lech Poznań",
+            "Zagłębie Lubin"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 73,
+            "PAS": 62,
+            "DRI": 72,
+            "DEF": 38,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_PIA",
+      "name": "Piast Gliwice",
+      "short": "PIA",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#004A99",
+      "secondary": "#D71920",
+      "uefaCoeff": 8.5,
+      "budget": 8.5,
+      "players": [
+        {
+          "id": "pol_pia_frantisek_plach",
+          "name": "František Plach",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SK",
+          "age": 34,
+          "value": 1.0,
+          "prevClub": "FK Senica",
+          "career": [
+            "FK Senica",
+            "Piast Gliwice"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 69,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 44,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_pia_jakub_czerwinski",
+          "name": "Jakub Czerwiński",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 35,
+          "value": 0.8,
+          "prevClub": "Legia Warszawa",
+          "career": [
+            "Legia Warszawa",
+            "Piast Gliwice"
+          ],
+          "stats": {
+            "PAC": 58,
+            "SHO": 46,
+            "PAS": 63,
+            "DRI": 58,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "pol_pia_francisco_sierralta",
+          "name": "Francisco Sierralta",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CL",
+          "age": 29,
+          "value": 2.5,
+          "prevClub": "Watford",
+          "career": [
+            "Watford",
+            "Piast Gliwice"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 51,
+            "PAS": 60,
+            "DRI": 61,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_pia_juan_rivas",
+          "name": "Juan Rivas",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 24,
+          "value": 1.7,
+          "prevClub": "Málaga",
+          "career": [
+            "Málaga",
+            "Piast Gliwice"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 44,
+            "PAS": 61,
+            "DRI": 56,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_pia_jakub_lewicki",
+          "name": "Jakub Lewicki",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "PL",
+          "age": 21,
+          "value": 1.9,
+          "prevClub": "Jagiellonia Białystok",
+          "career": [
+            "Jagiellonia Białystok",
+            "Piast Gliwice"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 67,
+            "DRI": 67,
+            "DEF": 67,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_pia_filip_borowski",
+          "name": "Filip Borowski",
+          "ovr": 69,
+          "pos": "RB",
+          "alt": [],
+          "nation": "PL",
+          "age": 23,
+          "value": 1.3,
+          "prevClub": "Lech Poznań",
+          "career": [
+            "Lech Poznań",
+            "Piast Gliwice"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 66,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "pol_pia_jakub_labojko",
+          "name": "Jakub Łabojko",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PL",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "Motor Lublin",
+          "career": [
+            "Motor Lublin",
+            "Piast Gliwice"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 58,
+            "PAS": 68,
+            "DRI": 66,
+            "DEF": 69,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_pia_quentin_boisgard",
+          "name": "Quentin Boisgard",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "Apollon Limassol",
+          "career": [
+            "Apollon Limassol",
+            "Piast Gliwice"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 64,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 66,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_pia_jorge_felix",
+          "name": "Jorge Félix",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "LW",
+            "ST"
+          ],
+          "nation": "ES",
+          "age": 35,
+          "value": 1.0,
+          "prevClub": "Sivasspor",
+          "career": [
+            "Sivasspor",
+            "Piast Gliwice"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 72,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 53,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "pol_pia_jason_lokilo",
+          "name": "Jason Lokilo",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "CD",
+          "age": 28,
+          "value": 1.5,
+          "prevClub": "CSKA Sofia",
+          "career": [
+            "CSKA Sofia",
+            "Piast Gliwice"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 67,
+            "PAS": 69,
+            "DRI": 74,
+            "DEF": 42,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "pol_pia_ema_twumasi",
+          "name": "Ema Twumasi",
+          "ovr": 70,
+          "pos": "RM",
+          "alt": [
+            "RB"
+          ],
+          "nation": "GH",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "FC Dallas",
+          "career": [
+            "FC Dallas",
+            "Piast Gliwice"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 67,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 43,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "pol_pia_andreas_katsantonis",
+          "name": "Andreas Katsantonis",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "GR",
+          "age": 26,
+          "value": 1.9,
+          "prevClub": "Karmiotissa",
+          "career": [
+            "Karmiotissa",
+            "Piast Gliwice"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 73,
+            "PAS": 61,
+            "DRI": 70,
+            "DEF": 36,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_WIS",
+      "name": "Wisła Kraków",
+      "short": "WIS",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#E30613",
+      "secondary": "#004A99",
+      "uefaCoeff": 8.0,
+      "budget": 9.0,
+      "players": [
+        {
+          "id": "pol_wis_marcel_lubik",
+          "name": "Marcel Łubik",
+          "ovr": 69,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 22,
+          "value": 1.3,
+          "prevClub": "FC Augsburg II",
+          "career": [
+            "FC Augsburg II",
+            "Wisła Kraków"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 65,
+            "DRI": 69,
+            "DEF": 40,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_wis_alan_uryga",
+          "name": "Alan Uryga",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "Wisła Płock",
+          "career": [
+            "Wisła Płock",
+            "Wisła Kraków"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 48,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_wis_joseph_colley",
+          "name": "Joseph Colley",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SE",
+          "age": 27,
+          "value": 1.5,
+          "prevClub": "Chievo Verona",
+          "career": [
+            "Chievo Verona",
+            "Wisła Kraków"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 46,
+            "PAS": 59,
+            "DRI": 57,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_wis_bartosz_jaroch",
+          "name": "Bartosz Jaroch",
+          "ovr": 69,
+          "pos": "RB",
+          "alt": [],
+          "nation": "PL",
+          "age": 31,
+          "value": 0.6,
+          "prevClub": "Resovia",
+          "career": [
+            "Resovia",
+            "Wisła Kraków"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 66,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "pol_wis_rafal_mikulec",
+          "name": "Rafał Mikulec",
+          "ovr": 69,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "PL",
+          "age": 29,
+          "value": 0.9,
+          "prevClub": "Resovia",
+          "career": [
+            "Resovia",
+            "Wisła Kraków"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 66,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "pol_wis_marc_carbo",
+          "name": "Marc Carbó",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ES",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "Lugo",
+          "career": [
+            "Lugo",
+            "Wisła Kraków"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 60,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_wis_victor_meseguer",
+          "name": "Víctor Meseguer",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ES",
+          "age": 27,
+          "value": 3.2,
+          "prevClub": "Real Valladolid",
+          "career": [
+            "Real Valladolid",
+            "Wisła Kraków"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 65,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 67,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_wis_james_igbekeme",
+          "name": "James Igbekeme",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "NG",
+          "age": 31,
+          "value": 1.0,
+          "prevClub": "Ponferradina",
+          "career": [
+            "Ponferradina",
+            "Wisła Kraków"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 66,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_wis_kacper_duda",
+          "name": "Kacper Duda",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PL",
+          "age": 22,
+          "value": 2.2,
+          "prevClub": "Garbarnia Kraków",
+          "career": [
+            "Garbarnia Kraków",
+            "Wisła Kraków"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 68,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 47,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "pol_wis_frederico_duarte",
+          "name": "Frederico Duarte",
+          "ovr": 71,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "PT",
+          "age": 27,
+          "value": 1.9,
+          "prevClub": "Panetolikos",
+          "career": [
+            "Panetolikos",
+            "Wisła Kraków"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 69,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 45,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "pol_wis_elie_youan",
+          "name": "Élie Youan",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "FR",
+          "age": 27,
+          "value": 3.2,
+          "prevClub": "Hibernian",
+          "career": [
+            "Hibernian",
+            "Wisła Kraków"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 69,
+            "PAS": 71,
+            "DRI": 76,
+            "DEF": 44,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "pol_wis_angel_rodado",
+          "name": "Ángel Rodado",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 29,
+          "value": 4.1,
+          "prevClub": "UD Ibiza",
+          "career": [
+            "UD Ibiza",
+            "Wisła Kraków"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 77,
+            "PAS": 66,
+            "DRI": 76,
+            "DEF": 42,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_wis_jeremy_guillemenot",
+          "name": "Jérémy Guillemenot",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CH",
+          "age": 28,
+          "value": 1.5,
+          "prevClub": "Servette FC",
+          "career": [
+            "Servette FC",
+            "Wisła Kraków"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 68,
+            "DEF": 34,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_WIE",
+      "name": "Wieczysta Kraków",
+      "short": "WIE",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#FFD100",
+      "secondary": "#000000",
+      "uefaCoeff": 7.5,
+      "budget": 11.0,
+      "players": [
+        {
+          "id": "pol_wie_mateusz_kochalski",
+          "name": "Mateusz Kochalski",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 26,
+          "value": 3.2,
+          "prevClub": "Qarabağ FK",
+          "career": [
+            "Qarabağ FK",
+            "Wieczysta Kraków"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 69,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 44,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_wie_mateusz_wieteska",
+          "name": "Mateusz Wieteska",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 29,
+          "value": 2.5,
+          "prevClub": "Cagliari",
+          "career": [
+            "Cagliari",
+            "Wieczysta Kraków"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 49,
+            "PAS": 62,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "pol_wie_antonio_milic",
+          "name": "Antonio Milić",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "HR",
+          "age": 32,
+          "value": 1.7,
+          "prevClub": "Lech Poznań",
+          "career": [
+            "Lech Poznań",
+            "Wieczysta Kraków"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 47,
+            "PAS": 64,
+            "DRI": 59,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "pol_wie_kamil_pestka",
+          "name": "Kamil Pestka",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "PL",
+          "age": 28,
+          "value": 1.2,
+          "prevClub": "Raków Częstochowa",
+          "career": [
+            "Raków Częstochowa",
+            "Wieczysta Kraków"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 66,
+            "DEF": 67,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_wie_karol_fila",
+          "name": "Karol Fila",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [],
+          "nation": "PL",
+          "age": 28,
+          "value": 1.2,
+          "prevClub": "Strasbourg",
+          "career": [
+            "Strasbourg",
+            "Wieczysta Kraków"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 54,
+            "PAS": 67,
+            "DRI": 67,
+            "DEF": 67,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_wie_ben_lederman",
+          "name": "Ben Lederman",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PL",
+          "age": 26,
+          "value": 2.4,
+          "prevClub": "Raków Częstochowa",
+          "career": [
+            "Raków Częstochowa",
+            "Wieczysta Kraków"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 60,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "pol_wie_mikkel_maigaard",
+          "name": "Mikkel Maigaard",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DK",
+          "age": 31,
+          "value": 1.3,
+          "prevClub": "Cracovia",
+          "career": [
+            "Cracovia",
+            "Wieczysta Kraków"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_wie_petar_pusic",
+          "name": "Petar Pušić",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "CH",
+          "age": 27,
+          "value": 3.2,
+          "prevClub": "NK Osijek",
+          "career": [
+            "NK Osijek",
+            "Wieczysta Kraków"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 49,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "pol_wie_lucas_piazon",
+          "name": "Lucas Piazón",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "BR",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "AVS",
+          "career": [
+            "AVS",
+            "Wieczysta Kraków"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 68,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 48,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "pol_wie_christopher_lungoyi",
+          "name": "Christopher Lungoyi",
+          "ovr": 71,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "CH",
+          "age": 26,
+          "value": 1.9,
+          "prevClub": "Gaziantep FK",
+          "career": [
+            "Gaziantep FK",
+            "Wieczysta Kraków"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 68,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 43,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "pol_wie_lisandro_semedo",
+          "name": "Lisandro Semedo",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "PT",
+          "age": 30,
+          "value": 1.2,
+          "prevClub": "Radomiak Radom",
+          "career": [
+            "Radomiak Radom",
+            "Wieczysta Kraków"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 66,
+            "PAS": 68,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "pol_wie_bartosz_bialek",
+          "name": "Bartosz Białek",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "PL",
+          "age": 25,
+          "value": 2.4,
+          "prevClub": "VfL Wolfsburg",
+          "career": [
+            "VfL Wolfsburg",
+            "Wieczysta Kraków"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 74,
+            "PAS": 62,
+            "DRI": 71,
+            "DEF": 37,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_SLA",
+      "name": "Śląsk Wrocław",
+      "short": "SLW",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#008542",
+      "secondary": "#DA291C",
+      "uefaCoeff": 8.5,
+      "budget": 8.5,
+      "players": [
+        {
+          "id": "pol_sla_karol_niemczycki",
+          "name": "Karol Niemczycki",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 27,
+          "value": 1.5,
+          "prevClub": "SV Darmstadt 98",
+          "career": [
+            "SV Darmstadt 98",
+            "Śląsk Wrocław"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 66,
+            "PAS": 64,
+            "DRI": 71,
+            "DEF": 44,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_sla_mariusz_malec",
+          "name": "Mariusz Malec",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 31,
+          "value": 0.8,
+          "prevClub": "Pogoń Szczecin",
+          "career": [
+            "Pogoń Szczecin",
+            "Śląsk Wrocław"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 46,
+            "PAS": 59,
+            "DRI": 57,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_sla_lamine_ba",
+          "name": "Lamine Ba",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "NK Varaždin",
+          "career": [
+            "NK Varaždin",
+            "Śląsk Wrocław"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 44,
+            "PAS": 61,
+            "DRI": 56,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_sla_yehor_matsenko",
+          "name": "Yehor Matsenko",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "UA",
+          "age": 24,
+          "value": 1.7,
+          "prevClub": "Legia Warszawa Youth",
+          "career": [
+            "Legia Warszawa Youth",
+            "Śląsk Wrocław"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 56,
+            "PAS": 66,
+            "DRI": 69,
+            "DEF": 67,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "pol_sla_tommaso_guercio",
+          "name": "Tommaso Guercio",
+          "ovr": 69,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "PL",
+          "age": 21,
+          "value": 1.5,
+          "prevClub": "Inter Milan Youth",
+          "career": [
+            "Inter Milan Youth",
+            "Śląsk Wrocław"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 66,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "pol_sla_karol_linetty",
+          "name": "Karol Linetty",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "PL",
+          "age": 31,
+          "value": 2.1,
+          "prevClub": "Torino",
+          "career": [
+            "Torino",
+            "Śląsk Wrocław"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 68,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_sla_grzegorz_tomasiewicz",
+          "name": "Grzegorz Tomasiewicz",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [],
+          "nation": "PL",
+          "age": 30,
+          "value": 1.2,
+          "prevClub": "Piast Gliwice",
+          "career": [
+            "Piast Gliwice",
+            "Śląsk Wrocław"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 65,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 63,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "pol_sla_patryk_sokolowski",
+          "name": "Patryk Sokołowski",
+          "ovr": 69,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PL",
+          "age": 32,
+          "value": 0.6,
+          "prevClub": "Cracovia",
+          "career": [
+            "Cracovia",
+            "Śląsk Wrocław"
+          ],
+          "stats": {
+            "PAC": 58,
+            "SHO": 55,
+            "PAS": 68,
+            "DRI": 64,
+            "DEF": 68,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_sla_karol_borys",
+          "name": "Karol Borys",
+          "ovr": 69,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PL",
+          "age": 20,
+          "value": 1.5,
+          "prevClub": "Westerlo",
+          "career": [
+            "Westerlo",
+            "Śląsk Wrocław"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 67,
+            "PAS": 71,
+            "DRI": 72,
+            "DEF": 47,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "pol_sla_piotr_samiec_talar",
+          "name": "Piotr Samiec-Talar",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "PL",
+          "age": 25,
+          "value": 1.9,
+          "prevClub": "GKS Katowice",
+          "career": [
+            "GKS Katowice",
+            "Śląsk Wrocław"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 67,
+            "PAS": 69,
+            "DRI": 74,
+            "DEF": 42,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "pol_sla_alex_timossi_andersson",
+          "name": "Alex Timossi Andersson",
+          "ovr": 70,
+          "pos": "RM",
+          "alt": [
+            "RB"
+          ],
+          "nation": "SE",
+          "age": 25,
+          "value": 1.5,
+          "prevClub": "IF Brommapojkarna",
+          "career": [
+            "IF Brommapojkarna",
+            "Śląsk Wrocław"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 67,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 43,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "pol_sla_przemyslaw_banaszak",
+          "name": "Przemysław Banaszak",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "PL",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "Górnik Łęczna",
+          "career": [
+            "Górnik Łęczna",
+            "Śląsk Wrocław"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 61,
+            "DRI": 71,
+            "DEF": 37,
+            "PHY": 68
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_MOT",
+      "name": "Motor Lublin",
+      "short": "MOT",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#FCD116",
+      "secondary": "#004B87",
+      "uefaCoeff": 8.0,
+      "budget": 8.5,
+      "players": [
+        {
+          "id": "pol_mot_mihai_popa",
+          "name": "Mihai Popa",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RO",
+          "age": 26,
+          "value": 1.9,
+          "prevClub": "Torino",
+          "career": [
+            "Torino",
+            "Motor Lublin"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 66,
+            "PAS": 68,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_mot_bartosz_bereszynski",
+          "name": "Bartosz Bereszyński",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "CB",
+            "LB"
+          ],
+          "nation": "PL",
+          "age": 34,
+          "value": 1.0,
+          "prevClub": "Sampdoria",
+          "career": [
+            "Sampdoria",
+            "Motor Lublin"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 56,
+            "PAS": 70,
+            "DRI": 69,
+            "DEF": 70,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_mot_marek_bartos",
+          "name": "Marek Bartoš",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SK",
+          "age": 30,
+          "value": 1.2,
+          "prevClub": "Podbrezová",
+          "career": [
+            "Podbrezová",
+            "Motor Lublin"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 46,
+            "PAS": 59,
+            "DRI": 57,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_mot_tin_plavotic",
+          "name": "Tin Plavotić",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "Austria Wien",
+          "career": [
+            "Austria Wien",
+            "Motor Lublin"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 46,
+            "PAS": 59,
+            "DRI": 57,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_mot_filip_luberecki",
+          "name": "Filip Luberecki",
+          "ovr": 69,
+          "pos": "LB",
+          "alt": [],
+          "nation": "PL",
+          "age": 21,
+          "value": 1.5,
+          "prevClub": "Escola Varsovia",
+          "career": [
+            "Escola Varsovia",
+            "Motor Lublin"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 64,
+            "DRI": 69,
+            "DEF": 66,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "pol_mot_mateusz_legowski",
+          "name": "Mateusz Łęgowski",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PL",
+          "age": 23,
+          "value": 2.2,
+          "prevClub": "Salernitana",
+          "career": [
+            "Salernitana",
+            "Motor Lublin"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 61,
+            "PAS": 68,
+            "DRI": 68,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_mot_ivo_rodrigues",
+          "name": "Ivo Rodrigues",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "PT",
+          "age": 31,
+          "value": 1.3,
+          "prevClub": "Arouca",
+          "career": [
+            "Arouca",
+            "Motor Lublin"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_mot_yacine_bourhane",
+          "name": "Yacine Bourhane",
+          "ovr": 69,
+          "pos": "CDM",
+          "alt": [],
+          "nation": "FR",
+          "age": 28,
+          "value": 0.9,
+          "prevClub": "Esbjerg fB",
+          "career": [
+            "Esbjerg fB",
+            "Motor Lublin"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 55,
+            "PAS": 68,
+            "DRI": 64,
+            "DEF": 68,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_mot_rony_lopes",
+          "name": "Rony Lopes",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "PT",
+          "age": 30,
+          "value": 3.2,
+          "prevClub": "Alanyaspor",
+          "career": [
+            "Alanyaspor",
+            "Motor Lublin"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 72,
+            "PAS": 70,
+            "DRI": 77,
+            "DEF": 48,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "pol_mot_fabio_ronaldo",
+          "name": "Fábio Ronaldo",
+          "ovr": 71,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "PT",
+          "age": 25,
+          "value": 1.9,
+          "prevClub": "Rio Ave",
+          "career": [
+            "Rio Ave",
+            "Motor Lublin"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 69,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 45,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "pol_mot_mbaye_ndiaye",
+          "name": "Mbaye Ndiaye",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [],
+          "nation": "SN",
+          "age": 23,
+          "value": 1.7,
+          "prevClub": "Teungueth FC",
+          "career": [
+            "Teungueth FC",
+            "Motor Lublin"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 67,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 43,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "pol_mot_karol_czubak",
+          "name": "Karol Czubak",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "PL",
+          "age": 26,
+          "value": 1.9,
+          "prevClub": "KV Kortrijk",
+          "career": [
+            "KV Kortrijk",
+            "Motor Lublin"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 35,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_GKS",
+      "name": "GKS Katowice",
+      "short": "GKS",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#FFD100",
+      "secondary": "#007A33",
+      "uefaCoeff": 7.5,
+      "budget": 7.5,
+      "players": [
+        {
+          "id": "pol_gks_maciej_kikolski",
+          "name": "Maciej Kikolski",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 22,
+          "value": 2.2,
+          "prevClub": "Legia Warszawa",
+          "career": [
+            "Legia Warszawa",
+            "GKS Katowice"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 66,
+            "PAS": 68,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_gks_arkadiusz_jedrych",
+          "name": "Arkadiusz Jędrych",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 34,
+          "value": 0.6,
+          "prevClub": "Zagłębie Sosnowiec",
+          "career": [
+            "Zagłębie Sosnowiec",
+            "GKS Katowice"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 48,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_gks_pau_resta",
+          "name": "Pau Resta",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 26,
+          "value": 1.9,
+          "prevClub": "Sabadell",
+          "career": [
+            "Sabadell",
+            "GKS Katowice"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 49,
+            "PAS": 58,
+            "DRI": 59,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_gks_lukas_klemenz",
+          "name": "Lukas Klemenz",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 31,
+          "value": 0.8,
+          "prevClub": "Górnik Łęczna",
+          "career": [
+            "Górnik Łęczna",
+            "GKS Katowice"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 47,
+            "PAS": 58,
+            "DRI": 57,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_gks_alan_czerwinski",
+          "name": "Alan Czerwiński",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "PL",
+          "age": 33,
+          "value": 0.8,
+          "prevClub": "Lech Poznań",
+          "career": [
+            "Lech Poznań",
+            "GKS Katowice"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 66,
+            "DEF": 67,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_gks_marcin_wasielewski",
+          "name": "Marcin Wasielewski",
+          "ovr": 70,
+          "pos": "RM",
+          "alt": [
+            "RB"
+          ],
+          "nation": "PL",
+          "age": 32,
+          "value": 0.8,
+          "prevClub": "Bruk-Bet Termalica",
+          "career": [
+            "Bruk-Bet Termalica",
+            "GKS Katowice"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 68,
+            "PAS": 66,
+            "DRI": 73,
+            "DEF": 44,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "pol_gks_sebastian_milewski",
+          "name": "Sebastian Milewski",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PL",
+          "age": 28,
+          "value": 1.2,
+          "prevClub": "Arka Gdynia",
+          "career": [
+            "Arka Gdynia",
+            "GKS Katowice"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 58,
+            "PAS": 68,
+            "DRI": 66,
+            "DEF": 69,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_gks_mateusz_kowalczyk",
+          "name": "Mateusz Kowalczyk",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "PL",
+          "age": 22,
+          "value": 2.2,
+          "prevClub": "Brøndby IF",
+          "career": [
+            "Brøndby IF",
+            "GKS Katowice"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 66,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_gks_jesse_bosch",
+          "name": "Jesse Bosch",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "NL",
+          "age": 26,
+          "value": 1.9,
+          "prevClub": "Willem II",
+          "career": [
+            "Willem II",
+            "GKS Katowice"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 65,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "pol_gks_adrian_blad",
+          "name": "Adrian Błąd",
+          "ovr": 70,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "PL",
+          "age": 35,
+          "value": 0.5,
+          "prevClub": "Zagłębie Lubin",
+          "career": [
+            "Zagłębie Lubin",
+            "GKS Katowice"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 67,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 47,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "pol_gks_jakub_wedrychowski",
+          "name": "Jakub Wędrychowski",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "PL",
+          "age": 24,
+          "value": 1.7,
+          "prevClub": "Pogoń Szczecin",
+          "career": [
+            "Pogoń Szczecin",
+            "GKS Katowice"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 67,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 43,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "pol_gks_ilya_shkurin",
+          "name": "Ilya Shkurin",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "UA",
+          "age": 27,
+          "value": 2.4,
+          "prevClub": "Stal Mielec",
+          "career": [
+            "Stal Mielec",
+            "GKS Katowice"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 74,
+            "PAS": 62,
+            "DRI": 71,
+            "DEF": 37,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_gks_adam_zrelak",
+          "name": "Adam Zrelák",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SK",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "Warta Poznań",
+          "career": [
+            "Warta Poznań",
+            "GKS Katowice"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 68,
+            "DEF": 34,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_KOR",
+      "name": "Korona Kielce",
+      "short": "KOR",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#FDB913",
+      "secondary": "#C8102E",
+      "uefaCoeff": 7.5,
+      "budget": 7.0,
+      "players": [
+        {
+          "id": "pol_kor_xavier_dziekonski",
+          "name": "Xavier Dziekoński",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 23,
+          "value": 2.2,
+          "prevClub": "Raków Częstochowa",
+          "career": [
+            "Raków Częstochowa",
+            "Korona Kielce"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 66,
+            "PAS": 68,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_kor_ariel_mosor",
+          "name": "Ariel Mosór",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 23,
+          "value": 2.8,
+          "prevClub": "Piast Gliwice",
+          "career": [
+            "Piast Gliwice",
+            "Korona Kielce"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 47,
+            "PAS": 62,
+            "DRI": 58,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "pol_kor_konrad_matuszewski",
+          "name": "Konrad Matuszewski",
+          "ovr": 69,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "PL",
+          "age": 25,
+          "value": 1.2,
+          "prevClub": "Warta Poznań",
+          "career": [
+            "Warta Poznań",
+            "Korona Kielce"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 54,
+            "PAS": 65,
+            "DRI": 67,
+            "DEF": 66,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "pol_kor_wiktor_dlugosz",
+          "name": "Wiktor Długosz",
+          "ovr": 69,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "PL",
+          "age": 26,
+          "value": 1.2,
+          "prevClub": "Raków Częstochowa",
+          "career": [
+            "Raków Częstochowa",
+            "Korona Kielce"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 55,
+            "PAS": 65,
+            "DRI": 68,
+            "DEF": 66,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "pol_kor_martin_remacle",
+          "name": "Martin Remacle",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "BE",
+          "age": 29,
+          "value": 1.5,
+          "prevClub": "Universitatea Cluj",
+          "career": [
+            "Universitatea Cluj",
+            "Korona Kielce"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 65,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_kor_nono",
+          "name": "Nono",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 35,
+          "value": 0.6,
+          "prevClub": "Budapest Honvéd",
+          "career": [
+            "Budapest Honvéd",
+            "Korona Kielce"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 63,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 65,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "pol_kor_dalibor_takac",
+          "name": "Dalibor Takáč",
+          "ovr": 69,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "SK",
+          "age": 29,
+          "value": 0.9,
+          "prevClub": "MFK Košice",
+          "career": [
+            "MFK Košice",
+            "Korona Kielce"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 62,
+            "PAS": 70,
+            "DRI": 69,
+            "DEF": 63,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "pol_kor_kamil_jakubczyk",
+          "name": "Kamil Jakubczyk",
+          "ovr": 68,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "PL",
+          "age": 22,
+          "value": 1.1,
+          "prevClub": "Pogoń Szczecin II",
+          "career": [
+            "Pogoń Szczecin II",
+            "Korona Kielce"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 54,
+            "PAS": 67,
+            "DRI": 63,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_kor_dawid_blanik",
+          "name": "Dawid Błanik",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "PL",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "Sandecja Nowy Sącz",
+          "career": [
+            "Sandecja Nowy Sącz",
+            "Korona Kielce"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 66,
+            "PAS": 68,
+            "DRI": 73,
+            "DEF": 41,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "pol_kor_shon_weissman",
+          "name": "Shon Weissman",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IL",
+          "age": 30,
+          "value": 2.5,
+          "prevClub": "Granada",
+          "career": [
+            "Granada",
+            "Korona Kielce"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 75,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 39,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_kor_mariusz_stepinski",
+          "name": "Mariusz Stępiński",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "PL",
+          "age": 31,
+          "value": 1.3,
+          "prevClub": "Omonia Nicosia",
+          "career": [
+            "Omonia Nicosia",
+            "Korona Kielce"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 74,
+            "PAS": 62,
+            "DRI": 71,
+            "DEF": 37,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "pol_kor_adrian_dalmau",
+          "name": "Adrián Dalmau",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "Piast Gliwice",
+          "career": [
+            "Piast Gliwice",
+            "Korona Kielce"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 73,
+            "PAS": 61,
+            "DRI": 71,
+            "DEF": 37,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_RAD",
+      "name": "Radomiak Radom",
+      "short": "RAD",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#008542",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 7.5,
+      "budget": 7.0,
+      "players": [
+        {
+          "id": "pol_rad_filip_majchrowicz",
+          "name": "Filip Majchrowicz",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "Górnik Zabrze",
+          "career": [
+            "Górnik Zabrze",
+            "Radomiak Radom"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 65,
+            "PAS": 67,
+            "DRI": 70,
+            "DEF": 38,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "pol_rad_adrian_dieguez",
+          "name": "Adrián Diéguez",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "Jagiellonia Białystok",
+          "career": [
+            "Jagiellonia Białystok",
+            "Radomiak Radom"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 47,
+            "PAS": 62,
+            "DRI": 58,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "pol_rad_mateusz_cichocki",
+          "name": "Mateusz Cichocki",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 34,
+          "value": 0.4,
+          "prevClub": "Zagłębie Sosnowiec",
+          "career": [
+            "Zagłębie Sosnowiec",
+            "Radomiak Radom"
+          ],
+          "stats": {
+            "PAC": 56,
+            "SHO": 44,
+            "PAS": 59,
+            "DRI": 55,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "pol_rad_conrado",
+          "name": "Conrado",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "BR",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "Lechia Gdańsk",
+          "career": [
+            "Lechia Gdańsk",
+            "Radomiak Radom"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 56,
+            "PAS": 66,
+            "DRI": 69,
+            "DEF": 67,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "pol_rad_jan_grzesik",
+          "name": "Jan Grzesik",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "PL",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "Warta Poznań",
+          "career": [
+            "Warta Poznań",
+            "Radomiak Radom"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 56,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_rad_christos_donis",
+          "name": "Christos Donis",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "GR",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "Ascoli",
+          "career": [
+            "Ascoli",
+            "Radomiak Radom"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 60,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_rad_romario_baro",
+          "name": "Romário Baró",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "PT",
+          "age": 26,
+          "value": 3.2,
+          "prevClub": "FC Porto",
+          "career": [
+            "FC Porto",
+            "Radomiak Radom"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 65,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 67,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_rad_roberto_alves",
+          "name": "Roberto Alves",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "CH",
+          "age": 29,
+          "value": 1.5,
+          "prevClub": "FC Winterthur",
+          "career": [
+            "FC Winterthur",
+            "Radomiak Radom"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 51,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "pol_rad_rafal_wolski",
+          "name": "Rafał Wolski",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "PL",
+          "age": 34,
+          "value": 0.8,
+          "prevClub": "Wisła Płock",
+          "career": [
+            "Wisła Płock",
+            "Radomiak Radom"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 70,
+            "PAS": 74,
+            "DRI": 75,
+            "DEF": 51,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "pol_rad_che_nunnely",
+          "name": "Che Nunnely",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "NL",
+          "age": 27,
+          "value": 1.9,
+          "prevClub": "Heerenveen",
+          "career": [
+            "Heerenveen",
+            "Radomiak Radom"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 68,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 44,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "pol_rad_elves_balde",
+          "name": "Elves Baldé",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "PT",
+          "age": 27,
+          "value": 1.5,
+          "prevClub": "Farense",
+          "career": [
+            "Farense",
+            "Radomiak Radom"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 67,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 42,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "pol_rad_abdoul_tapsoba",
+          "name": "Abdoul Tapsoba",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BF",
+          "age": 25,
+          "value": 1.9,
+          "prevClub": "Standard Liège",
+          "career": [
+            "Standard Liège",
+            "Radomiak Radom"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 35,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "POL_WPL",
+      "name": "Wisła Płock",
+      "short": "WPL",
+      "league": "POL_1",
+      "country": "POL",
+      "primary": "#005CA9",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 7.0,
+      "budget": 6.5,
+      "players": [
+        {
+          "id": "pol_wpl_rafal_leszczynski",
+          "name": "Rafał Leszczyński",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 34,
+          "value": 0.5,
+          "prevClub": "Śląsk Wrocław",
+          "career": [
+            "Śląsk Wrocław",
+            "Wisła Płock"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 63,
+            "DRI": 72,
+            "DEF": 46,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_wpl_marcin_kaminski",
+          "name": "Marcin Kamiński",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 34,
+          "value": 0.6,
+          "prevClub": "Schalke 04",
+          "career": [
+            "Schalke 04",
+            "Wisła Płock"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 47,
+            "PAS": 60,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_wpl_marcin_flis",
+          "name": "Marcin Flis",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 32,
+          "value": 0.6,
+          "prevClub": "ŁKS Łódź",
+          "career": [
+            "ŁKS Łódź",
+            "Wisła Płock"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 47,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "pol_wpl_marcus_haglind_sangre",
+          "name": "Marcus Haglind-Sangré",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SE",
+          "age": 31,
+          "value": 0.6,
+          "prevClub": "Örgryte IS",
+          "career": [
+            "Örgryte IS",
+            "Wisła Płock"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 47,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "pol_wpl_patryk_kun",
+          "name": "Patryk Kun",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "PL",
+          "age": 31,
+          "value": 1.0,
+          "prevClub": "Legia Warszawa",
+          "career": [
+            "Legia Warszawa",
+            "Wisła Płock"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 57,
+            "PAS": 67,
+            "DRI": 70,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_wpl_zan_rogelj",
+          "name": "Žan Rogelj",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "SI",
+          "age": 27,
+          "value": 1.5,
+          "prevClub": "Charleroi",
+          "career": [
+            "Charleroi",
+            "Wisła Płock"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 54,
+            "PAS": 67,
+            "DRI": 67,
+            "DEF": 67,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_wpl_kyriakos_savvidis",
+          "name": "Kyriakos Savvidis",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "GR",
+          "age": 31,
+          "value": 1.3,
+          "prevClub": "Slovan Bratislava",
+          "career": [
+            "Slovan Bratislava",
+            "Wisła Płock"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 62,
+            "PAS": 69,
+            "DRI": 69,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "pol_wpl_sidnei_tavares",
+          "name": "Sidnei Tavares",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "PT",
+          "age": 25,
+          "value": 1.9,
+          "prevClub": "Moreirense",
+          "career": [
+            "Moreirense",
+            "Wisła Płock"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 67,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_wpl_jurica_prsir",
+          "name": "Jurica Pršir",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "HR",
+          "age": 26,
+          "value": 1.9,
+          "prevClub": "HNK Gorica",
+          "career": [
+            "HNK Gorica",
+            "Wisła Płock"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 65,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "pol_wpl_dani_pacheco",
+          "name": "Dani Pacheco",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "ES",
+          "age": 35,
+          "value": 0.6,
+          "prevClub": "Górnik Zabrze",
+          "career": [
+            "Górnik Zabrze",
+            "Wisła Płock"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 69,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 49,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "pol_wpl_olaf_kobacki",
+          "name": "Olaf Kobacki",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "PL",
+          "age": 25,
+          "value": 1.5,
+          "prevClub": "Sheffield Wednesday",
+          "career": [
+            "Sheffield Wednesday",
+            "Wisła Płock"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 66,
+            "PAS": 68,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "pol_wpl_said_hamulic",
+          "name": "Said Hamulić",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BA",
+          "age": 26,
+          "value": 1.9,
+          "prevClub": "Toulouse",
+          "career": [
+            "Toulouse",
+            "Wisła Płock"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 73,
+            "PAS": 62,
+            "DRI": 72,
+            "DEF": 38,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "pol_wpl_lukasz_sekulski",
+          "name": "Łukasz Sekulski",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "PL",
+          "age": 36,
+          "value": 0.4,
+          "prevClub": "ŁKS Łódź",
+          "career": [
+            "ŁKS Łódź",
+            "Wisła Płock"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 71,
+            "PAS": 58,
+            "DRI": 67,
+            "DEF": 33,
+            "PHY": 69
+          }
+        }
+      ]
+    }
+  ]
+}

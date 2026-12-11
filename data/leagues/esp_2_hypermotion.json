@@ -1,0 +1,6785 @@
+{
+  "league": {
+    "id": "ESP_2",
+    "name": "LaLiga Hypermotion",
+    "country": "ESP",
+    "tier": 2,
+    "uefaSpots": {
+      "ucl": 0,
+      "uel": 0,
+      "uecl": 0
+    }
+  },
+  "clubs": [
+    {
+      "code": "ESP_GIR",
+      "name": "Girona FC",
+      "short": "GIR",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#CE1126",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 28.0,
+      "budget": 24.0,
+      "players": [
+        {
+          "id": "esp_gir_paulo_gazzaniga",
+          "name": "Paulo Gazzaniga",
+          "ovr": 78,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AR",
+          "age": 34,
+          "value": 2.5,
+          "prevClub": "Fulham",
+          "career": [
+            "Fulham",
+            "Girona FC"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 76,
+            "PAS": 72,
+            "DRI": 79,
+            "DEF": 42,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "esp_gir_vladyslav_krapyvtsov",
+          "name": "Vladyslav Krapyvtsov",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "UA",
+          "age": 21,
+          "value": 1.3,
+          "prevClub": "Dnipro-1",
+          "career": [
+            "Dnipro-1",
+            "Girona FC"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 65,
+            "DRI": 72,
+            "DEF": 38,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_gir_david_lopez",
+          "name": "David López",
+          "ovr": 77,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ES",
+          "age": 37,
+          "value": 2.1,
+          "prevClub": "RCD Espanyol",
+          "career": [
+            "RCD Espanyol",
+            "Girona FC"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 49,
+            "PAS": 67,
+            "DRI": 66,
+            "DEF": 78,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "esp_gir_alejandro_frances",
+          "name": "Alejandro Francés",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "ES",
+          "age": 24,
+          "value": 5.3,
+          "prevClub": "Real Zaragoza",
+          "career": [
+            "Real Zaragoza",
+            "Girona FC"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 48,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 77,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "esp_gir_alex_moreno",
+          "name": "Álex Moreno",
+          "ovr": 77,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 33,
+          "value": 3.9,
+          "prevClub": "Aston Villa",
+          "career": [
+            "Aston Villa",
+            "Girona FC"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 59,
+            "PAS": 74,
+            "DRI": 75,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "esp_gir_marc_morey",
+          "name": "Marc Morey",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ES",
+          "age": 26,
+          "value": 1.8,
+          "prevClub": "Borussia Dortmund",
+          "career": [
+            "Borussia Dortmund",
+            "Girona FC"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_gir_fran_beltran",
+          "name": "Fran Beltrán",
+          "ovr": 78,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ES",
+          "age": 27,
+          "value": 10.5,
+          "prevClub": "RC Celta",
+          "career": [
+            "RC Celta",
+            "Girona FC"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 67,
+            "PAS": 77,
+            "DRI": 75,
+            "DEF": 78,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "esp_gir_donny_van_de_beek",
+          "name": "Donny van de Beek",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NL",
+          "age": 29,
+          "value": 4.7,
+          "prevClub": "Manchester United",
+          "career": [
+            "Manchester United",
+            "Girona FC"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 78,
+            "DRI": 77,
+            "DEF": 68,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "esp_gir_yaser_asprilla",
+          "name": "Yáser Asprilla",
+          "ovr": 77,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "CO",
+          "age": 23,
+          "value": 9.2,
+          "prevClub": "Watford",
+          "career": [
+            "Watford",
+            "Girona FC"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 74,
+            "PAS": 79,
+            "DRI": 80,
+            "DEF": 55,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "esp_gir_bryan_gil",
+          "name": "Bryan Gil",
+          "ovr": 78,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "ES",
+          "age": 25,
+          "value": 10.5,
+          "prevClub": "Tottenham Hotspur",
+          "career": [
+            "Tottenham Hotspur",
+            "Girona FC"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 75,
+            "PAS": 75,
+            "DRI": 81,
+            "DEF": 44,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_gir_portu",
+          "name": "Portu",
+          "ovr": 76,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "ES",
+          "age": 34,
+          "value": 1.8,
+          "prevClub": "Getafe CF",
+          "career": [
+            "Getafe CF",
+            "Girona FC"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 73,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 42,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "esp_gir_vladyslav_vanat",
+          "name": "Vladyslav Vanat",
+          "ovr": 77,
+          "pos": "ST",
+          "alt": [],
+          "nation": "UA",
+          "age": 24,
+          "value": 8.0,
+          "prevClub": "Dynamo Kyiv",
+          "career": [
+            "Dynamo Kyiv",
+            "Girona FC"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 79,
+            "PAS": 68,
+            "DRI": 76,
+            "DEF": 37,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "esp_gir_abel_ruiz",
+          "name": "Abel Ruiz",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 26,
+          "value": 6.0,
+          "prevClub": "SC Braga",
+          "career": [
+            "SC Braga",
+            "Girona FC"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 78,
+            "PAS": 67,
+            "DRI": 75,
+            "DEF": 36,
+            "PHY": 75
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_MLL",
+      "name": "RCD Mallorca",
+      "short": "MLL",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#E20613",
+      "secondary": "#000000",
+      "uefaCoeff": 20.0,
+      "budget": 20.0,
+      "players": [
+        {
+          "id": "esp_mll_arnau_tenas",
+          "name": "Arnau Tenas",
+          "ovr": 76,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 25,
+          "value": 4.7,
+          "prevClub": "Paris Saint-Germain",
+          "career": [
+            "Paris Saint-Germain",
+            "RCD Mallorca"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 74,
+            "PAS": 70,
+            "DRI": 77,
+            "DEF": 40,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_mll_lucas_bergstrom",
+          "name": "Lucas Bergström",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FI",
+          "age": 24,
+          "value": 1.2,
+          "prevClub": "Chelsea",
+          "career": [
+            "Chelsea",
+            "RCD Mallorca"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 65,
+            "DRI": 72,
+            "DEF": 38,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_mll_antonio_raillo",
+          "name": "Antonio Raíllo",
+          "ovr": 78,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 35,
+          "value": 2.8,
+          "prevClub": "RCD Espanyol",
+          "career": [
+            "RCD Espanyol",
+            "RCD Mallorca"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 50,
+            "PAS": 68,
+            "DRI": 67,
+            "DEF": 79,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "esp_mll_martin_valjent",
+          "name": "Martin Valjent",
+          "ovr": 77,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SK",
+          "age": 30,
+          "value": 5.5,
+          "prevClub": "Ternana",
+          "career": [
+            "Ternana",
+            "RCD Mallorca"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 49,
+            "PAS": 67,
+            "DRI": 66,
+            "DEF": 78,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "esp_mll_toni_lato",
+          "name": "Toni Lato",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 29,
+          "value": 3.1,
+          "prevClub": "Valencia CF",
+          "career": [
+            "Valencia CF",
+            "RCD Mallorca"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 57,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_mll_aboubaka_soumahoro",
+          "name": "Aboubaka Soumahoro",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 21,
+          "value": 2.0,
+          "prevClub": "Paris FC",
+          "career": [
+            "Paris FC",
+            "RCD Mallorca"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_mll_marc_roca",
+          "name": "Marc Roca",
+          "ovr": 77,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ES",
+          "age": 30,
+          "value": 6.2,
+          "prevClub": "Real Betis",
+          "career": [
+            "Real Betis",
+            "RCD Mallorca"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 66,
+            "PAS": 76,
+            "DRI": 74,
+            "DEF": 77,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "esp_mll_sergi_darder",
+          "name": "Sergi Darder",
+          "ovr": 78,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 32,
+          "value": 5.8,
+          "prevClub": "RCD Espanyol",
+          "career": [
+            "RCD Espanyol",
+            "RCD Mallorca"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 80,
+            "DRI": 79,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_mll_manu_morlanes",
+          "name": "Manu Morlanes",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ES",
+          "age": 27,
+          "value": 6.0,
+          "prevClub": "Villarreal CF",
+          "career": [
+            "Villarreal CF",
+            "RCD Mallorca"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 78,
+            "DRI": 77,
+            "DEF": 68,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "esp_mll_pablo_torre",
+          "name": "Pablo Torre",
+          "ovr": 76,
+          "pos": "CAM",
+          "alt": [
+            "CM",
+            "LW"
+          ],
+          "nation": "ES",
+          "age": 23,
+          "value": 6.9,
+          "prevClub": "FC Barcelona",
+          "career": [
+            "FC Barcelona",
+            "RCD Mallorca"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 78,
+            "DRI": 79,
+            "DEF": 54,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "esp_mll_antonio_sanchez",
+          "name": "Antonio Sánchez",
+          "ovr": 74,
+          "pos": "RM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ES",
+          "age": 29,
+          "value": 2.7,
+          "prevClub": "Barakaldo CF",
+          "career": [
+            "Barakaldo CF",
+            "RCD Mallorca"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 71,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 40,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "esp_mll_zito_luvumbo",
+          "name": "Zito Luvumbo",
+          "ovr": 76,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "AO",
+          "age": 24,
+          "value": 6.0,
+          "prevClub": "Cagliari",
+          "career": [
+            "Cagliari",
+            "RCD Mallorca"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 73,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 42,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "esp_mll_adam_buksa",
+          "name": "Adam Buksa",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "PL",
+          "age": 30,
+          "value": 4.7,
+          "prevClub": "FC Midtjylland",
+          "career": [
+            "FC Midtjylland",
+            "RCD Mallorca"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 78,
+            "PAS": 67,
+            "DRI": 75,
+            "DEF": 36,
+            "PHY": 75
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_OVI",
+      "name": "Real Oviedo",
+      "short": "OVI",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#0033A0",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 14.0,
+      "budget": 14.0,
+      "players": [
+        {
+          "id": "esp_ovi_aaron_escandell",
+          "name": "Aarón Escandell",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 31,
+          "value": 1.9,
+          "prevClub": "UD Las Palmas",
+          "career": [
+            "UD Las Palmas",
+            "Real Oviedo"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 73,
+            "PAS": 69,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_ovi_david_costas",
+          "name": "David Costas",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 31,
+          "value": 1.6,
+          "prevClub": "RC Celta",
+          "career": [
+            "RC Celta",
+            "Real Oviedo"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 46,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "esp_ovi_dani_calvo",
+          "name": "Dani Calvo",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 32,
+          "value": 1.6,
+          "prevClub": "Elche CF",
+          "career": [
+            "Elche CF",
+            "Real Oviedo"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 46,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "esp_ovi_carlos_dominguez",
+          "name": "Carlos Domínguez",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 25,
+          "value": 2.3,
+          "prevClub": "RC Celta",
+          "career": [
+            "RC Celta",
+            "Real Oviedo"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_ovi_nacho_vidal",
+          "name": "Nacho Vidal",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ES",
+          "age": 31,
+          "value": 1.6,
+          "prevClub": "CA Osasuna",
+          "career": [
+            "CA Osasuna",
+            "Real Oviedo"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 71,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "esp_ovi_juan_cruz",
+          "name": "Juan Cruz",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "ES",
+          "age": 34,
+          "value": 0.5,
+          "prevClub": "CA Osasuna",
+          "career": [
+            "CA Osasuna",
+            "Real Oviedo"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_ovi_alberto_reina",
+          "name": "Alberto Reina",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "CD Mirandés",
+          "career": [
+            "CD Mirandés",
+            "Real Oviedo"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_ovi_aritz_aldasoro",
+          "name": "Aritz Aldasoro",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ES",
+          "age": 27,
+          "value": 2.6,
+          "prevClub": "Racing Santander",
+          "career": [
+            "Racing Santander",
+            "Real Oviedo"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_ovi_dani_villahermosa",
+          "name": "Dani Villahermosa",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [],
+          "nation": "ES",
+          "age": 25,
+          "value": 2.0,
+          "prevClub": "CD Castellón",
+          "career": [
+            "CD Castellón",
+            "Real Oviedo"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_ovi_ilyas_chaira",
+          "name": "Ilyas Chaira",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "MA",
+          "age": 25,
+          "value": 4.5,
+          "prevClub": "Girona FC",
+          "career": [
+            "Girona FC",
+            "Real Oviedo"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 72,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 41,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "esp_ovi_estanis_pedrola",
+          "name": "Estanis Pedrola",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [],
+          "nation": "ES",
+          "age": 23,
+          "value": 3.0,
+          "prevClub": "Sampdoria",
+          "career": [
+            "Sampdoria",
+            "Real Oviedo"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "esp_ovi_carlos_fernandez",
+          "name": "Carlos Fernández",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 30,
+          "value": 2.7,
+          "prevClub": "Real Sociedad",
+          "career": [
+            "Real Sociedad",
+            "Real Oviedo"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 76,
+            "PAS": 65,
+            "DRI": 73,
+            "DEF": 34,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_ovi_chris_ramos",
+          "name": "Chris Ramos",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 29,
+          "value": 2.7,
+          "prevClub": "Cádiz CF",
+          "career": [
+            "Cádiz CF",
+            "Real Oviedo"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 76,
+            "PAS": 65,
+            "DRI": 73,
+            "DEF": 34,
+            "PHY": 73
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_LPA",
+      "name": "UD Las Palmas",
+      "short": "LPA",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#FEDD00",
+      "secondary": "#00529F",
+      "uefaCoeff": 15.0,
+      "budget": 16.0,
+      "players": [
+        {
+          "id": "esp_lpa_jose_antonio_caro",
+          "name": "José Antonio Caro",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 32,
+          "value": 1.1,
+          "prevClub": "Cádiz CF",
+          "career": [
+            "Cádiz CF",
+            "UD Las Palmas"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 38,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_lpa_alex_suarez",
+          "name": "Álex Suárez",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "ES",
+          "age": 33,
+          "value": 2.2,
+          "prevClub": "Las Palmas Atlético",
+          "career": [
+            "Las Palmas Atlético",
+            "UD Las Palmas"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 47,
+            "PAS": 65,
+            "DRI": 64,
+            "DEF": 76,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "esp_lpa_juanma_herzog",
+          "name": "Juanma Herzog",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 22,
+          "value": 3.4,
+          "prevClub": "Las Palmas Atlético",
+          "career": [
+            "Las Palmas Atlético",
+            "UD Las Palmas"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 46,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "esp_lpa_enrique_clemente",
+          "name": "Enrique Clemente",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "ES",
+          "age": 27,
+          "value": 1.8,
+          "prevClub": "Real Zaragoza",
+          "career": [
+            "Real Zaragoza",
+            "UD Las Palmas"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_lpa_marvin_park",
+          "name": "Marvin Park",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "ES",
+          "age": 26,
+          "value": 3.0,
+          "prevClub": "Real Madrid",
+          "career": [
+            "Real Madrid",
+            "UD Las Palmas"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 71,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "esp_lpa_viti_rozada",
+          "name": "Viti Rozada",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "ES",
+          "age": 29,
+          "value": 1.8,
+          "prevClub": "Real Oviedo",
+          "career": [
+            "Real Oviedo",
+            "UD Las Palmas"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_lpa_kirian_rodriguez",
+          "name": "Kirian Rodríguez",
+          "ovr": 78,
+          "pos": "CM",
+          "alt": [
+            "CAM",
+            "CDM"
+          ],
+          "nation": "ES",
+          "age": 30,
+          "value": 8.2,
+          "prevClub": "Las Palmas Atlético",
+          "career": [
+            "Las Palmas Atlético",
+            "UD Las Palmas"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 80,
+            "DRI": 79,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_lpa_enzo_loiodice",
+          "name": "Enzo Loiodice",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "FR",
+          "age": 26,
+          "value": 4.5,
+          "prevClub": "Dijon FCO",
+          "career": [
+            "Dijon FCO",
+            "UD Las Palmas"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 69,
+            "PAS": 77,
+            "DRI": 76,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_lpa_manu_fuster",
+          "name": "Manu Fuster",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "ES",
+          "age": 29,
+          "value": 3.5,
+          "prevClub": "Albacete BP",
+          "career": [
+            "Albacete BP",
+            "UD Las Palmas"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 77,
+            "DRI": 78,
+            "DEF": 53,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "esp_lpa_sandro_ramirez",
+          "name": "Sandro Ramírez",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [
+            "RW",
+            "LW"
+          ],
+          "nation": "ES",
+          "age": 31,
+          "value": 3.3,
+          "prevClub": "SD Huesca",
+          "career": [
+            "SD Huesca",
+            "UD Las Palmas"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 78,
+            "PAS": 67,
+            "DRI": 75,
+            "DEF": 36,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "esp_lpa_jese_rodriguez",
+          "name": "Jesé Rodríguez",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "ES",
+          "age": 33,
+          "value": 1.4,
+          "prevClub": "Johor Darul Ta'zim",
+          "career": [
+            "Johor Darul Ta'zim",
+            "UD Las Palmas"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "esp_lpa_taisei_miyashiro",
+          "name": "Taisei Miyashiro",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "JP",
+          "age": 26,
+          "value": 2.6,
+          "prevClub": "Vissel Kobe",
+          "career": [
+            "Vissel Kobe",
+            "UD Las Palmas"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 75,
+            "PAS": 64,
+            "DRI": 72,
+            "DEF": 33,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "esp_lpa_nicholas_bonfanti",
+          "name": "Nicholas Bonfanti",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 24,
+          "value": 2.0,
+          "prevClub": "Pisa",
+          "career": [
+            "Pisa",
+            "UD Las Palmas"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 32,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_LEG",
+      "name": "CD Leganés",
+      "short": "LEG",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#005BB5",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 14.0,
+      "budget": 14.0,
+      "players": [
+        {
+          "id": "esp_leg_raul_fernandez",
+          "name": "Raúl Fernández",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 38,
+          "value": 0.6,
+          "prevClub": "CD Mirandés",
+          "career": [
+            "CD Mirandés",
+            "CD Leganés"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 38,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_leg_javi_hernandez",
+          "name": "Javi Hernández",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "ES",
+          "age": 28,
+          "value": 4.0,
+          "prevClub": "Cádiz CF",
+          "career": [
+            "Cádiz CF",
+            "CD Leganés"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 57,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_leg_enric_franquesa",
+          "name": "Enric Franquesa",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "ES",
+          "age": 29,
+          "value": 2.3,
+          "prevClub": "Levante UD",
+          "career": [
+            "Levante UD",
+            "CD Leganés"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 71,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "esp_leg_alvaro_tejero",
+          "name": "Álvaro Tejero",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ES",
+          "age": 30,
+          "value": 2.3,
+          "prevClub": "RCD Espanyol",
+          "career": [
+            "RCD Espanyol",
+            "CD Leganés"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 71,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "esp_leg_ruben_pena",
+          "name": "Rubén Peña",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "ES",
+          "age": 35,
+          "value": 0.7,
+          "prevClub": "CA Osasuna",
+          "career": [
+            "CA Osasuna",
+            "CD Leganés"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_leg_francisco_montero",
+          "name": "Francisco Montero",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 27,
+          "value": 2.3,
+          "prevClub": "Racing Ferrol",
+          "career": [
+            "Racing Ferrol",
+            "CD Leganés"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_leg_ignasi_miquel",
+          "name": "Ignasi Miquel",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 34,
+          "value": 0.5,
+          "prevClub": "Granada CF",
+          "career": [
+            "Granada CF",
+            "CD Leganés"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_leg_amadou_diawara",
+          "name": "Amadou Diawara",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [],
+          "nation": "GN",
+          "age": 29,
+          "value": 2.7,
+          "prevClub": "Anderlecht",
+          "career": [
+            "Anderlecht",
+            "CD Leganés"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 63,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_leg_yassine_kechta",
+          "name": "Yassine Kechta",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [],
+          "nation": "MA",
+          "age": 24,
+          "value": 3.4,
+          "prevClub": "Le Havre AC",
+          "career": [
+            "Le Havre AC",
+            "CD Leganés"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_leg_zico_buurmeester",
+          "name": "Zico Buurmeester",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [],
+          "nation": "NL",
+          "age": 24,
+          "value": 2.6,
+          "prevClub": "AZ Alkmaar",
+          "career": [
+            "AZ Alkmaar",
+            "CD Leganés"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_leg_ismael_gharbi",
+          "name": "Ismaël Gharbi",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "ES",
+          "age": 22,
+          "value": 3.9,
+          "prevClub": "SC Braga",
+          "career": [
+            "SC Braga",
+            "CD Leganés"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 71,
+            "PAS": 76,
+            "DRI": 77,
+            "DEF": 52,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "esp_leg_alex_sancris",
+          "name": "Álex Sancris",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [],
+          "nation": "ES",
+          "age": 29,
+          "value": 2.7,
+          "prevClub": "Burgos CF",
+          "career": [
+            "Burgos CF",
+            "CD Leganés"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 71,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 40,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "esp_leg_alex_millan",
+          "name": "Álex Millán",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 27,
+          "value": 2.0,
+          "prevClub": "FC Cartagena",
+          "career": [
+            "FC Cartagena",
+            "CD Leganés"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 32,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_VLL",
+      "name": "Real Valladolid",
+      "short": "VLL",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#5B2482",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 14.0,
+      "budget": 14.0,
+      "players": [
+        {
+          "id": "esp_vll_alvaro_aceves",
+          "name": "Álvaro Aceves",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 23,
+          "value": 1.8,
+          "prevClub": "CD Eldense",
+          "career": [
+            "CD Eldense",
+            "Real Valladolid"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 70,
+            "PAS": 66,
+            "DRI": 73,
+            "DEF": 38,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_vll_david_torres",
+          "name": "David Torres",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 23,
+          "value": 3.4,
+          "prevClub": "Valladolid Promesas",
+          "career": [
+            "Valladolid Promesas",
+            "Real Valladolid"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 46,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "esp_vll_pablo_tomeo",
+          "name": "Pablo Tomeo",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 26,
+          "value": 1.8,
+          "prevClub": "CD Mirandés",
+          "career": [
+            "CD Mirandés",
+            "Real Valladolid"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_vll_carlos_clerc",
+          "name": "Carlos Clerc",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 34,
+          "value": 0.7,
+          "prevClub": "Elche CF",
+          "career": [
+            "Elche CF",
+            "Real Valladolid"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_vll_homam_ahmed",
+          "name": "Homam Ahmed",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 27,
+          "value": 1.8,
+          "prevClub": "Al-Gharafa",
+          "career": [
+            "Al-Gharafa",
+            "Real Valladolid"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_vll_trilli",
+          "name": "Trilli",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ES",
+          "age": 23,
+          "value": 1.5,
+          "prevClub": "Barcelona Atlètic",
+          "career": [
+            "Barcelona Atlètic",
+            "Real Valladolid"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 68,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_vll_stanko_juric",
+          "name": "Stanko Jurić",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "HR",
+          "age": 30,
+          "value": 2.7,
+          "prevClub": "Parma",
+          "career": [
+            "Parma",
+            "Real Valladolid"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 63,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_vll_julien_ponceau",
+          "name": "Julien Ponceau",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "FC Lorient",
+          "career": [
+            "FC Lorient",
+            "Real Valladolid"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_vll_mathis_lachuer",
+          "name": "Mathis Lachuer",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [],
+          "nation": "FR",
+          "age": 26,
+          "value": 2.6,
+          "prevClub": "CD Mirandés",
+          "career": [
+            "CD Mirandés",
+            "Real Valladolid"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_vll_luis_chacon",
+          "name": "Luis Chacón",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "ES",
+          "age": 26,
+          "value": 2.6,
+          "prevClub": "Deportivo La Coruña",
+          "career": [
+            "Deportivo La Coruña",
+            "Real Valladolid"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 51,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "esp_vll_ivan_alejo",
+          "name": "Iván Alejo",
+          "ovr": 72,
+          "pos": "RM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "ES",
+          "age": 31,
+          "value": 1.1,
+          "prevClub": "APOEL",
+          "career": [
+            "APOEL",
+            "Real Valladolid"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "esp_vll_juanmi_latasa",
+          "name": "Juanmi Latasa",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 25,
+          "value": 3.4,
+          "prevClub": "Real Madrid",
+          "career": [
+            "Real Madrid",
+            "Real Valladolid"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 76,
+            "PAS": 65,
+            "DRI": 73,
+            "DEF": 34,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_vll_jason_van_duiven",
+          "name": "Jason van Duiven",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NL",
+          "age": 21,
+          "value": 2.3,
+          "prevClub": "Lommel SK",
+          "career": [
+            "Lommel SK",
+            "Real Valladolid"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 32,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_ALM",
+      "name": "UD Almería",
+      "short": "ALM",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#EE1119",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 14.0,
+      "budget": 17.0,
+      "players": [
+        {
+          "id": "esp_alm_fernando_martinez",
+          "name": "Fernando Martínez",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 36,
+          "value": 1.1,
+          "prevClub": "UCAM Murcia",
+          "career": [
+            "UCAM Murcia",
+            "UD Almería"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 73,
+            "PAS": 69,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_alm_andres_fernandez",
+          "name": "Andrés Fernández",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 39,
+          "value": 0.6,
+          "prevClub": "Levante UD",
+          "career": [
+            "Levante UD",
+            "UD Almería"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 38,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_alm_chumi",
+          "name": "Chumi",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 27,
+          "value": 3.0,
+          "prevClub": "Barcelona Atlètic",
+          "career": [
+            "Barcelona Atlètic",
+            "UD Almería"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 46,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "esp_alm_rodrigo_ely",
+          "name": "Rodrigo Ely",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BR",
+          "age": 33,
+          "value": 1.6,
+          "prevClub": "Grêmio",
+          "career": [
+            "Grêmio",
+            "UD Almería"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 46,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "esp_alm_jorge_pulido",
+          "name": "Jorge Pulido",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 35,
+          "value": 0.7,
+          "prevClub": "SD Huesca",
+          "career": [
+            "SD Huesca",
+            "UD Almería"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_alm_alex_munoz",
+          "name": "Álex Muñoz",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "ES",
+          "age": 32,
+          "value": 1.3,
+          "prevClub": "UD Las Palmas",
+          "career": [
+            "UD Las Palmas",
+            "UD Almería"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_alm_alex_sola",
+          "name": "Álex Sola",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "RW"
+          ],
+          "nation": "ES",
+          "age": 27,
+          "value": 3.0,
+          "prevClub": "Getafe CF",
+          "career": [
+            "Getafe CF",
+            "UD Almería"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 71,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "esp_alm_mikel_vesga",
+          "name": "Mikel Vesga",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ES",
+          "age": 33,
+          "value": 2.5,
+          "prevClub": "Athletic Club",
+          "career": [
+            "Athletic Club",
+            "UD Almería"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 64,
+            "PAS": 74,
+            "DRI": 72,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "esp_alm_javi_munoz",
+          "name": "Javi Muñoz",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 31,
+          "value": 2.5,
+          "prevClub": "UD Las Palmas",
+          "career": [
+            "UD Las Palmas",
+            "UD Almería"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 69,
+            "PAS": 77,
+            "DRI": 76,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_alm_sergio_arribas",
+          "name": "Sergio Arribas",
+          "ovr": 78,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "ES",
+          "age": 25,
+          "value": 10.5,
+          "prevClub": "Real Madrid",
+          "career": [
+            "Real Madrid",
+            "UD Almería"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 75,
+            "PAS": 80,
+            "DRI": 81,
+            "DEF": 56,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_alm_nico_melamed",
+          "name": "Nico Melamed",
+          "ovr": 76,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 25,
+          "value": 6.0,
+          "prevClub": "RCD Espanyol",
+          "career": [
+            "RCD Espanyol",
+            "UD Almería"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 73,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 42,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "esp_alm_adrian_embarba",
+          "name": "Adrián Embarba",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "ES",
+          "age": 34,
+          "value": 1.3,
+          "prevClub": "Rayo Vallecano",
+          "career": [
+            "Rayo Vallecano",
+            "UD Almería"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 72,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 41,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "esp_alm_miguel_de_la_fuente",
+          "name": "Miguel de la Fuente",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 27,
+          "value": 4.5,
+          "prevClub": "CD Leganés",
+          "career": [
+            "CD Leganés",
+            "UD Almería"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 77,
+            "PAS": 66,
+            "DRI": 74,
+            "DEF": 35,
+            "PHY": 74
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_GRA",
+      "name": "Granada CF",
+      "short": "GRA",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#A61B2B",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 14.0,
+      "budget": 13.0,
+      "players": [
+        {
+          "id": "esp_gra_luca_zidane",
+          "name": "Luca Zidane",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DZ",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "SD Eibar",
+          "career": [
+            "SD Eibar",
+            "Granada CF"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 38,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_gra_ander_astralaga",
+          "name": "Ander Astralaga",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 22,
+          "value": 1.1,
+          "prevClub": "Barcelona Atlètic",
+          "career": [
+            "Barcelona Atlètic",
+            "Granada CF"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 64,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_gra_manu_lama",
+          "name": "Manu Lama",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 25,
+          "value": 1.8,
+          "prevClub": "CF Fuenlabrada",
+          "career": [
+            "CF Fuenlabrada",
+            "Granada CF"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_gra_loic_williams",
+          "name": "Loïc Williams",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 24,
+          "value": 2.3,
+          "prevClub": "CD Tenerife",
+          "career": [
+            "CD Tenerife",
+            "Granada CF"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_gra_diego_hormigo",
+          "name": "Diego Hormigo",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 23,
+          "value": 1.5,
+          "prevClub": "Sevilla Atlético",
+          "career": [
+            "Sevilla Atlético",
+            "Granada CF"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 68,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_gra_pau_casadesus",
+          "name": "Pau Casadesús",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ES",
+          "age": 22,
+          "value": 1.2,
+          "prevClub": "FC Andorra",
+          "career": [
+            "FC Andorra",
+            "Granada CF"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 67,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_gra_ruben_alcaraz",
+          "name": "Rubén Alcaraz",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ES",
+          "age": 35,
+          "value": 1.3,
+          "prevClub": "Cádiz CF",
+          "career": [
+            "Cádiz CF",
+            "Granada CF"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 64,
+            "PAS": 74,
+            "DRI": 72,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "esp_gra_manu_trigueros",
+          "name": "Manu Trigueros",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [],
+          "nation": "ES",
+          "age": 35,
+          "value": 1.0,
+          "prevClub": "Villarreal CF",
+          "career": [
+            "Villarreal CF",
+            "Granada CF"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_gra_sergio_ruiz",
+          "name": "Sergio Ruiz",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ES",
+          "age": 31,
+          "value": 1.9,
+          "prevClub": "Charlotte FC",
+          "career": [
+            "Charlotte FC",
+            "Granada CF"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_gra_jose_arnaiz",
+          "name": "José Arnáiz",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "ES",
+          "age": 31,
+          "value": 1.4,
+          "prevClub": "CA Osasuna",
+          "career": [
+            "CA Osasuna",
+            "Granada CF"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "esp_gra_souleymane_faye",
+          "name": "Souleymane Faye",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [],
+          "nation": "SN",
+          "age": 23,
+          "value": 2.3,
+          "prevClub": "Betis Deportivo",
+          "career": [
+            "Betis Deportivo",
+            "Granada CF"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "esp_gra_mohamed_bouldini",
+          "name": "Mohamed Bouldini",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "MA",
+          "age": 31,
+          "value": 1.4,
+          "prevClub": "Deportivo La Coruña",
+          "career": [
+            "Deportivo La Coruña",
+            "Granada CF"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 75,
+            "PAS": 64,
+            "DRI": 72,
+            "DEF": 33,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_CAD",
+      "name": "Cádiz CF",
+      "short": "CAD",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#FDE600",
+      "secondary": "#004B9B",
+      "uefaCoeff": 13.0,
+      "budget": 12.0,
+      "players": [
+        {
+          "id": "esp_cad_david_gil",
+          "name": "David Gil",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 32,
+          "value": 1.1,
+          "prevClub": "Cádiz Mirandilla",
+          "career": [
+            "Cádiz Mirandilla",
+            "Cádiz CF"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 38,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_cad_jokin_ezkieta",
+          "name": "Jokin Ezkieta",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 30,
+          "value": 1.2,
+          "prevClub": "Racing Santander",
+          "career": [
+            "Racing Santander",
+            "Cádiz CF"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 70,
+            "PAS": 66,
+            "DRI": 73,
+            "DEF": 38,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_cad_bojan_kovacevic",
+          "name": "Bojan Kovačević",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RS",
+          "age": 22,
+          "value": 2.0,
+          "prevClub": "Partizan",
+          "career": [
+            "Partizan",
+            "Cádiz CF"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_cad_giorgi_gocholeishvili",
+          "name": "Giorgi Gocholeishvili",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [],
+          "nation": "GE",
+          "age": 25,
+          "value": 3.0,
+          "prevClub": "Shakhtar Donetsk",
+          "career": [
+            "Shakhtar Donetsk",
+            "Cádiz CF"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 71,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "esp_cad_mario_climent",
+          "name": "Mario Climent",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 24,
+          "value": 1.3,
+          "prevClub": "CP Mérida",
+          "career": [
+            "CP Mérida",
+            "Cádiz CF"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 68,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_cad_iker_recio",
+          "name": "Iker Recio",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 25,
+          "value": 1.3,
+          "prevClub": "Antequera CF",
+          "career": [
+            "Antequera CF",
+            "Cádiz CF"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "esp_cad_aimen_moueffek",
+          "name": "Aïmen Moueffek",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "MA",
+          "age": 25,
+          "value": 3.4,
+          "prevClub": "AS Saint-Étienne",
+          "career": [
+            "AS Saint-Étienne",
+            "Cádiz CF"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_cad_alex_fernandez",
+          "name": "Álex Fernández",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 34,
+          "value": 0.8,
+          "prevClub": "Elche CF",
+          "career": [
+            "Elche CF",
+            "Cádiz CF"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_cad_javier_ontiveros",
+          "name": "Javier Ontiveros",
+          "ovr": 76,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "ES",
+          "age": 29,
+          "value": 4.7,
+          "prevClub": "Villarreal B",
+          "career": [
+            "Villarreal B",
+            "Cádiz CF"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 78,
+            "DRI": 79,
+            "DEF": 54,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "esp_cad_brian_ocampo",
+          "name": "Brian Ocampo",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "UY",
+          "age": 27,
+          "value": 3.4,
+          "prevClub": "Nacional",
+          "career": [
+            "Nacional",
+            "Cádiz CF"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 71,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 40,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "esp_cad_jose_antonio_de_la_rosa",
+          "name": "José Antonio de la Rosa",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [],
+          "nation": "ES",
+          "age": 22,
+          "value": 2.3,
+          "prevClub": "Recreativo Huelva",
+          "career": [
+            "Recreativo Huelva",
+            "Cádiz CF"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "esp_cad_urko_izeta",
+          "name": "Urko Izeta",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 27,
+          "value": 2.6,
+          "prevClub": "CD Mirandés",
+          "career": [
+            "CD Mirandés",
+            "Cádiz CF"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 75,
+            "PAS": 64,
+            "DRI": 72,
+            "DEF": 33,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_SPO",
+      "name": "Sporting Gijón",
+      "short": "SPO",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#CC2229",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 12.0,
+      "budget": 13.0,
+      "players": [
+        {
+          "id": "esp_spo_ruben_yanez",
+          "name": "Rubén Yáñez",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 33,
+          "value": 1.9,
+          "prevClub": "Málaga CF",
+          "career": [
+            "Málaga CF",
+            "Sporting Gijón"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 73,
+            "PAS": 69,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_spo_pablo_vazquez",
+          "name": "Pablo Vázquez",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 32,
+          "value": 1.6,
+          "prevClub": "Deportivo La Coruña",
+          "career": [
+            "Deportivo La Coruña",
+            "Sporting Gijón"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 46,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "esp_spo_jorge_saenz",
+          "name": "Jorge Sáenz",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 30,
+          "value": 1.8,
+          "prevClub": "CD Leganés",
+          "career": [
+            "CD Leganés",
+            "Sporting Gijón"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_spo_diego_sanchez",
+          "name": "Diego Sánchez",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "ES",
+          "age": 23,
+          "value": 2.6,
+          "prevClub": "Sporting Atlético",
+          "career": [
+            "Sporting Atlético",
+            "Sporting Gijón"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_spo_guille_rosas",
+          "name": "Guille Rosas",
+          "ovr": 75,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ES",
+          "age": 26,
+          "value": 4.0,
+          "prevClub": "Sporting Atlético",
+          "career": [
+            "Sporting Atlético",
+            "Sporting Gijón"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 57,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_spo_pablo_garcia",
+          "name": "Pablo García",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 26,
+          "value": 2.3,
+          "prevClub": "AD Alcorcón",
+          "career": [
+            "AD Alcorcón",
+            "Sporting Gijón"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_spo_mamadou_loum",
+          "name": "Mamadou Loum",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [],
+          "nation": "SN",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "FC Arouca",
+          "career": [
+            "FC Arouca",
+            "Sporting Gijón"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 62,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_spo_nacho_martin",
+          "name": "Nacho Martín",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ES",
+          "age": 24,
+          "value": 3.4,
+          "prevClub": "Sporting Atlético",
+          "career": [
+            "Sporting Atlético",
+            "Sporting Gijón"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 63,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_spo_alex_corredera",
+          "name": "Àlex Corredera",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "FC Khimki",
+          "career": [
+            "FC Khimki",
+            "Sporting Gijón"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_spo_cesar_gelabert",
+          "name": "César Gelabert",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "ES",
+          "age": 26,
+          "value": 4.5,
+          "prevClub": "Toulouse FC",
+          "career": [
+            "Toulouse FC",
+            "Sporting Gijón"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 77,
+            "DRI": 78,
+            "DEF": 53,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "esp_spo_gaspar_campos",
+          "name": "Gaspar Campos",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 26,
+          "value": 4.5,
+          "prevClub": "Burgos CF",
+          "career": [
+            "Burgos CF",
+            "Sporting Gijón"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 72,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 41,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "esp_spo_konrad_de_la_fuente",
+          "name": "Konrad de la Fuente",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [],
+          "nation": "US",
+          "age": 25,
+          "value": 2.0,
+          "prevClub": "FC Lausanne-Sport",
+          "career": [
+            "FC Lausanne-Sport",
+            "Sporting Gijón"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "esp_spo_juan_otero",
+          "name": "Juan Otero",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "CO",
+          "age": 31,
+          "value": 2.5,
+          "prevClub": "Club América",
+          "career": [
+            "Club América",
+            "Sporting Gijón"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 77,
+            "PAS": 66,
+            "DRI": 74,
+            "DEF": 35,
+            "PHY": 74
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_EIB",
+      "name": "SD Eibar",
+      "short": "EIB",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#A81C30",
+      "secondary": "#004C97",
+      "uefaCoeff": 12.0,
+      "budget": 12.0,
+      "players": [
+        {
+          "id": "esp_eib_jonmi_magunagoitia",
+          "name": "Jonmi Magunagoitia",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 26,
+          "value": 2.0,
+          "prevClub": "SD Amorebieta",
+          "career": [
+            "SD Amorebieta",
+            "SD Eibar"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 38,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_eib_anaitz_arbilla",
+          "name": "Anaitz Arbilla",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "ES",
+          "age": 39,
+          "value": 0.7,
+          "prevClub": "RCD Espanyol",
+          "career": [
+            "RCD Espanyol",
+            "SD Eibar"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_eib_unai_elgezabal",
+          "name": "Unai Elgezabal",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 33,
+          "value": 1.3,
+          "prevClub": "Levante UD",
+          "career": [
+            "Levante UD",
+            "SD Eibar"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_eib_peru_nolaskoain",
+          "name": "Peru Nolaskoain",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ES",
+          "age": 28,
+          "value": 2.3,
+          "prevClub": "Athletic Club",
+          "career": [
+            "Athletic Club",
+            "SD Eibar"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_eib_sergio_cubero",
+          "name": "Sergio Cubero",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ES",
+          "age": 27,
+          "value": 1.8,
+          "prevClub": "Racing Ferrol",
+          "career": [
+            "Racing Ferrol",
+            "SD Eibar"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_eib_imanol_garcia_de_albeniz",
+          "name": "Imanol García de Albéniz",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 26,
+          "value": 2.3,
+          "prevClub": "Sparta Prague",
+          "career": [
+            "Sparta Prague",
+            "SD Eibar"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_eib_sergio_alvarez",
+          "name": "Sergio Álvarez",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [],
+          "nation": "ES",
+          "age": 34,
+          "value": 0.8,
+          "prevClub": "Sporting Gijón",
+          "career": [
+            "Sporting Gijón",
+            "SD Eibar"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 62,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_eib_lander_olaetxea",
+          "name": "Lander Olaetxea",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ES",
+          "age": 33,
+          "value": 1.4,
+          "prevClub": "Sporting Gijón",
+          "career": [
+            "Sporting Gijón",
+            "SD Eibar"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_eib_ivan_gil",
+          "name": "Iván Gil",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "ES",
+          "age": 26,
+          "value": 2.6,
+          "prevClub": "UD Las Palmas",
+          "career": [
+            "UD Las Palmas",
+            "SD Eibar"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 51,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "esp_eib_jon_magunazelaia",
+          "name": "Jon Magunazelaia",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "ES",
+          "age": 25,
+          "value": 2.0,
+          "prevClub": "Real Sociedad",
+          "career": [
+            "Real Sociedad",
+            "SD Eibar"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 69,
+            "PAS": 74,
+            "DRI": 75,
+            "DEF": 50,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "esp_eib_adu_ares",
+          "name": "Adu Ares",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "ES",
+          "age": 25,
+          "value": 2.6,
+          "prevClub": "Athletic Club",
+          "career": [
+            "Athletic Club",
+            "SD Eibar"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "esp_eib_jon_bautista",
+          "name": "Jon Bautista",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 31,
+          "value": 2.5,
+          "prevClub": "Real Sociedad",
+          "career": [
+            "Real Sociedad",
+            "SD Eibar"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 77,
+            "PAS": 66,
+            "DRI": 74,
+            "DEF": 35,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_eib_javi_marton",
+          "name": "Javi Martón",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 27,
+          "value": 2.6,
+          "prevClub": "Athletic Club",
+          "career": [
+            "Athletic Club",
+            "SD Eibar"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 75,
+            "PAS": 64,
+            "DRI": 72,
+            "DEF": 33,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_TEN",
+      "name": "CD Tenerife",
+      "short": "TEN",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#FFFFFF",
+      "secondary": "#0054A6",
+      "uefaCoeff": 11.0,
+      "budget": 11.0,
+      "players": [
+        {
+          "id": "esp_ten_dani_martin",
+          "name": "Dani Martín",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 28,
+          "value": 1.6,
+          "prevClub": "CD Eldense",
+          "career": [
+            "CD Eldense",
+            "CD Tenerife"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 70,
+            "PAS": 66,
+            "DRI": 73,
+            "DEF": 38,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_ten_jose_leon",
+          "name": "José León",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 31,
+          "value": 1.3,
+          "prevClub": "AD Alcorcón",
+          "career": [
+            "AD Alcorcón",
+            "CD Tenerife"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_ten_anthony_landazuri",
+          "name": "Anthony Landázuri",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "EC",
+          "age": 29,
+          "value": 1.4,
+          "prevClub": "Independiente del Valle",
+          "career": [
+            "Independiente del Valle",
+            "CD Tenerife"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_ten_gerard_valentin",
+          "name": "Gerard Valentín",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "ES",
+          "age": 33,
+          "value": 1.3,
+          "prevClub": "SD Huesca",
+          "career": [
+            "SD Huesca",
+            "CD Tenerife"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_ten_marc_mateu",
+          "name": "Marc Mateu",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "ES",
+          "age": 36,
+          "value": 0.5,
+          "prevClub": "CD Eldense",
+          "career": [
+            "CD Eldense",
+            "CD Tenerife"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_ten_roko_jureskin",
+          "name": "Roko Jureškin",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "HR",
+          "age": 26,
+          "value": 1.1,
+          "prevClub": "Sheriff Tiraspol",
+          "career": [
+            "Sheriff Tiraspol",
+            "CD Tenerife"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 67,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_ten_fabricio_assis",
+          "name": "Fabrício Assis",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [],
+          "nation": "BR",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "CD Castellón",
+          "career": [
+            "CD Castellón",
+            "CD Tenerife"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 60,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_ten_aitor_sanz",
+          "name": "Aitor Sanz",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ES",
+          "age": 42,
+          "value": 0.4,
+          "prevClub": "Real Oviedo",
+          "career": [
+            "Real Oviedo",
+            "CD Tenerife"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 60,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_ten_nacho_gil",
+          "name": "Nacho Gil",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 31,
+          "value": 1.1,
+          "prevClub": "Volos NPS",
+          "career": [
+            "Volos NPS",
+            "CD Tenerife"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "esp_ten_iker_chapela",
+          "name": "Iker Chapela",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [],
+          "nation": "ES",
+          "age": 27,
+          "value": 2.0,
+          "prevClub": "CD Eldense",
+          "career": [
+            "CD Eldense",
+            "CD Tenerife"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "esp_ten_grant_leon_ranos",
+          "name": "Grant-Leon Ranos",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AM",
+          "age": 23,
+          "value": 1.7,
+          "prevClub": "Borussia M'gladbach",
+          "career": [
+            "Borussia M'gladbach",
+            "CD Tenerife"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 73,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 31,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_ten_enric_gallego",
+          "name": "Enric Gallego",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 40,
+          "value": 0.6,
+          "prevClub": "CA Osasuna",
+          "career": [
+            "CA Osasuna",
+            "CD Tenerife"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 32,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_BUR",
+      "name": "Burgos CF",
+      "short": "BUR",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#FFFFFF",
+      "secondary": "#000000",
+      "uefaCoeff": 11.0,
+      "budget": 11.0,
+      "players": [
+        {
+          "id": "esp_bur_anders_cantero",
+          "name": "Anders Cantero",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 31,
+          "value": 1.1,
+          "prevClub": "Racing Ferrol",
+          "career": [
+            "Racing Ferrol",
+            "Burgos CF"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 38,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_bur_aitor_cordoba",
+          "name": "Aitor Córdoba",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 31,
+          "value": 1.3,
+          "prevClub": "SD Leioa",
+          "career": [
+            "SD Leioa",
+            "Burgos CF"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_bur_grego_sierra",
+          "name": "Grego Sierra",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 33,
+          "value": 1.0,
+          "prevClub": "Universitatea Craiova",
+          "career": [
+            "Universitatea Craiova",
+            "Burgos CF"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_bur_oier_luengo",
+          "name": "Oier Luengo",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 29,
+          "value": 1.4,
+          "prevClub": "Real Oviedo",
+          "career": [
+            "Real Oviedo",
+            "Burgos CF"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_bur_ignasi_vilarrasa",
+          "name": "Ignasi Vilarrasa",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 27,
+          "value": 2.3,
+          "prevClub": "SD Huesca",
+          "career": [
+            "SD Huesca",
+            "Burgos CF"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_bur_alex_lizancos",
+          "name": "Álex Lizancos",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ES",
+          "age": 23,
+          "value": 1.2,
+          "prevClub": "Burgos Promesas",
+          "career": [
+            "Burgos Promesas",
+            "Burgos CF"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 67,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_bur_jose_gragera",
+          "name": "José Gragera",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "ES",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "RCD Espanyol",
+          "career": [
+            "RCD Espanyol",
+            "Burgos CF"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 63,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_bur_unai_vencedor",
+          "name": "Unai Vencedor",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ES",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "Athletic Club",
+          "career": [
+            "Athletic Club",
+            "Burgos CF"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_bur_kevin_appin",
+          "name": "Kevin Appin",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "FR",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "UD Ibiza",
+          "career": [
+            "UD Ibiza",
+            "Burgos CF"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_bur_curro_sanchez",
+          "name": "Curro Sánchez",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "ES",
+          "age": 30,
+          "value": 3.5,
+          "prevClub": "UD Almería",
+          "career": [
+            "UD Almería",
+            "Burgos CF"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 77,
+            "DRI": 78,
+            "DEF": 53,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "esp_bur_victor_mollejo",
+          "name": "Víctor Mollejo",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "ES",
+          "age": 25,
+          "value": 2.0,
+          "prevClub": "Atlético Madrid",
+          "career": [
+            "Atlético Madrid",
+            "Burgos CF"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "esp_bur_jon_karrikaburu",
+          "name": "Jon Karrikaburu",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 24,
+          "value": 2.6,
+          "prevClub": "Real Sociedad",
+          "career": [
+            "Real Sociedad",
+            "Burgos CF"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 75,
+            "PAS": 64,
+            "DRI": 72,
+            "DEF": 33,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_ALB",
+      "name": "Albacete BP",
+      "short": "ALB",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#FFFFFF",
+      "secondary": "#8B0000",
+      "uefaCoeff": 11.0,
+      "budget": 10.5,
+      "players": [
+        {
+          "id": "esp_alb_diego_marino",
+          "name": "Diego Mariño",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 36,
+          "value": 0.5,
+          "prevClub": "Granada CF",
+          "career": [
+            "Granada CF",
+            "Albacete BP"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 70,
+            "PAS": 66,
+            "DRI": 73,
+            "DEF": 38,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_alb_jesus_vallejo",
+          "name": "Jesús Vallejo",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 29,
+          "value": 1.8,
+          "prevClub": "Real Madrid",
+          "career": [
+            "Real Madrid",
+            "Albacete BP"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_alb_jon_garcia",
+          "name": "Jon García",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 33,
+          "value": 0.7,
+          "prevClub": "Racing Ferrol",
+          "career": [
+            "Racing Ferrol",
+            "Albacete BP"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "esp_alb_carlos_neva",
+          "name": "Carlos Neva",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 30,
+          "value": 1.8,
+          "prevClub": "Granada CF",
+          "career": [
+            "Granada CF",
+            "Albacete BP"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_alb_lorenzo_aguado",
+          "name": "Lorenzo Aguado",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ES",
+          "age": 24,
+          "value": 1.3,
+          "prevClub": "Real Madrid Castilla",
+          "career": [
+            "Real Madrid Castilla",
+            "Albacete BP"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 68,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_alb_agus_medina",
+          "name": "Agus Medina",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "RB"
+          ],
+          "nation": "ES",
+          "age": 32,
+          "value": 1.4,
+          "prevClub": "SD Ponferradina",
+          "career": [
+            "SD Ponferradina",
+            "Albacete BP"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_alb_antonio_pacheco",
+          "name": "Antonio Pacheco",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ES",
+          "age": 24,
+          "value": 2.6,
+          "prevClub": "Villarreal B",
+          "career": [
+            "Villarreal B",
+            "Albacete BP"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 62,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_alb_javi_villar",
+          "name": "Javi Villar",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "ES",
+          "age": 23,
+          "value": 1.7,
+          "prevClub": "Real Madrid Castilla",
+          "career": [
+            "Real Madrid Castilla",
+            "Albacete BP"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 63,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "esp_alb_antonio_puertas",
+          "name": "Antonio Puertas",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "ES",
+          "age": 34,
+          "value": 0.8,
+          "prevClub": "SD Eibar",
+          "career": [
+            "SD Eibar",
+            "Albacete BP"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "esp_alb_jose_carlos_lazo",
+          "name": "José Carlos Lazo",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [],
+          "nation": "ES",
+          "age": 30,
+          "value": 1.6,
+          "prevClub": "RCD Espanyol",
+          "career": [
+            "RCD Espanyol",
+            "Albacete BP"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "esp_alb_higinio_marin",
+          "name": "Higinio Marín",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 33,
+          "value": 1.4,
+          "prevClub": "Ludogorets",
+          "career": [
+            "Ludogorets",
+            "Albacete BP"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 75,
+            "PAS": 64,
+            "DRI": 72,
+            "DEF": 33,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "esp_alb_mario_soberon",
+          "name": "Mario Soberón",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "Real Zaragoza",
+          "career": [
+            "Real Zaragoza",
+            "Albacete BP"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 75,
+            "PAS": 64,
+            "DRI": 72,
+            "DEF": 33,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_COR",
+      "name": "Córdoba CF",
+      "short": "COR",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#00853E",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 10.5,
+      "budget": 10.5,
+      "players": [
+        {
+          "id": "esp_cor_carlos_marin",
+          "name": "Carlos Marín",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 29,
+          "value": 1.6,
+          "prevClub": "Betis Deportivo",
+          "career": [
+            "Betis Deportivo",
+            "Córdoba CF"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 38,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_cor_nelson_monte",
+          "name": "Nélson Monte",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PT",
+          "age": 31,
+          "value": 1.3,
+          "prevClub": "Málaga CF",
+          "career": [
+            "Málaga CF",
+            "Córdoba CF"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_cor_xavi_sintes",
+          "name": "Xavi Sintes",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 25,
+          "value": 1.3,
+          "prevClub": "Sevilla Atlético",
+          "career": [
+            "Sevilla Atlético",
+            "Córdoba CF"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "esp_cor_carlos_albarran",
+          "name": "Carlos Albarrán",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ES",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "AD Alcorcón",
+          "career": [
+            "AD Alcorcón",
+            "Córdoba CF"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_cor_dani_tasende",
+          "name": "Dani Tasende",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 26,
+          "value": 2.3,
+          "prevClub": "Real Zaragoza",
+          "career": [
+            "Real Zaragoza",
+            "Córdoba CF"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_cor_isma_ruiz",
+          "name": "Isma Ruiz",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ES",
+          "age": 25,
+          "value": 2.6,
+          "prevClub": "Granada CF",
+          "career": [
+            "Granada CF",
+            "Córdoba CF"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 62,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_cor_theo_zidane",
+          "name": "Théo Zidane",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [],
+          "nation": "FR",
+          "age": 24,
+          "value": 2.0,
+          "prevClub": "Real Madrid Castilla",
+          "career": [
+            "Real Madrid Castilla",
+            "Córdoba CF"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_cor_alex_sala",
+          "name": "Álex Sala",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 25,
+          "value": 2.6,
+          "prevClub": "Girona FC",
+          "career": [
+            "Girona FC",
+            "Córdoba CF"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_cor_cristian_carracedo",
+          "name": "Cristian Carracedo",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [],
+          "nation": "ES",
+          "age": 31,
+          "value": 1.9,
+          "prevClub": "CD Linares",
+          "career": [
+            "CD Linares",
+            "Córdoba CF"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 71,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 40,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "esp_cor_adilson_mendes",
+          "name": "Adilson Mendes",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [],
+          "nation": "PT",
+          "age": 29,
+          "value": 1.6,
+          "prevClub": "CD Badajoz",
+          "career": [
+            "CD Badajoz",
+            "Córdoba CF"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "esp_cor_jacobo_gonzalez",
+          "name": "Jacobo González",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "ES",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "AD Alcorcón",
+          "career": [
+            "AD Alcorcón",
+            "Córdoba CF"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 51,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "esp_cor_antonio_casas",
+          "name": "Antonio Casas",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "Sevilla Atlético",
+          "career": [
+            "Sevilla Atlético",
+            "Córdoba CF"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 76,
+            "PAS": 65,
+            "DRI": 73,
+            "DEF": 34,
+            "PHY": 73
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_CAS",
+      "name": "CD Castellón",
+      "short": "CAS",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#000000",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 10.5,
+      "budget": 10.5,
+      "players": [
+        {
+          "id": "esp_cas_amir_abedzadeh",
+          "name": "Amir Abedzadeh",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IR",
+          "age": 33,
+          "value": 0.9,
+          "prevClub": "Marítimo",
+          "career": [
+            "Marítimo",
+            "CD Castellón"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 70,
+            "PAS": 66,
+            "DRI": 73,
+            "DEF": 38,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_cas_alberto_jimenez",
+          "name": "Alberto Jiménez",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 34,
+          "value": 0.5,
+          "prevClub": "CD Tenerife",
+          "career": [
+            "CD Tenerife",
+            "CD Castellón"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_cas_fabrizio_brignani",
+          "name": "Fabrizio Brignani",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 28,
+          "value": 1.3,
+          "prevClub": "Mantova",
+          "career": [
+            "Mantova",
+            "CD Castellón"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "esp_cas_jeremy_mellot",
+          "name": "Jérémy Mellot",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "FR",
+          "age": 32,
+          "value": 1.3,
+          "prevClub": "CD Tenerife",
+          "career": [
+            "CD Tenerife",
+            "CD Castellón"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_cas_oscar_gil",
+          "name": "Óscar Gil",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "ES",
+          "age": 28,
+          "value": 1.8,
+          "prevClub": "OH Leuven",
+          "career": [
+            "OH Leuven",
+            "CD Castellón"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_cas_salva_ruiz",
+          "name": "Salva Ruiz",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 31,
+          "value": 0.7,
+          "prevClub": "Deportivo La Coruña",
+          "career": [
+            "Deportivo La Coruña",
+            "CD Castellón"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 68,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_cas_sergio_moyita",
+          "name": "Sergio Moyita",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 34,
+          "value": 0.4,
+          "prevClub": "CD Alcoyano",
+          "career": [
+            "CD Alcoyano",
+            "CD Castellón"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 63,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "esp_cas_thomas_van_den_belt",
+          "name": "Thomas van den Belt",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "NL",
+          "age": 25,
+          "value": 2.6,
+          "prevClub": "Feyenoord",
+          "career": [
+            "Feyenoord",
+            "CD Castellón"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_cas_israel_suero",
+          "name": "Israel Suero",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [],
+          "nation": "ES",
+          "age": 32,
+          "value": 1.4,
+          "prevClub": "SV Elversberg",
+          "career": [
+            "SV Elversberg",
+            "CD Castellón"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 51,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "esp_cas_awer_mabil",
+          "name": "Awer Mabil",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "AU",
+          "age": 31,
+          "value": 1.4,
+          "prevClub": "Grasshoppers",
+          "career": [
+            "Grasshoppers",
+            "CD Castellón"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "esp_cas_kenneth_mamah",
+          "name": "Kenneth Mamah",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [],
+          "nation": "NG",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "Göztepe",
+          "career": [
+            "Göztepe",
+            "CD Castellón"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "esp_cas_nick_markanich",
+          "name": "Nick Markanich",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "US",
+          "age": 26,
+          "value": 2.0,
+          "prevClub": "Charleston Battery",
+          "career": [
+            "Charleston Battery",
+            "CD Castellón"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 32,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_ELD",
+      "name": "CD Eldense",
+      "short": "ELD",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#00468B",
+      "secondary": "#A6192E",
+      "uefaCoeff": 10.0,
+      "budget": 9.5,
+      "players": [
+        {
+          "id": "esp_eld_ian_mackay",
+          "name": "Ian Mackay",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 40,
+          "value": 0.4,
+          "prevClub": "Deportivo La Coruña",
+          "career": [
+            "Deportivo La Coruña",
+            "CD Eldense"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 65,
+            "DRI": 72,
+            "DEF": 38,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_eld_nathan_smand",
+          "name": "Nathan Smand",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 23,
+          "value": 1.2,
+          "prevClub": "Västerås SK",
+          "career": [
+            "Västerås SK",
+            "CD Eldense"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 42,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_eld_victor_ruiz",
+          "name": "Víctor Ruiz",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 37,
+          "value": 0.5,
+          "prevClub": "RCD Espanyol",
+          "career": [
+            "RCD Espanyol",
+            "CD Eldense"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_eld_juan_larios",
+          "name": "Juan Larios",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 22,
+          "value": 1.5,
+          "prevClub": "Southampton",
+          "career": [
+            "Southampton",
+            "CD Eldense"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 68,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_eld_nacho_martinez",
+          "name": "Nacho Martínez",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 37,
+          "value": 0.3,
+          "prevClub": "FC Cartagena",
+          "career": [
+            "FC Cartagena",
+            "CD Eldense"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 67,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_eld_jesus_clemente",
+          "name": "Jesús Clemente",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "ES",
+          "age": 26,
+          "value": 1.3,
+          "prevClub": "CF Badalona",
+          "career": [
+            "CF Badalona",
+            "CD Eldense"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 68,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_eld_sergio_ortuno",
+          "name": "Sergio Ortuño",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ES",
+          "age": 27,
+          "value": 2.6,
+          "prevClub": "Deportivo La Coruña",
+          "career": [
+            "Deportivo La Coruña",
+            "CD Eldense"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_eld_victor_camarasa",
+          "name": "Víctor Camarasa",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [],
+          "nation": "ES",
+          "age": 32,
+          "value": 1.1,
+          "prevClub": "Real Oviedo",
+          "career": [
+            "Real Oviedo",
+            "CD Eldense"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_eld_roberto_lopez",
+          "name": "Roberto López",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "ES",
+          "age": 26,
+          "value": 2.6,
+          "prevClub": "CD Leganés",
+          "career": [
+            "CD Leganés",
+            "CD Eldense"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 51,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "esp_eld_fidel_chaves",
+          "name": "Fidel Chaves",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 37,
+          "value": 0.6,
+          "prevClub": "Albacete BP",
+          "career": [
+            "Albacete BP",
+            "CD Eldense"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "esp_eld_pau_cabanes",
+          "name": "Pau Cabanes",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "ES",
+          "age": 21,
+          "value": 1.7,
+          "prevClub": "Villarreal B",
+          "career": [
+            "Villarreal B",
+            "CD Eldense"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 68,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 37,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "esp_eld_juanto_ortuno",
+          "name": "Juanto Ortuño",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 34,
+          "value": 0.6,
+          "prevClub": "CD Castellón",
+          "career": [
+            "CD Castellón",
+            "CD Eldense"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 32,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_AND",
+      "name": "FC Andorra",
+      "short": "AND",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#1E3264",
+      "secondary": "#FFD100",
+      "uefaCoeff": 10.0,
+      "budget": 10.0,
+      "players": [
+        {
+          "id": "esp_and_nico_ratti",
+          "name": "Nico Ratti",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AR",
+          "age": 33,
+          "value": 0.6,
+          "prevClub": "UE Sant Julià",
+          "career": [
+            "UE Sant Julià",
+            "FC Andorra"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 65,
+            "DRI": 72,
+            "DEF": 38,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_and_diego_alende",
+          "name": "Diego Alende",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 29,
+          "value": 1.4,
+          "prevClub": "Real Valladolid",
+          "career": [
+            "Real Valladolid",
+            "FC Andorra"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_and_marc_bombardo",
+          "name": "Marc Bombardó",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 21,
+          "value": 1.2,
+          "prevClub": "Andorra Juvenil",
+          "career": [
+            "Andorra Juvenil",
+            "FC Andorra"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 42,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_and_marti_vila",
+          "name": "Martí Vilà",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 27,
+          "value": 1.1,
+          "prevClub": "CF Reus",
+          "career": [
+            "CF Reus",
+            "FC Andorra"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 67,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_and_juan_sebastian",
+          "name": "Juan Sebastián",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ES",
+          "age": 24,
+          "value": 1.3,
+          "prevClub": "Real Zaragoza",
+          "career": [
+            "Real Zaragoza",
+            "FC Andorra"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 68,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_and_sergio_molina",
+          "name": "Sergio Molina",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ES",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "Salamanca UDS",
+          "career": [
+            "Salamanca UDS",
+            "FC Andorra"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 62,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_and_efe_akman",
+          "name": "Efe Akman",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "TR",
+          "age": 20,
+          "value": 2.0,
+          "prevClub": "Galatasaray",
+          "career": [
+            "Galatasaray",
+            "FC Andorra"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 60,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_and_marc_domenech",
+          "name": "Marc Domènech",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "ES",
+          "age": 24,
+          "value": 1.5,
+          "prevClub": "UD Ibiza",
+          "career": [
+            "UD Ibiza",
+            "FC Andorra"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 63,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "esp_and_alex_calvo",
+          "name": "Álex Calvo",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "ES",
+          "age": 22,
+          "value": 3.0,
+          "prevClub": "CD Mirandés",
+          "career": [
+            "CD Mirandés",
+            "FC Andorra"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "esp_and_enes_sali",
+          "name": "Enes Sali",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "RO",
+          "age": 20,
+          "value": 1.6,
+          "prevClub": "FC Dallas",
+          "career": [
+            "FC Dallas",
+            "FC Andorra"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 67,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 36,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "esp_and_julian_rijkhoff",
+          "name": "Julian Rijkhoff",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NL",
+          "age": 21,
+          "value": 2.3,
+          "prevClub": "Ajax",
+          "career": [
+            "Ajax",
+            "FC Andorra"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 32,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_and_lautaro_de_leon",
+          "name": "Lautaro de León",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "UY",
+          "age": 25,
+          "value": 1.5,
+          "prevClub": "RC Celta",
+          "career": [
+            "RC Celta",
+            "FC Andorra"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 73,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 31,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_CEU",
+      "name": "AD Ceuta FC",
+      "short": "CEU",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#FFFFFF",
+      "secondary": "#000000",
+      "uefaCoeff": 9.5,
+      "budget": 8.5,
+      "players": [
+        {
+          "id": "esp_ceu_pedro_lopez",
+          "name": "Pedro López",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 31,
+          "value": 0.5,
+          "prevClub": "UD San Sebastián",
+          "career": [
+            "UD San Sebastián",
+            "AD Ceuta FC"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 64,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_ceu_adrian_lapena",
+          "name": "Adrián Lapeña",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 30,
+          "value": 1.4,
+          "prevClub": "Córdoba CF",
+          "career": [
+            "Córdoba CF",
+            "AD Ceuta FC"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_ceu_carlos_hernandez",
+          "name": "Carlos Hernández",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 36,
+          "value": 0.4,
+          "prevClub": "CD Eldense",
+          "career": [
+            "CD Eldense",
+            "AD Ceuta FC"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "esp_ceu_jose_matos",
+          "name": "José Matos",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 31,
+          "value": 0.7,
+          "prevClub": "Cádiz CF",
+          "career": [
+            "Cádiz CF",
+            "AD Ceuta FC"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 68,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_ceu_alex_petxarroman",
+          "name": "Álex Petxarroman",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ES",
+          "age": 29,
+          "value": 1.4,
+          "prevClub": "Deportivo La Coruña",
+          "career": [
+            "Deportivo La Coruña",
+            "AD Ceuta FC"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_ceu_yann_bodiger",
+          "name": "Yann Bodiger",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 31,
+          "value": 1.4,
+          "prevClub": "CD Tenerife",
+          "career": [
+            "CD Tenerife",
+            "AD Ceuta FC"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 62,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_ceu_anuar_tuhami",
+          "name": "Anuar Tuhami",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "RM"
+          ],
+          "nation": "MA",
+          "age": 31,
+          "value": 1.1,
+          "prevClub": "Real Valladolid",
+          "career": [
+            "Real Valladolid",
+            "AD Ceuta FC"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_ceu_kuki_zalazar",
+          "name": "Kuki Zalazar",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "ST"
+          ],
+          "nation": "ES",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "Córdoba CF",
+          "career": [
+            "Córdoba CF",
+            "AD Ceuta FC"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 69,
+            "PAS": 74,
+            "DRI": 75,
+            "DEF": 50,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "esp_ceu_ruben_diez",
+          "name": "Rubén Díez",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "ES",
+          "age": 33,
+          "value": 0.8,
+          "prevClub": "UD Ibiza",
+          "career": [
+            "UD Ibiza",
+            "AD Ceuta FC"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 63,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "esp_ceu_edgar_sevikyan",
+          "name": "Edgar Sevikyan",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [],
+          "nation": "AM",
+          "age": 25,
+          "value": 2.6,
+          "prevClub": "Ferencváros",
+          "career": [
+            "Ferencváros",
+            "AD Ceuta FC"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "esp_ceu_andy_escudero",
+          "name": "Andy Escudero",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [],
+          "nation": "ES",
+          "age": 27,
+          "value": 1.2,
+          "prevClub": "Gimnàstic",
+          "career": [
+            "Gimnàstic",
+            "AD Ceuta FC"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 67,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 36,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "esp_ceu_rodri_rios",
+          "name": "Rodri Ríos",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 36,
+          "value": 0.4,
+          "prevClub": "Real Murcia",
+          "career": [
+            "Real Murcia",
+            "AD Ceuta FC"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 73,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 31,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_SAB",
+      "name": "CE Sabadell",
+      "short": "SAB",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#005BAC",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 9.5,
+      "budget": 8.5,
+      "players": [
+        {
+          "id": "esp_sab_gianni_fuoli",
+          "name": "Gianni Fuoli",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 29,
+          "value": 0.7,
+          "prevClub": "UD Sanse",
+          "career": [
+            "UD Sanse",
+            "CE Sabadell"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 64,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_sab_pipa",
+          "name": "Pipa",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "ES",
+          "age": 28,
+          "value": 2.3,
+          "prevClub": "Burgos CF",
+          "career": [
+            "Burgos CF",
+            "CE Sabadell"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_sab_pau_codina",
+          "name": "Pau Codina",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 24,
+          "value": 1.1,
+          "prevClub": "Sabadell B",
+          "career": [
+            "Sabadell B",
+            "CE Sabadell"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 42,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_sab_alex_fornes",
+          "name": "Álex Fornés",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 26,
+          "value": 1.1,
+          "prevClub": "UE Cornellà",
+          "career": [
+            "UE Cornellà",
+            "CE Sabadell"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 67,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_sab_carlos_kaiser",
+          "name": "Carlos Kaiser",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 25,
+          "value": 1.1,
+          "prevClub": "CE Europa",
+          "career": [
+            "CE Europa",
+            "CE Sabadell"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 42,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_sab_arthur_bonaldo",
+          "name": "Arthur Bonaldo",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [],
+          "nation": "BR",
+          "age": 30,
+          "value": 1.2,
+          "prevClub": "Gimnàstic",
+          "career": [
+            "Gimnàstic",
+            "CE Sabadell"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 60,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_sab_pere_pons",
+          "name": "Pere Pons",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ES",
+          "age": 33,
+          "value": 1.4,
+          "prevClub": "AEK Larnaca",
+          "career": [
+            "AEK Larnaca",
+            "CE Sabadell"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_sab_sergio_cortes",
+          "name": "Sergio Cortés",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [],
+          "nation": "ES",
+          "age": 32,
+          "value": 0.7,
+          "prevClub": "UCAM Murcia",
+          "career": [
+            "UCAM Murcia",
+            "CE Sabadell"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 62,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "esp_sab_yanis_rahmani",
+          "name": "Yanis Rahmani",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "DZ",
+          "age": 31,
+          "value": 1.1,
+          "prevClub": "Málaga CF",
+          "career": [
+            "Málaga CF",
+            "CE Sabadell"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "esp_sab_javi_lopez_pinto",
+          "name": "Javi López-Pinto",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [],
+          "nation": "ES",
+          "age": 25,
+          "value": 1.5,
+          "prevClub": "Burgos CF",
+          "career": [
+            "Burgos CF",
+            "CE Sabadell"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 68,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 37,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "esp_sab_nikolay_obolskiy",
+          "name": "Nikolay Obolskiy",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "RU",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "Córdoba CF",
+          "career": [
+            "Córdoba CF",
+            "CE Sabadell"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 73,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 31,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_sab_peque_polo",
+          "name": "Peque Polo",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 26,
+          "value": 1.2,
+          "prevClub": "Barakaldo CF",
+          "career": [
+            "Barakaldo CF",
+            "CE Sabadell"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 72,
+            "PAS": 61,
+            "DRI": 69,
+            "DEF": 30,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_CLB",
+      "name": "Celta Fortuna",
+      "short": "CLB",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#8AC3EE",
+      "secondary": "#1E293B",
+      "uefaCoeff": 9.0,
+      "budget": 8.0,
+      "players": [
+        {
+          "id": "esp_clb_coke_carrillo",
+          "name": "Coke Carrillo",
+          "ovr": 69,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 24,
+          "value": 0.7,
+          "prevClub": "Celta C",
+          "career": [
+            "Celta C",
+            "Celta Fortuna"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 67,
+            "PAS": 63,
+            "DRI": 70,
+            "DEF": 38,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "esp_clb_yoel_lago",
+          "name": "Yoel Lago",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 22,
+          "value": 2.0,
+          "prevClub": "Celta Juvenil",
+          "career": [
+            "Celta Juvenil",
+            "Celta Fortuna"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "esp_clb_gael_alonso",
+          "name": "Gael Alonso",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 24,
+          "value": 1.1,
+          "prevClub": "Celta C",
+          "career": [
+            "Celta C",
+            "Celta Fortuna"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 42,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_clb_tincho_conde",
+          "name": "Tincho Conde",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 23,
+          "value": 1.2,
+          "prevClub": "Celta Juvenil",
+          "career": [
+            "Celta Juvenil",
+            "Celta Fortuna"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 67,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_clb_ivan_garriel",
+          "name": "Iván Garriel",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 21,
+          "value": 1.2,
+          "prevClub": "Real Valladolid",
+          "career": [
+            "Real Valladolid",
+            "Celta Fortuna"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 67,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_clb_jones_el_abdellaoui",
+          "name": "Jones El-Abdellaoui",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "NO",
+          "age": 20,
+          "value": 2.6,
+          "prevClub": "Vålerenga",
+          "career": [
+            "Vålerenga",
+            "Celta Fortuna"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "esp_clb_stefan_bajcetic",
+          "name": "Stefan Bajčetić",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ES",
+          "age": 22,
+          "value": 5.2,
+          "prevClub": "Liverpool",
+          "career": [
+            "Liverpool",
+            "Celta Fortuna"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 64,
+            "PAS": 74,
+            "DRI": 72,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "esp_clb_dela_antanon",
+          "name": "Dela Antañón",
+          "ovr": 69,
+          "pos": "CM",
+          "alt": [],
+          "nation": "ES",
+          "age": 20,
+          "value": 1.2,
+          "prevClub": "Celta Juvenil",
+          "career": [
+            "Celta Juvenil",
+            "Celta Fortuna"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 63,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 61,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "esp_clb_oscar_marcos",
+          "name": "Óscar Marcos",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [],
+          "nation": "ES",
+          "age": 20,
+          "value": 2.0,
+          "prevClub": "Celta Juvenil",
+          "career": [
+            "Celta Juvenil",
+            "Celta Fortuna"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 49,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "esp_clb_fer_lopez",
+          "name": "Fer López",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "ES",
+          "age": 22,
+          "value": 3.0,
+          "prevClub": "Celta Juvenil",
+          "career": [
+            "Celta Juvenil",
+            "Celta Fortuna"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 51,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "esp_clb_angel_arcos",
+          "name": "Ángel Arcos",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [],
+          "nation": "ES",
+          "age": 20,
+          "value": 1.6,
+          "prevClub": "Celta Juvenil",
+          "career": [
+            "Celta Juvenil",
+            "Celta Fortuna"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 67,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 36,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "esp_clb_jordi_escobar",
+          "name": "Jordi Escobar",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 24,
+          "value": 1.5,
+          "prevClub": "SD Logroñés",
+          "career": [
+            "SD Logroñés",
+            "Celta Fortuna"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 73,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 31,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "ESP_RSB",
+      "name": "Real Sociedad B",
+      "short": "RSB",
+      "league": "ESP_2",
+      "country": "ESP",
+      "primary": "#0067B1",
+      "secondary": "#1E293B",
+      "uefaCoeff": 9.0,
+      "budget": 8.0,
+      "players": [
+        {
+          "id": "esp_rsb_aitor_fraga",
+          "name": "Aitor Fraga",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "ES",
+          "age": 23,
+          "value": 1.1,
+          "prevClub": "Real Sociedad C",
+          "career": [
+            "Real Sociedad C",
+            "Real Sociedad B"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 64,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_rsb_luken_beitia",
+          "name": "Luken Beitia",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 22,
+          "value": 1.5,
+          "prevClub": "Real Sociedad C",
+          "career": [
+            "Real Sociedad C",
+            "Real Sociedad B"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "esp_rsb_inaki_ruperez",
+          "name": "Iñaki Rupérez",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ES",
+          "age": 23,
+          "value": 1.5,
+          "prevClub": "Real Sociedad C",
+          "career": [
+            "Real Sociedad C",
+            "Real Sociedad B"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 68,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "esp_rsb_jon_balda",
+          "name": "Jon Balda",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ES",
+          "age": 24,
+          "value": 1.1,
+          "prevClub": "Real Sociedad C",
+          "career": [
+            "Real Sociedad C",
+            "Real Sociedad B"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 67,
+            "DRI": 68,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_rsb_kazunari_kita",
+          "name": "Kazunari Kita",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "JP",
+          "age": 21,
+          "value": 1.2,
+          "prevClub": "Kyoto Sanga",
+          "career": [
+            "Kyoto Sanga",
+            "Real Sociedad B"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 42,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "esp_rsb_mikeloti_lebarbier",
+          "name": "Mikeloti Lebarbier",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [],
+          "nation": "FR",
+          "age": 21,
+          "value": 1.4,
+          "prevClub": "Real Sociedad C",
+          "career": [
+            "Real Sociedad C",
+            "Real Sociedad B"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 59,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_rsb_jon_gorrotxategi",
+          "name": "Jon Gorrotxategi",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ES",
+          "age": 24,
+          "value": 3.4,
+          "prevClub": "CD Mirandés",
+          "career": [
+            "CD Mirandés",
+            "Real Sociedad B"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 63,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "esp_rsb_pablo_marin",
+          "name": "Pablo Marín",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 23,
+          "value": 3.9,
+          "prevClub": "Real Sociedad C",
+          "career": [
+            "Real Sociedad C",
+            "Real Sociedad B"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "esp_rsb_mikel_rodriguez",
+          "name": "Mikel Rodríguez",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [],
+          "nation": "ES",
+          "age": 24,
+          "value": 2.0,
+          "prevClub": "Real Sociedad C",
+          "career": [
+            "Real Sociedad C",
+            "Real Sociedad B"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "esp_rsb_arkaitz_mariezkurrena",
+          "name": "Arkaitz Mariezkurrena",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "ES",
+          "age": 21,
+          "value": 2.3,
+          "prevClub": "Real Sociedad C",
+          "career": [
+            "Real Sociedad C",
+            "Real Sociedad B"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "esp_rsb_alex_marchal",
+          "name": "Alex Marchal",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [],
+          "nation": "ES",
+          "age": 19,
+          "value": 1.6,
+          "prevClub": "Real Sociedad C",
+          "career": [
+            "Real Sociedad C",
+            "Real Sociedad B"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 67,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 36,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "esp_rsb_ekain_orobengoa",
+          "name": "Ekain Orobengoa",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 22,
+          "value": 1.7,
+          "prevClub": "Real Sociedad C",
+          "career": [
+            "Real Sociedad C",
+            "Real Sociedad B"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 73,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 31,
+            "PHY": 70
+          }
+        }
+      ]
+    }
+  ]
+}

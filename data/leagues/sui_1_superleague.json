@@ -1,0 +1,4168 @@
+{
+  "league": {
+    "id": "SUI_1",
+    "name": "Swiss Super League",
+    "country": "SUI",
+    "tier": 1,
+    "uefaSpots": {
+      "ucl": 1,
+      "uel": 2,
+      "uecl": 2
+    }
+  },
+  "clubs": [
+    {
+      "code": "SUI_YBB",
+      "name": "BSC Young Boys",
+      "short": "YBB",
+      "league": "SUI_1",
+      "country": "SUI",
+      "primary": "#FFCC00",
+      "secondary": "#000000",
+      "uefaCoeff": 39.0,
+      "budget": 26.0,
+      "players": [
+        {
+          "id": "sui_ybb_keller",
+          "name": "Marvin Keller",
+          "ovr": 76,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CH",
+          "age": 24,
+          "value": 8.2,
+          "prevClub": "FC Winterthur",
+          "career": [
+            "FC Winterthur",
+            "BSC Young Boys"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 73,
+            "PAS": 73,
+            "DRI": 77,
+            "DEF": 48,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sui_ybb_mall",
+          "name": "Joël Mall",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CH",
+          "age": 35,
+          "value": 0.5,
+          "prevClub": "Servette FC",
+          "career": [
+            "Servette FC",
+            "BSC Young Boys"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 70,
+            "PAS": 66,
+            "DRI": 74,
+            "DEF": 43,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sui_ybb_zesiger",
+          "name": "Cédric Zesiger",
+          "ovr": 77,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CH",
+          "age": 28,
+          "value": 8.8,
+          "prevClub": "VfL Wolfsburg",
+          "career": [
+            "VfL Wolfsburg",
+            "BSC Young Boys"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 47,
+            "PAS": 68,
+            "DRI": 63,
+            "DEF": 78,
+            "PHY": 84
+          }
+        },
+        {
+          "id": "sui_ybb_jenz",
+          "name": "Moritz Jenz",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 27,
+          "value": 8.9,
+          "prevClub": "VfL Wolfsburg",
+          "career": [
+            "VfL Wolfsburg",
+            "BSC Young Boys"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 49,
+            "PAS": 64,
+            "DRI": 65,
+            "DEF": 77,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "sui_ybb_wuthrich",
+          "name": "Gregory Wüthrich",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CH",
+          "age": 32,
+          "value": 3.8,
+          "prevClub": "Sturm Graz",
+          "career": [
+            "Sturm Graz",
+            "BSC Young Boys"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 48,
+            "PAS": 65,
+            "DRI": 64,
+            "DEF": 77,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "sui_ybb_benito",
+          "name": "Loris Benito",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "CH",
+          "age": 34,
+          "value": 1.2,
+          "prevClub": "FC Sion",
+          "career": [
+            "FC Sion",
+            "BSC Young Boys"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 44,
+            "PAS": 65,
+            "DRI": 60,
+            "DEF": 75,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "sui_ybb_blum",
+          "name": "Lewin Blum",
+          "ovr": 75,
+          "pos": "RB",
+          "alt": [],
+          "nation": "CH",
+          "age": 25,
+          "value": 6.8,
+          "prevClub": "Young Boys Youth",
+          "career": [
+            "Young Boys Youth",
+            "BSC Young Boys"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 59,
+            "PAS": 71,
+            "DRI": 75,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sui_ybb_schmidt",
+          "name": "Isaac Schmidt",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "CH",
+          "age": 27,
+          "value": 5.2,
+          "prevClub": "Leeds United",
+          "career": [
+            "Leeds United",
+            "BSC Young Boys"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 57,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sui_ybb_lauper",
+          "name": "Sandro Lauper",
+          "ovr": 76,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "CH",
+          "age": 30,
+          "value": 6.8,
+          "prevClub": "FC Thun",
+          "career": [
+            "FC Thun",
+            "BSC Young Boys"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 63,
+            "PAS": 76,
+            "DRI": 72,
+            "DEF": 76,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "sui_ybb_gigovic",
+          "name": "Armin Gigović",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "BA",
+          "age": 24,
+          "value": 10.2,
+          "prevClub": "Holstein Kiel",
+          "career": [
+            "Holstein Kiel",
+            "BSC Young Boys"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 69,
+            "PAS": 78,
+            "DRI": 76,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sui_ybb_fernandes",
+          "name": "Edimilson Fernandes",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "CH",
+          "age": 30,
+          "value": 5.2,
+          "prevClub": "Mainz 05",
+          "career": [
+            "Mainz 05",
+            "BSC Young Boys"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 61,
+            "PAS": 76,
+            "DRI": 70,
+            "DEF": 75,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "sui_ybb_sanches",
+          "name": "Alvyn Sanches",
+          "ovr": 77,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "CH",
+          "age": 23,
+          "value": 14.8,
+          "prevClub": "FC Lausanne-Sport",
+          "career": [
+            "FC Lausanne-Sport",
+            "BSC Young Boys"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 77,
+            "PAS": 77,
+            "DRI": 82,
+            "DEF": 53,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sui_ybb_fassnacht",
+          "name": "Christian Fassnacht",
+          "ovr": 75,
+          "pos": "RM",
+          "alt": [
+            "CAM",
+            "ST"
+          ],
+          "nation": "CH",
+          "age": 33,
+          "value": 2.9,
+          "prevClub": "Norwich City",
+          "career": [
+            "Norwich City",
+            "BSC Young Boys"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 77,
+            "DEF": 50,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sui_ybb_virginius",
+          "name": "Alan Virginius",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "FR",
+          "age": 23,
+          "value": 8.7,
+          "prevClub": "LOSC Lille",
+          "career": [
+            "LOSC Lille",
+            "BSC Young Boys"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 73,
+            "PAS": 72,
+            "DRI": 80,
+            "DEF": 47,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "sui_ybb_essende",
+          "name": "Samuel Essende",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CD",
+          "age": 28,
+          "value": 7.6,
+          "prevClub": "FC Augsburg",
+          "career": [
+            "FC Augsburg",
+            "BSC Young Boys"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 78,
+            "PAS": 67,
+            "DRI": 75,
+            "DEF": 42,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "sui_ybb_sene",
+          "name": "Kaly Sène",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SN",
+          "age": 25,
+          "value": 5.9,
+          "prevClub": "FC Lausanne-Sport",
+          "career": [
+            "FC Lausanne-Sport",
+            "BSC Young Boys"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 77,
+            "PAS": 64,
+            "DRI": 74,
+            "DEF": 39,
+            "PHY": 73
+          }
+        }
+      ]
+    },
+    {
+      "code": "SUI_BAS",
+      "name": "FC Basel",
+      "short": "BAS",
+      "league": "SUI_1",
+      "country": "SUI",
+      "primary": "#D20019",
+      "secondary": "#003399",
+      "uefaCoeff": 29.0,
+      "budget": 22.0,
+      "players": [
+        {
+          "id": "sui_bas_omlin",
+          "name": "Jonas Omlin",
+          "ovr": 77,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CH",
+          "age": 32,
+          "value": 4.0,
+          "prevClub": "Borussia Mönchengladbach",
+          "career": [
+            "Borussia Mönchengladbach",
+            "FC Basel"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 77,
+            "PAS": 71,
+            "DRI": 81,
+            "DEF": 46,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "sui_bas_salvi",
+          "name": "Mirko Salvi",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CH",
+          "age": 32,
+          "value": 0.7,
+          "prevClub": "Yverdon-Sport",
+          "career": [
+            "Yverdon-Sport",
+            "FC Basel"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 70,
+            "PAS": 64,
+            "DRI": 74,
+            "DEF": 42,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_bas_omeragic",
+          "name": "Bećir Omeragić",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "CH",
+          "age": 24,
+          "value": 10.2,
+          "prevClub": "Montpellier HSC",
+          "career": [
+            "Montpellier HSC",
+            "FC Basel"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 47,
+            "PAS": 66,
+            "DRI": 63,
+            "DEF": 77,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "sui_bas_daniliuc",
+          "name": "Flavius Daniliuc",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "AT",
+          "age": 25,
+          "value": 6.8,
+          "prevClub": "Salernitana",
+          "career": [
+            "Salernitana",
+            "FC Basel"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 64,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sui_bas_vouilloz",
+          "name": "Nicolas Vouilloz",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "CH",
+          "age": 25,
+          "value": 5.2,
+          "prevClub": "Servette FC",
+          "career": [
+            "Servette FC",
+            "FC Basel"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 46,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sui_bas_tsunemoto",
+          "name": "Keigo Tsunemoto",
+          "ovr": 75,
+          "pos": "RB",
+          "alt": [],
+          "nation": "JP",
+          "age": 28,
+          "value": 5.2,
+          "prevClub": "Servette FC",
+          "career": [
+            "Servette FC",
+            "FC Basel"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 57,
+            "PAS": 73,
+            "DRI": 73,
+            "DEF": 73,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sui_bas_ruegg",
+          "name": "Kevin Rüegg",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "CH",
+          "age": 28,
+          "value": 3.2,
+          "prevClub": "Hellas Verona",
+          "career": [
+            "Hellas Verona",
+            "FC Basel"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 58,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_bas_cisse",
+          "name": "Moussa Cissé",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "FR",
+          "age": 23,
+          "value": 4.8,
+          "prevClub": "VfB Stuttgart",
+          "career": [
+            "VfB Stuttgart",
+            "FC Basel"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 56,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_bas_shaqiri",
+          "name": "Xherdan Shaqiri",
+          "ovr": 79,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "CH",
+          "age": 35,
+          "value": 5.0,
+          "prevClub": "Chicago Fire",
+          "career": [
+            "Chicago Fire",
+            "FC Basel"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 79,
+            "PAS": 79,
+            "DRI": 84,
+            "DEF": 55,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sui_bas_metinho",
+          "name": "Metinho",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "CD",
+          "age": 23,
+          "value": 6.0,
+          "prevClub": "Troyes",
+          "career": [
+            "Troyes",
+            "FC Basel"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 67,
+            "PAS": 76,
+            "DRI": 74,
+            "DEF": 68,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sui_bas_sigua",
+          "name": "Gabriel Sigua",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "GE",
+          "age": 21,
+          "value": 5.4,
+          "prevClub": "Dinamo Tbilisi",
+          "career": [
+            "Dinamo Tbilisi",
+            "FC Basel"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 65,
+            "PAS": 76,
+            "DRI": 72,
+            "DEF": 68,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_bas_thorell",
+          "name": "Ludwig Małachowski Thorell",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [],
+          "nation": "SE",
+          "age": 21,
+          "value": 4.3,
+          "prevClub": "Mjällby AIF",
+          "career": [
+            "Mjällby AIF",
+            "FC Basel"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 64,
+            "PAS": 75,
+            "DRI": 71,
+            "DEF": 67,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sui_bas_otele",
+          "name": "Philip Otele",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "NG",
+          "age": 27,
+          "value": 7.6,
+          "prevClub": "Al-Wahda",
+          "career": [
+            "Al-Wahda",
+            "FC Basel"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 77,
+            "DEF": 50,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sui_bas_olaigbe",
+          "name": "Kazeem Olaigbe",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "BE",
+          "age": 23,
+          "value": 6.7,
+          "prevClub": "Cercle Brugge",
+          "career": [
+            "Cercle Brugge",
+            "FC Basel"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 73,
+            "PAS": 70,
+            "DRI": 80,
+            "DEF": 45,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "sui_bas_celar",
+          "name": "Žan Celar",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SI",
+          "age": 27,
+          "value": 7.6,
+          "prevClub": "Queens Park Rangers",
+          "career": [
+            "Queens Park Rangers",
+            "FC Basel"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 78,
+            "PAS": 65,
+            "DRI": 75,
+            "DEF": 40,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sui_bas_traore",
+          "name": "Bénie Traoré",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "CI",
+          "age": 24,
+          "value": 8.7,
+          "prevClub": "Sheffield United",
+          "career": [
+            "Sheffield United",
+            "FC Basel"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 74,
+            "PAS": 71,
+            "DRI": 81,
+            "DEF": 46,
+            "PHY": 67
+          }
+        }
+      ]
+    },
+    {
+      "code": "SUI_LUG",
+      "name": "FC Lugano",
+      "short": "LUG",
+      "league": "SUI_1",
+      "country": "SUI",
+      "primary": "#000000",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 21.0,
+      "budget": 15.0,
+      "players": [
+        {
+          "id": "sui_lug_ballmoos",
+          "name": "David von Ballmoos",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CH",
+          "age": 31,
+          "value": 2.3,
+          "prevClub": "BSC Young Boys",
+          "career": [
+            "BSC Young Boys",
+            "FC Lugano"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 45,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sui_lug_papadopoulos",
+          "name": "Antonios Papadopoulos",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DE",
+          "age": 27,
+          "value": 6.8,
+          "prevClub": "Borussia Dortmund",
+          "career": [
+            "Borussia Dortmund",
+            "FC Lugano"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 64,
+            "DEF": 76,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "sui_lug_delcroix",
+          "name": "Hannes Delcroix",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BE",
+          "age": 27,
+          "value": 5.2,
+          "prevClub": "Burnley",
+          "career": [
+            "Burnley",
+            "FC Lugano"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 47,
+            "PAS": 62,
+            "DRI": 63,
+            "DEF": 75,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "sui_lug_mai",
+          "name": "Lars Lukas Mai",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 26,
+          "value": 5.2,
+          "prevClub": "Werder Bremen",
+          "career": [
+            "Werder Bremen",
+            "FC Lugano"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 64,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "sui_lug_zanotti",
+          "name": "Mattia Zanotti",
+          "ovr": 76,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "IT",
+          "age": 23,
+          "value": 10.2,
+          "prevClub": "Inter",
+          "career": [
+            "Inter",
+            "FC Lugano"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 59,
+            "PAS": 73,
+            "DRI": 75,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sui_lug_alioski",
+          "name": "Ezgjan Alioski",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "MK",
+          "age": 34,
+          "value": 1.2,
+          "prevClub": "Al-Ahli",
+          "career": [
+            "Al-Ahli",
+            "FC Lugano"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 72,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sui_lug_grgic",
+          "name": "Anto Grgić",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "CH",
+          "age": 30,
+          "value": 5.2,
+          "prevClub": "FC Sion",
+          "career": [
+            "FC Sion",
+            "FC Lugano"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 61,
+            "PAS": 76,
+            "DRI": 70,
+            "DEF": 75,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "sui_lug_bislimi",
+          "name": "Uran Bislimi",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "CH",
+          "age": 27,
+          "value": 8.9,
+          "prevClub": "FC Schaffhausen",
+          "career": [
+            "FC Schaffhausen",
+            "FC Lugano"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 72,
+            "PAS": 75,
+            "DRI": 79,
+            "DEF": 67,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sui_lug_kendouci",
+          "name": "Ahmed Kendouci",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DZ",
+          "age": 27,
+          "value": 6.8,
+          "prevClub": "Al Ahly",
+          "career": [
+            "Al Ahly",
+            "FC Lugano"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 71,
+            "PAS": 74,
+            "DRI": 78,
+            "DEF": 66,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sui_lug_santos",
+          "name": "Daniel Dos Santos",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "CH",
+          "age": 24,
+          "value": 6.7,
+          "prevClub": "FC Thun",
+          "career": [
+            "FC Thun",
+            "FC Lugano"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 70,
+            "PAS": 78,
+            "DRI": 75,
+            "DEF": 54,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "sui_lug_cimignani",
+          "name": "Yanis Cimignani",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "FR",
+          "age": 24,
+          "value": 6.7,
+          "prevClub": "AC Ajaccio",
+          "career": [
+            "AC Ajaccio",
+            "FC Lugano"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 70,
+            "PAS": 73,
+            "DRI": 77,
+            "DEF": 48,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "sui_lug_steffen",
+          "name": "Renato Steffen",
+          "ovr": 76,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "CH",
+          "age": 35,
+          "value": 2.4,
+          "prevClub": "VfL Wolfsburg",
+          "career": [
+            "VfL Wolfsburg",
+            "FC Lugano"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 73,
+            "PAS": 74,
+            "DRI": 80,
+            "DEF": 49,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sui_lug_behrens",
+          "name": "Kevin Behrens",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DE",
+          "age": 35,
+          "value": 1.8,
+          "prevClub": "VfL Wolfsburg",
+          "career": [
+            "VfL Wolfsburg",
+            "FC Lugano"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 76,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 42,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "sui_lug_ajeti",
+          "name": "Albian Ajeti",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CH",
+          "age": 29,
+          "value": 3.6,
+          "prevClub": "FC Basel",
+          "career": [
+            "FC Basel",
+            "FC Lugano"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 77,
+            "PAS": 62,
+            "DRI": 74,
+            "DEF": 37,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sui_lug_cassano",
+          "name": "Claudio Cassano",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "IT",
+          "age": 23,
+          "value": 4.3,
+          "prevClub": "Chicago Fire",
+          "career": [
+            "Chicago Fire",
+            "FC Lugano"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 67,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 47,
+            "PHY": 64
+          }
+        }
+      ]
+    },
+    {
+      "code": "SUI_SER",
+      "name": "Servette FC",
+      "short": "SER",
+      "league": "SUI_1",
+      "country": "SUI",
+      "primary": "#800020",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 20.5,
+      "budget": 14.0,
+      "players": [
+        {
+          "id": "sui_ser_frick",
+          "name": "Jérémy Frick",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CH",
+          "age": 33,
+          "value": 1.8,
+          "prevClub": "Olympique Lyonnais",
+          "career": [
+            "Olympique Lyonnais",
+            "Servette FC"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 70,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 44,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sui_ser_rouiller",
+          "name": "Steve Rouiller",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CH",
+          "age": 36,
+          "value": 1.6,
+          "prevClub": "FC Lugano",
+          "career": [
+            "FC Lugano",
+            "Servette FC"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 45,
+            "PAS": 66,
+            "DRI": 61,
+            "DEF": 76,
+            "PHY": 82
+          }
+        },
+        {
+          "id": "sui_ser_bronn",
+          "name": "Dylan Bronn",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 31,
+          "value": 2.2,
+          "prevClub": "Salernitana",
+          "career": [
+            "Salernitana",
+            "Servette FC"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 44,
+            "PAS": 65,
+            "DRI": 60,
+            "DEF": 75,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "sui_ser_severin",
+          "name": "Yoan Severin",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "FR",
+          "age": 29,
+          "value": 4.0,
+          "prevClub": "Zulte Waregem",
+          "career": [
+            "Zulte Waregem",
+            "Servette FC"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 45,
+            "PAS": 64,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "sui_ser_mazikou",
+          "name": "Bradley Mazikou",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [],
+          "nation": "FR",
+          "age": 30,
+          "value": 4.0,
+          "prevClub": "Aris Thessaloniki",
+          "career": [
+            "Aris Thessaloniki",
+            "Servette FC"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 59,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sui_ser_mendes",
+          "name": "Houboulang Mendes",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "GN",
+          "age": 28,
+          "value": 3.2,
+          "prevClub": "UD Almería",
+          "career": [
+            "UD Almería",
+            "Servette FC"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 55,
+            "PAS": 71,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sui_ser_cognat",
+          "name": "Timothé Cognat",
+          "ovr": 77,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 28,
+          "value": 8.8,
+          "prevClub": "Olympique Lyonnais",
+          "career": [
+            "Olympique Lyonnais",
+            "Servette FC"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 70,
+            "PAS": 79,
+            "DRI": 77,
+            "DEF": 71,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sui_ser_stevanovic",
+          "name": "Miroslav Stevanović",
+          "ovr": 77,
+          "pos": "RM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "BA",
+          "age": 36,
+          "value": 2.8,
+          "prevClub": "Željezničar",
+          "career": [
+            "Željezničar",
+            "Servette FC"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 74,
+            "PAS": 75,
+            "DRI": 81,
+            "DEF": 50,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_ser_fomba",
+          "name": "Lamine Fomba",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 28,
+          "value": 3.2,
+          "prevClub": "AS Saint-Étienne",
+          "career": [
+            "AS Saint-Étienne",
+            "Servette FC"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 59,
+            "PAS": 74,
+            "DRI": 68,
+            "DEF": 73,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sui_ser_douline",
+          "name": "David Douline",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [],
+          "nation": "FR",
+          "age": 33,
+          "value": 1.8,
+          "prevClub": "Rodez AF",
+          "career": [
+            "Rodez AF",
+            "Servette FC"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 59,
+            "PAS": 74,
+            "DRI": 68,
+            "DEF": 73,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sui_ser_karlsson",
+          "name": "Jesper Karlsson",
+          "ovr": 76,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "SE",
+          "age": 28,
+          "value": 7.6,
+          "prevClub": "Bologna",
+          "career": [
+            "Bologna",
+            "Servette FC"
+          ],
+          "stats": {
+            "PAC": 86,
+            "SHO": 71,
+            "PAS": 76,
+            "DRI": 78,
+            "DEF": 51,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sui_ser_kutesa",
+          "name": "Dereck Kutesa",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "CH",
+          "age": 29,
+          "value": 5.8,
+          "prevClub": "Stade de Reims",
+          "career": [
+            "Stade de Reims",
+            "Servette FC"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 74,
+            "PAS": 71,
+            "DRI": 81,
+            "DEF": 46,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sui_ser_fofana",
+          "name": "David Datro Fofana",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CI",
+          "age": 23,
+          "value": 8.7,
+          "prevClub": "Chelsea",
+          "career": [
+            "Chelsea",
+            "Servette FC"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 78,
+            "PAS": 65,
+            "DRI": 75,
+            "DEF": 40,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sui_ser_mraz",
+          "name": "Samuel Mráz",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SK",
+          "age": 29,
+          "value": 4.5,
+          "prevClub": "Motor Lublin",
+          "career": [
+            "Motor Lublin",
+            "Servette FC"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 74,
+            "PAS": 67,
+            "DRI": 71,
+            "DEF": 42,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "sui_ser_lambourde",
+          "name": "Mathis Lambourde",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "FR",
+          "age": 20,
+          "value": 4.8,
+          "prevClub": "Hellas Verona",
+          "career": [
+            "Hellas Verona",
+            "Servette FC"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "SUI_THU",
+      "name": "FC Thun",
+      "short": "THU",
+      "league": "SUI_1",
+      "country": "SUI",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 11.0,
+      "budget": 9.5,
+      "players": [
+        {
+          "id": "sui_thu_steffen",
+          "name": "Niklas Steffen",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CH",
+          "age": 25,
+          "value": 2.7,
+          "prevClub": "FC Basel",
+          "career": [
+            "FC Basel",
+            "FC Thun"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 71,
+            "PAS": 67,
+            "DRI": 75,
+            "DEF": 46,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_thu_burki",
+          "name": "Marco Bürki",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CH",
+          "age": 33,
+          "value": 1.8,
+          "prevClub": "FC Luzern",
+          "career": [
+            "FC Luzern",
+            "FC Thun"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 43,
+            "PAS": 64,
+            "DRI": 59,
+            "DEF": 74,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "sui_thu_bamert",
+          "name": "Jan Bamert",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CH",
+          "age": 28,
+          "value": 3.2,
+          "prevClub": "FC Sion",
+          "career": [
+            "FC Sion",
+            "FC Thun"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 47,
+            "PAS": 60,
+            "DRI": 63,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sui_thu_burgy",
+          "name": "Nicolas Bürgy",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CH",
+          "age": 31,
+          "value": 1.4,
+          "prevClub": "Viborg FF",
+          "career": [
+            "Viborg FF",
+            "FC Thun"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 44,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 73,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sui_thu_dahler",
+          "name": "Lucien Dähler",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "CH",
+          "age": 25,
+          "value": 3.4,
+          "prevClub": "FC Thun Youth",
+          "career": [
+            "FC Thun Youth",
+            "FC Thun"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 54,
+            "PAS": 70,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_thu_fehr",
+          "name": "Fabio Fehr",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "CH",
+          "age": 26,
+          "value": 2.6,
+          "prevClub": "FC Vaduz",
+          "career": [
+            "FC Vaduz",
+            "FC Thun"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 56,
+            "PAS": 66,
+            "DRI": 72,
+            "DEF": 69,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "sui_thu_roth",
+          "name": "Justin Roth",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "CH",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "FC Thun Youth",
+          "career": [
+            "FC Thun Youth",
+            "FC Thun"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 58,
+            "PAS": 73,
+            "DRI": 67,
+            "DEF": 72,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sui_thu_reichmuth",
+          "name": "Nils Reichmuth",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "CH",
+          "age": 24,
+          "value": 5.4,
+          "prevClub": "FC Zürich",
+          "career": [
+            "FC Zürich",
+            "FC Thun"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 70,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 52,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "sui_thu_maier",
+          "name": "Nico Maier",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "CH",
+          "age": 26,
+          "value": 3.8,
+          "prevClub": "BSC Young Boys",
+          "career": [
+            "BSC Young Boys",
+            "FC Thun"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 72,
+            "PAS": 72,
+            "DRI": 77,
+            "DEF": 48,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "sui_thu_strannegard",
+          "name": "Tom Strannegård",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "SE",
+          "age": 24,
+          "value": 3.8,
+          "prevClub": "AIK",
+          "career": [
+            "AIK",
+            "FC Thun"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 64,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sui_thu_zoukit",
+          "name": "Nassim Zoukit",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "CH",
+          "age": 25,
+          "value": 2.6,
+          "prevClub": "Étoile Carouge",
+          "career": [
+            "Étoile Carouge",
+            "FC Thun"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 65,
+            "PAS": 72,
+            "DRI": 72,
+            "DEF": 64,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sui_thu_labeau",
+          "name": "Brighton Labeau",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FR",
+          "age": 30,
+          "value": 3.6,
+          "prevClub": "EA Guingamp",
+          "career": [
+            "EA Guingamp",
+            "FC Thun"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 75,
+            "PAS": 64,
+            "DRI": 72,
+            "DEF": 39,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sui_thu_christoffersson",
+          "name": "Noah Christoffersson",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SE",
+          "age": 27,
+          "value": 3.8,
+          "prevClub": "Torns IF",
+          "career": [
+            "Torns IF",
+            "FC Thun"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 73,
+            "PAS": 64,
+            "DRI": 70,
+            "DEF": 39,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sui_thu_dursun",
+          "name": "Furkan Dursun",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AT",
+          "age": 21,
+          "value": 3.8,
+          "prevClub": "Rapid Wien",
+          "career": [
+            "Rapid Wien",
+            "FC Thun"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 73,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 37,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "SUI_FCZ",
+      "name": "FC Zürich",
+      "short": "FCZ",
+      "league": "SUI_1",
+      "country": "SUI",
+      "primary": "#004B9B",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 13.5,
+      "budget": 11.0,
+      "players": [
+        {
+          "id": "sui_fcz_lindner",
+          "name": "Heinz Lindner",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 36,
+          "value": 0.8,
+          "prevClub": "FC Sion",
+          "career": [
+            "FC Sion",
+            "FC Zürich"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 44,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sui_fcz_kamberi",
+          "name": "Lindrit Kamberi",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "CH",
+          "age": 27,
+          "value": 4.2,
+          "prevClub": "FC Winterthur",
+          "career": [
+            "FC Winterthur",
+            "FC Zürich"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 44,
+            "PAS": 63,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "sui_fcz_hack",
+          "name": "Alexander Hack",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 33,
+          "value": 1.4,
+          "prevClub": "Al-Qadsiah",
+          "career": [
+            "Al-Qadsiah",
+            "FC Zürich"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 44,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 73,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sui_fcz_segura",
+          "name": "Jorge Segura",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CO",
+          "age": 29,
+          "value": 3.2,
+          "prevClub": "Lokomotiv Plovdiv",
+          "career": [
+            "Lokomotiv Plovdiv",
+            "FC Zürich"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 45,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 74,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "sui_fcz_comenencia",
+          "name": "Livano Comenencia",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NL",
+          "age": 22,
+          "value": 4.8,
+          "prevClub": "Juventus Next Gen",
+          "career": [
+            "Juventus Next Gen",
+            "FC Zürich"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 56,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_fcz_kablan",
+          "name": "Chris Kablan",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "CH",
+          "age": 32,
+          "value": 1.1,
+          "prevClub": "FC Lausanne-Sport",
+          "career": [
+            "FC Lausanne-Sport",
+            "FC Zürich"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_fcz_krasniqi",
+          "name": "Bledian Krasniqi",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "XK",
+          "age": 25,
+          "value": 6.8,
+          "prevClub": "FC Wil",
+          "career": [
+            "FC Wil",
+            "FC Zürich"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 77,
+            "DEF": 67,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sui_fcz_berisha",
+          "name": "Valon Berisha",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "XK",
+          "age": 33,
+          "value": 1.8,
+          "prevClub": "LASK",
+          "career": [
+            "LASK",
+            "FC Zürich"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 65,
+            "PAS": 76,
+            "DRI": 72,
+            "DEF": 68,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sui_fcz_reichmuth",
+          "name": "Miguel Reichmuth",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "CH",
+          "age": 23,
+          "value": 3.8,
+          "prevClub": "FC Zürich Youth",
+          "career": [
+            "FC Zürich Youth",
+            "FC Zürich"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 64,
+            "PAS": 75,
+            "DRI": 71,
+            "DEF": 67,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sui_fcz_giusto",
+          "name": "Nevio Di Giusto",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [],
+          "nation": "CH",
+          "age": 21,
+          "value": 3.8,
+          "prevClub": "FC Zürich Youth",
+          "career": [
+            "FC Zürich Youth",
+            "FC Zürich"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 69,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 49,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "sui_fcz_emmanuel",
+          "name": "Umeh Emmanuel",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "NG",
+          "age": 22,
+          "value": 5.4,
+          "prevClub": "Botev Plovdiv",
+          "career": [
+            "Botev Plovdiv",
+            "FC Zürich"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 46,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "sui_fcz_keny",
+          "name": "Philippe Kény",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SN",
+          "age": 27,
+          "value": 4.7,
+          "prevClub": "İstanbul Başakşehir",
+          "career": [
+            "İstanbul Başakşehir",
+            "FC Zürich"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 73,
+            "PAS": 66,
+            "DRI": 70,
+            "DEF": 41,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sui_fcz_spadanuda",
+          "name": "Kevin Spadanuda",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "CH",
+          "age": 29,
+          "value": 2.9,
+          "prevClub": "FC Luzern",
+          "career": [
+            "FC Luzern",
+            "FC Zürich"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 71,
+            "PAS": 68,
+            "DRI": 78,
+            "DEF": 43,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "sui_fcz_reverson",
+          "name": "Damienus Reverson",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NL",
+          "age": 23,
+          "value": 3.4,
+          "prevClub": "Jong AZ",
+          "career": [
+            "Jong AZ",
+            "FC Zürich"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 71,
+            "PAS": 64,
+            "DRI": 68,
+            "DEF": 39,
+            "PHY": 73
+          }
+        }
+      ]
+    },
+    {
+      "code": "SUI_STG",
+      "name": "FC St. Gallen",
+      "short": "STG",
+      "league": "SUI_1",
+      "country": "SUI",
+      "primary": "#008244",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 14.0,
+      "budget": 10.5,
+      "players": [
+        {
+          "id": "sui_stg_zigi",
+          "name": "Lawrence Ati-Zigi",
+          "ovr": 76,
+          "pos": "GK",
+          "alt": [],
+          "nation": "GH",
+          "age": 30,
+          "value": 5.4,
+          "prevClub": "FC Sochaux",
+          "career": [
+            "FC Sochaux",
+            "FC St. Gallen"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 75,
+            "PAS": 71,
+            "DRI": 79,
+            "DEF": 47,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sui_stg_ambrosius",
+          "name": "Stephan Ambrosius",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "GH",
+          "age": 27,
+          "value": 5.2,
+          "prevClub": "Hamburger SV",
+          "career": [
+            "Hamburger SV",
+            "FC St. Gallen"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 46,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 75,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "sui_stg_stanic",
+          "name": "Jozo Stanić",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "HR",
+          "age": 27,
+          "value": 4.2,
+          "prevClub": "FC Augsburg",
+          "career": [
+            "FC Augsburg",
+            "FC St. Gallen"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 46,
+            "PAS": 61,
+            "DRI": 62,
+            "DEF": 74,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sui_stg_vandermersch",
+          "name": "Hugo Vandermersch",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "FR",
+          "age": 27,
+          "value": 4.2,
+          "prevClub": "SM Caen",
+          "career": [
+            "SM Caen",
+            "FC St. Gallen"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 55,
+            "PAS": 71,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sui_stg_okoroji",
+          "name": "Chima Okoroji",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "ENG",
+          "age": 29,
+          "value": 3.2,
+          "prevClub": "SV Sandhausen",
+          "career": [
+            "SV Sandhausen",
+            "FC St. Gallen"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 57,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sui_stg_bekel",
+          "name": "Colin Kleine-Bekel",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 23,
+          "value": 3.8,
+          "prevClub": "Holstein Kiel",
+          "career": [
+            "Holstein Kiel",
+            "FC St. Gallen"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 43,
+            "PAS": 62,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sui_stg_gortler",
+          "name": "Lukas Görtler",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DE",
+          "age": 32,
+          "value": 3.8,
+          "prevClub": "FC Utrecht",
+          "career": [
+            "FC Utrecht",
+            "FC St. Gallen"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 69,
+            "PAS": 78,
+            "DRI": 76,
+            "DEF": 70,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sui_stg_witzig",
+          "name": "Christian Witzig",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "LM"
+          ],
+          "nation": "CH",
+          "age": 25,
+          "value": 7.6,
+          "prevClub": "St. Gallen Youth",
+          "career": [
+            "St. Gallen Youth",
+            "FC St. Gallen"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 74,
+            "PAS": 76,
+            "DRI": 79,
+            "DEF": 52,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "sui_stg_fazliji",
+          "name": "Betim Fazliji",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "XK",
+          "age": 27,
+          "value": 4.2,
+          "prevClub": "FC St. Pauli",
+          "career": [
+            "FC St. Pauli",
+            "FC St. Gallen"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 62,
+            "PAS": 71,
+            "DRI": 71,
+            "DEF": 73,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sui_stg_daschner",
+          "name": "Lukas Daschner",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "ST"
+          ],
+          "nation": "DE",
+          "age": 28,
+          "value": 3.6,
+          "prevClub": "VfL Bochum",
+          "career": [
+            "VfL Bochum",
+            "FC St. Gallen"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 72,
+            "PAS": 74,
+            "DRI": 77,
+            "DEF": 50,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "sui_stg_boukhalfa",
+          "name": "Carlo Boukhalfa",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DE",
+          "age": 27,
+          "value": 3.4,
+          "prevClub": "FC St. Pauli",
+          "career": [
+            "FC St. Pauli",
+            "FC St. Gallen"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 66,
+            "PAS": 73,
+            "DRI": 73,
+            "DEF": 65,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sui_stg_csoboth",
+          "name": "Kevin Csoboth",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "HU",
+          "age": 26,
+          "value": 5.9,
+          "prevClub": "Újpest FC",
+          "career": [
+            "Újpest FC",
+            "FC St. Gallen"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 73,
+            "PAS": 70,
+            "DRI": 80,
+            "DEF": 45,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "sui_stg_balde",
+          "name": "Aliou Baldé",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "GN",
+          "age": 23,
+          "value": 5.4,
+          "prevClub": "OGC Nice",
+          "career": [
+            "OGC Nice",
+            "FC St. Gallen"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 72,
+            "PAS": 69,
+            "DRI": 79,
+            "DEF": 44,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "sui_stg_efekele",
+          "name": "Malamine Efekele",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "FR",
+          "age": 22,
+          "value": 4.3,
+          "prevClub": "AS Monaco",
+          "career": [
+            "AS Monaco",
+            "FC St. Gallen"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 45,
+            "PHY": 64
+          }
+        }
+      ]
+    },
+    {
+      "code": "SUI_LUZ",
+      "name": "FC Luzern",
+      "short": "LUZ",
+      "league": "SUI_1",
+      "country": "SUI",
+      "primary": "#0047AB",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 10.0,
+      "budget": 8.5,
+      "players": [
+        {
+          "id": "sui_luz_letica",
+          "name": "Karlo Letica",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "HR",
+          "age": 29,
+          "value": 2.6,
+          "prevClub": "FC Lausanne-Sport",
+          "career": [
+            "FC Lausanne-Sport",
+            "FC Luzern"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 73,
+            "PAS": 67,
+            "DRI": 77,
+            "DEF": 46,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sui_luz_knezevic",
+          "name": "Stefan Knežević",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CH",
+          "age": 30,
+          "value": 3.2,
+          "prevClub": "Sporting Charleroi",
+          "career": [
+            "Sporting Charleroi",
+            "FC Luzern"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 45,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 74,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "sui_luz_fernandes",
+          "name": "Ruben Fernandes",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PT",
+          "age": 40,
+          "value": 0.8,
+          "prevClub": "Gil Vicente",
+          "career": [
+            "Gil Vicente",
+            "FC Luzern"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 46,
+            "PAS": 59,
+            "DRI": 62,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sui_luz_dorn",
+          "name": "Pius Dorn",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "DE",
+          "age": 30,
+          "value": 4.0,
+          "prevClub": "FC Thun",
+          "career": [
+            "FC Thun",
+            "FC Luzern"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 55,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sui_luz_luthi",
+          "name": "Loïc Lüthi",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CH",
+          "age": 23,
+          "value": 3.0,
+          "prevClub": "SC Kriens",
+          "career": [
+            "SC Kriens",
+            "FC Luzern"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 58,
+            "DRI": 61,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sui_luz_freimann",
+          "name": "Bung Meng Freimann",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "CH",
+          "age": 21,
+          "value": 4.3,
+          "prevClub": "FC Luzern Youth",
+          "career": [
+            "FC Luzern Youth",
+            "FC Luzern"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sui_luz_bertone",
+          "name": "Leonardo Bertone",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "CH",
+          "age": 32,
+          "value": 1.8,
+          "prevClub": "FC Thun",
+          "career": [
+            "FC Thun",
+            "FC Luzern"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 63,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 73,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sui_luz_owusu",
+          "name": "Tyron Owusu",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "CH",
+          "age": 23,
+          "value": 4.8,
+          "prevClub": "FC Luzern Youth",
+          "career": [
+            "FC Luzern Youth",
+            "FC Luzern"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 66,
+            "PAS": 75,
+            "DRI": 73,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_luz_giusto",
+          "name": "Matteo Di Giusto",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "CH",
+          "age": 26,
+          "value": 5.9,
+          "prevClub": "FC Winterthur",
+          "career": [
+            "FC Winterthur",
+            "FC Luzern"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 75,
+            "DRI": 78,
+            "DEF": 51,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "sui_luz_winkler",
+          "name": "Levin Winkler",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "RB"
+          ],
+          "nation": "CH",
+          "age": 23,
+          "value": 3.8,
+          "prevClub": "FC Basel",
+          "career": [
+            "FC Basel",
+            "FC Luzern"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 65,
+            "PAS": 74,
+            "DRI": 72,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sui_luz_grbic",
+          "name": "Adrian Grbić",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AT",
+          "age": 30,
+          "value": 4.5,
+          "prevClub": "FC Lorient",
+          "career": [
+            "FC Lorient",
+            "FC Luzern"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 75,
+            "PAS": 66,
+            "DRI": 72,
+            "DEF": 41,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sui_luz_villiger",
+          "name": "Lars Villiger",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CH",
+          "age": 23,
+          "value": 5.4,
+          "prevClub": "FC Luzern Youth",
+          "career": [
+            "FC Luzern Youth",
+            "FC Luzern"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 76,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 38,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sui_luz_mikolajewski",
+          "name": "Daniel Mikołajewski",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "PL",
+          "age": 20,
+          "value": 3.0,
+          "prevClub": "Parma",
+          "career": [
+            "Parma",
+            "FC Luzern"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 70,
+            "PAS": 63,
+            "DRI": 67,
+            "DEF": 38,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "SUI_LAU",
+      "name": "FC Lausanne-Sport",
+      "short": "LAU",
+      "league": "SUI_1",
+      "country": "SUI",
+      "primary": "#0033A0",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 8.5,
+      "budget": 9.0,
+      "players": [
+        {
+          "id": "sui_lau_castella",
+          "name": "Thomas Castella",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CH",
+          "age": 33,
+          "value": 1.2,
+          "prevClub": "Neuchâtel Xamax",
+          "career": [
+            "Neuchâtel Xamax",
+            "FC Lausanne-Sport"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 72,
+            "PAS": 66,
+            "DRI": 76,
+            "DEF": 43,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sui_lau_sow",
+          "name": "Karim Sow",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CH",
+          "age": 23,
+          "value": 4.8,
+          "prevClub": "BSC Young Boys",
+          "career": [
+            "BSC Young Boys",
+            "FC Lausanne-Sport"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 47,
+            "PAS": 60,
+            "DRI": 63,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sui_lau_kinkoue",
+          "name": "Étienne Youté Kinkoué",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 24,
+          "value": 6.0,
+          "prevClub": "Le Havre AC",
+          "career": [
+            "Le Havre AC",
+            "FC Lausanne-Sport"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 46,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sui_lau_cozza",
+          "name": "Nicolas Cozza",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [],
+          "nation": "FR",
+          "age": 27,
+          "value": 5.2,
+          "prevClub": "VfL Wolfsburg",
+          "career": [
+            "VfL Wolfsburg",
+            "FC Lausanne-Sport"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 59,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sui_lau_soppy",
+          "name": "Brandon Soppy",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "FR",
+          "age": 24,
+          "value": 4.8,
+          "prevClub": "Atalanta",
+          "career": [
+            "Atalanta",
+            "FC Lausanne-Sport"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 58,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 71,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sui_lau_poaty",
+          "name": "Morgan Poaty",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [],
+          "nation": "FR",
+          "age": 29,
+          "value": 2.6,
+          "prevClub": "RFC Seraing",
+          "career": [
+            "RFC Seraing",
+            "FC Lausanne-Sport"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 56,
+            "PAS": 68,
+            "DRI": 72,
+            "DEF": 70,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_lau_custodio",
+          "name": "Olivier Custodio",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "CH",
+          "age": 31,
+          "value": 1.8,
+          "prevClub": "FC Lugano",
+          "career": [
+            "FC Lugano",
+            "FC Lausanne-Sport"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 60,
+            "PAS": 73,
+            "DRI": 69,
+            "DEF": 73,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sui_lau_blin",
+          "name": "Alexis Blin",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 30,
+          "value": 4.0,
+          "prevClub": "Palermo",
+          "career": [
+            "Palermo",
+            "FC Lausanne-Sport"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 74,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "sui_lau_koindredi",
+          "name": "Koba Koindredi",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "FR",
+          "age": 25,
+          "value": 5.2,
+          "prevClub": "Sporting CP",
+          "career": [
+            "Sporting CP",
+            "FC Lausanne-Sport"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 68,
+            "PAS": 75,
+            "DRI": 75,
+            "DEF": 67,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sui_lau_mollet",
+          "name": "Florent Mollet",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 35,
+          "value": 1.4,
+          "prevClub": "FC Nantes",
+          "career": [
+            "FC Nantes",
+            "FC Lausanne-Sport"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 72,
+            "PAS": 76,
+            "DRI": 77,
+            "DEF": 52,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "sui_lau_beloko",
+          "name": "Nicky Beloko",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [],
+          "nation": "CH",
+          "age": 26,
+          "value": 4.2,
+          "prevClub": "FC Luzern",
+          "career": [
+            "FC Luzern",
+            "FC Lausanne-Sport"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 64,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_lau_ajdini",
+          "name": "Alban Ajdini",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "XK",
+          "age": 27,
+          "value": 3.8,
+          "prevClub": "FC Stade-Lausanne-Ouchy",
+          "career": [
+            "FC Stade-Lausanne-Ouchy",
+            "FC Lausanne-Sport"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 45,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "sui_lau_molebe",
+          "name": "Enzo Molebe",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "FR",
+          "age": 19,
+          "value": 3.8,
+          "prevClub": "Olympique Lyonnais",
+          "career": [
+            "Olympique Lyonnais",
+            "FC Lausanne-Sport"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 73,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 37,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "SUI_GCZ",
+      "name": "Grasshopper Club Zürich",
+      "short": "GCZ",
+      "league": "SUI_1",
+      "country": "SUI",
+      "primary": "#004B9B",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 7.5,
+      "budget": 7.5,
+      "players": [
+        {
+          "id": "sui_gcz_hammel",
+          "name": "Justin Hammel",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CH",
+          "age": 26,
+          "value": 4.2,
+          "prevClub": "FC Stade-Lausanne-Ouchy",
+          "career": [
+            "FC Stade-Lausanne-Ouchy",
+            "Grasshopper Club Zürich"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 70,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 47,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sui_gcz_arigoni",
+          "name": "Allan Arigoni",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "CH",
+          "age": 28,
+          "value": 2.6,
+          "prevClub": "FC Lugano",
+          "career": [
+            "FC Lugano",
+            "Grasshopper Club Zürich"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 56,
+            "PAS": 68,
+            "DRI": 72,
+            "DEF": 70,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_gcz_ullmann",
+          "name": "Maximilian Ullmann",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "AT",
+          "age": 30,
+          "value": 2.6,
+          "prevClub": "Wolfsberger AC",
+          "career": [
+            "Wolfsberger AC",
+            "Grasshopper Club Zürich"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 57,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sui_gcz_diaby",
+          "name": "Abdoulaye Diaby",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ML",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "FC St. Gallen",
+          "career": [
+            "FC St. Gallen",
+            "Grasshopper Club Zürich"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sui_gcz_pllana",
+          "name": "Bujar Pllana",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "XK",
+          "age": 25,
+          "value": 2.6,
+          "prevClub": "Lechia Gdańsk",
+          "career": [
+            "Lechia Gdańsk",
+            "Grasshopper Club Zürich"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 59,
+            "DRI": 60,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sui_gcz_abrashi",
+          "name": "Amir Abrashi",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AL",
+          "age": 36,
+          "value": 0.8,
+          "prevClub": "SC Freiburg",
+          "career": [
+            "SC Freiburg",
+            "Grasshopper Club Zürich"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 61,
+            "PAS": 70,
+            "DRI": 70,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sui_gcz_morandi",
+          "name": "Giotto Morandi",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "CH",
+          "age": 27,
+          "value": 7.6,
+          "prevClub": "Grasshopper Youth",
+          "career": [
+            "Grasshopper Youth",
+            "Grasshopper Club Zürich"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 73,
+            "PAS": 77,
+            "DRI": 78,
+            "DEF": 53,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sui_gcz_goudmijn",
+          "name": "Kenzo Goudmijn",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NL",
+          "age": 24,
+          "value": 4.8,
+          "prevClub": "Derby County",
+          "career": [
+            "Derby County",
+            "Grasshopper Club Zürich"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 67,
+            "PAS": 74,
+            "DRI": 74,
+            "DEF": 66,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_gcz_clemente",
+          "name": "Óscar Clemente",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "LM"
+          ],
+          "nation": "ES",
+          "age": 27,
+          "value": 3.8,
+          "prevClub": "Levante UD",
+          "career": [
+            "Levante UD",
+            "Grasshopper Club Zürich"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 73,
+            "DRI": 76,
+            "DEF": 49,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "sui_gcz_muci",
+          "name": "Nikolas Muci",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CH",
+          "age": 23,
+          "value": 5.4,
+          "prevClub": "FC Lugano",
+          "career": [
+            "FC Lugano",
+            "Grasshopper Club Zürich"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 76,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 38,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sui_gcz_jun",
+          "name": "Lee Young-jun",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "KR",
+          "age": 23,
+          "value": 4.3,
+          "prevClub": "Suwon FC",
+          "career": [
+            "Suwon FC",
+            "Grasshopper Club Zürich"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 72,
+            "PAS": 65,
+            "DRI": 69,
+            "DEF": 40,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sui_gcz_moos",
+          "name": "Julian von Moos",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "CH",
+          "age": 25,
+          "value": 2.9,
+          "prevClub": "Servette FC",
+          "career": [
+            "Servette FC",
+            "Grasshopper Club Zürich"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 68,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 44,
+            "PHY": 63
+          }
+        }
+      ]
+    },
+    {
+      "code": "SUI_SIO",
+      "name": "FC Sion",
+      "short": "SIO",
+      "league": "SUI_1",
+      "country": "SUI",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 7.0,
+      "budget": 7.5,
+      "players": [
+        {
+          "id": "sui_sio_racioppi",
+          "name": "Anthony Racioppi",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CH",
+          "age": 27,
+          "value": 3.4,
+          "prevClub": "Hull City",
+          "career": [
+            "Hull City",
+            "FC Sion"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 46,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sui_sio_lavanchy",
+          "name": "Numa Lavanchy",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "CH",
+          "age": 33,
+          "value": 1.8,
+          "prevClub": "FC Lugano",
+          "career": [
+            "FC Lugano",
+            "FC Sion"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 56,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sui_sio_schmied",
+          "name": "Joël Schmied",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CH",
+          "age": 28,
+          "value": 3.2,
+          "prevClub": "FC Vaduz",
+          "career": [
+            "FC Vaduz",
+            "FC Sion"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 44,
+            "PAS": 63,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "sui_sio_ziegler",
+          "name": "Reto Ziegler",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CH",
+          "age": 40,
+          "value": 0.6,
+          "prevClub": "FC Lugano",
+          "career": [
+            "FC Lugano",
+            "FC Sion"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 43,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sui_sio_cipriano",
+          "name": "Marquinhos Cipriano",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "BR",
+          "age": 27,
+          "value": 3.4,
+          "prevClub": "Cruzeiro",
+          "career": [
+            "Cruzeiro",
+            "FC Sion"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 56,
+            "PAS": 68,
+            "DRI": 72,
+            "DEF": 70,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_sio_kabacalman",
+          "name": "Ali Kabacalman",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "CH",
+          "age": 31,
+          "value": 1.4,
+          "prevClub": "Yverdon-Sport",
+          "career": [
+            "Yverdon-Sport",
+            "FC Sion"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 60,
+            "PAS": 71,
+            "DRI": 69,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sui_sio_chipperfield",
+          "name": "Liam Chipperfield",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "CH",
+          "age": 22,
+          "value": 3.0,
+          "prevClub": "FC Basel",
+          "career": [
+            "FC Basel",
+            "FC Sion"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 66,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 63,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sui_sio_berdayes",
+          "name": "Théo Berdayes",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "CH",
+          "age": 24,
+          "value": 4.3,
+          "prevClub": "Yverdon-Sport",
+          "career": [
+            "Yverdon-Sport",
+            "FC Sion"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 72,
+            "PAS": 72,
+            "DRI": 77,
+            "DEF": 48,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "sui_sio_chouaref",
+          "name": "Ilyas Chouaref",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "FR",
+          "age": 25,
+          "value": 5.9,
+          "prevClub": "LB Châteauroux",
+          "career": [
+            "LB Châteauroux",
+            "FC Sion"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 70,
+            "PAS": 73,
+            "DRI": 77,
+            "DEF": 48,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "sui_sio_sorgic",
+          "name": "Dejan Sorgić",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CH",
+          "age": 37,
+          "value": 0.7,
+          "prevClub": "FC Luzern",
+          "career": [
+            "FC Luzern",
+            "FC Sion"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 75,
+            "PAS": 60,
+            "DRI": 72,
+            "DEF": 35,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_sio_boteli",
+          "name": "Winsley Boteli",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CH",
+          "age": 20,
+          "value": 3.8,
+          "prevClub": "Borussia Mönchengladbach II",
+          "career": [
+            "Borussia Mönchengladbach II",
+            "FC Sion"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 73,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 37,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sui_sio_nivokazi",
+          "name": "Rilind Nivokazi",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "XK",
+          "age": 26,
+          "value": 2.9,
+          "prevClub": "AC Bellinzona",
+          "career": [
+            "AC Bellinzona",
+            "FC Sion"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 72,
+            "PAS": 63,
+            "DRI": 69,
+            "DEF": 38,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "SUI_VAD",
+      "name": "FC Vaduz",
+      "short": "VAD",
+      "league": "SUI_1",
+      "country": "SUI",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 6.0,
+      "budget": 4.2,
+      "players": [
+        {
+          "id": "sui_vad_buchel",
+          "name": "Benjamin Büchel",
+          "ovr": 69,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CH",
+          "age": 37,
+          "value": 0.3,
+          "prevClub": "FC Thalwil",
+          "career": [
+            "FC Thalwil",
+            "FC Vaduz"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 65,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 42,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sui_vad_berisha",
+          "name": "Liridon Berisha",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CH",
+          "age": 29,
+          "value": 1.3,
+          "prevClub": "SC Kriens",
+          "career": [
+            "SC Kriens",
+            "FC Vaduz"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 40,
+            "PAS": 59,
+            "DRI": 56,
+            "DEF": 70,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sui_vad_simani",
+          "name": "Denis Simani",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AL",
+          "age": 35,
+          "value": 0.5,
+          "prevClub": "FC Luzern",
+          "career": [
+            "FC Luzern",
+            "FC Vaduz"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 43,
+            "PAS": 58,
+            "DRI": 59,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sui_vad_gasser",
+          "name": "Cédric Gasser",
+          "ovr": 69,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "CH",
+          "age": 28,
+          "value": 1.3,
+          "prevClub": "FC St. Gallen",
+          "career": [
+            "FC St. Gallen",
+            "FC Vaduz"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 67,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sui_vad_beeli",
+          "name": "Mischa Beeli",
+          "ovr": 68,
+          "pos": "LB",
+          "alt": [],
+          "nation": "CH",
+          "age": 22,
+          "value": 1.6,
+          "prevClub": "FC St. Gallen",
+          "career": [
+            "FC St. Gallen",
+            "FC Vaduz"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 53,
+            "PAS": 63,
+            "DRI": 69,
+            "DEF": 66,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "sui_vad_wieser",
+          "name": "Sandro Wieser",
+          "ovr": 69,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "CH",
+          "age": 33,
+          "value": 0.7,
+          "prevClub": "FC Thun",
+          "career": [
+            "FC Thun",
+            "FC Vaduz"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 57,
+            "PAS": 68,
+            "DRI": 66,
+            "DEF": 69,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "sui_vad_emini",
+          "name": "Lorik Emini",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "XK",
+          "age": 27,
+          "value": 2.1,
+          "prevClub": "FC Luzern",
+          "career": [
+            "FC Luzern",
+            "FC Vaduz"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 64,
+            "PAS": 71,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "sui_vad_schwizer",
+          "name": "Dominik Schwizer",
+          "ovr": 71,
+          "pos": "LM",
+          "alt": [
+            "LB"
+          ],
+          "nation": "CH",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "FC Lausanne-Sport",
+          "career": [
+            "FC Lausanne-Sport",
+            "FC Vaduz"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 69,
+            "PAS": 68,
+            "DRI": 76,
+            "DEF": 43,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "sui_vad_cavegn",
+          "name": "Fabrizio Cavegn",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CH",
+          "age": 24,
+          "value": 3.4,
+          "prevClub": "FC St. Gallen",
+          "career": [
+            "FC St. Gallen",
+            "FC Vaduz"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 75,
+            "PAS": 60,
+            "DRI": 72,
+            "DEF": 35,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sui_vad_donno",
+          "name": "Jonathan De Donno",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CH",
+          "age": 24,
+          "value": 2.2,
+          "prevClub": "FC Biel-Bienne",
+          "career": [
+            "FC Biel-Bienne",
+            "FC Vaduz"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 69,
+            "PAS": 62,
+            "DRI": 66,
+            "DEF": 37,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "sui_vad_navarro",
+          "name": "Javi Navarro",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "ES",
+          "age": 29,
+          "value": 1.8,
+          "prevClub": "Cádiz CF",
+          "career": [
+            "Cádiz CF",
+            "FC Vaduz"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 66,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 44,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "sui_vad_hammerich",
+          "name": "Mats Hammerich",
+          "ovr": 69,
+          "pos": "CM",
+          "alt": [
+            "RM"
+          ],
+          "nation": "CH",
+          "age": 28,
+          "value": 1.3,
+          "prevClub": "FC Aarau",
+          "career": [
+            "FC Aarau",
+            "FC Vaduz"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 61,
+            "PAS": 72,
+            "DRI": 68,
+            "DEF": 64,
+            "PHY": 69
+          }
+        }
+      ]
+    }
+  ]
+}

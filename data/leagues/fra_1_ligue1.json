@@ -1,0 +1,7966 @@
+{
+  "league": {
+    "id": "FRA_1",
+    "name": "Ligue 1",
+    "country": "FRA",
+    "tier": 1,
+    "uefaSpots": {
+      "ucl": 3,
+      "uel": 2,
+      "uecl": 1
+    }
+  },
+  "clubs": [
+    {
+      "code": "FRA_PSG",
+      "name": "Paris Saint-Germain",
+      "short": "PSG",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#004170",
+      "secondary": "#DA291C",
+      "uefaCoeff": 118.0,
+      "budget": 165.0,
+      "players": [
+        {
+          "id": "fra_psg_l_chevalier",
+          "name": "Lucas Chevalier",
+          "ovr": 83,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FR",
+          "age": 25,
+          "value": 35.7,
+          "prevClub": "LOSC Lille",
+          "career": [
+            "Valenciennes FC",
+            "LOSC Lille",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 79,
+            "PAS": 78,
+            "DRI": 84,
+            "DEF": 55,
+            "PHY": 82
+          }
+        },
+        {
+          "id": "fra_psg_m_safonov",
+          "name": "Matvey Safonov",
+          "ovr": 82,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RU",
+          "age": 27,
+          "value": 24.3,
+          "prevClub": "FC Krasnodar",
+          "career": [
+            "FC Krasnodar",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 78,
+            "PAS": 77,
+            "DRI": 83,
+            "DEF": 54,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "fra_psg_a_hakimi",
+          "name": "Achraf Hakimi",
+          "ovr": 88,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "MA",
+          "age": 28,
+          "value": 73.8,
+          "prevClub": "Inter Milan",
+          "career": [
+            "Real Madrid",
+            "Borussia Dortmund",
+            "Inter Milan",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 92,
+            "SHO": 79,
+            "PAS": 83,
+            "DRI": 84,
+            "DEF": 80,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "fra_psg_marquinhos",
+          "name": "Marquinhos",
+          "ovr": 87,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "BR",
+          "age": 32,
+          "value": 42.2,
+          "prevClub": "AS Roma",
+          "career": [
+            "Corinthians",
+            "AS Roma",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 58,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 89,
+            "PHY": 83
+          }
+        },
+        {
+          "id": "fra_psg_w_pacho",
+          "name": "Willian Pacho",
+          "ovr": 89,
+          "pos": "CB",
+          "alt": [],
+          "nation": "EC",
+          "age": 25,
+          "value": 99.8,
+          "prevClub": "Eintracht Frankfurt",
+          "career": [
+            "Royal Antwerp",
+            "Eintracht Frankfurt",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 52,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 90,
+            "PHY": 90
+          }
+        },
+        {
+          "id": "fra_psg_n_mendes",
+          "name": "Nuno Mendes",
+          "ovr": 89,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "PT",
+          "age": 24,
+          "value": 99.8,
+          "prevClub": "Sporting CP",
+          "career": [
+            "Sporting CP",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 94,
+            "SHO": 72,
+            "PAS": 82,
+            "DRI": 86,
+            "DEF": 83,
+            "PHY": 83
+          }
+        },
+        {
+          "id": "fra_psg_i_zabarnyi",
+          "name": "Ilya Zabarnyi",
+          "ovr": 82,
+          "pos": "CB",
+          "alt": [],
+          "nation": "UA",
+          "age": 24,
+          "value": 28.4,
+          "prevClub": "AFC Bournemouth",
+          "career": [
+            "Dynamo Kyiv",
+            "AFC Bournemouth",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 69,
+            "DEF": 83,
+            "PHY": 84
+          }
+        },
+        {
+          "id": "fra_psg_l_hernandez",
+          "name": "Lucas Hernández",
+          "ovr": 81,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "FR",
+          "age": 30,
+          "value": 13.6,
+          "prevClub": "Bayern Munich",
+          "career": [
+            "Atlético Madrid",
+            "Bayern Munich",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 54,
+            "PAS": 69,
+            "DRI": 68,
+            "DEF": 82,
+            "PHY": 83
+          }
+        },
+        {
+          "id": "fra_psg_vitinha",
+          "name": "Vitinha",
+          "ovr": 90,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "PT",
+          "age": 26,
+          "value": 120.8,
+          "prevClub": "FC Porto",
+          "career": [
+            "Wolverhampton Wanderers",
+            "FC Porto",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 83,
+            "PAS": 91,
+            "DRI": 91,
+            "DEF": 79,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_psg_j_neves",
+          "name": "João Neves",
+          "ovr": 88,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PT",
+          "age": 22,
+          "value": 96.8,
+          "prevClub": "SL Benfica",
+          "career": [
+            "SL Benfica",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 76,
+            "PAS": 87,
+            "DRI": 88,
+            "DEF": 85,
+            "PHY": 84
+          }
+        },
+        {
+          "id": "fra_psg_w_emery",
+          "name": "Warren Zaïre-Emery",
+          "ovr": 84,
+          "pos": "CM",
+          "alt": [
+            "CDM",
+            "RB"
+          ],
+          "nation": "FR",
+          "age": 20,
+          "value": 54.6,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Paris Saint-Germain Youth",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 77,
+            "PAS": 85,
+            "DRI": 85,
+            "DEF": 77,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_psg_f_ruiz",
+          "name": "Fabián Ruiz",
+          "ovr": 84,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ES",
+          "age": 30,
+          "value": 26.0,
+          "prevClub": "SSC Napoli",
+          "career": [
+            "Real Betis",
+            "SSC Napoli",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 77,
+            "PAS": 85,
+            "DRI": 85,
+            "DEF": 77,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_psg_o_dembele",
+          "name": "Ousmane Dembélé",
+          "ovr": 90,
+          "pos": "RW",
+          "alt": [
+            "ST",
+            "LW"
+          ],
+          "nation": "FR",
+          "age": 29,
+          "value": 103.5,
+          "prevClub": "FC Barcelona",
+          "career": [
+            "Borussia Dortmund",
+            "FC Barcelona",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 93,
+            "SHO": 87,
+            "PAS": 86,
+            "DRI": 93,
+            "DEF": 42,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fra_psg_k_kvaratskhelia",
+          "name": "Khvicha Kvaratskhelia",
+          "ovr": 89,
+          "pos": "LW",
+          "alt": [
+            "RW",
+            "CAM"
+          ],
+          "nation": "GE",
+          "age": 25,
+          "value": 99.8,
+          "prevClub": "SSC Napoli",
+          "career": [
+            "Dinamo Batumi",
+            "SSC Napoli",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 89,
+            "SHO": 85,
+            "PAS": 86,
+            "DRI": 92,
+            "DEF": 48,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "fra_psg_d_doue",
+          "name": "Désiré Doué",
+          "ovr": 85,
+          "pos": "CAM",
+          "alt": [
+            "LW",
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 21,
+          "value": 59.0,
+          "prevClub": "Stade Rennais",
+          "career": [
+            "Stade Rennais",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 89,
+            "SHO": 82,
+            "PAS": 86,
+            "DRI": 88,
+            "DEF": 61,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fra_psg_m_akliouche",
+          "name": "Maghnes Akliouche",
+          "ovr": 83,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 24,
+          "value": 35.7,
+          "prevClub": "AS Monaco",
+          "career": [
+            "AS Monaco",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 90,
+            "SHO": 79,
+            "PAS": 80,
+            "DRI": 86,
+            "DEF": 51,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_psg_f_torres",
+          "name": "Ferran Torres",
+          "ovr": 82,
+          "pos": "ST",
+          "alt": [
+            "RW",
+            "LW"
+          ],
+          "nation": "ES",
+          "age": 26,
+          "value": 28.4,
+          "prevClub": "FC Barcelona",
+          "career": [
+            "Manchester City",
+            "FC Barcelona",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 83,
+            "PAS": 72,
+            "DRI": 81,
+            "DEF": 44,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_psg_m_godts",
+          "name": "Mika Godts",
+          "ovr": 79,
+          "pos": "LW",
+          "alt": [],
+          "nation": "BE",
+          "age": 21,
+          "value": 17.1,
+          "prevClub": "AFC Ajax",
+          "career": [
+            "KRC Genk",
+            "AFC Ajax",
+            "Paris Saint-Germain"
+          ],
+          "stats": {
+            "PAC": 89,
+            "SHO": 75,
+            "PAS": 76,
+            "DRI": 82,
+            "DEF": 47,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_ASM",
+      "name": "AS Monaco",
+      "short": "ASM",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#E51B22",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 54.0,
+      "budget": 58.0,
+      "players": [
+        {
+          "id": "fra_asm_l_hradecky",
+          "name": "Lukáš Hradecký",
+          "ovr": 81,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FI",
+          "age": 37,
+          "value": 7.7,
+          "prevClub": "Bayer Leverkusen",
+          "career": [
+            "Eintracht Frankfurt",
+            "Bayer Leverkusen",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 77,
+            "PAS": 76,
+            "DRI": 82,
+            "DEF": 54,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_asm_p_kohn",
+          "name": "Philipp Köhn",
+          "ovr": 76,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CH",
+          "age": 28,
+          "value": 6.3,
+          "prevClub": "Red Bull Salzburg",
+          "career": [
+            "Red Bull Salzburg",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 51,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_asm_vanderson",
+          "name": "Vanderson",
+          "ovr": 80,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "BR",
+          "age": 25,
+          "value": 18.9,
+          "prevClub": "Grêmio",
+          "career": [
+            "Grêmio",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 64,
+            "PAS": 76,
+            "DRI": 78,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "fra_asm_m_salisu",
+          "name": "Mohammed Salisu",
+          "ovr": 79,
+          "pos": "CB",
+          "alt": [],
+          "nation": "GH",
+          "age": 27,
+          "value": 13.1,
+          "prevClub": "Southampton",
+          "career": [
+            "Real Valladolid",
+            "Southampton",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 52,
+            "PAS": 67,
+            "DRI": 66,
+            "DEF": 80,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "fra_asm_j_teze",
+          "name": "Jordan Teze",
+          "ovr": 78,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "NL",
+          "age": 27,
+          "value": 10.3,
+          "prevClub": "PSV Eindhoven",
+          "career": [
+            "PSV Eindhoven",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 62,
+            "PAS": 74,
+            "DRI": 76,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_asm_c_mawissa",
+          "name": "Christian Mawissa",
+          "ovr": 78,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "FR",
+          "age": 21,
+          "value": 13.6,
+          "prevClub": "Toulouse FC",
+          "career": [
+            "Toulouse FC",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 51,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 79,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_asm_e_dier",
+          "name": "Eric Dier",
+          "ovr": 77,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ENG",
+          "age": 32,
+          "value": 5.6,
+          "prevClub": "Bayern Munich",
+          "career": [
+            "Tottenham Hotspur",
+            "Bayern Munich",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 50,
+            "PAS": 65,
+            "DRI": 64,
+            "DEF": 78,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "fra_asm_s_sane",
+          "name": "Sadibou Sané",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SN",
+          "age": 22,
+          "value": 6.5,
+          "prevClub": "FC Metz",
+          "career": [
+            "FC Metz",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_asm_f_nazinho",
+          "name": "Flávio Nazinho",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "PT",
+          "age": 23,
+          "value": 5.0,
+          "prevClub": "Cercle Brugge",
+          "career": [
+            "Sporting CP",
+            "Cercle Brugge",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "fra_asm_d_zakaria",
+          "name": "Denis Zakaria",
+          "ovr": 81,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "CH",
+          "age": 30,
+          "value": 13.6,
+          "prevClub": "Juventus",
+          "career": [
+            "Borussia Mönchengladbach",
+            "Juventus",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 69,
+            "PAS": 76,
+            "DRI": 77,
+            "DEF": 82,
+            "PHY": 86
+          }
+        },
+        {
+          "id": "fra_asm_a_golovin",
+          "name": "Aleksandr Golovin",
+          "ovr": 81,
+          "pos": "CAM",
+          "alt": [
+            "LW",
+            "CM"
+          ],
+          "nation": "RU",
+          "age": 30,
+          "value": 13.6,
+          "prevClub": "CSKA Moscow",
+          "career": [
+            "CSKA Moscow",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 78,
+            "PAS": 82,
+            "DRI": 84,
+            "DEF": 57,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_asm_l_camara",
+          "name": "Lamine Camara",
+          "ovr": 79,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "SN",
+          "age": 22,
+          "value": 17.1,
+          "prevClub": "FC Metz",
+          "career": [
+            "FC Metz",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 72,
+            "PAS": 80,
+            "DRI": 80,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_asm_t_minamino",
+          "name": "Takumi Minamino",
+          "ovr": 79,
+          "pos": "CAM",
+          "alt": [
+            "LW",
+            "ST"
+          ],
+          "nation": "JP",
+          "age": 31,
+          "value": 9.0,
+          "prevClub": "Liverpool",
+          "career": [
+            "Red Bull Salzburg",
+            "Liverpool",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 76,
+            "PAS": 80,
+            "DRI": 82,
+            "DEF": 55,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_asm_m_coulibaly",
+          "name": "Mamadou Coulibaly",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "FR",
+          "age": 22,
+          "value": 3.8,
+          "prevClub": "Youth Academy",
+          "career": [
+            "AS Monaco Youth",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 74,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fra_asm_f_balogun",
+          "name": "Folarin Balogun",
+          "ovr": 79,
+          "pos": "ST",
+          "alt": [],
+          "nation": "US",
+          "age": 25,
+          "value": 15.2,
+          "prevClub": "Arsenal",
+          "career": [
+            "Stade de Reims",
+            "Arsenal",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 80,
+            "PAS": 69,
+            "DRI": 78,
+            "DEF": 41,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_asm_m_biereth",
+          "name": "Mika Biereth",
+          "ovr": 79,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DK",
+          "age": 23,
+          "value": 17.1,
+          "prevClub": "Sturm Graz",
+          "career": [
+            "Arsenal",
+            "Sturm Graz",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 80,
+            "PAS": 69,
+            "DRI": 78,
+            "DEF": 41,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_asm_m_abline",
+          "name": "Matthis Abline",
+          "ovr": 78,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "FR",
+          "age": 23,
+          "value": 13.6,
+          "prevClub": "FC Nantes",
+          "career": [
+            "Stade Rennais",
+            "FC Nantes",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 79,
+            "PAS": 68,
+            "DRI": 77,
+            "DEF": 40,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_asm_a_fati",
+          "name": "Ansu Fati",
+          "ovr": 77,
+          "pos": "LW",
+          "alt": [
+            "ST",
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 24,
+          "value": 9.5,
+          "prevClub": "FC Barcelona",
+          "career": [
+            "Brighton & Hove Albion",
+            "FC Barcelona",
+            "AS Monaco"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 73,
+            "PAS": 74,
+            "DRI": 80,
+            "DEF": 45,
+            "PHY": 67
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_OM",
+      "name": "Olympique de Marseille",
+      "short": "MAR",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#009FE3",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 49.0,
+      "budget": 52.0,
+      "players": [
+        {
+          "id": "fra_om_j_lange",
+          "name": "Jeffrey de Lange",
+          "ovr": 77,
+          "pos": "GK",
+          "alt": [],
+          "nation": "NL",
+          "age": 28,
+          "value": 8.1,
+          "prevClub": "Go Ahead Eagles",
+          "career": [
+            "FC Twente",
+            "Go Ahead Eagles",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 52,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_om_t_vermot",
+          "name": "Théo Vermot",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FR",
+          "age": 29,
+          "value": 1.4,
+          "prevClub": "ÉFC Fréjus Saint-Raphaël",
+          "career": [
+            "AS Saint-Étienne",
+            "ÉFC Fréjus Saint-Raphaël",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 48,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fra_om_n_aguerd",
+          "name": "Nayef Aguerd",
+          "ovr": 80,
+          "pos": "CB",
+          "alt": [],
+          "nation": "MA",
+          "age": 30,
+          "value": 11.2,
+          "prevClub": "West Ham United",
+          "career": [
+            "Stade Rennais",
+            "West Ham United",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 53,
+            "PAS": 68,
+            "DRI": 67,
+            "DEF": 81,
+            "PHY": 82
+          }
+        },
+        {
+          "id": "fra_om_e_palmieri",
+          "name": "Emerson Palmieri",
+          "ovr": 78,
+          "pos": "LB",
+          "alt": [],
+          "nation": "IT",
+          "age": 32,
+          "value": 7.1,
+          "prevClub": "West Ham United",
+          "career": [
+            "Chelsea",
+            "West Ham United",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 62,
+            "PAS": 74,
+            "DRI": 76,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_om_d_cornelius",
+          "name": "Derek Cornelius",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CA",
+          "age": 29,
+          "value": 6.3,
+          "prevClub": "Malmö FF",
+          "career": [
+            "Rangers",
+            "Malmö FF",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 49,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "fra_om_b_meite",
+          "name": "Bamo Meïté",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "CI",
+          "age": 25,
+          "value": 5.8,
+          "prevClub": "FC Lorient",
+          "career": [
+            "FC Lorient",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_om_u_garcia",
+          "name": "Ulisses Garcia",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "CH",
+          "age": 30,
+          "value": 2.6,
+          "prevClub": "BSC Young Boys",
+          "career": [
+            "Sassuolo",
+            "BSC Young Boys",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "fra_om_c_riley",
+          "name": "CJ Egan-Riley",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "ENG",
+          "age": 23,
+          "value": 3.8,
+          "prevClub": "Burnley",
+          "career": [
+            "Manchester City",
+            "Burnley",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 46,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_om_p_jbjerg",
+          "name": "Pierre-Emile Højbjerg",
+          "ovr": 81,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DK",
+          "age": 31,
+          "value": 13.6,
+          "prevClub": "Tottenham Hotspur",
+          "career": [
+            "Southampton",
+            "Tottenham Hotspur",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 79,
+            "DRI": 78,
+            "DEF": 81,
+            "PHY": 83
+          }
+        },
+        {
+          "id": "fra_om_a_gomes",
+          "name": "Angel Gomes",
+          "ovr": 79,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ENG",
+          "age": 26,
+          "value": 15.2,
+          "prevClub": "LOSC Lille",
+          "career": [
+            "Wolverhampton Wanderers",
+            "LOSC Lille",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 76,
+            "PAS": 80,
+            "DRI": 82,
+            "DEF": 55,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_om_g_kondogbia",
+          "name": "Geoffrey Kondogbia",
+          "ovr": 78,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "CF",
+          "age": 33,
+          "value": 4.0,
+          "prevClub": "Atlético Madrid",
+          "career": [
+            "Valencia CF",
+            "Atlético Madrid",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 65,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 78,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_om_a_harit",
+          "name": "Amine Harit",
+          "ovr": 78,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "MA",
+          "age": 29,
+          "value": 10.3,
+          "prevClub": "Schalke 04",
+          "career": [
+            "FC Nantes",
+            "Schalke 04",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 75,
+            "PAS": 79,
+            "DRI": 81,
+            "DEF": 54,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "fra_om_h_abdelli",
+          "name": "Himad Abdelli",
+          "ovr": 77,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DZ",
+          "age": 27,
+          "value": 8.1,
+          "prevClub": "Angers SCO",
+          "career": [
+            "Le Havre AC",
+            "Angers SCO",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 78,
+            "DRI": 78,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_om_a_gouiri",
+          "name": "Amine Gouiri",
+          "ovr": 80,
+          "pos": "ST",
+          "alt": [
+            "LW",
+            "CAM"
+          ],
+          "nation": "DZ",
+          "age": 26,
+          "value": 18.9,
+          "prevClub": "Stade Rennais",
+          "career": [
+            "OGC Nice",
+            "Stade Rennais",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 80,
+            "PAS": 77,
+            "DRI": 84,
+            "DEF": 38,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "fra_om_i_paixao",
+          "name": "Igor Paixão",
+          "ovr": 80,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "BR",
+          "age": 26,
+          "value": 18.9,
+          "prevClub": "Feyenoord",
+          "career": [
+            "Coritiba",
+            "Feyenoord",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 87,
+            "SHO": 76,
+            "PAS": 77,
+            "DRI": 83,
+            "DEF": 48,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_om_t_weah",
+          "name": "Timothy Weah",
+          "ovr": 78,
+          "pos": "RW",
+          "alt": [
+            "RB",
+            "RM"
+          ],
+          "nation": "US",
+          "age": 26,
+          "value": 12.1,
+          "prevClub": "Juventus",
+          "career": [
+            "LOSC Lille",
+            "Juventus",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 74,
+            "PAS": 75,
+            "DRI": 81,
+            "DEF": 46,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_om_n_maupay",
+          "name": "Neal Maupay",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FR",
+          "age": 30,
+          "value": 4.3,
+          "prevClub": "Everton",
+          "career": [
+            "Sevilla FC",
+            "Everton",
+            "Olympique de Marseille"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 77,
+            "PAS": 66,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 74
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_LOSC",
+      "name": "LOSC Lille",
+      "short": "LOSC",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#E01E13",
+      "secondary": "#1D2440",
+      "uefaCoeff": 56.0,
+      "budget": 48.0,
+      "players": [
+        {
+          "id": "fra_losc_b_ozer",
+          "name": "Berke Özer",
+          "ovr": 76,
+          "pos": "GK",
+          "alt": [],
+          "nation": "TR",
+          "age": 26,
+          "value": 7.4,
+          "prevClub": "Eyüpspor",
+          "career": [
+            "Fenerbahçe",
+            "Eyüpspor",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 51,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_losc_o_gill",
+          "name": "Orlando Gill",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PY",
+          "age": 26,
+          "value": 4.4,
+          "prevClub": "San Lorenzo",
+          "career": [
+            "San Lorenzo",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 50,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_losc_alexsandro",
+          "name": "Alexsandro",
+          "ovr": 80,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BR",
+          "age": 27,
+          "value": 16.2,
+          "prevClub": "GD Chaves",
+          "career": [
+            "GD Chaves",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 53,
+            "PAS": 68,
+            "DRI": 67,
+            "DEF": 81,
+            "PHY": 82
+          }
+        },
+        {
+          "id": "fra_losc_t_santos",
+          "name": "Tiago Santos",
+          "ovr": 79,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "PT",
+          "age": 24,
+          "value": 15.2,
+          "prevClub": "Estoril Praia",
+          "career": [
+            "Estoril Praia",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 63,
+            "PAS": 75,
+            "DRI": 77,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_losc_r_perraud",
+          "name": "Romain Perraud",
+          "ovr": 77,
+          "pos": "LB",
+          "alt": [],
+          "nation": "FR",
+          "age": 29,
+          "value": 8.1,
+          "prevClub": "Real Betis",
+          "career": [
+            "Southampton",
+            "Real Betis",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 61,
+            "PAS": 73,
+            "DRI": 75,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_losc_t_nianzou",
+          "name": "Tanguy Nianzou",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 24,
+          "value": 5.8,
+          "prevClub": "Sevilla FC",
+          "career": [
+            "Bayern Munich",
+            "Sevilla FC",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_losc_c_verdonk",
+          "name": "Calvin Verdonk",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "NL",
+          "age": 29,
+          "value": 5.0,
+          "prevClub": "NEC Nijmegen",
+          "career": [
+            "Feyenoord",
+            "NEC Nijmegen",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 59,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_losc_n_ngoy",
+          "name": "Nathan Ngoy",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BE",
+          "age": 23,
+          "value": 5.0,
+          "prevClub": "Standard Liège",
+          "career": [
+            "Standard Liège",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 47,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_losc_b_andre",
+          "name": "Benjamin André",
+          "ovr": 80,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 36,
+          "value": 6.3,
+          "prevClub": "Stade Rennais",
+          "career": [
+            "AC Ajaccio",
+            "Stade Rennais",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 78,
+            "DRI": 77,
+            "DEF": 80,
+            "PHY": 82
+          }
+        },
+        {
+          "id": "fra_losc_h_haraldsson",
+          "name": "Hákon Arnar Haraldsson",
+          "ovr": 79,
+          "pos": "CAM",
+          "alt": [
+            "CM",
+            "LW"
+          ],
+          "nation": "IS",
+          "age": 23,
+          "value": 17.1,
+          "prevClub": "FC Copenhagen",
+          "career": [
+            "FC Copenhagen",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 76,
+            "PAS": 80,
+            "DRI": 82,
+            "DEF": 55,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_losc_n_mukau",
+          "name": "Ngal'ayel Mukau",
+          "ovr": 78,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "CD",
+          "age": 22,
+          "value": 13.6,
+          "prevClub": "KV Mechelen",
+          "career": [
+            "KV Mechelen",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 71,
+            "PAS": 79,
+            "DRI": 79,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fra_losc_n_bentaleb",
+          "name": "Nabil Bentaleb",
+          "ovr": 78,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DZ",
+          "age": 32,
+          "value": 7.1,
+          "prevClub": "Angers SCO",
+          "career": [
+            "Schalke 04",
+            "Angers SCO",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 65,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 78,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_losc_m_rgaard",
+          "name": "Maurits Kjærgaard",
+          "ovr": 77,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DK",
+          "age": 23,
+          "value": 10.6,
+          "prevClub": "Red Bull Salzburg",
+          "career": [
+            "Red Bull Salzburg",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 70,
+            "PAS": 78,
+            "DRI": 78,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_losc_o_sahraoui",
+          "name": "Osame Sahraoui",
+          "ovr": 79,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "MA",
+          "age": 25,
+          "value": 15.2,
+          "prevClub": "SC Heerenveen",
+          "career": [
+            "Vålerenga",
+            "SC Heerenveen",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 86,
+            "SHO": 75,
+            "PAS": 76,
+            "DRI": 82,
+            "DEF": 47,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fra_losc_a_ueda",
+          "name": "Ayase Ueda",
+          "ovr": 78,
+          "pos": "ST",
+          "alt": [],
+          "nation": "JP",
+          "age": 28,
+          "value": 10.3,
+          "prevClub": "Feyenoord",
+          "career": [
+            "Cercle Brugge",
+            "Feyenoord",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 79,
+            "PAS": 68,
+            "DRI": 77,
+            "DEF": 40,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_losc_d_bakwa",
+          "name": "Dilane Bakwa",
+          "ovr": 78,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "FR",
+          "age": 24,
+          "value": 12.1,
+          "prevClub": "Nottingham Forest",
+          "career": [
+            "RC Strasbourg",
+            "Nottingham Forest",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 74,
+            "PAS": 75,
+            "DRI": 81,
+            "DEF": 46,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_losc_e_mbappe",
+          "name": "Ethan Mbappé",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "FR",
+          "age": 19,
+          "value": 7.2,
+          "prevClub": "Paris Saint-Germain",
+          "career": [
+            "Paris Saint-Germain",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 68,
+            "PAS": 76,
+            "DRI": 76,
+            "DEF": 68,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_losc_o_giroud",
+          "name": "Olivier Giroud",
+          "ovr": 77,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FR",
+          "age": 40,
+          "value": 3.1,
+          "prevClub": "Los Angeles FC",
+          "career": [
+            "AC Milan",
+            "Los Angeles FC",
+            "LOSC Lille"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 78,
+            "PAS": 67,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 75
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_OL",
+      "name": "Olympique Lyonnais",
+      "short": "LYO",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#14387F",
+      "secondary": "#DA0812",
+      "uefaCoeff": 47.0,
+      "budget": 46.0,
+      "players": [
+        {
+          "id": "fra_ol_d_greif",
+          "name": "Dominik Greif",
+          "ovr": 77,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SK",
+          "age": 29,
+          "value": 8.1,
+          "prevClub": "RCD Mallorca",
+          "career": [
+            "Slovan Bratislava",
+            "RCD Mallorca",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 52,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_ol_r_descamps",
+          "name": "Rémy Descamps",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FR",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "FC Nantes",
+          "career": [
+            "Royal Charleroi",
+            "FC Nantes",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 69,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 50,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "fra_ol_m_niakhate",
+          "name": "Moussa Niakhaté",
+          "ovr": 79,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SN",
+          "age": 30,
+          "value": 9.0,
+          "prevClub": "Nottingham Forest",
+          "career": [
+            "Mainz 05",
+            "Nottingham Forest",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 52,
+            "PAS": 67,
+            "DRI": 66,
+            "DEF": 80,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "fra_ol_n_tagliafico",
+          "name": "Nicolás Tagliafico",
+          "ovr": 79,
+          "pos": "LB",
+          "alt": [],
+          "nation": "AR",
+          "age": 34,
+          "value": 5.1,
+          "prevClub": "AFC Ajax",
+          "career": [
+            "Independiente",
+            "AFC Ajax",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 63,
+            "PAS": 75,
+            "DRI": 77,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_ol_c_mata",
+          "name": "Clinton Mata",
+          "ovr": 78,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "AO",
+          "age": 34,
+          "value": 4.0,
+          "prevClub": "Club Brugge",
+          "career": [
+            "KRC Genk",
+            "Club Brugge",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 62,
+            "PAS": 74,
+            "DRI": 76,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_ol_a_vinicius",
+          "name": "Abner Vinícius",
+          "ovr": 76,
+          "pos": "LB",
+          "alt": [],
+          "nation": "BR",
+          "age": 26,
+          "value": 7.4,
+          "prevClub": "Real Betis",
+          "career": [
+            "Athletico Paranaense",
+            "Real Betis",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 60,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fra_ol_r_kluivert",
+          "name": "Ruben Kluivert",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NL",
+          "age": 25,
+          "value": 4.4,
+          "prevClub": "Casa Pia AC",
+          "career": [
+            "FC Dordrecht",
+            "Casa Pia AC",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 47,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_ol_z_athekame",
+          "name": "Zachary Athekame",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "CH",
+          "age": 21,
+          "value": 3.8,
+          "prevClub": "BSC Young Boys",
+          "career": [
+            "Neuchâtel Xamax",
+            "BSC Young Boys",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 57,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_ol_c_tolisso",
+          "name": "Corentin Tolisso",
+          "ovr": 82,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "FR",
+          "age": 32,
+          "value": 16.7,
+          "prevClub": "Bayern Munich",
+          "career": [
+            "Bayern Munich",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 79,
+            "PAS": 82,
+            "DRI": 80,
+            "DEF": 77,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "fra_ol_m_bidstrup",
+          "name": "Mads Bidstrup",
+          "ovr": 78,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DK",
+          "age": 25,
+          "value": 12.1,
+          "prevClub": "Red Bull Salzburg",
+          "career": [
+            "Brentford",
+            "Red Bull Salzburg",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 65,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 78,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_ol_p_sulc",
+          "name": "Pavel Šulc",
+          "ovr": 78,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "CZ",
+          "age": 25,
+          "value": 12.1,
+          "prevClub": "Viktoria Plzeň",
+          "career": [
+            "Viktoria Plzeň",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 75,
+            "PAS": 79,
+            "DRI": 81,
+            "DEF": 54,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "fra_ol_t_tessmann",
+          "name": "Tanner Tessmann",
+          "ovr": 77,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "US",
+          "age": 25,
+          "value": 9.5,
+          "prevClub": "Venezia FC",
+          "career": [
+            "FC Dallas",
+            "Venezia FC",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 64,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 77,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "fra_ol_t_morton",
+          "name": "Tyler Morton",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ENG",
+          "age": 24,
+          "value": 5.8,
+          "prevClub": "Liverpool",
+          "career": [
+            "Hull City",
+            "Liverpool",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 68,
+            "PAS": 76,
+            "DRI": 76,
+            "DEF": 68,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_ol_l_openda",
+          "name": "Loïs Openda",
+          "ovr": 83,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BE",
+          "age": 26,
+          "value": 35.7,
+          "prevClub": "RB Leipzig",
+          "career": [
+            "RC Lens",
+            "RB Leipzig",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 93,
+            "SHO": 82,
+            "PAS": 72,
+            "DRI": 82,
+            "DEF": 39,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "fra_ol_e_nuamah",
+          "name": "Ernest Nuamah",
+          "ovr": 78,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "GH",
+          "age": 23,
+          "value": 13.6,
+          "prevClub": "FC Nordsjælland",
+          "career": [
+            "FC Nordsjælland",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 88,
+            "SHO": 74,
+            "PAS": 75,
+            "DRI": 81,
+            "DEF": 46,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_ol_k_nakamura",
+          "name": "Keito Nakamura",
+          "ovr": 78,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "JP",
+          "age": 26,
+          "value": 12.1,
+          "prevClub": "Stade de Reims",
+          "career": [
+            "LASK",
+            "Stade de Reims",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 74,
+            "PAS": 75,
+            "DRI": 81,
+            "DEF": 46,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_ol_j_duranville",
+          "name": "Julien Duranville",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "BE",
+          "age": 20,
+          "value": 7.2,
+          "prevClub": "Borussia Dortmund",
+          "career": [
+            "RSC Anderlecht",
+            "Borussia Dortmund",
+            "Olympique Lyonnais"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 43,
+            "PHY": 65
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_OGCN",
+      "name": "OGC Nice",
+      "short": "NIC",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#D61016",
+      "secondary": "#000000",
+      "uefaCoeff": 35.0,
+      "budget": 36.0,
+      "players": [
+        {
+          "id": "fra_ogcn_y_diouf",
+          "name": "Yehvann Diouf",
+          "ovr": 78,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SN",
+          "age": 27,
+          "value": 10.3,
+          "prevClub": "Stade de Reims",
+          "career": [
+            "ESTAC Troyes",
+            "Stade de Reims",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 74,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 52,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_ogcn_t_boulhendi",
+          "name": "Teddy Boulhendi",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DZ",
+          "age": 25,
+          "value": 1.6,
+          "prevClub": "Youth Academy",
+          "career": [
+            "OGC Nice Youth",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 48,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fra_ogcn_j_clauss",
+          "name": "Jonathan Clauss",
+          "ovr": 80,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "FR",
+          "age": 34,
+          "value": 6.3,
+          "prevClub": "Olympique de Marseille",
+          "career": [
+            "RC Lens",
+            "Olympique de Marseille",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 64,
+            "PAS": 76,
+            "DRI": 78,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "fra_ogcn_m_bombito",
+          "name": "Moïse Bombito",
+          "ovr": 78,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CA",
+          "age": 26,
+          "value": 12.1,
+          "prevClub": "Colorado Rapids",
+          "career": [
+            "Colorado Rapids",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 51,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 79,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_ogcn_y_ndayishimiye",
+          "name": "Youssouf Ndayishimiye",
+          "ovr": 78,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "BI",
+          "age": 28,
+          "value": 10.3,
+          "prevClub": "İstanbul Başakşehir",
+          "career": [
+            "Yeni Malatyaspor",
+            "İstanbul Başakşehir",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 51,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 79,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_ogcn_m_abdelmonem",
+          "name": "Mohamed Abdelmonem",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "EG",
+          "age": 27,
+          "value": 6.3,
+          "prevClub": "Al Ahly",
+          "career": [
+            "Al Ahly",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 49,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "fra_ogcn_a_seidu",
+          "name": "Alidu Seidu",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "GH",
+          "age": 26,
+          "value": 7.4,
+          "prevClub": "Stade Rennais",
+          "career": [
+            "Clermont Foot 63",
+            "Stade Rennais",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 49,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "fra_ogcn_a_abdi",
+          "name": "Ali Abdi",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "TN",
+          "age": 32,
+          "value": 3.4,
+          "prevClub": "SM Caen",
+          "career": [
+            "Paris FC",
+            "SM Caen",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 59,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_ogcn_n_nkounkou",
+          "name": "Niels Nkounkou",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "FR",
+          "age": 26,
+          "value": 4.4,
+          "prevClub": "Eintracht Frankfurt",
+          "career": [
+            "AS Saint-Étienne",
+            "Eintracht Frankfurt",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "fra_ogcn_h_boudaoui",
+          "name": "Hicham Boudaoui",
+          "ovr": 79,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DZ",
+          "age": 27,
+          "value": 13.1,
+          "prevClub": "Paradou AC",
+          "career": [
+            "Paradou AC",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 72,
+            "PAS": 80,
+            "DRI": 80,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_ogcn_m_sanson",
+          "name": "Morgan Sanson",
+          "ovr": 77,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 32,
+          "value": 5.6,
+          "prevClub": "Aston Villa",
+          "career": [
+            "Olympique de Marseille",
+            "Aston Villa",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 70,
+            "PAS": 78,
+            "DRI": 78,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_ogcn_a_witsel",
+          "name": "Axel Witsel",
+          "ovr": 77,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "BE",
+          "age": 37,
+          "value": 3.1,
+          "prevClub": "Girona FC",
+          "career": [
+            "Atlético Madrid",
+            "Girona FC",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 77,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "fra_ogcn_l_abergel",
+          "name": "Laurent Abergel",
+          "ovr": 76,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 33,
+          "value": 2.4,
+          "prevClub": "FC Lorient",
+          "career": [
+            "AS Nancy",
+            "FC Lorient",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 63,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 76,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "fra_ogcn_m_amoura",
+          "name": "Mohamed Amoura",
+          "ovr": 80,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "DZ",
+          "age": 26,
+          "value": 18.9,
+          "prevClub": "VfL Wolfsburg",
+          "career": [
+            "Union Saint-Gilloise",
+            "VfL Wolfsburg",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 81,
+            "PAS": 70,
+            "DRI": 79,
+            "DEF": 42,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "fra_ogcn_e_wahi",
+          "name": "Elye Wahi",
+          "ovr": 78,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FR",
+          "age": 23,
+          "value": 13.6,
+          "prevClub": "Eintracht Frankfurt",
+          "career": [
+            "Olympique de Marseille",
+            "Eintracht Frankfurt",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 79,
+            "PAS": 68,
+            "DRI": 77,
+            "DEF": 40,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_ogcn_s_diop",
+          "name": "Sofiane Diop",
+          "ovr": 77,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "MA",
+          "age": 26,
+          "value": 9.5,
+          "prevClub": "AS Monaco",
+          "career": [
+            "FC Sochaux",
+            "AS Monaco",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 73,
+            "PAS": 74,
+            "DRI": 80,
+            "DEF": 45,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "fra_ogcn_n_ngoumou",
+          "name": "Nathan Ngoumou",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "CM",
+          "age": 26,
+          "value": 5.8,
+          "prevClub": "Borussia Mönchengladbach",
+          "career": [
+            "Toulouse FC",
+            "Borussia Mönchengladbach",
+            "OGC Nice"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 43,
+            "PHY": 65
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_RCL",
+      "name": "RC Lens",
+      "short": "RCL",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#EC1C24",
+      "secondary": "#FFF200",
+      "uefaCoeff": 32.0,
+      "budget": 32.0,
+      "players": [
+        {
+          "id": "fra_rcl_r_risser",
+          "name": "Robin Risser",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FR",
+          "age": 22,
+          "value": 6.5,
+          "prevClub": "RC Strasbourg",
+          "career": [
+            "Dijon FCO",
+            "RC Strasbourg",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 71,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 51,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fra_rcl_m_gorgelin",
+          "name": "Mathieu Gorgelin",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FR",
+          "age": 36,
+          "value": 0.7,
+          "prevClub": "Le Havre AC",
+          "career": [
+            "Olympique Lyonnais",
+            "Le Havre AC",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 67,
+            "PAS": 66,
+            "DRI": 72,
+            "DEF": 49,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_rcl_j_todibo",
+          "name": "Jean-Clair Todibo",
+          "ovr": 81,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 26,
+          "value": 23.1,
+          "prevClub": "West Ham United",
+          "career": [
+            "OGC Nice",
+            "West Ham United",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 54,
+            "PAS": 69,
+            "DRI": 68,
+            "DEF": 82,
+            "PHY": 83
+          }
+        },
+        {
+          "id": "fra_rcl_j_gradit",
+          "name": "Jonathan Gradit",
+          "ovr": 77,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 34,
+          "value": 3.1,
+          "prevClub": "SM Caen",
+          "career": [
+            "Tours FC",
+            "SM Caen",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 50,
+            "PAS": 65,
+            "DRI": 64,
+            "DEF": 78,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "fra_rcl_s_baidoo",
+          "name": "Samson Baidoo",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 22,
+          "value": 8.3,
+          "prevClub": "Red Bull Salzburg",
+          "career": [
+            "Red Bull Salzburg",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 49,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "fra_rcl_r_aguilar",
+          "name": "Ruben Aguilar",
+          "ovr": 75,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "FR",
+          "age": 33,
+          "value": 1.9,
+          "prevClub": "AS Monaco",
+          "career": [
+            "Montpellier HSC",
+            "AS Monaco",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 59,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_rcl_j_chavez",
+          "name": "Jhoanner Chávez",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "EC",
+          "age": 24,
+          "value": 4.4,
+          "prevClub": "EC Bahia",
+          "career": [
+            "Independiente del Valle",
+            "EC Bahia",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "fra_rcl_s_abdulhamid",
+          "name": "Saud Abdulhamid",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "SA",
+          "age": 27,
+          "value": 2.9,
+          "prevClub": "AS Roma",
+          "career": [
+            "Al-Hilal",
+            "AS Roma",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 57,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_rcl_a_haidara",
+          "name": "Amadou Haidara",
+          "ovr": 79,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ML",
+          "age": 28,
+          "value": 13.1,
+          "prevClub": "RB Leipzig",
+          "career": [
+            "Red Bull Salzburg",
+            "RB Leipzig",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 72,
+            "PAS": 80,
+            "DRI": 80,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_rcl_t_hazard",
+          "name": "Thorgan Hazard",
+          "ovr": 76,
+          "pos": "CAM",
+          "alt": [
+            "LW",
+            "LM"
+          ],
+          "nation": "BE",
+          "age": 33,
+          "value": 2.4,
+          "prevClub": "RSC Anderlecht",
+          "career": [
+            "Borussia Dortmund",
+            "RSC Anderlecht",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 77,
+            "DRI": 79,
+            "DEF": 52,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "fra_rcl_m_cuisance",
+          "name": "Michaël Cuisance",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 27,
+          "value": 5.0,
+          "prevClub": "Hertha BSC",
+          "career": [
+            "Bayern Munich",
+            "Hertha BSC",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 68,
+            "PAS": 76,
+            "DRI": 76,
+            "DEF": 68,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_rcl_y_titraoui",
+          "name": "Yassine Titraoui",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [],
+          "nation": "DZ",
+          "age": 23,
+          "value": 3.8,
+          "prevClub": "Royal Charleroi",
+          "career": [
+            "Paradou AC",
+            "Royal Charleroi",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 74,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fra_rcl_f_thauvin",
+          "name": "Florian Thauvin",
+          "ovr": 79,
+          "pos": "RW",
+          "alt": [
+            "CAM",
+            "ST"
+          ],
+          "nation": "FR",
+          "age": 33,
+          "value": 5.1,
+          "prevClub": "Udinese Calcio",
+          "career": [
+            "Olympique de Marseille",
+            "Udinese Calcio",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 75,
+            "PAS": 76,
+            "DRI": 82,
+            "DEF": 47,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fra_rcl_o_edouard",
+          "name": "Odsonne Édouard",
+          "ovr": 77,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FR",
+          "age": 28,
+          "value": 8.1,
+          "prevClub": "Crystal Palace",
+          "career": [
+            "Celtic",
+            "Crystal Palace",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 78,
+            "PAS": 67,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_rcl_a_sima",
+          "name": "Abdallah Sima",
+          "ovr": 77,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "SN",
+          "age": 25,
+          "value": 9.5,
+          "prevClub": "Brighton & Hove Albion",
+          "career": [
+            "Stade Brestois 29",
+            "Brighton & Hove Albion",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 73,
+            "PAS": 74,
+            "DRI": 80,
+            "DEF": 45,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "fra_rcl_f_ivanovic",
+          "name": "Franjo Ivanović",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "HR",
+          "age": 23,
+          "value": 8.3,
+          "prevClub": "Union Saint-Gilloise",
+          "career": [
+            "HNK Rijeka",
+            "Union Saint-Gilloise",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 77,
+            "PAS": 66,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fra_rcl_f_sotoca",
+          "name": "Florian Sotoca",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "FR",
+          "age": 36,
+          "value": 2.4,
+          "prevClub": "Grenoble Foot 38",
+          "career": [
+            "Montpellier HSC",
+            "Grenoble Foot 38",
+            "RC Lens"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 77,
+            "PAS": 66,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 74
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_SRFC",
+      "name": "Stade Rennais",
+      "short": "REN",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#E4002B",
+      "secondary": "#000000",
+      "uefaCoeff": 41.0,
+      "budget": 38.0,
+      "players": [
+        {
+          "id": "fra_srfc_b_samba",
+          "name": "Brice Samba",
+          "ovr": 82,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FR",
+          "age": 32,
+          "value": 16.7,
+          "prevClub": "RC Lens",
+          "career": [
+            "Nottingham Forest",
+            "RC Lens",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 78,
+            "PAS": 77,
+            "DRI": 83,
+            "DEF": 54,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "fra_srfc_n_lemaitre",
+          "name": "Nicolas Lemaître",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FR",
+          "age": 29,
+          "value": 1.7,
+          "prevClub": "ESTAC Troyes",
+          "career": [
+            "US Quevilly-Rouen",
+            "ESTAC Troyes",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 66,
+            "DRI": 72,
+            "DEF": 49,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_srfc_a_rouault",
+          "name": "Anthony Rouault",
+          "ovr": 78,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 25,
+          "value": 12.1,
+          "prevClub": "VfB Stuttgart",
+          "career": [
+            "Toulouse FC",
+            "VfB Stuttgart",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 51,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 79,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_srfc_q_merlin",
+          "name": "Quentin Merlin",
+          "ovr": 78,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "FR",
+          "age": 24,
+          "value": 12.1,
+          "prevClub": "Olympique de Marseille",
+          "career": [
+            "FC Nantes",
+            "Olympique de Marseille",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 62,
+            "PAS": 74,
+            "DRI": 76,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_srfc_p_frankowski",
+          "name": "Przemysław Frankowski",
+          "ovr": 77,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "PL",
+          "age": 31,
+          "value": 5.6,
+          "prevClub": "RC Lens",
+          "career": [
+            "Chicago Fire",
+            "RC Lens",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 61,
+            "PAS": 73,
+            "DRI": 75,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_srfc_c_cresswell",
+          "name": "Charlie Cresswell",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ENG",
+          "age": 24,
+          "value": 7.4,
+          "prevClub": "Toulouse FC",
+          "career": [
+            "Leeds United",
+            "Toulouse FC",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 49,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "fra_srfc_b_reynolds",
+          "name": "Bryan Reynolds",
+          "ovr": 75,
+          "pos": "RB",
+          "alt": [],
+          "nation": "US",
+          "age": 25,
+          "value": 5.8,
+          "prevClub": "KVC Westerlo",
+          "career": [
+            "AS Roma",
+            "KVC Westerlo",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 59,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_srfc_m_nagida",
+          "name": "Mahamadou Nagida",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [],
+          "nation": "CM",
+          "age": 21,
+          "value": 2.9,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Stade Rennais Youth",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 56,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_srfc_l_blas",
+          "name": "Ludovic Blas",
+          "ovr": 79,
+          "pos": "CAM",
+          "alt": [
+            "RW",
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 28,
+          "value": 13.1,
+          "prevClub": "FC Nantes",
+          "career": [
+            "EA Guingamp",
+            "FC Nantes",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 76,
+            "PAS": 80,
+            "DRI": 82,
+            "DEF": 55,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_srfc_v_rongier",
+          "name": "Valentin Rongier",
+          "ovr": 79,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 32,
+          "value": 9.0,
+          "prevClub": "Olympique de Marseille",
+          "career": [
+            "FC Nantes",
+            "Olympique de Marseille",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 77,
+            "DRI": 76,
+            "DEF": 79,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "fra_srfc_a_thomasson",
+          "name": "Adrien Thomasson",
+          "ovr": 77,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 33,
+          "value": 3.1,
+          "prevClub": "RC Lens",
+          "career": [
+            "RC Strasbourg",
+            "RC Lens",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 70,
+            "PAS": 78,
+            "DRI": 78,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_srfc_m_camara",
+          "name": "Mahdi Camara",
+          "ovr": 77,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "FR",
+          "age": 28,
+          "value": 8.1,
+          "prevClub": "Stade Brestois 29",
+          "career": [
+            "AS Saint-Étienne",
+            "Stade Brestois 29",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 78,
+            "DRI": 78,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_srfc_d_cisse",
+          "name": "Djaoui Cissé",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [],
+          "nation": "FR",
+          "age": 22,
+          "value": 5.0,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Stade Rennais Youth",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 75,
+            "DEF": 67,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_srfc_b_dia",
+          "name": "Boulaye Dia",
+          "ovr": 79,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SN",
+          "age": 30,
+          "value": 9.0,
+          "prevClub": "SS Lazio",
+          "career": [
+            "Salernitana",
+            "SS Lazio",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 80,
+            "PAS": 69,
+            "DRI": 78,
+            "DEF": 41,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_srfc_e_mayenda",
+          "name": "Eliezer Mayenda",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "ES",
+          "age": 21,
+          "value": 8.3,
+          "prevClub": "Sunderland",
+          "career": [
+            "FC Sochaux",
+            "Sunderland",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 77,
+            "PAS": 66,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fra_srfc_a_nordin",
+          "name": "Arnaud Nordin",
+          "ovr": 76,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "FR",
+          "age": 28,
+          "value": 6.3,
+          "prevClub": "Mainz 05",
+          "career": [
+            "Montpellier HSC",
+            "Mainz 05",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 72,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 44,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "fra_srfc_m_taamari",
+          "name": "Musa Al-Taamari",
+          "ovr": 76,
+          "pos": "RW",
+          "alt": [],
+          "nation": "JO",
+          "age": 29,
+          "value": 6.3,
+          "prevClub": "Montpellier HSC",
+          "career": [
+            "OH Leuven",
+            "Montpellier HSC",
+            "Stade Rennais"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 72,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 44,
+            "PHY": 66
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_RCSA",
+      "name": "RC Strasbourg Alsace",
+      "short": "STR",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#009FE3",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 25.0,
+      "budget": 42.0,
+      "players": [
+        {
+          "id": "fra_rcsa_f_rgensen",
+          "name": "Filip Jørgensen",
+          "ovr": 78,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DK",
+          "age": 24,
+          "value": 12.1,
+          "prevClub": "Chelsea",
+          "career": [
+            "Villarreal CF",
+            "Chelsea",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 74,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 52,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_rcsa_m_piekutowski",
+          "name": "Milosz Piekutowski",
+          "ovr": 69,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 20,
+          "value": 1.6,
+          "prevClub": "Jagiellonia Białystok",
+          "career": [
+            "Jagiellonia Białystok",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 65,
+            "PAS": 64,
+            "DRI": 70,
+            "DEF": 48,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_rcsa_i_doukoure",
+          "name": "Ismaël Doukouré",
+          "ovr": 78,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "FR",
+          "age": 23,
+          "value": 13.6,
+          "prevClub": "Valenciennes FC",
+          "career": [
+            "Valenciennes FC",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 51,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 79,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_rcsa_l_gsberg",
+          "name": "Lucas Høgsberg",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DK",
+          "age": 20,
+          "value": 7.2,
+          "prevClub": "FC Nordsjælland",
+          "career": [
+            "FC Nordsjælland",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_rcsa_j_mitchell",
+          "name": "Jeyland Mitchell",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CR",
+          "age": 22,
+          "value": 5.0,
+          "prevClub": "Feyenoord",
+          "career": [
+            "LD Alajuelense",
+            "Feyenoord",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 47,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_rcsa_m_blanco",
+          "name": "Mateo Del Blanco",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "AR",
+          "age": 23,
+          "value": 3.8,
+          "prevClub": "Unión de Santa Fe",
+          "career": [
+            "Unión de Santa Fe",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 57,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_rcsa_g_antwi",
+          "name": "Genesis Antwi",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [],
+          "nation": "SE",
+          "age": 19,
+          "value": 2.5,
+          "prevClub": "Chelsea",
+          "career": [
+            "Chelsea",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 55,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fra_rcsa_s_nanasi",
+          "name": "Sebastian Nanasi",
+          "ovr": 79,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "SE",
+          "age": 24,
+          "value": 15.2,
+          "prevClub": "Malmö FF",
+          "career": [
+            "Malmö FF",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 76,
+            "PAS": 80,
+            "DRI": 82,
+            "DEF": 55,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_rcsa_d_essugo",
+          "name": "Dário Essugo",
+          "ovr": 77,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PT",
+          "age": 21,
+          "value": 10.6,
+          "prevClub": "Chelsea",
+          "career": [
+            "Sporting CP",
+            "Chelsea",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 64,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 77,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "fra_rcsa_g_reyna",
+          "name": "Giovanni Reyna",
+          "ovr": 77,
+          "pos": "CAM",
+          "alt": [
+            "RW",
+            "CM"
+          ],
+          "nation": "US",
+          "age": 24,
+          "value": 9.5,
+          "prevClub": "Borussia Mönchengladbach",
+          "career": [
+            "Borussia Dortmund",
+            "Borussia Mönchengladbach",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 74,
+            "PAS": 78,
+            "DRI": 80,
+            "DEF": 53,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "fra_rcsa_m_oyedele",
+          "name": "Maxi Oyedele",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PL",
+          "age": 22,
+          "value": 5.0,
+          "prevClub": "Legia Warsaw",
+          "career": [
+            "Manchester United",
+            "Legia Warsaw",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 61,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_rcsa_o_kellyman",
+          "name": "Omari Kellyman",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "ENG",
+          "age": 21,
+          "value": 2.9,
+          "prevClub": "Chelsea",
+          "career": [
+            "Aston Villa",
+            "Chelsea",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 69,
+            "PAS": 73,
+            "DRI": 75,
+            "DEF": 48,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "fra_rcsa_s_mourabet",
+          "name": "Samir El Mourabet",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [],
+          "nation": "MA",
+          "age": 21,
+          "value": 2.2,
+          "prevClub": "Youth Academy",
+          "career": [
+            "RC Strasbourg Alsace Youth",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 58,
+            "PAS": 69,
+            "DRI": 68,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_rcsa_c_harder",
+          "name": "Conrad Harder",
+          "ovr": 77,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DK",
+          "age": 21,
+          "value": 10.6,
+          "prevClub": "RB Leipzig",
+          "career": [
+            "Sporting CP",
+            "RB Leipzig",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 78,
+            "PAS": 67,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_rcsa_j_panichelli",
+          "name": "Joaquín Panichelli",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AR",
+          "age": 24,
+          "value": 7.4,
+          "prevClub": "Deportivo Alavés",
+          "career": [
+            "CD Mirandés",
+            "Deportivo Alavés",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 77,
+            "PAS": 66,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fra_rcsa_d_washington",
+          "name": "Deivid Washington",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BR",
+          "age": 21,
+          "value": 6.5,
+          "prevClub": "Chelsea",
+          "career": [
+            "Santos FC",
+            "Chelsea",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 76,
+            "PAS": 65,
+            "DRI": 74,
+            "DEF": 37,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_rcsa_s_mara",
+          "name": "Sékou Mara",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FR",
+          "age": 24,
+          "value": 5.8,
+          "prevClub": "Southampton",
+          "career": [
+            "Girondins de Bordeaux",
+            "Southampton",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 76,
+            "PAS": 65,
+            "DRI": 74,
+            "DEF": 37,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_rcsa_s_ameyaw",
+          "name": "Samuel Amo-Ameyaw",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "ENG",
+          "age": 20,
+          "value": 5.5,
+          "prevClub": "Southampton",
+          "career": [
+            "Southampton",
+            "RC Strasbourg Alsace"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 42,
+            "PHY": 64
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_SB29",
+      "name": "Stade Brestois 29",
+      "short": "BRE",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 27.0,
+      "budget": 24.0,
+      "players": [
+        {
+          "id": "fra_sb29_e_selvik",
+          "name": "Egil Selvik",
+          "ovr": 76,
+          "pos": "GK",
+          "alt": [],
+          "nation": "NO",
+          "age": 29,
+          "value": 6.3,
+          "prevClub": "Watford",
+          "career": [
+            "FK Haugesund",
+            "Watford",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 51,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_sb29_m_patouillet",
+          "name": "Mathieu Patouillet",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FR",
+          "age": 22,
+          "value": 2.9,
+          "prevClub": "Olympique Lyonnais",
+          "career": [
+            "FC Sochaux",
+            "Olympique Lyonnais",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 68,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 49,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_sb29_b_locko",
+          "name": "Bradley Locko",
+          "ovr": 79,
+          "pos": "LB",
+          "alt": [],
+          "nation": "FR",
+          "age": 24,
+          "value": 15.2,
+          "prevClub": "Stade de Reims",
+          "career": [
+            "FC Lorient",
+            "Stade de Reims",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 63,
+            "PAS": 75,
+            "DRI": 77,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_sb29_b_chardonnet",
+          "name": "Brendan Chardonnet",
+          "ovr": 78,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 31,
+          "value": 7.1,
+          "prevClub": "Youth Academy",
+          "career": [
+            "SAS Épinal",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 51,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 79,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_sb29_k_lala",
+          "name": "Kenny Lala",
+          "ovr": 77,
+          "pos": "RB",
+          "alt": [],
+          "nation": "FR",
+          "age": 35,
+          "value": 3.1,
+          "prevClub": "Olympiacos",
+          "career": [
+            "RC Strasbourg",
+            "Olympiacos",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 61,
+            "PAS": 73,
+            "DRI": 75,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_sb29_g_lloris",
+          "name": "Gautier Lloris",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 31,
+          "value": 4.3,
+          "prevClub": "Le Havre AC",
+          "career": [
+            "AJ Auxerre",
+            "Le Havre AC",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 49,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "fra_sb29_l_zogbe",
+          "name": "Luck Zogbé",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "CI",
+          "age": 21,
+          "value": 2.9,
+          "prevClub": "LYS Sassandra",
+          "career": [
+            "LYS Sassandra",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 56,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_sb29_j_bourgault",
+          "name": "Justin Bourgault",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "FR",
+          "age": 21,
+          "value": 2.2,
+          "prevClub": "AS Nancy",
+          "career": [
+            "US Concarneau",
+            "AS Nancy",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 55,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fra_sb29_j_chotard",
+          "name": "Joris Chotard",
+          "ovr": 78,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 25,
+          "value": 12.1,
+          "prevClub": "Montpellier HSC",
+          "career": [
+            "Montpellier HSC",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 65,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 78,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_sb29_h_magnetti",
+          "name": "Hugo Magnetti",
+          "ovr": 77,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "FR",
+          "age": 28,
+          "value": 8.1,
+          "prevClub": "SC Bastia",
+          "career": [
+            "SC Bastia",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 78,
+            "DRI": 78,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_sb29_k_doumbia",
+          "name": "Kamory Doumbia",
+          "ovr": 77,
+          "pos": "CAM",
+          "alt": [
+            "CM",
+            "LW"
+          ],
+          "nation": "ML",
+          "age": 23,
+          "value": 10.6,
+          "prevClub": "Stade de Reims",
+          "career": [
+            "Stade de Reims",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 74,
+            "PAS": 78,
+            "DRI": 80,
+            "DEF": 53,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "fra_sb29_l_tousart",
+          "name": "Lucas Tousart",
+          "ovr": 76,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 29,
+          "value": 6.3,
+          "prevClub": "Union Berlin",
+          "career": [
+            "Hertha BSC",
+            "Union Berlin",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 63,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 76,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "fra_sb29_m_diambou",
+          "name": "Mamady Diambou",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ML",
+          "age": 24,
+          "value": 4.4,
+          "prevClub": "Red Bull Salzburg",
+          "career": [
+            "FC Luzern",
+            "Red Bull Salzburg",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 61,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_sb29_j_nonge",
+          "name": "Joseph Nonge",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [],
+          "nation": "BE",
+          "age": 21,
+          "value": 2.9,
+          "prevClub": "Kocaelispor",
+          "career": [
+            "Juventus",
+            "Kocaelispor",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 73,
+            "DEF": 65,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_sb29_l_ajorque",
+          "name": "Ludovic Ajorque",
+          "ovr": 78,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FR",
+          "age": 32,
+          "value": 7.1,
+          "prevClub": "Mainz 05",
+          "career": [
+            "RC Strasbourg",
+            "Mainz 05",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 79,
+            "PAS": 68,
+            "DRI": 77,
+            "DEF": 40,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_sb29_m_balde",
+          "name": "Mama Baldé",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "GW",
+          "age": 31,
+          "value": 3.4,
+          "prevClub": "Olympique Lyonnais",
+          "career": [
+            "ESTAC Troyes",
+            "Olympique Lyonnais",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 76,
+            "PAS": 65,
+            "DRI": 74,
+            "DEF": 37,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_sb29_n_edjouma",
+          "name": "Noah Edjouma",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [],
+          "nation": "FR",
+          "age": 21,
+          "value": 2.9,
+          "prevClub": "Toulouse FC",
+          "career": [
+            "Toulouse FC",
+            "Stade Brestois 29"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 68,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 40,
+            "PHY": 62
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_PFC",
+      "name": "Paris FC",
+      "short": "PFC",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#0F234B",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 16.5,
+      "budget": 48.0,
+      "players": [
+        {
+          "id": "fra_pfc_o_nkambadio",
+          "name": "Obed Nkambadio",
+          "ovr": 76,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FR",
+          "age": 23,
+          "value": 8.3,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Paris FC Youth",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 72,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 51,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_pfc_k_trapp",
+          "name": "Kevin Trapp",
+          "ovr": 77,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 36,
+          "value": 3.1,
+          "prevClub": "Eintracht Frankfurt",
+          "career": [
+            "Paris Saint-Germain",
+            "Eintracht Frankfurt",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 52,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_pfc_d_coppola",
+          "name": "Diego Coppola",
+          "ovr": 78,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 22,
+          "value": 13.6,
+          "prevClub": "Brighton & Hove Albion",
+          "career": [
+            "Hellas Verona",
+            "Brighton & Hove Albion",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 51,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 79,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_pfc_h_traore",
+          "name": "Hamari Traoré",
+          "ovr": 76,
+          "pos": "RB",
+          "alt": [],
+          "nation": "ML",
+          "age": 34,
+          "value": 2.4,
+          "prevClub": "Real Sociedad",
+          "career": [
+            "Stade Rennais",
+            "Real Sociedad",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 60,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fra_pfc_m_mbow",
+          "name": "Moustapha Mbow",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SN",
+          "age": 26,
+          "value": 5.8,
+          "prevClub": "Stade de Reims",
+          "career": [
+            "Stade de Reims",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_pfc_otavio",
+          "name": "Otávio",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BR",
+          "age": 24,
+          "value": 5.8,
+          "prevClub": "FC Porto",
+          "career": [
+            "Famalicão",
+            "FC Porto",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_pfc_t_smet",
+          "name": "Thibault De Smet",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [],
+          "nation": "BE",
+          "age": 28,
+          "value": 3.8,
+          "prevClub": "Stade de Reims",
+          "career": [
+            "Beerschot",
+            "Stade de Reims",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "fra_pfc_e_mbemba",
+          "name": "Emmanuel Mbemba",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "FR",
+          "age": 18,
+          "value": 2.5,
+          "prevClub": "Paris Saint-Germain",
+          "career": [
+            "Paris Saint-Germain",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 55,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fra_pfc_p_melou",
+          "name": "Pierre Lees-Melou",
+          "ovr": 79,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 33,
+          "value": 5.1,
+          "prevClub": "Stade Brestois 29",
+          "career": [
+            "OGC Nice",
+            "Stade Brestois 29",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 77,
+            "DRI": 76,
+            "DEF": 79,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "fra_pfc_i_kebbal",
+          "name": "Ilan Kebbal",
+          "ovr": 78,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "DZ",
+          "age": 28,
+          "value": 10.3,
+          "prevClub": "Stade de Reims",
+          "career": [
+            "USL Dunkerque",
+            "Stade de Reims",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 75,
+            "PAS": 79,
+            "DRI": 81,
+            "DEF": 54,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "fra_pfc_m_lopez",
+          "name": "Maxime López",
+          "ovr": 77,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "FR",
+          "age": 29,
+          "value": 8.1,
+          "prevClub": "Sassuolo",
+          "career": [
+            "Fiorentina",
+            "Sassuolo",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 78,
+            "DRI": 78,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_pfc_a_camara",
+          "name": "Adama Camara",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [],
+          "nation": "FR",
+          "age": 30,
+          "value": 2.6,
+          "prevClub": "Racing CFF",
+          "career": [
+            "Racing CFF",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 75,
+            "DEF": 67,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_pfc_v_marchetti",
+          "name": "Vincent Marchetti",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "FR",
+          "age": 29,
+          "value": 2.9,
+          "prevClub": "AC Ajaccio",
+          "career": [
+            "AS Nancy",
+            "AC Ajaccio",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 60,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_pfc_l_koleosho",
+          "name": "Luca Koleosho",
+          "ovr": 77,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "IT",
+          "age": 22,
+          "value": 10.6,
+          "prevClub": "Burnley",
+          "career": [
+            "RCD Espanyol",
+            "Burnley",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 87,
+            "SHO": 73,
+            "PAS": 74,
+            "DRI": 80,
+            "DEF": 45,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "fra_pfc_l_sinayoko",
+          "name": "Lassine Sinayoko",
+          "ovr": 77,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "ML",
+          "age": 27,
+          "value": 8.1,
+          "prevClub": "AJ Auxerre",
+          "career": [
+            "AJ Auxerre",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 78,
+            "PAS": 67,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_pfc_m_simon",
+          "name": "Moses Simon",
+          "ovr": 77,
+          "pos": "LW",
+          "alt": [],
+          "nation": "NG",
+          "age": 31,
+          "value": 5.6,
+          "prevClub": "FC Nantes",
+          "career": [
+            "Levante UD",
+            "FC Nantes",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 73,
+            "PAS": 74,
+            "DRI": 80,
+            "DEF": 45,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "fra_pfc_p_pagis",
+          "name": "Pablo Pagis",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 24,
+          "value": 7.4,
+          "prevClub": "FC Lorient",
+          "career": [
+            "Stade Lavallois",
+            "FC Lorient",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 77,
+            "PAS": 66,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fra_pfc_j_krasso",
+          "name": "Jean-Philippe Krasso",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CI",
+          "age": 29,
+          "value": 5.0,
+          "prevClub": "Red Star Belgrade",
+          "career": [
+            "AS Saint-Étienne",
+            "Red Star Belgrade",
+            "Paris FC"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 76,
+            "PAS": 65,
+            "DRI": 74,
+            "DEF": 37,
+            "PHY": 73
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_TFC",
+      "name": "Toulouse FC",
+      "short": "TFC",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#5E2D79",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 22.0,
+      "budget": 25.0,
+      "players": [
+        {
+          "id": "fra_tfc_g_restes",
+          "name": "Guillaume Restes",
+          "ovr": 80,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FR",
+          "age": 21,
+          "value": 21.2,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Toulouse FC Youth",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 76,
+            "PAS": 75,
+            "DRI": 81,
+            "DEF": 53,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "fra_tfc_m_niflore",
+          "name": "Mathys Niflore",
+          "ovr": 69,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FR",
+          "age": 19,
+          "value": 1.6,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Toulouse FC Youth",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 65,
+            "PAS": 64,
+            "DRI": 70,
+            "DEF": 48,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_tfc_r_nicolaisen",
+          "name": "Rasmus Nicolaisen",
+          "ovr": 78,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DK",
+          "age": 29,
+          "value": 10.3,
+          "prevClub": "FC Midtjylland",
+          "career": [
+            "Portsmouth",
+            "FC Midtjylland",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 51,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 79,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_tfc_m_mckenzie",
+          "name": "Mark McKenzie",
+          "ovr": 77,
+          "pos": "CB",
+          "alt": [],
+          "nation": "US",
+          "age": 27,
+          "value": 8.1,
+          "prevClub": "KRC Genk",
+          "career": [
+            "Philadelphia Union",
+            "KRC Genk",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 50,
+            "PAS": 65,
+            "DRI": 64,
+            "DEF": 78,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "fra_tfc_i_diallo",
+          "name": "Ismail Diallo",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "CI",
+          "age": 29,
+          "value": 2.9,
+          "prevClub": "Hajduk Split",
+          "career": [
+            "AC Ajaccio",
+            "Hajduk Split",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 57,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_tfc_r_messali",
+          "name": "Rafik Messali",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "DZ",
+          "age": 23,
+          "value": 2.9,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Toulouse FC Youth",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 56,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_tfc_d_odogu",
+          "name": "David Odogu",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 20,
+          "value": 2.5,
+          "prevClub": "VfL Wolfsburg",
+          "career": [
+            "VfL Wolfsburg",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_tfc_c_jr",
+          "name": "Cristian Cásseres Jr.",
+          "ovr": 77,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "VE",
+          "age": 26,
+          "value": 9.5,
+          "prevClub": "New York Red Bulls",
+          "career": [
+            "New York Red Bulls",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 78,
+            "DRI": 78,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_tfc_a_nnum",
+          "name": "Aron Dønnum",
+          "ovr": 76,
+          "pos": "RM",
+          "alt": [
+            "RW",
+            "LM"
+          ],
+          "nation": "NO",
+          "age": 28,
+          "value": 6.3,
+          "prevClub": "Standard Liège",
+          "career": [
+            "Vålerenga",
+            "Standard Liège",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 72,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 44,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "fra_tfc_n_sigur",
+          "name": "Niko Sigur",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "RB",
+            "CM"
+          ],
+          "nation": "CA",
+          "age": 23,
+          "value": 6.5,
+          "prevClub": "Hajduk Split",
+          "career": [
+            "Hajduk Split",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 62,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_tfc_m_amougou",
+          "name": "Mathis Amougou",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "FR",
+          "age": 20,
+          "value": 5.5,
+          "prevClub": "Chelsea",
+          "career": [
+            "AS Saint-Étienne",
+            "Chelsea",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 75,
+            "DEF": 67,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_tfc_a_francis",
+          "name": "Abu Francis",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "GH",
+          "age": 25,
+          "value": 4.4,
+          "prevClub": "Cercle Brugge",
+          "career": [
+            "FC Nordsjælland",
+            "Cercle Brugge",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 61,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_tfc_n_schmidt",
+          "name": "Niklas Schmidt",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DE",
+          "age": 28,
+          "value": 2.9,
+          "prevClub": "Werder Bremen",
+          "career": [
+            "VfL Osnabrück",
+            "Werder Bremen",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 74,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fra_tfc_y_gboho",
+          "name": "Yann Gboho",
+          "ovr": 78,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 25,
+          "value": 12.1,
+          "prevClub": "Cercle Brugge",
+          "career": [
+            "Stade Rennais",
+            "Cercle Brugge",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 74,
+            "PAS": 75,
+            "DRI": 81,
+            "DEF": 46,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_tfc_c_tengstedt",
+          "name": "Casper Tengstedt",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DK",
+          "age": 26,
+          "value": 5.8,
+          "prevClub": "SL Benfica",
+          "career": [
+            "Hellas Verona",
+            "SL Benfica",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 76,
+            "PAS": 65,
+            "DRI": 74,
+            "DEF": 37,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_tfc_j_rowe",
+          "name": "Jacen Russell-Rowe",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CA",
+          "age": 24,
+          "value": 3.4,
+          "prevClub": "Columbus Crew",
+          "career": [
+            "Columbus Crew",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 72,
+            "DEF": 35,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_tfc_s_hidalgo",
+          "name": "Santiago Hidalgo",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "AR",
+          "age": 21,
+          "value": 3.8,
+          "prevClub": "Independiente",
+          "career": [
+            "Independiente",
+            "Toulouse FC"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 72,
+            "DEF": 35,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_FCL",
+      "name": "FC Lorient",
+      "short": "LOR",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#F58220",
+      "secondary": "#000000",
+      "uefaCoeff": 16.5,
+      "budget": 20.0,
+      "players": [
+        {
+          "id": "fra_fcl_y_mvogo",
+          "name": "Yvon Mvogo",
+          "ovr": 77,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CH",
+          "age": 32,
+          "value": 5.6,
+          "prevClub": "RB Leipzig",
+          "career": [
+            "PSV Eindhoven",
+            "RB Leipzig",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 52,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_fcl_b_kamara",
+          "name": "Bingourou Kamara",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SN",
+          "age": 30,
+          "value": 1.2,
+          "prevClub": "Pau FC",
+          "career": [
+            "Montpellier HSC",
+            "Pau FC",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 67,
+            "PAS": 66,
+            "DRI": 72,
+            "DEF": 49,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_fcl_m_talbi",
+          "name": "Montassar Talbi",
+          "ovr": 78,
+          "pos": "CB",
+          "alt": [],
+          "nation": "TN",
+          "age": 28,
+          "value": 10.3,
+          "prevClub": "Rubin Kazan",
+          "career": [
+            "Benevento",
+            "Rubin Kazan",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 51,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 79,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "fra_fcl_i_toure",
+          "name": "Isaak Touré",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 23,
+          "value": 8.3,
+          "prevClub": "Olympique de Marseille",
+          "career": [
+            "Udinese Calcio",
+            "Olympique de Marseille",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 49,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "fra_fcl_f_mendy",
+          "name": "Formose Mendy",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "SN",
+          "age": 25,
+          "value": 5.8,
+          "prevClub": "Amiens SC",
+          "career": [
+            "Amiens SC",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_fcl_n_adjei",
+          "name": "Nathaniel Adjei",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "GH",
+          "age": 24,
+          "value": 4.4,
+          "prevClub": "Hammarby IF",
+          "career": [
+            "Hammarby IF",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 47,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_fcl_p_katseris",
+          "name": "Panos Katseris",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "GR",
+          "age": 25,
+          "value": 4.4,
+          "prevClub": "US Catanzaro",
+          "career": [
+            "US Catanzaro",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "fra_fcl_d_sylla",
+          "name": "Dembo Sylla",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "GN",
+          "age": 24,
+          "value": 2.6,
+          "prevClub": "Stade Lavallois",
+          "career": [
+            "Stade Lavallois",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 56,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_fcl_j_makengo",
+          "name": "Jean-Victor Makengo",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "FR",
+          "age": 28,
+          "value": 5.0,
+          "prevClub": "Udinese Calcio",
+          "career": [
+            "OGC Nice",
+            "Udinese Calcio",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 68,
+            "PAS": 76,
+            "DRI": 76,
+            "DEF": 68,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_fcl_a_ebong",
+          "name": "Arthur Avom Ebong",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "CM",
+          "age": 21,
+          "value": 5.0,
+          "prevClub": "Fauve Azur",
+          "career": [
+            "Fauve Azur",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 75,
+            "DEF": 67,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_fcl_t_bris",
+          "name": "Théo Le Bris",
+          "ovr": 74,
+          "pos": "LM",
+          "alt": [
+            "RM",
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 24,
+          "value": 4.4,
+          "prevClub": "EA Guingamp",
+          "career": [
+            "EA Guingamp",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 42,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "fra_fcl_n_mbamba",
+          "name": "Noah Mbamba",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "BE",
+          "age": 21,
+          "value": 2.9,
+          "prevClub": "Bayer Leverkusen",
+          "career": [
+            "Club Brugge",
+            "Bayer Leverkusen",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 59,
+            "PAS": 70,
+            "DRI": 69,
+            "DEF": 72,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fra_fcl_b_fadiga",
+          "name": "Bandiougou Fadiga",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 25,
+          "value": 3.4,
+          "prevClub": "Olympiacos",
+          "career": [
+            "Paris Saint-Germain",
+            "Olympiacos",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 74,
+            "DRI": 76,
+            "DEF": 49,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "fra_fcl_m_bamba",
+          "name": "Mohamed Bamba",
+          "ovr": 77,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CI",
+          "age": 25,
+          "value": 9.5,
+          "prevClub": "Wolfsberger AC",
+          "career": [
+            "Hapoel Rishon LeZion",
+            "Wolfsberger AC",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 78,
+            "PAS": 67,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_fcl_a_tosin",
+          "name": "Aiyegun Tosin",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "BJ",
+          "age": 28,
+          "value": 5.0,
+          "prevClub": "FC Zürich",
+          "career": [
+            "FK Ventspils",
+            "FC Zürich",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 43,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "fra_fcl_i_jensen",
+          "name": "Isak Jensen",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [],
+          "nation": "DK",
+          "age": 23,
+          "value": 3.8,
+          "prevClub": "Viborg FF",
+          "career": [
+            "St. Louis City",
+            "Viborg FF",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 41,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "fra_fcl_s_faye",
+          "name": "Souleymane Faye",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "SN",
+          "age": 23,
+          "value": 2.9,
+          "prevClub": "Real Betis B",
+          "career": [
+            "Granada CF",
+            "Real Betis B",
+            "FC Lorient"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 68,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 40,
+            "PHY": 62
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_AJA",
+      "name": "AJ Auxerre",
+      "short": "AUX",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#005CA9",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 16.5,
+      "budget": 18.0,
+      "players": [
+        {
+          "id": "fra_aja_p_nardi",
+          "name": "Paul Nardi",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FR",
+          "age": 32,
+          "value": 2.6,
+          "prevClub": "Queens Park Rangers",
+          "career": [
+            "KAA Gent",
+            "Queens Park Rangers",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 70,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 50,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_aja_m_diop",
+          "name": "Mamadou Diop",
+          "ovr": 68,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SN",
+          "age": 26,
+          "value": 0.9,
+          "prevClub": "FC Chambly",
+          "career": [
+            "FC Chambly",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 63,
+            "DRI": 69,
+            "DEF": 47,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "fra_aja_s_diomande",
+          "name": "Sinaly Diomandé",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CI",
+          "age": 25,
+          "value": 7.4,
+          "prevClub": "Olympique Lyonnais",
+          "career": [
+            "Olympique Lyonnais",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 49,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "fra_aja_c_akpa",
+          "name": "Clément Akpa",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "CI",
+          "age": 25,
+          "value": 5.8,
+          "prevClub": "US Orléans",
+          "career": [
+            "FC Metz",
+            "US Orléans",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_aja_a_tuanzebe",
+          "name": "Axel Tuanzebe",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "CD",
+          "age": 29,
+          "value": 5.0,
+          "prevClub": "Ipswich Town",
+          "career": [
+            "Manchester United",
+            "Ipswich Town",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_aja_m_senaya",
+          "name": "Marvin Senaya",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [],
+          "nation": "FR",
+          "age": 25,
+          "value": 4.4,
+          "prevClub": "RC Strasbourg",
+          "career": [
+            "Lausanne-Sport",
+            "RC Strasbourg",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "fra_aja_b_okoh",
+          "name": "Bryan Okoh",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CH",
+          "age": 23,
+          "value": 3.8,
+          "prevClub": "Red Bull Salzburg",
+          "career": [
+            "Lausanne-Sport",
+            "Red Bull Salzburg",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 46,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_aja_f_oppegard",
+          "name": "Fredrik Oppegård",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [],
+          "nation": "NO",
+          "age": 24,
+          "value": 2.6,
+          "prevClub": "PSV Eindhoven",
+          "career": [
+            "Heracles Almelo",
+            "PSV Eindhoven",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 56,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_aja_p_ekwah",
+          "name": "Pierre Ekwah",
+          "ovr": 76,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 24,
+          "value": 7.4,
+          "prevClub": "AS Saint-Étienne",
+          "career": [
+            "Sunderland",
+            "AS Saint-Étienne",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 63,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 76,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "fra_aja_r_faivre",
+          "name": "Romain Faivre",
+          "ovr": 77,
+          "pos": "CAM",
+          "alt": [
+            "RW",
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 28,
+          "value": 8.1,
+          "prevClub": "AFC Bournemouth",
+          "career": [
+            "Stade Brestois 29",
+            "AFC Bournemouth",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 74,
+            "PAS": 78,
+            "DRI": 80,
+            "DEF": 53,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "fra_aja_k_danois",
+          "name": "Kévin Danois",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 22,
+          "value": 5.0,
+          "prevClub": "Youth Academy",
+          "career": [
+            "AJ Auxerre Youth",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 75,
+            "DEF": 67,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_aja_n_ahamada",
+          "name": "Naouirou Ahamada",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "FR",
+          "age": 24,
+          "value": 3.4,
+          "prevClub": "Crystal Palace",
+          "career": [
+            "VfB Stuttgart",
+            "Crystal Palace",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 74,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fra_aja_a_diousse",
+          "name": "Assane Dioussé",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [],
+          "nation": "SN",
+          "age": 29,
+          "value": 2.9,
+          "prevClub": "OFI Crete",
+          "career": [
+            "AS Saint-Étienne",
+            "OFI Crete",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 60,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_aja_c_archer",
+          "name": "Cameron Archer",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ENG",
+          "age": 25,
+          "value": 7.4,
+          "prevClub": "Southampton",
+          "career": [
+            "Sheffield United",
+            "Southampton",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 77,
+            "PAS": 66,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fra_aja_d_namaso",
+          "name": "Danny Namaso",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "CM",
+          "age": 26,
+          "value": 5.8,
+          "prevClub": "FC Porto",
+          "career": [
+            "Reading",
+            "FC Porto",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 76,
+            "PAS": 65,
+            "DRI": 74,
+            "DEF": 37,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_aja_r_lascary",
+          "name": "Rémy Labeau Lascary",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "FR",
+          "age": 23,
+          "value": 5.0,
+          "prevClub": "RC Lens",
+          "career": [
+            "Stade Lavallois",
+            "RC Lens",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 75,
+            "PAS": 64,
+            "DRI": 73,
+            "DEF": 36,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "fra_aja_a_zossou",
+          "name": "Aristide Zossou",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [],
+          "nation": "CI",
+          "age": 21,
+          "value": 1.8,
+          "prevClub": "Youth Academy",
+          "career": [
+            "AJ Auxerre Youth",
+            "AJ Auxerre"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 66,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 38,
+            "PHY": 60
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_LMFC",
+      "name": "Le Mans FC",
+      "short": "LMFC",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#E30613",
+      "secondary": "#FFD100",
+      "uefaCoeff": 16.5,
+      "budget": 14.0,
+      "players": [
+        {
+          "id": "fra_lmfc_n_kocik",
+          "name": "Nicolas Kocik",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FR",
+          "age": 28,
+          "value": 2.2,
+          "prevClub": "Valenciennes FC",
+          "career": [
+            "Cholet",
+            "Valenciennes FC",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 49,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_lmfc_e_hatfout",
+          "name": "Ewan Hatfout",
+          "ovr": 69,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FR",
+          "age": 26,
+          "value": 1.3,
+          "prevClub": "Dijon FCO",
+          "career": [
+            "Dijon FCO",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 65,
+            "PAS": 64,
+            "DRI": 70,
+            "DEF": 48,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_lmfc_d_sidibe",
+          "name": "Djibril Sidibé",
+          "ovr": 75,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "FR",
+          "age": 34,
+          "value": 1.9,
+          "prevClub": "Toulouse FC",
+          "career": [
+            "AEK Athens",
+            "Toulouse FC",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 59,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_lmfc_r_torrente",
+          "name": "Raúl Torrente",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 25,
+          "value": 4.4,
+          "prevClub": "Dinamo Zagreb",
+          "career": [
+            "Granada CF",
+            "Dinamo Zagreb",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 47,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_lmfc_y_larouci",
+          "name": "Yasser Larouci",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "DZ",
+          "age": 25,
+          "value": 3.4,
+          "prevClub": "ESTAC Troyes",
+          "career": [
+            "Watford",
+            "ESTAC Troyes",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 57,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_lmfc_h_voyer",
+          "name": "Harold Voyer",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 29,
+          "value": 2.2,
+          "prevClub": "US Avranches",
+          "career": [
+            "Paris Saint-Germain B",
+            "US Avranches",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 45,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fra_lmfc_s_yohou",
+          "name": "Samuel Yohou",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CI",
+          "age": 35,
+          "value": 0.7,
+          "prevClub": "OFI Crete",
+          "career": [
+            "USL Dunkerque",
+            "OFI Crete",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 58,
+            "SHO": 44,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_lmfc_r_bamba",
+          "name": "Rayan Bamba",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [],
+          "nation": "FR",
+          "age": 22,
+          "value": 1.8,
+          "prevClub": "Stade Rennais B",
+          "career": [
+            "Stade Rennais B",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 54,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 67,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_lmfc_l_buades",
+          "name": "Lucas Buades",
+          "ovr": 72,
+          "pos": "RM",
+          "alt": [
+            "RB"
+          ],
+          "nation": "FR",
+          "age": 28,
+          "value": 2.2,
+          "prevClub": "Valenciennes FC",
+          "career": [
+            "Rodez AF",
+            "Valenciennes FC",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 68,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 40,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "fra_lmfc_e_quarshie",
+          "name": "Edwin Quarshie",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "GH",
+          "age": 31,
+          "value": 1.6,
+          "prevClub": "GOAL FC",
+          "career": [
+            "GOAL FC",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 59,
+            "PAS": 70,
+            "DRI": 69,
+            "DEF": 72,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fra_lmfc_m_rossignol",
+          "name": "Martin Rossignol",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "FR",
+          "age": 23,
+          "value": 2.2,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Le Mans FC Youth",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 72,
+            "DEF": 64,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "fra_lmfc_m_robin",
+          "name": "Milan Robin",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 27,
+          "value": 1.7,
+          "prevClub": "FC Martigues",
+          "career": [
+            "FC Metz B",
+            "FC Martigues",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 68,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 47,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "fra_lmfc_d_traore",
+          "name": "Daouda Traoré",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "FR",
+          "age": 20,
+          "value": 2.5,
+          "prevClub": "Southampton",
+          "career": [
+            "OGC Nice",
+            "Southampton",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 72,
+            "DEF": 64,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "fra_lmfc_h_diallo",
+          "name": "Habib Diallo",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SN",
+          "age": 31,
+          "value": 4.3,
+          "prevClub": "Al-Shabab",
+          "career": [
+            "RC Strasbourg",
+            "Al-Shabab",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 77,
+            "PAS": 66,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fra_lmfc_b_brahimi",
+          "name": "Bilal Brahimi",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "DZ",
+          "age": 26,
+          "value": 5.8,
+          "prevClub": "OGC Nice",
+          "career": [
+            "Sint-Truiden",
+            "OGC Nice",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 43,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "fra_lmfc_l_mafouta",
+          "name": "Louis Mafouta",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CF",
+          "age": 32,
+          "value": 2.6,
+          "prevClub": "Amiens SC",
+          "career": [
+            "US Quevilly-Rouen",
+            "Amiens SC",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 75,
+            "PAS": 64,
+            "DRI": 73,
+            "DEF": 36,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "fra_lmfc_d_gueye",
+          "name": "Dame Gueye",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "SN",
+          "age": 31,
+          "value": 1.2,
+          "prevClub": "RC Grasse",
+          "career": [
+            "RC Grasse",
+            "Le Mans FC"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 72,
+            "PAS": 61,
+            "DRI": 70,
+            "DEF": 33,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_ESTAC",
+      "name": "ESTAC Troyes",
+      "short": "TRO",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#0055A4",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 16.5,
+      "budget": 15.0,
+      "players": [
+        {
+          "id": "fra_estac_z_boucher",
+          "name": "Zacharie Boucher",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FR",
+          "age": 34,
+          "value": 0.9,
+          "prevClub": "SC Bastia",
+          "career": [
+            "Aris Thessaloniki",
+            "SC Bastia",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 68,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 49,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_estac_h_konate",
+          "name": "Hillel Konaté",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "BF",
+          "age": 31,
+          "value": 0.9,
+          "prevClub": "LB Châteauroux",
+          "career": [
+            "Valenciennes FC",
+            "LB Châteauroux",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 66,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 48,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fra_estac_a_monfray",
+          "name": "Adrien Monfray",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 35,
+          "value": 1.5,
+          "prevClub": "Grenoble Foot 38",
+          "career": [
+            "US Orléans",
+            "Grenoble Foot 38",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 47,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_estac_j_diaz",
+          "name": "Junior Diaz",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CI",
+          "age": 23,
+          "value": 5.0,
+          "prevClub": "FC Nantes",
+          "career": [
+            "FC Annecy",
+            "FC Nantes",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 47,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_estac_i_boura",
+          "name": "Ismaël Boura",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "KM",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "RC Lens",
+          "career": [
+            "Le Havre AC",
+            "RC Lens",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 57,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_estac_p_gozzi",
+          "name": "Paolo Gozzi",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 25,
+          "value": 2.6,
+          "prevClub": "Genoa CFC",
+          "career": [
+            "Red Star FC",
+            "Genoa CFC",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 45,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fra_estac_y_titi",
+          "name": "Yvann Titi",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [],
+          "nation": "FR",
+          "age": 20,
+          "value": 2.5,
+          "prevClub": "Youth Academy",
+          "career": [
+            "ESTAC Troyes Youth",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 55,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fra_estac_l_maronnier",
+          "name": "Lucas Maronnier",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [],
+          "nation": "FR",
+          "age": 26,
+          "value": 1.6,
+          "prevClub": "EA Guingamp",
+          "career": [
+            "EA Guingamp",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 54,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 67,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_estac_m_diop",
+          "name": "Mouhamed Diop",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "SN",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "Kocaelispor",
+          "career": [
+            "Sheriff Tiraspol",
+            "Kocaelispor",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 74,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fra_estac_a_mille",
+          "name": "Antoine Mille",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 29,
+          "value": 2.9,
+          "prevClub": "LB Châteauroux",
+          "career": [
+            "US Boulogne",
+            "LB Châteauroux",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 74,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fra_estac_d_karim",
+          "name": "Dermane Karim",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "TG",
+          "age": 22,
+          "value": 3.8,
+          "prevClub": "Lommel SK",
+          "career": [
+            "Feyenoord",
+            "Lommel SK",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 60,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_estac_m_ifnaoui",
+          "name": "Merwan Ifnaoui",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 28,
+          "value": 2.2,
+          "prevClub": "Red Star FC",
+          "career": [
+            "Racing CFF",
+            "Red Star FC",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 69,
+            "PAS": 73,
+            "DRI": 75,
+            "DEF": 48,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "fra_estac_h_picard",
+          "name": "Hugo Picard",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "FR",
+          "age": 23,
+          "value": 2.9,
+          "prevClub": "EA Guingamp",
+          "career": [
+            "EA Guingamp",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 69,
+            "PAS": 73,
+            "DRI": 75,
+            "DEF": 48,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "fra_estac_j_douaron",
+          "name": "Jérémy Le Douaron",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "FR",
+          "age": 28,
+          "value": 5.0,
+          "prevClub": "Palermo FC",
+          "career": [
+            "Stade Brestois 29",
+            "Palermo FC",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 76,
+            "PAS": 65,
+            "DRI": 74,
+            "DEF": 37,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_estac_r_ripart",
+          "name": "Renaud Ripart",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "FR",
+          "age": 33,
+          "value": 1.1,
+          "prevClub": "Nîmes Olympique",
+          "career": [
+            "Nîmes Olympique",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 72,
+            "DEF": 35,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_estac_t_nkada",
+          "name": "Timothée Nkada",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FR",
+          "age": 27,
+          "value": 2.9,
+          "prevClub": "Rodez AF",
+          "career": [
+            "FC Koper",
+            "Rodez AF",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 72,
+            "DEF": 35,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_estac_i_traore",
+          "name": "Ibrahim Traoré",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [],
+          "nation": "CI",
+          "age": 22,
+          "value": 2.9,
+          "prevClub": "Youth Academy",
+          "career": [
+            "ESTAC Troyes Youth",
+            "ESTAC Troyes"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 68,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 40,
+            "PHY": 62
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_SCO",
+      "name": "Angers SCO",
+      "short": "ANG",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#000000",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 16.5,
+      "budget": 14.5,
+      "players": [
+        {
+          "id": "fra_sco_a_lopes",
+          "name": "Anthony Lopes",
+          "ovr": 77,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PT",
+          "age": 36,
+          "value": 3.1,
+          "prevClub": "FC Nantes",
+          "career": [
+            "Olympique Lyonnais",
+            "FC Nantes",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 52,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_sco_m_zinga",
+          "name": "Melvin Zinga",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FR",
+          "age": 24,
+          "value": 2.0,
+          "prevClub": "Le Havre AC",
+          "career": [
+            "Le Havre AC",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 66,
+            "DRI": 72,
+            "DEF": 49,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_sco_j_lefort",
+          "name": "Jordan Lefort",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "FR",
+          "age": 33,
+          "value": 1.5,
+          "prevClub": "Paris FC",
+          "career": [
+            "BSC Young Boys",
+            "Paris FC",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 47,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fra_sco_c_arcus",
+          "name": "Carlens Arcus",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [],
+          "nation": "HT",
+          "age": 30,
+          "value": 2.6,
+          "prevClub": "Vitesse Arnhem",
+          "career": [
+            "AJ Auxerre",
+            "Vitesse Arnhem",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "fra_sco_e_biumla",
+          "name": "Emmanuel Biumla",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "FR",
+          "age": 21,
+          "value": 3.8,
+          "prevClub": "Girondins de Bordeaux",
+          "career": [
+            "Girondins de Bordeaux",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 46,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_sco_o_camara",
+          "name": "Ousmane Camara",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ML",
+          "age": 23,
+          "value": 3.8,
+          "prevClub": "Paris FC",
+          "career": [
+            "Paris FC",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 46,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_sco_l_raolisoa",
+          "name": "Lilian Raolisoa",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "MG",
+          "age": 26,
+          "value": 2.6,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Angers SCO Youth",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 56,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_sco_j_kalulu",
+          "name": "Joseph Kalulu",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [],
+          "nation": "FR",
+          "age": 22,
+          "value": 1.8,
+          "prevClub": "Pau FC",
+          "career": [
+            "AS Saint-Étienne B",
+            "Pau FC",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 54,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 67,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_sco_b_boomen",
+          "name": "Branco van den Boomen",
+          "ovr": 77,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "NL",
+          "age": 31,
+          "value": 5.6,
+          "prevClub": "AFC Ajax",
+          "career": [
+            "Toulouse FC",
+            "AFC Ajax",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 70,
+            "PAS": 78,
+            "DRI": 78,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_sco_h_belkebla",
+          "name": "Haris Belkebla",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DZ",
+          "age": 32,
+          "value": 3.4,
+          "prevClub": "Ohod Club",
+          "career": [
+            "Stade Brestois 29",
+            "Ohod Club",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 62,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_sco_y_belkhdim",
+          "name": "Yassin Belkhdim",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "RM"
+          ],
+          "nation": "MA",
+          "age": 24,
+          "value": 4.4,
+          "prevClub": "FC Mantois",
+          "career": [
+            "FC Mantois",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 75,
+            "DEF": 67,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_sco_l_mouton",
+          "name": "Louis Mouton",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 24,
+          "value": 3.4,
+          "prevClub": "AS Saint-Étienne",
+          "career": [
+            "Pau FC",
+            "AS Saint-Étienne",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 60,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_sco_j_allevinah",
+          "name": "Jim Allevinah",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "GA",
+          "age": 31,
+          "value": 2.6,
+          "prevClub": "Clermont Foot 63",
+          "career": [
+            "Le Puy Foot",
+            "Clermont Foot 63",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 42,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "fra_sco_a_ouazzani",
+          "name": "Amine El Ouazzani",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "MA",
+          "age": 25,
+          "value": 4.4,
+          "prevClub": "SC Braga",
+          "career": [
+            "EA Guingamp",
+            "SC Braga",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 75,
+            "PAS": 64,
+            "DRI": 73,
+            "DEF": 36,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "fra_sco_a_sbai",
+          "name": "Amine Sbaï",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 26,
+          "value": 3.4,
+          "prevClub": "Grenoble Foot 38",
+          "career": [
+            "FC Sète",
+            "Grenoble Foot 38",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 41,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "fra_sco_a_bermont",
+          "name": "Anthony Bermont",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "FR",
+          "age": 21,
+          "value": 2.2,
+          "prevClub": "RC Lens",
+          "career": [
+            "FC Annecy",
+            "RC Lens",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 68,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 47,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "fra_sco_p_peter",
+          "name": "Prosper Peter",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FR",
+          "age": 19,
+          "value": 2.0,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Angers SCO Youth",
+            "Angers SCO"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 71,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 32,
+            "PHY": 68
+          }
+        }
+      ]
+    },
+    {
+      "code": "FRA_HAC",
+      "name": "Le Havre AC",
+      "short": "HAC",
+      "league": "FRA_1",
+      "country": "FRA",
+      "primary": "#0F2B5B",
+      "secondary": "#75BEE9",
+      "uefaCoeff": 16.5,
+      "budget": 14.0,
+      "players": [
+        {
+          "id": "fra_hac_a_bodart",
+          "name": "Arnaud Bodart",
+          "ovr": 76,
+          "pos": "GK",
+          "alt": [],
+          "nation": "BE",
+          "age": 28,
+          "value": 6.3,
+          "prevClub": "FC Metz",
+          "career": [
+            "Standard Liège",
+            "FC Metz",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 51,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "fra_hac_l_nzau",
+          "name": "Lionel Mpasi-Nzau",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CD",
+          "age": 32,
+          "value": 1.6,
+          "prevClub": "Rodez AF",
+          "career": [
+            "Toulouse FC",
+            "Rodez AF",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 68,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 49,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_hac_a_seko",
+          "name": "Ayumu Seko",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "JP",
+          "age": 26,
+          "value": 7.4,
+          "prevClub": "Grasshopper Club",
+          "career": [
+            "Cerezo Osaka",
+            "Grasshopper Club",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 49,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "fra_hac_a_touba",
+          "name": "Ahmed Touba",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "DZ",
+          "age": 28,
+          "value": 5.0,
+          "prevClub": "KV Mechelen",
+          "career": [
+            "İstanbul Başakşehir",
+            "KV Mechelen",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_hac_t_pembele",
+          "name": "Timothée Pembélé",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "FR",
+          "age": 24,
+          "value": 4.4,
+          "prevClub": "Sunderland",
+          "career": [
+            "Paris Saint-Germain",
+            "Sunderland",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "fra_hac_v_sasso",
+          "name": "Vincent Sasso",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 35,
+          "value": 0.9,
+          "prevClub": "USL Dunkerque",
+          "career": [
+            "Boavista",
+            "USL Dunkerque",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 45,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fra_hac_s_zagadou",
+          "name": "Stephan Zagadou",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 18,
+          "value": 2.5,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Le Havre AC Youth",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_hac_e_koffi",
+          "name": "Enzo Koffi",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [],
+          "nation": "FR",
+          "age": 20,
+          "value": 2.0,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Le Havre AC Youth",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 54,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 67,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fra_hac_a_richardson",
+          "name": "Amir Richardson",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "MA",
+          "age": 24,
+          "value": 7.4,
+          "prevClub": "Fiorentina",
+          "career": [
+            "Stade de Reims",
+            "Fiorentina",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 69,
+            "PAS": 77,
+            "DRI": 77,
+            "DEF": 69,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "fra_hac_j_mwanga",
+          "name": "Junior Mwanga",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "FR",
+          "age": 23,
+          "value": 6.5,
+          "prevClub": "RC Strasbourg",
+          "career": [
+            "Girondins de Bordeaux",
+            "RC Strasbourg",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 62,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fra_hac_r_ndiaye",
+          "name": "Rassoul Ndiaye",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "SN",
+          "age": 24,
+          "value": 4.4,
+          "prevClub": "FC Sochaux",
+          "career": [
+            "FC Sochaux",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 75,
+            "DEF": 67,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "fra_hac_i_bouneb",
+          "name": "Ismaïl Bouneb",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [],
+          "nation": "FR",
+          "age": 20,
+          "value": 2.5,
+          "prevClub": "Valenciennes FC",
+          "career": [
+            "Valenciennes FC",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 68,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 47,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "fra_hac_s_ebonog",
+          "name": "Simon Ebonog",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [],
+          "nation": "FR",
+          "age": 22,
+          "value": 1.8,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Le Havre AC Youth",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 63,
+            "PAS": 71,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "fra_hac_j_maja",
+          "name": "Josh Maja",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NG",
+          "age": 27,
+          "value": 5.0,
+          "prevClub": "West Bromwich Albion",
+          "career": [
+            "Girondins de Bordeaux",
+            "West Bromwich Albion",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 76,
+            "PAS": 65,
+            "DRI": 74,
+            "DEF": 37,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "fra_hac_f_mambimbi",
+          "name": "Felix Mambimbi",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "CH",
+          "age": 25,
+          "value": 3.4,
+          "prevClub": "FC St. Gallen",
+          "career": [
+            "BSC Young Boys",
+            "FC St. Gallen",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 41,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "fra_hac_m_samatta",
+          "name": "Mbwana Samatta",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "TZ",
+          "age": 33,
+          "value": 1.1,
+          "prevClub": "PAOK",
+          "career": [
+            "Fenerbahçe",
+            "PAOK",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 74,
+            "PAS": 63,
+            "DRI": 72,
+            "DEF": 35,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "fra_hac_j_tincres",
+          "name": "Joan Tincrès",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FR",
+          "age": 20,
+          "value": 2.5,
+          "prevClub": "AS Monaco",
+          "career": [
+            "AS Monaco",
+            "Le Havre AC"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 72,
+            "PAS": 61,
+            "DRI": 70,
+            "DEF": 33,
+            "PHY": 69
+          }
+        }
+      ]
+    }
+  ]
+}

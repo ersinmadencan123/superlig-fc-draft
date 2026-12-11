@@ -1,0 +1,6033 @@
+{
+  "league": {
+    "id": "TUR_1",
+    "name": "Trendyol Süper Lig",
+    "country": "TR",
+    "tier": 1,
+    "uefaSpots": {
+      "ucl": 2,
+      "uel": 2,
+      "uecl": 1
+    }
+  },
+  "clubs": [
+    {
+      "code": "GS",
+      "name": "Galatasaray",
+      "short": "GS",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#A90432",
+      "secondary": "#FDB912",
+      "uefaCoeff": 46.5,
+      "budget": 45.0,
+      "players": [
+        {
+          "id": "gs_osimhen",
+          "name": "Victor Osimhen",
+          "ovr": 85,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NG",
+          "age": 27,
+          "value": 75.0,
+          "prevClub": "Napoli",
+          "career": [
+            "Wolfsburg",
+            "Charleroi",
+            "Lille",
+            "Napoli",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 89,
+            "SHO": 85,
+            "PAS": 68,
+            "DRI": 82,
+            "DEF": 42,
+            "PHY": 85
+          }
+        },
+        {
+          "id": "gs_leao",
+          "name": "Rafael Leão",
+          "ovr": 83,
+          "pos": "LW",
+          "alt": [
+            "LM",
+            "ST"
+          ],
+          "nation": "PT",
+          "age": 27,
+          "value": 55.0,
+          "prevClub": "AC Milan",
+          "career": [
+            "Sporting CP",
+            "Lille",
+            "AC Milan",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 92,
+            "SHO": 79,
+            "PAS": 78,
+            "DRI": 87,
+            "DEF": 34,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "gs_gundogan",
+          "name": "İlkay Gündoğan",
+          "ovr": 82,
+          "pos": "CM",
+          "alt": [
+            "CAM",
+            "CDM"
+          ],
+          "nation": "DE",
+          "age": 36,
+          "value": 8.0,
+          "prevClub": "Manchester City",
+          "career": [
+            "Borussia Dortmund",
+            "Manchester City",
+            "FC Barcelona",
+            "Manchester City",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 78,
+            "PAS": 85,
+            "DRI": 83,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "gs_torreira",
+          "name": "Lucas Torreira",
+          "ovr": 81,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "UY",
+          "age": 30,
+          "value": 16.0,
+          "prevClub": "Arsenal",
+          "career": [
+            "Sampdoria",
+            "Arsenal",
+            "Atlético Madrid",
+            "Fiorentina",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 69,
+            "PAS": 79,
+            "DRI": 80,
+            "DEF": 82,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "gs_sane",
+          "name": "Leroy Sané",
+          "ovr": 80,
+          "pos": "RW",
+          "alt": [
+            "LW",
+            "RM"
+          ],
+          "nation": "DE",
+          "age": 30,
+          "value": 28.0,
+          "prevClub": "Bayern Münih",
+          "career": [
+            "Schalke 04",
+            "Manchester City",
+            "Bayern Münih",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 88,
+            "SHO": 79,
+            "PAS": 78,
+            "DRI": 85,
+            "DEF": 39,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "gs_sara",
+          "name": "Gabriel Sara",
+          "ovr": 80,
+          "pos": "CM",
+          "alt": [
+            "CAM",
+            "CDM"
+          ],
+          "nation": "BR",
+          "age": 27,
+          "value": 22.0,
+          "prevClub": "Norwich City",
+          "career": [
+            "São Paulo",
+            "Norwich City",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 77,
+            "PAS": 83,
+            "DRI": 81,
+            "DEF": 71,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "gs_baris",
+          "name": "Barış Alper Yılmaz",
+          "ovr": 80,
+          "pos": "RM",
+          "alt": [
+            "RW",
+            "LW",
+            "LM"
+          ],
+          "nation": "TR",
+          "age": 26,
+          "value": 25.0,
+          "prevClub": "Ankara Keçiörengücü",
+          "career": [
+            "Rize Özel İdare",
+            "Ankara Demirspor",
+            "Ankara Keçiörengücü",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 89,
+            "SHO": 77,
+            "PAS": 74,
+            "DRI": 80,
+            "DEF": 62,
+            "PHY": 85
+          }
+        },
+        {
+          "id": "gs_ugurcan",
+          "name": "Uğurcan Çakır",
+          "ovr": 80,
+          "pos": "GK",
+          "alt": [],
+          "nation": "TR",
+          "age": 30,
+          "value": 12.0,
+          "prevClub": "Trabzonspor",
+          "career": [
+            "1461 Trabzon",
+            "Trabzonspor",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 78,
+            "PAS": 74,
+            "DRI": 83,
+            "DEF": 49,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "gs_davinson",
+          "name": "Davinson Sánchez",
+          "ovr": 80,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CO",
+          "age": 30,
+          "value": 20.0,
+          "prevClub": "Tottenham",
+          "career": [
+            "Atlético Nacional",
+            "Ajax",
+            "Tottenham",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 50,
+            "PAS": 67,
+            "DRI": 70,
+            "DEF": 81,
+            "PHY": 83
+          }
+        },
+        {
+          "id": "gs_singo",
+          "name": "Wilfried Singo",
+          "ovr": 80,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "CI",
+          "age": 25,
+          "value": 24.0,
+          "prevClub": "AS Monaco",
+          "career": [
+            "Torino",
+            "AS Monaco",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 87,
+            "SHO": 63,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 78,
+            "PHY": 83
+          }
+        },
+        {
+          "id": "gs_yunus",
+          "name": "Yunus Akgün",
+          "ovr": 79,
+          "pos": "RW",
+          "alt": [
+            "RM",
+            "CAM"
+          ],
+          "nation": "TR",
+          "age": 26,
+          "value": 16.0,
+          "prevClub": "Leicester City",
+          "career": [
+            "Galatasaray",
+            "Adana Demirspor",
+            "Leicester City",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 76,
+            "PAS": 77,
+            "DRI": 83,
+            "DEF": 46,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "gs_abdulkerim",
+          "name": "Abdülkerim Bardakcı",
+          "ovr": 79,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "TR",
+          "age": 32,
+          "value": 8.0,
+          "prevClub": "Konyaspor",
+          "career": [
+            "Adana Demirspor",
+            "Denizlispor",
+            "Altay",
+            "Konyaspor",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 58,
+            "PAS": 73,
+            "DRI": 70,
+            "DEF": 80,
+            "PHY": 82
+          }
+        },
+        {
+          "id": "gs_batrakov",
+          "name": "Aleksey Batrakov",
+          "ovr": 78,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RU",
+          "age": 21,
+          "value": 18.0,
+          "prevClub": "Lokomotiv Moskova",
+          "career": [
+            "Lokomotiv Moskova",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 76,
+            "PAS": 80,
+            "DRI": 81,
+            "DEF": 54,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "gs_ugochukwu",
+          "name": "Lesley Ugochukwu",
+          "ovr": 78,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 22,
+          "value": 18.0,
+          "prevClub": "Chelsea",
+          "career": [
+            "Stade Rennais",
+            "Chelsea",
+            "Southampton",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 64,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 78,
+            "PHY": 82
+          }
+        },
+        {
+          "id": "gs_lemina",
+          "name": "Mario Lemina",
+          "ovr": 78,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "GA",
+          "age": 33,
+          "value": 7.5,
+          "prevClub": "Wolverhampton",
+          "career": [
+            "Juventus",
+            "Southampton",
+            "OGC Nice",
+            "Wolverhampton",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 69,
+            "PAS": 75,
+            "DRI": 78,
+            "DEF": 78,
+            "PHY": 82
+          }
+        },
+        {
+          "id": "gs_sallai",
+          "name": "Roland Sallai",
+          "ovr": 78,
+          "pos": "RM",
+          "alt": [
+            "RB",
+            "RW"
+          ],
+          "nation": "HU",
+          "age": 29,
+          "value": 10.0,
+          "prevClub": "SC Freiburg",
+          "career": [
+            "Palermo",
+            "APOEL",
+            "SC Freiburg",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 75,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 64,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "gs_bitshiabu",
+          "name": "El-Chadaille Bitshiabu",
+          "ovr": 77,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 21,
+          "value": 15.0,
+          "prevClub": "RB Leipzig",
+          "career": [
+            "Paris Saint-Germain",
+            "RB Leipzig",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 44,
+            "PAS": 67,
+            "DRI": 66,
+            "DEF": 78,
+            "PHY": 83
+          }
+        },
+        {
+          "id": "gs_jakobs",
+          "name": "Ismail Jakobs",
+          "ovr": 77,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "SN",
+          "age": 27,
+          "value": 8.5,
+          "prevClub": "AS Monaco",
+          "career": [
+            "1. FC Köln",
+            "AS Monaco",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 58,
+            "PAS": 71,
+            "DRI": 75,
+            "DEF": 74,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "gs_eren",
+          "name": "Eren Elmalı",
+          "ovr": 76,
+          "pos": "LB",
+          "alt": [],
+          "nation": "TR",
+          "age": 26,
+          "value": 6.0,
+          "prevClub": "Trabzonspor",
+          "career": [
+            "Kasımpaşa",
+            "Trabzonspor",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 56,
+            "PAS": 70,
+            "DRI": 73,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "gs_kaan",
+          "name": "Kaan Ayhan",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "RB",
+            "CDM"
+          ],
+          "nation": "TR",
+          "age": 32,
+          "value": 4.0,
+          "prevClub": "Sassuolo",
+          "career": [
+            "Schalke 04",
+            "Fortuna Düsseldorf",
+            "Sassuolo",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 64,
+            "PAS": 74,
+            "DRI": 71,
+            "DEF": 76,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "gs_gunay",
+          "name": "Günay Güvenç",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "TR",
+          "age": 35,
+          "value": 1.5,
+          "prevClub": "Gaziantep FK",
+          "career": [
+            "Beşiktaş",
+            "Göztepe",
+            "Gaziantep FK",
+            "Galatasaray"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 74,
+            "PAS": 70,
+            "DRI": 77,
+            "DEF": 45,
+            "PHY": 75
+          }
+        }
+      ]
+    },
+    {
+      "code": "FB",
+      "name": "Fenerbahçe",
+      "short": "FB",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#002D72",
+      "secondary": "#FFED00",
+      "uefaCoeff": 48.0,
+      "budget": 45.0,
+      "players": [
+        {
+          "id": "fb_kante",
+          "name": "N'Golo Kanté",
+          "ovr": 83,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 35,
+          "value": 12.0,
+          "prevClub": "Al-Ittihad",
+          "career": [
+            "SM Caen",
+            "Leicester City",
+            "Chelsea",
+            "Al-Ittihad",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 66,
+            "PAS": 79,
+            "DRI": 81,
+            "DEF": 85,
+            "PHY": 82
+          }
+        },
+        {
+          "id": "fb_greenwood",
+          "name": "Mason Greenwood",
+          "ovr": 83,
+          "pos": "RW",
+          "alt": [
+            "RM",
+            "ST"
+          ],
+          "nation": "ENG",
+          "age": 25,
+          "value": 38.0,
+          "prevClub": "Olympique Marsilya",
+          "career": [
+            "Manchester United",
+            "Getafe",
+            "Olympique Marsilya",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 86,
+            "SHO": 84,
+            "PAS": 78,
+            "DRI": 85,
+            "DEF": 42,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "fb_ederson",
+          "name": "Ederson",
+          "ovr": 82,
+          "pos": "GK",
+          "alt": [],
+          "nation": "BR",
+          "age": 33,
+          "value": 22.0,
+          "prevClub": "Manchester City",
+          "career": [
+            "Rio Ave",
+            "Benfica",
+            "Manchester City",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 80,
+            "PAS": 90,
+            "DRI": 84,
+            "DEF": 62,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "fb_lukaku",
+          "name": "Romelu Lukaku",
+          "ovr": 82,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BE",
+          "age": 33,
+          "value": 18.0,
+          "prevClub": "Napoli",
+          "career": [
+            "Manchester United",
+            "Inter Milan",
+            "Chelsea",
+            "AS Roma",
+            "Napoli",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 84,
+            "PAS": 73,
+            "DRI": 75,
+            "DEF": 39,
+            "PHY": 87
+          }
+        },
+        {
+          "id": "fb_asensio",
+          "name": "Marco Asensio",
+          "ovr": 82,
+          "pos": "CAM",
+          "alt": [
+            "RW",
+            "RM"
+          ],
+          "nation": "ES",
+          "age": 30,
+          "value": 20.0,
+          "prevClub": "Paris Saint-Germain",
+          "career": [
+            "Espanyol",
+            "Real Madrid",
+            "Paris Saint-Germain",
+            "Aston Villa",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 82,
+            "PAS": 83,
+            "DRI": 83,
+            "DEF": 45,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "fb_guendouzi",
+          "name": "Mattéo Guendouzi",
+          "ovr": 81,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 27,
+          "value": 28.0,
+          "prevClub": "Lazio",
+          "career": [
+            "Arsenal",
+            "Hertha Berlin",
+            "Olympique Marsilya",
+            "Lazio",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 71,
+            "PAS": 80,
+            "DRI": 81,
+            "DEF": 79,
+            "PHY": 82
+          }
+        },
+        {
+          "id": "fb_skriniar",
+          "name": "Milan Škriniar",
+          "ovr": 81,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SK",
+          "age": 31,
+          "value": 15.0,
+          "prevClub": "Paris Saint-Germain",
+          "career": [
+            "Sampdoria",
+            "Inter Milan",
+            "Paris Saint-Germain",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 44,
+            "PAS": 67,
+            "DRI": 68,
+            "DEF": 83,
+            "PHY": 83
+          }
+        },
+        {
+          "id": "fb_muriqi",
+          "name": "Vedat Muriqi",
+          "ovr": 81,
+          "pos": "ST",
+          "alt": [],
+          "nation": "XK",
+          "age": 32,
+          "value": 10.0,
+          "prevClub": "RCD Mallorca",
+          "career": [
+            "Çaykur Rizespor",
+            "Fenerbahçe",
+            "Lazio",
+            "RCD Mallorca",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 82,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 48,
+            "PHY": 86
+          }
+        },
+        {
+          "id": "fb_ake",
+          "name": "Nathan Aké",
+          "ovr": 80,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "NL",
+          "age": 31,
+          "value": 24.0,
+          "prevClub": "Manchester City",
+          "career": [
+            "Chelsea",
+            "AFC Bournemouth",
+            "Manchester City",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 52,
+            "PAS": 74,
+            "DRI": 74,
+            "DEF": 82,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "fb_semedo",
+          "name": "Nélson Semedo",
+          "ovr": 79,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "PT",
+          "age": 33,
+          "value": 10.0,
+          "prevClub": "Wolverhampton",
+          "career": [
+            "Benfica",
+            "FC Barcelona",
+            "Wolverhampton",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 63,
+            "PAS": 75,
+            "DRI": 80,
+            "DEF": 75,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "fb_kerem",
+          "name": "Kerem Aktürkoğlu",
+          "ovr": 79,
+          "pos": "LW",
+          "alt": [
+            "LM",
+            "RW"
+          ],
+          "nation": "TR",
+          "age": 28,
+          "value": 22.0,
+          "prevClub": "Benfica",
+          "career": [
+            "24 Erzincanspor",
+            "Galatasaray",
+            "Benfica",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 78,
+            "PAS": 77,
+            "DRI": 82,
+            "DEF": 48,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "fb_irfan",
+          "name": "İrfan Can Kahveci",
+          "ovr": 78,
+          "pos": "RM",
+          "alt": [
+            "RW",
+            "CAM"
+          ],
+          "nation": "TR",
+          "age": 31,
+          "value": 8.0,
+          "prevClub": "Başakşehir",
+          "career": [
+            "Gençlerbirliği",
+            "Başakşehir",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 79,
+            "PAS": 80,
+            "DRI": 79,
+            "DEF": 55,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "fb_oosterwolde",
+          "name": "Jayden Oosterwolde",
+          "ovr": 78,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "NL",
+          "age": 25,
+          "value": 15.0,
+          "prevClub": "Parma",
+          "career": [
+            "FC Twente",
+            "Parma",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 87,
+            "SHO": 56,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 76,
+            "PHY": 82
+          }
+        },
+        {
+          "id": "fb_ismail",
+          "name": "İsmail Yüksek",
+          "ovr": 78,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "TR",
+          "age": 27,
+          "value": 14.0,
+          "prevClub": "Bursaspor",
+          "career": [
+            "Gölcükspor",
+            "Bursaspor",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 66,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 78,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "fb_nene",
+          "name": "Dorgeles Nene",
+          "ovr": 78,
+          "pos": "LW",
+          "alt": [
+            "RW",
+            "ST"
+          ],
+          "nation": "ML",
+          "age": 23,
+          "value": 16.0,
+          "prevClub": "RB Salzburg",
+          "career": [
+            "FC Liefering",
+            "KVC Westerlo",
+            "RB Salzburg",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 88,
+            "SHO": 75,
+            "PAS": 72,
+            "DRI": 81,
+            "DEF": 44,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "fb_mertg",
+          "name": "Mert Günok",
+          "ovr": 77,
+          "pos": "GK",
+          "alt": [],
+          "nation": "TR",
+          "age": 37,
+          "value": 2.0,
+          "prevClub": "Beşiktaş",
+          "career": [
+            "Fenerbahçe",
+            "Bursaspor",
+            "Başakşehir",
+            "Beşiktaş",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 76,
+            "PAS": 74,
+            "DRI": 78,
+            "DEF": 46,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "fb_brown",
+          "name": "Archie Brown",
+          "ovr": 77,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "ENG",
+          "age": 24,
+          "value": 12.0,
+          "prevClub": "KAA Gent",
+          "career": [
+            "Derby County",
+            "Lausanne-Sport",
+            "KAA Gent",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 58,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 73,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "fb_mertm",
+          "name": "Mert Müldür",
+          "ovr": 77,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "TR",
+          "age": 27,
+          "value": 7.0,
+          "prevClub": "Sassuolo",
+          "career": [
+            "Rapid Wien",
+            "Sassuolo",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 62,
+            "PAS": 72,
+            "DRI": 75,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "fb_oguz",
+          "name": "Oğuz Aydın",
+          "ovr": 77,
+          "pos": "LW",
+          "alt": [
+            "RW",
+            "LM"
+          ],
+          "nation": "TR",
+          "age": 26,
+          "value": 11.0,
+          "prevClub": "Alanyaspor",
+          "career": [
+            "Bucaspor",
+            "Alanyaspor",
+            "Fenerbahçe"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 74,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 52,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "BJK",
+      "name": "Beşiktaş",
+      "short": "BJK",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#1A1A1A",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 26.0,
+      "budget": 35.0,
+      "players": [
+        {
+          "id": "bjk_orkun",
+          "name": "Orkun Kökçü",
+          "ovr": 82,
+          "pos": "CM",
+          "alt": [
+            "CAM",
+            "CDM"
+          ],
+          "nation": "TR",
+          "age": 25,
+          "value": 28.0,
+          "prevClub": "Benfica",
+          "career": [
+            "Feyenoord",
+            "Benfica",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 80,
+            "PAS": 85,
+            "DRI": 82,
+            "DEF": 70,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "bjk_vlahovic",
+          "name": "Dušan Vlahović",
+          "ovr": 81,
+          "pos": "ST",
+          "alt": [],
+          "nation": "RS",
+          "age": 26,
+          "value": 32.0,
+          "prevClub": "Juventus",
+          "career": [
+            "Partizan",
+            "Fiorentina",
+            "Juventus",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 84,
+            "PAS": 70,
+            "DRI": 77,
+            "DEF": 36,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "bjk_trossard",
+          "name": "Leandro Trossard",
+          "ovr": 81,
+          "pos": "LW",
+          "alt": [
+            "LM",
+            "CAM",
+            "ST"
+          ],
+          "nation": "BE",
+          "age": 32,
+          "value": 20.0,
+          "prevClub": "Arsenal",
+          "career": [
+            "KRC Genk",
+            "Brighton",
+            "Arsenal",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 81,
+            "PAS": 80,
+            "DRI": 84,
+            "DEF": 48,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "bjk_nubel",
+          "name": "Alexander Nübel",
+          "ovr": 80,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 30,
+          "value": 12.0,
+          "prevClub": "VfB Stuttgart",
+          "career": [
+            "Schalke 04",
+            "Bayern Münih",
+            "AS Monaco",
+            "VfB Stuttgart",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 78,
+            "PAS": 76,
+            "DRI": 82,
+            "DEF": 50,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "bjk_ndidi",
+          "name": "Wilfred Ndidi",
+          "ovr": 79,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NG",
+          "age": 29,
+          "value": 15.0,
+          "prevClub": "Leicester City",
+          "career": [
+            "KRC Genk",
+            "Leicester City",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 65,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 80,
+            "PHY": 83
+          }
+        },
+        {
+          "id": "bjk_agbadou",
+          "name": "Emmanuel Agbadou",
+          "ovr": 79,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CI",
+          "age": 29,
+          "value": 16.0,
+          "prevClub": "Wolverhampton",
+          "career": [
+            "KAS Eupen",
+            "Stade de Reims",
+            "Wolverhampton",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 52,
+            "PAS": 69,
+            "DRI": 68,
+            "DEF": 79,
+            "PHY": 84
+          }
+        },
+        {
+          "id": "bjk_cerny",
+          "name": "Václav Černý",
+          "ovr": 78,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "CZ",
+          "age": 29,
+          "value": 11.0,
+          "prevClub": "VfL Wolfsburg",
+          "career": [
+            "Ajax",
+            "FC Twente",
+            "VfL Wolfsburg",
+            "Rangers",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 77,
+            "PAS": 76,
+            "DRI": 81,
+            "DEF": 44,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "bjk_salihozcan",
+          "name": "Salih Özcan",
+          "ovr": 78,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "TR",
+          "age": 28,
+          "value": 10.0,
+          "prevClub": "Borussia Dortmund",
+          "career": [
+            "1. FC Köln",
+            "Borussia Dortmund",
+            "VfL Wolfsburg",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 66,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 78,
+            "PHY": 82
+          }
+        },
+        {
+          "id": "bjk_djalo",
+          "name": "Tiago Djaló",
+          "ovr": 78,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "PT",
+          "age": 26,
+          "value": 12.0,
+          "prevClub": "Juventus",
+          "career": [
+            "Lille",
+            "Juventus",
+            "FC Porto",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 48,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 79,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "bjk_miretti",
+          "name": "Fabio Miretti",
+          "ovr": 77,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "IT",
+          "age": 23,
+          "value": 14.0,
+          "prevClub": "Juventus",
+          "career": [
+            "Juventus",
+            "Genoa",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 70,
+            "PAS": 78,
+            "DRI": 79,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "bjk_murillo",
+          "name": "Amir Murillo",
+          "ovr": 77,
+          "pos": "RB",
+          "alt": [],
+          "nation": "PA",
+          "age": 30,
+          "value": 10.0,
+          "prevClub": "Olympique Marsilya",
+          "career": [
+            "New York Red Bulls",
+            "RSC Anderlecht",
+            "Olympique Marsilya",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 62,
+            "PAS": 72,
+            "DRI": 75,
+            "DEF": 75,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "bjk_rashica",
+          "name": "Milot Rashica",
+          "ovr": 77,
+          "pos": "RM",
+          "alt": [
+            "RW",
+            "LM"
+          ],
+          "nation": "XK",
+          "age": 30,
+          "value": 7.5,
+          "prevClub": "Norwich City",
+          "career": [
+            "Werder Bremen",
+            "Norwich City",
+            "Galatasaray",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 74,
+            "PAS": 74,
+            "DRI": 79,
+            "DEF": 55,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "bjk_semih",
+          "name": "Semih Kılıçsoy",
+          "ovr": 77,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "TR",
+          "age": 21,
+          "value": 16.0,
+          "prevClub": "Altyapı",
+          "career": [
+            "Beşiktaş Altyapı",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 77,
+            "PAS": 69,
+            "DRI": 80,
+            "DEF": 39,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bjk_oh",
+          "name": "Oh Hyeon-gyu",
+          "ovr": 77,
+          "pos": "ST",
+          "alt": [],
+          "nation": "KR",
+          "age": 25,
+          "value": 9.0,
+          "prevClub": "KRC Genk",
+          "career": [
+            "Suwon Bluewings",
+            "Celtic",
+            "KRC Genk",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 77,
+            "PAS": 67,
+            "DRI": 75,
+            "DEF": 42,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "bjk_ridvan",
+          "name": "Rıdvan Yılmaz",
+          "ovr": 76,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "TR",
+          "age": 25,
+          "value": 6.5,
+          "prevClub": "Rangers",
+          "career": [
+            "Beşiktaş",
+            "Rangers",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 60,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 72,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "bjk_emirhan",
+          "name": "Emirhan Topçu",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "TR",
+          "age": 26,
+          "value": 7.0,
+          "prevClub": "Çaykur Rizespor",
+          "career": [
+            "Çaykur Rizespor",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 46,
+            "PAS": 67,
+            "DRI": 67,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "bjk_yasin",
+          "name": "Yasin Özcan",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "TR",
+          "age": 20,
+          "value": 10.0,
+          "prevClub": "Aston Villa",
+          "career": [
+            "Kasımpaşa",
+            "Aston Villa",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 48,
+            "PAS": 68,
+            "DRI": 69,
+            "DEF": 77,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "bjk_poku",
+          "name": "Ernest Poku",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "LW",
+            "ST"
+          ],
+          "nation": "NL",
+          "age": 22,
+          "value": 7.5,
+          "prevClub": "AZ Alkmaar",
+          "career": [
+            "AZ Alkmaar",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 89,
+            "SHO": 70,
+            "PAS": 68,
+            "DRI": 78,
+            "DEF": 40,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "bjk_dogan",
+          "name": "Doğan Alemdar",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "TR",
+          "age": 24,
+          "value": 3.5,
+          "prevClub": "Stade Rennais",
+          "career": [
+            "Kayserispor",
+            "Stade Rennais",
+            "Troyes",
+            "Beşiktaş"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 44,
+            "PHY": 74
+          }
+        }
+      ]
+    },
+    {
+      "code": "TS",
+      "name": "Trabzonspor",
+      "short": "TS",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#800020",
+      "secondary": "#3BB9FF",
+      "uefaCoeff": 22.5,
+      "budget": 30.0,
+      "players": [
+        {
+          "id": "ts_salah",
+          "name": "Mohamed Salah",
+          "ovr": 87,
+          "pos": "RW",
+          "alt": [
+            "RM",
+            "ST"
+          ],
+          "nation": "EG",
+          "age": 34,
+          "value": 40.0,
+          "prevClub": "Liverpool",
+          "career": [
+            "FC Basel",
+            "Chelsea",
+            "AS Roma",
+            "Liverpool",
+            "Trabzonspor"
+          ],
+          "stats": {
+            "PAC": 87,
+            "SHO": 87,
+            "PAS": 84,
+            "DRI": 88,
+            "DEF": 45,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ts_fabinho",
+          "name": "Fabinho",
+          "ovr": 82,
+          "pos": "CDM",
+          "alt": [
+            "CB",
+            "CM"
+          ],
+          "nation": "BR",
+          "age": 33,
+          "value": 14.0,
+          "prevClub": "Al-Ittihad",
+          "career": [
+            "AS Monaco",
+            "Liverpool",
+            "Al-Ittihad",
+            "Trabzonspor"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 69,
+            "PAS": 79,
+            "DRI": 77,
+            "DEF": 83,
+            "PHY": 83
+          }
+        },
+        {
+          "id": "ts_onana",
+          "name": "André Onana",
+          "ovr": 78,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CM",
+          "age": 30,
+          "value": 18.0,
+          "prevClub": "Manchester United",
+          "career": [
+            "Ajax",
+            "Inter Milan",
+            "Manchester United",
+            "Trabzonspor"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 76,
+            "PAS": 82,
+            "DRI": 81,
+            "DEF": 56,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "ts_malinovskyi",
+          "name": "Ruslan Malinovskyi",
+          "ovr": 78,
+          "pos": "CAM",
+          "alt": [
+            "CM",
+            "RW"
+          ],
+          "nation": "UA",
+          "age": 33,
+          "value": 6.0,
+          "prevClub": "Genoa",
+          "career": [
+            "KRC Genk",
+            "Atalanta",
+            "Olympique Marsilya",
+            "Genoa",
+            "Trabzonspor"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 82,
+            "PAS": 81,
+            "DRI": 78,
+            "DEF": 58,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ts_onuachu",
+          "name": "Paul Onuachu",
+          "ovr": 77,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NG",
+          "age": 32,
+          "value": 10.0,
+          "prevClub": "Southampton",
+          "career": [
+            "FC Midtjylland",
+            "KRC Genk",
+            "Southampton",
+            "Trabzonspor"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 79,
+            "PAS": 64,
+            "DRI": 71,
+            "DEF": 45,
+            "PHY": 87
+          }
+        },
+        {
+          "id": "ts_muci",
+          "name": "Ernest Muçi",
+          "ovr": 77,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "AL",
+          "age": 25,
+          "value": 11.0,
+          "prevClub": "Beşiktaş",
+          "career": [
+            "KF Tirana",
+            "Legia Varşova",
+            "Beşiktaş",
+            "Trabzonspor"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 77,
+            "PAS": 75,
+            "DRI": 80,
+            "DEF": 44,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ts_savic",
+          "name": "Stefan Savić",
+          "ovr": 77,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ME",
+          "age": 35,
+          "value": 3.0,
+          "prevClub": "Atlético Madrid",
+          "career": [
+            "Manchester City",
+            "Fiorentina",
+            "Atlético Madrid",
+            "Trabzonspor"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 42,
+            "PAS": 65,
+            "DRI": 65,
+            "DEF": 79,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "ts_zubkov",
+          "name": "Oleksandr Zubkov",
+          "ovr": 77,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "UA",
+          "age": 30,
+          "value": 8.0,
+          "prevClub": "Shakhtar Donetsk",
+          "career": [
+            "Ferencváros",
+            "Shakhtar Donetsk",
+            "Trabzonspor"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 75,
+            "PAS": 75,
+            "DRI": 79,
+            "DEF": 48,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ts_mendy",
+          "name": "Batista Mendy",
+          "ovr": 77,
+          "pos": "CDM",
+          "alt": [
+            "CB",
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 26,
+          "value": 11.0,
+          "prevClub": "Angers SCO",
+          "career": [
+            "FC Nantes",
+            "Angers SCO",
+            "Trabzonspor"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 62,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 77,
+            "PHY": 83
+          }
+        },
+        {
+          "id": "ts_aral",
+          "name": "Aral Şimşir",
+          "ovr": 76,
+          "pos": "LM",
+          "alt": [
+            "LW",
+            "CAM"
+          ],
+          "nation": "TR",
+          "age": 24,
+          "value": 9.0,
+          "prevClub": "FC Midtjylland",
+          "career": [
+            "FC Midtjylland",
+            "Trabzonspor"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 73,
+            "PAS": 75,
+            "DRI": 81,
+            "DEF": 42,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ts_batagov",
+          "name": "Arseniy Batagov",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "UA",
+          "age": 24,
+          "value": 5.5,
+          "prevClub": "Zorya Luhansk",
+          "career": [
+            "Dnipro-1",
+            "Zorya Luhansk",
+            "Trabzonspor"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 48,
+            "PAS": 70,
+            "DRI": 67,
+            "DEF": 77,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "ts_bouchouari",
+          "name": "Benjamin Bouchouari",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "MA",
+          "age": 25,
+          "value": 6.0,
+          "prevClub": "AS Saint-Étienne",
+          "career": [
+            "Roda JC",
+            "AS Saint-Étienne",
+            "Trabzonspor"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 65,
+            "PAS": 75,
+            "DRI": 79,
+            "DEF": 68,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ts_cenk",
+          "name": "Cenk Özkacar",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "TR",
+          "age": 26,
+          "value": 4.5,
+          "prevClub": "Valencia",
+          "career": [
+            "Altay",
+            "Olympique Lyon",
+            "Valencia",
+            "Real Valladolid",
+            "Trabzonspor"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 45,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 76,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "ts_mustafa",
+          "name": "Mustafa Eskihellaç",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [
+            "LM",
+            "RB"
+          ],
+          "nation": "TR",
+          "age": 29,
+          "value": 3.5,
+          "prevClub": "Gaziantep FK",
+          "career": [
+            "Yeni Malatyaspor",
+            "Gaziantep FK",
+            "Trabzonspor"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 62,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ts_pina",
+          "name": "Wagner Pina",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [],
+          "nation": "CV",
+          "age": 24,
+          "value": 5.0,
+          "prevClub": "Estoril Praia",
+          "career": [
+            "Belenenses",
+            "Estoril Praia",
+            "Trabzonspor"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ts_okay",
+          "name": "Okay Yokuşlu",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "TR",
+          "age": 32,
+          "value": 2.5,
+          "prevClub": "West Bromwich",
+          "career": [
+            "Kayserispor",
+            "Trabzonspor",
+            "Celta Vigo",
+            "West Bromwich",
+            "Trabzonspor"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 62,
+            "PAS": 71,
+            "DRI": 69,
+            "DEF": 74,
+            "PHY": 78
+          }
+        }
+      ]
+    },
+    {
+      "code": "IBFK",
+      "name": "İstanbul Başakşehir",
+      "short": "BFK",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#F37021",
+      "secondary": "#1A2B49",
+      "uefaCoeff": 24.0,
+      "budget": 18.0,
+      "players": [
+        {
+          "id": "bfk_piatek",
+          "name": "Krzysztof Piątek",
+          "ovr": 78,
+          "pos": "ST",
+          "alt": [],
+          "nation": "PL",
+          "age": 31,
+          "value": 7.5,
+          "prevClub": "Hertha Berlin",
+          "career": [
+            "Genoa",
+            "AC Milan",
+            "Hertha Berlin",
+            "Fiorentina",
+            "İstanbul Başakşehir"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 81,
+            "PAS": 66,
+            "DRI": 74,
+            "DEF": 40,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "bfk_crespo",
+          "name": "Miguel Crespo",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "PT",
+          "age": 30,
+          "value": 5.0,
+          "prevClub": "Fenerbahçe",
+          "career": [
+            "Fenerbahçe",
+            "İstanbul Başakşehir"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 74,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "bfk_kemen",
+          "name": "Olivier Kemen",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "CM",
+          "age": 30,
+          "value": 4.5,
+          "prevClub": "Kayserispor",
+          "career": [
+            "Kayserispor",
+            "İstanbul Başakşehir"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 68,
+            "PAS": 73,
+            "DRI": 76,
+            "DEF": 72,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "bfk_berat",
+          "name": "Berat Özdemir",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "TR",
+          "age": 28,
+          "value": 4.0,
+          "prevClub": "Al-Ettifaq",
+          "career": [
+            "Al-Ettifaq",
+            "İstanbul Başakşehir"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 64,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "bfk_duarte",
+          "name": "Léo Duarte",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BR",
+          "age": 30,
+          "value": 4.0,
+          "prevClub": "AC Milan",
+          "career": [
+            "AC Milan",
+            "İstanbul Başakşehir"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 44,
+            "PAS": 65,
+            "DRI": 66,
+            "DEF": 76,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "bfk_opoku",
+          "name": "Jerome Opoku",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "GH",
+          "age": 28,
+          "value": 5.5,
+          "prevClub": "Arouca",
+          "career": [
+            "Arouca",
+            "İstanbul Başakşehir"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 64,
+            "DEF": 75,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "bfk_muhammed",
+          "name": "Muhammed Şengezer",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "TR",
+          "age": 29,
+          "value": 3.5,
+          "prevClub": "Bursaspor",
+          "career": [
+            "Bursaspor",
+            "İstanbul Başakşehir"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 74,
+            "PAS": 70,
+            "DRI": 77,
+            "DEF": 44,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "bfk_turuc",
+          "name": "Deniz Türüç",
+          "ovr": 75,
+          "pos": "RM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "TR",
+          "age": 33,
+          "value": 2.5,
+          "prevClub": "Fenerbahçe",
+          "career": [
+            "Fenerbahçe",
+            "İstanbul Başakşehir"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 75,
+            "PAS": 77,
+            "DRI": 76,
+            "DEF": 56,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "bfk_yusuf",
+          "name": "Yusuf Sarı",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "TR",
+          "age": 28,
+          "value": 5.5,
+          "prevClub": "Adana Demirspor",
+          "career": [
+            "Adana Demirspor",
+            "İstanbul Başakşehir"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 71,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 44,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "bfk_lima",
+          "name": "Lucas Lima",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "BR",
+          "age": 35,
+          "value": 1.5,
+          "prevClub": "Al-Ahli",
+          "career": [
+            "Al-Ahli",
+            "İstanbul Başakşehir"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 60,
+            "PAS": 72,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "bfk_onur",
+          "name": "Onur Bulut",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "TR",
+          "age": 32,
+          "value": 2.0,
+          "prevClub": "Beşiktaş",
+          "career": [
+            "Beşiktaş",
+            "İstanbul Başakşehir"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 61,
+            "PAS": 71,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 74
+          }
+        }
+      ]
+    },
+    {
+      "code": "GOZ",
+      "name": "Göztepe",
+      "short": "GÖZ",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#E30A17",
+      "secondary": "#FFD700",
+      "uefaCoeff": 11.5,
+      "budget": 18.0,
+      "players": [
+        {
+          "id": "goz_romulo",
+          "name": "Rômulo",
+          "ovr": 78,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BR",
+          "age": 24,
+          "value": 14.0,
+          "prevClub": "Athletico Paranaense",
+          "career": [
+            "Athletico Paranaense",
+            "Göztepe"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 78,
+            "PAS": 70,
+            "DRI": 78,
+            "DEF": 41,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "goz_dennis",
+          "name": "Anthony Dennis",
+          "ovr": 76,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NG",
+          "age": 22,
+          "value": 8.0,
+          "prevClub": "Altyapı",
+          "career": [
+            "Göztepe Altyapı",
+            "Göztepe"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 63,
+            "PAS": 73,
+            "DRI": 75,
+            "DEF": 76,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "goz_heliton",
+          "name": "Héliton",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BR",
+          "age": 31,
+          "value": 3.5,
+          "prevClub": "CSKA 1948",
+          "career": [
+            "CSKA 1948",
+            "Göztepe"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 46,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 76,
+            "PHY": 82
+          }
+        },
+        {
+          "id": "goz_lis",
+          "name": "Mateusz Lis",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 29,
+          "value": 3.0,
+          "prevClub": "Southampton",
+          "career": [
+            "Southampton",
+            "Göztepe"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 74,
+            "PAS": 70,
+            "DRI": 77,
+            "DEF": 45,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "goz_tijanic",
+          "name": "David Tijanić",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "SI",
+          "age": 29,
+          "value": 3.5,
+          "prevClub": "Al-Adalah",
+          "career": [
+            "Al-Adalah",
+            "Göztepe"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 74,
+            "PAS": 76,
+            "DRI": 77,
+            "DEF": 50,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "goz_juan",
+          "name": "Juan",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BR",
+          "age": 24,
+          "value": 6.5,
+          "prevClub": "São Paulo",
+          "career": [
+            "São Paulo",
+            "Göztepe"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 75,
+            "PAS": 66,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "goz_bokele",
+          "name": "Malcom Bokele",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "CM",
+          "age": 26,
+          "value": 4.0,
+          "prevClub": "Bordeaux",
+          "career": [
+            "Bordeaux",
+            "Göztepe"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 46,
+            "PAS": 64,
+            "DRI": 65,
+            "DEF": 74,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "goz_djalma",
+          "name": "Djalma Silva",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "BR",
+          "age": 32,
+          "value": 2.5,
+          "prevClub": "AEL Limassol",
+          "career": [
+            "AEL Limassol",
+            "Göztepe"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 59,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "goz_oguz",
+          "name": "Ogün Bayrak",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "TR",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "Keçiörengücü",
+          "career": [
+            "Keçiörengücü",
+            "Göztepe"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "goz_miroshi",
+          "name": "Novatus Miroshi",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM",
+            "LB"
+          ],
+          "nation": "GH",
+          "age": 24,
+          "value": 4.0,
+          "prevClub": "Zulte Waregem",
+          "career": [
+            "Zulte Waregem",
+            "Göztepe"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "goz_emersonn",
+          "name": "Emersonn",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "BR",
+          "age": 22,
+          "value": 4.5,
+          "prevClub": "Athletico Paranaense",
+          "career": [
+            "Athletico Paranaense",
+            "Göztepe"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 72,
+            "PAS": 68,
+            "DRI": 77,
+            "DEF": 40,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "SAM",
+      "name": "Samsunspor",
+      "short": "SAM",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#D50000",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 12.5,
+      "budget": 18.0,
+      "players": [
+        {
+          "id": "sam_holse",
+          "name": "Carlo Holse",
+          "ovr": 76,
+          "pos": "CAM",
+          "alt": [
+            "RM",
+            "RW"
+          ],
+          "nation": "DK",
+          "age": 27,
+          "value": 6.5,
+          "prevClub": "Rosenborg",
+          "career": [
+            "Rosenborg",
+            "Samsunspor"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 74,
+            "PAS": 76,
+            "DRI": 78,
+            "DEF": 54,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "sam_ntcham",
+          "name": "Olivier Ntcham",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "CM",
+          "age": 30,
+          "value": 5.0,
+          "prevClub": "Swansea City",
+          "career": [
+            "Swansea City",
+            "Samsunspor"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 77,
+            "DRI": 78,
+            "DEF": 65,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sam_marius",
+          "name": "Marius Mouandilmadji",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CM",
+          "age": 28,
+          "value": 5.5,
+          "prevClub": "RFC Seraing",
+          "career": [
+            "RFC Seraing",
+            "Samsunspor"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 75,
+            "PAS": 64,
+            "DRI": 72,
+            "DEF": 41,
+            "PHY": 82
+          }
+        },
+        {
+          "id": "sam_drongelen",
+          "name": "Rick van Drongelen",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NL",
+          "age": 27,
+          "value": 4.5,
+          "prevClub": "Union Berlin",
+          "career": [
+            "Union Berlin",
+            "Samsunspor"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 47,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 76,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "sam_okan",
+          "name": "Okan Kocuk",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "TR",
+          "age": 31,
+          "value": 3.0,
+          "prevClub": "Galatasaray",
+          "career": [
+            "Galatasaray",
+            "Samsunspor"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 73,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 44,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "sam_emrek",
+          "name": "Emre Kılınç",
+          "ovr": 75,
+          "pos": "LM",
+          "alt": [
+            "LW",
+            "RM"
+          ],
+          "nation": "TR",
+          "age": 32,
+          "value": 3.0,
+          "prevClub": "Galatasaray",
+          "career": [
+            "Galatasaray",
+            "Samsunspor"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 72,
+            "PAS": 74,
+            "DRI": 77,
+            "DEF": 55,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "sam_satka",
+          "name": "Ľubomír Šatka",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SK",
+          "age": 31,
+          "value": 3.0,
+          "prevClub": "Lech Poznań",
+          "career": [
+            "Lech Poznań",
+            "Samsunspor"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 45,
+            "PAS": 67,
+            "DRI": 65,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "sam_bennasser",
+          "name": "Youssef Aït Bennasser",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "MA",
+          "age": 30,
+          "value": 2.5,
+          "prevClub": "Adanaspor",
+          "career": [
+            "Adanaspor",
+            "Samsunspor"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 63,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 74,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "sam_bola",
+          "name": "Marc Bola",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ENG",
+          "age": 28,
+          "value": 3.0,
+          "prevClub": "Middlesbrough",
+          "career": [
+            "Middlesbrough",
+            "Samsunspor"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 56,
+            "PAS": 69,
+            "DRI": 72,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "sam_zeki",
+          "name": "Zeki Yavru",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "TR",
+          "age": 35,
+          "value": 1.0,
+          "prevClub": "Giresunspor",
+          "career": [
+            "Giresunspor",
+            "Samsunspor"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 62,
+            "PAS": 76,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "sam_dimata",
+          "name": "Landry Dimata",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "BE",
+          "age": 29,
+          "value": 3.5,
+          "prevClub": "Espanyol",
+          "career": [
+            "Espanyol",
+            "Samsunspor"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 73,
+            "PAS": 66,
+            "DRI": 74,
+            "DEF": 42,
+            "PHY": 78
+          }
+        }
+      ]
+    },
+    {
+      "code": "EYP",
+      "name": "Eyüpspor",
+      "short": "EYP",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#4B1E78",
+      "secondary": "#F5C400",
+      "uefaCoeff": 10.5,
+      "budget": 13.0,
+      "players": [
+        {
+          "id": "eyp_berke",
+          "name": "Berke Özer",
+          "ovr": 78,
+          "pos": "GK",
+          "alt": [],
+          "nation": "TR",
+          "age": 26,
+          "value": 8.5,
+          "prevClub": "Portimonense",
+          "career": [
+            "Altınordu",
+            "Fenerbahçe",
+            "KVC Westerlo",
+            "Portimonense",
+            "Eyüpspor"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 77,
+            "PAS": 73,
+            "DRI": 80,
+            "DEF": 47,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "eyp_kutucu",
+          "name": "Ahmed Kutucu",
+          "ovr": 76,
+          "pos": "LW",
+          "alt": [
+            "ST",
+            "LM"
+          ],
+          "nation": "TR",
+          "age": 26,
+          "value": 7.0,
+          "prevClub": "SV Sandhausen",
+          "career": [
+            "Schalke 04",
+            "Başakşehir",
+            "SV Sandhausen",
+            "Eyüpspor"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 76,
+            "PAS": 72,
+            "DRI": 77,
+            "DEF": 45,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "eyp_akbaba",
+          "name": "Emre Akbaba",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "TR",
+          "age": 34,
+          "value": 2.5,
+          "prevClub": "Adana Demirspor",
+          "career": [
+            "Alanyaspor",
+            "Galatasaray",
+            "Adana Demirspor",
+            "Eyüpspor"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 76,
+            "PAS": 76,
+            "DRI": 77,
+            "DEF": 50,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "eyp_mor",
+          "name": "Emre Mor",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "TR",
+          "age": 29,
+          "value": 3.0,
+          "prevClub": "Fenerbahçe",
+          "career": [
+            "Borussia Dortmund",
+            "Celta Vigo",
+            "Galatasaray",
+            "Fenerbahçe",
+            "Eyüpspor"
+          ],
+          "stats": {
+            "PAC": 86,
+            "SHO": 70,
+            "PAS": 73,
+            "DRI": 83,
+            "DEF": 38,
+            "PHY": 56
+          }
+        },
+        {
+          "id": "eyp_claro",
+          "name": "Luiz Claro",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BR",
+          "age": 35,
+          "value": 2.5,
+          "prevClub": "Ceará",
+          "career": [
+            "Ceará",
+            "Eyüpspor"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 44,
+            "PAS": 65,
+            "DRI": 64,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "eyp_robin",
+          "name": "Robin Yalçın",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "TR",
+          "age": 32,
+          "value": 2.0,
+          "prevClub": "Sivasspor",
+          "career": [
+            "Sivasspor",
+            "Eyüpspor"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 52,
+            "PAS": 69,
+            "DRI": 68,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "eyp_melih",
+          "name": "Melih Kabasakal",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "TR",
+          "age": 30,
+          "value": 2.5,
+          "prevClub": "İstanbulspor",
+          "career": [
+            "İstanbulspor",
+            "Eyüpspor"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 63,
+            "PAS": 72,
+            "DRI": 72,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "eyp_tayfur",
+          "name": "Tayfur Bingöl",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "LB",
+            "RM"
+          ],
+          "nation": "TR",
+          "age": 33,
+          "value": 1.5,
+          "prevClub": "Beşiktaş",
+          "career": [
+            "Beşiktaş",
+            "Eyüpspor"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 63,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "eyp_umut",
+          "name": "Umut Bozok",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "TR",
+          "age": 30,
+          "value": 3.0,
+          "prevClub": "Trabzonspor",
+          "career": [
+            "Trabzonspor",
+            "Eyüpspor"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 76,
+            "PAS": 68,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "eyp_caner",
+          "name": "Caner Erkin",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "TR",
+          "age": 38,
+          "value": 0.8,
+          "prevClub": "Başakşehir",
+          "career": [
+            "Başakşehir",
+            "Eyüpspor"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 68,
+            "PAS": 80,
+            "DRI": 72,
+            "DEF": 69,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "eyp_yalcin",
+          "name": "Yalçın Kayan",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [],
+          "nation": "TR",
+          "age": 27,
+          "value": 2.0,
+          "prevClub": "Göztepe",
+          "career": [
+            "Göztepe",
+            "Eyüpspor"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 66,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 69,
+            "PHY": 74
+          }
+        }
+      ]
+    },
+    {
+      "code": "KAS",
+      "name": "Kasımpaşa",
+      "short": "KAS",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#1C3F94",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 10.0,
+      "budget": 13.0,
+      "players": [
+        {
+          "id": "kas_hajra",
+          "name": "Haris Hajradinović",
+          "ovr": 76,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BA",
+          "age": 32,
+          "value": 3.5,
+          "prevClub": "NK Osijek",
+          "career": [
+            "NK Osijek",
+            "Kasımpaşa"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 78,
+            "DRI": 78,
+            "DEF": 55,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "kas_dacosta",
+          "name": "Nuno da Costa",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "CV",
+          "age": 35,
+          "value": 2.5,
+          "prevClub": "AJ Auxerre",
+          "career": [
+            "AJ Auxerre",
+            "Kasımpaşa"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 76,
+            "PAS": 66,
+            "DRI": 75,
+            "DEF": 42,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "kas_benouanes",
+          "name": "Mortadha Ben Ouanes",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "TN",
+          "age": 32,
+          "value": 3.0,
+          "prevClub": "Étoile du Sahel",
+          "career": [
+            "Étoile du Sahel",
+            "Kasımpaşa"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 66,
+            "PAS": 73,
+            "DRI": 75,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "kas_fall",
+          "name": "Mamadou Fall",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "SN",
+          "age": 34,
+          "value": 3.0,
+          "prevClub": "Charleroi",
+          "career": [
+            "Charleroi",
+            "Kasımpaşa"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 73,
+            "PAS": 69,
+            "DRI": 76,
+            "DEF": 46,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "kas_gianniotis",
+          "name": "Andreas Gianniotis",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "GR",
+          "age": 33,
+          "value": 2.0,
+          "prevClub": "Atromitos",
+          "career": [
+            "Atromitos",
+            "Kasımpaşa"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 69,
+            "DRI": 76,
+            "DEF": 44,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "kas_opoku",
+          "name": "Nicholas Opoku",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "GH",
+          "age": 29,
+          "value": 2.5,
+          "prevClub": "Amiens SC",
+          "career": [
+            "Amiens SC",
+            "Kasımpaşa"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 44,
+            "PAS": 63,
+            "DRI": 64,
+            "DEF": 75,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "kas_saddiki",
+          "name": "Dries Saddiki",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "MA",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "Umm Salal",
+          "career": [
+            "Umm Salal",
+            "Kasımpaşa"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 48,
+            "PAS": 68,
+            "DRI": 69,
+            "DEF": 74,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "kas_aytac",
+          "name": "Aytaç Kara",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "TR",
+          "age": 33,
+          "value": 2.0,
+          "prevClub": "Galatasaray",
+          "career": [
+            "Galatasaray",
+            "Kasımpaşa"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 74,
+            "PAS": 74,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "kas_winck",
+          "name": "Cláudio Winck",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [],
+          "nation": "BR",
+          "age": 32,
+          "value": 2.5,
+          "prevClub": "Marítimo",
+          "career": [
+            "Marítimo",
+            "Kasımpaşa"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 65,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "kas_gokhan",
+          "name": "Gökhan Gül",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [],
+          "nation": "TR",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "Gençlerbirliği",
+          "career": [
+            "Gençlerbirliği",
+            "Kasımpaşa"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 60,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "kas_brekalo",
+          "name": "Josip Brekalo",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "LM",
+            "CAM"
+          ],
+          "nation": "HR",
+          "age": 28,
+          "value": 4.0,
+          "prevClub": "Fiorentina",
+          "career": [
+            "Fiorentina",
+            "Kasımpaşa"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 74,
+            "PAS": 75,
+            "DRI": 79,
+            "DEF": 44,
+            "PHY": 65
+          }
+        }
+      ]
+    },
+    {
+      "code": "KON",
+      "name": "Konyaspor",
+      "short": "KON",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#007A3D",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 10.0,
+      "budget": 13.0,
+      "players": [
+        {
+          "id": "kon_guilherme",
+          "name": "Guilherme",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [],
+          "nation": "BR",
+          "age": 36,
+          "value": 2.0,
+          "prevClub": "Jagiellonia",
+          "career": [
+            "Jagiellonia",
+            "Konyaspor"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 64,
+            "PAS": 78,
+            "DRI": 74,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "kon_kramer",
+          "name": "Blaž Kramer",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SI",
+          "age": 30,
+          "value": 4.0,
+          "prevClub": "Legia Varşova",
+          "career": [
+            "Legia Varşova",
+            "Konyaspor"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 76,
+            "PAS": 64,
+            "DRI": 71,
+            "DEF": 39,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "kon_pedrinho",
+          "name": "Pedrinho",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BR",
+          "age": 29,
+          "value": 3.5,
+          "prevClub": "CSKA 1948",
+          "career": [
+            "CSKA 1948",
+            "Konyaspor"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 73,
+            "PAS": 77,
+            "DRI": 77,
+            "DEF": 50,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "kon_bazoer",
+          "name": "Riechedly Bazoer",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "NL",
+          "age": 30,
+          "value": 3.5,
+          "prevClub": "AZ Alkmaar",
+          "career": [
+            "AZ Alkmaar",
+            "Konyaspor"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 66,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 75,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "kon_adil",
+          "name": "Adil Demirbağ",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "TR",
+          "age": 28,
+          "value": 3.5,
+          "prevClub": "Adana Demirspor",
+          "career": [
+            "Adana Demirspor",
+            "Konyaspor"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 45,
+            "PAS": 65,
+            "DRI": 64,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "kon_slowik",
+          "name": "Jakub Słowik",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 35,
+          "value": 1.5,
+          "prevClub": "FC Tokyo",
+          "career": [
+            "FC Tokyo",
+            "Konyaspor"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 69,
+            "DRI": 76,
+            "DEF": 44,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "kon_yusuf",
+          "name": "Yusuf Erdoğan",
+          "ovr": 74,
+          "pos": "LM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "TR",
+          "age": 34,
+          "value": 1.5,
+          "prevClub": "Adana Demirspor",
+          "career": [
+            "Adana Demirspor",
+            "Konyaspor"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 52,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "kon_ndao",
+          "name": "Alassane Ndao",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "SN",
+          "age": 29,
+          "value": 2.5,
+          "prevClub": "İstanbulspor",
+          "career": [
+            "İstanbulspor",
+            "Konyaspor"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 71,
+            "PAS": 69,
+            "DRI": 76,
+            "DEF": 46,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "kon_jevtovic",
+          "name": "Marko Jevtović",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RS",
+          "age": 33,
+          "value": 2.0,
+          "prevClub": "Gaziantep FK",
+          "career": [
+            "Gaziantep FK",
+            "Konyaspor"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 65,
+            "PAS": 72,
+            "DRI": 69,
+            "DEF": 74,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "kon_ogulcan",
+          "name": "Oğulcan Ülgün",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [],
+          "nation": "TR",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "Altınordu",
+          "career": [
+            "Altınordu",
+            "Konyaspor"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 65,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "kon_boranijasevic",
+          "name": "Nikola Boranijašević",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "RS",
+          "age": 34,
+          "value": 1.5,
+          "prevClub": "FC Zürich",
+          "career": [
+            "FC Zürich",
+            "Konyaspor"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 74
+          }
+        }
+      ]
+    },
+    {
+      "code": "ALA",
+      "name": "Alanyaspor",
+      "short": "ALA",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#F26522",
+      "secondary": "#00843D",
+      "uefaCoeff": 10.0,
+      "budget": 13.0,
+      "players": [
+        {
+          "id": "ala_hadergjonaj",
+          "name": "Florent Hadergjonaj",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [],
+          "nation": "XK",
+          "age": 32,
+          "value": 2.5,
+          "prevClub": "Kasımpaşa",
+          "career": [
+            "Kasımpaşa",
+            "Alanyaspor"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 63,
+            "PAS": 73,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ala_efecan",
+          "name": "Efecan Karaca",
+          "ovr": 74,
+          "pos": "RM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "TR",
+          "age": 37,
+          "value": 1.2,
+          "prevClub": "Kartalspor",
+          "career": [
+            "Kartalspor",
+            "Alanyaspor"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 71,
+            "PAS": 75,
+            "DRI": 77,
+            "DEF": 50,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "ala_ertugrul",
+          "name": "Ertuğrul Taşkıran",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "TR",
+          "age": 37,
+          "value": 1.5,
+          "prevClub": "Kasımpaşa",
+          "career": [
+            "Kasımpaşa",
+            "Alanyaspor"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 44,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ala_cordova",
+          "name": "Sergio Córdova",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "VE",
+          "age": 29,
+          "value": 3.5,
+          "prevClub": "Vancouver Whitecaps",
+          "career": [
+            "Vancouver Whitecaps",
+            "Alanyaspor"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 74,
+            "PAS": 65,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "ala_lima",
+          "name": "Nuno Lima",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PT",
+          "age": 25,
+          "value": 3.0,
+          "prevClub": "Paços de Ferreira",
+          "career": [
+            "Paços de Ferreira",
+            "Alanyaspor"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 46,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "ala_aliti",
+          "name": "Fidan Aliti",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "XK",
+          "age": 33,
+          "value": 2.0,
+          "prevClub": "FC Zürich",
+          "career": [
+            "FC Zürich",
+            "Alanyaspor"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 45,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ala_richard",
+          "name": "Richard",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BR",
+          "age": 32,
+          "value": 2.5,
+          "prevClub": "Cruzeiro",
+          "career": [
+            "Cruzeiro",
+            "Alanyaspor"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 62,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 74,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "ala_makouta",
+          "name": "Gaius Makouta",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [],
+          "nation": "CD",
+          "age": 29,
+          "value": 3.0,
+          "prevClub": "Boavista",
+          "career": [
+            "Boavista",
+            "Alanyaspor"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 67,
+            "PAS": 73,
+            "DRI": 75,
+            "DEF": 70,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "ala_augusto",
+          "name": "Loide Augusto",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "PT",
+          "age": 26,
+          "value": 3.0,
+          "prevClub": "Mafra",
+          "career": [
+            "Mafra",
+            "Alanyaspor"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 71,
+            "PAS": 69,
+            "DRI": 76,
+            "DEF": 44,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ala_balkovec",
+          "name": "Jure Balkovec",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "SI",
+          "age": 32,
+          "value": 2.0,
+          "prevClub": "Fatih Karagümrük",
+          "career": [
+            "Fatih Karagümrük",
+            "Alanyaspor"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 64,
+            "PAS": 74,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ala_hwang",
+          "name": "Ui-Jo Hwang",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "JP",
+          "age": 34,
+          "value": 2.5,
+          "prevClub": "Nottingham Forest",
+          "career": [
+            "Nottingham Forest",
+            "Alanyaspor"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 75,
+            "PAS": 68,
+            "DRI": 73,
+            "DEF": 41,
+            "PHY": 74
+          }
+        }
+      ]
+    },
+    {
+      "code": "RIZ",
+      "name": "Çaykur Rizespor",
+      "short": "RİZ",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#0055A5",
+      "secondary": "#009A44",
+      "uefaCoeff": 9.5,
+      "budget": 13.0,
+      "players": [
+        {
+          "id": "riz_ghezzal",
+          "name": "Rachid Ghezzal",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "RM",
+            "CAM"
+          ],
+          "nation": "DZ",
+          "age": 34,
+          "value": 2.0,
+          "prevClub": "Beşiktaş",
+          "career": [
+            "Olympique Lyon",
+            "AS Monaco",
+            "Leicester City",
+            "Beşiktaş",
+            "Çaykur Rizespor"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 75,
+            "PAS": 81,
+            "DRI": 79,
+            "DEF": 44,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "riz_sowe",
+          "name": "Ali Sowe",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "GM",
+          "age": 32,
+          "value": 4.0,
+          "prevClub": "FK Rostov",
+          "career": [
+            "FK Rostov",
+            "Çaykur Rizespor"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 75,
+            "PAS": 64,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "riz_olawoyin",
+          "name": "Ibrahim Olawoyin",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NG",
+          "age": 29,
+          "value": 4.5,
+          "prevClub": "Keçiörengücü",
+          "career": [
+            "Keçiörengücü",
+            "Çaykur Rizespor"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 71,
+            "PAS": 74,
+            "DRI": 77,
+            "DEF": 68,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "riz_akintola",
+          "name": "David Akintola",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "LM",
+            "RW"
+          ],
+          "nation": "NG",
+          "age": 30,
+          "value": 2.5,
+          "prevClub": "Adana Demirspor",
+          "career": [
+            "Adana Demirspor",
+            "Çaykur Rizespor"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 71,
+            "PAS": 68,
+            "DRI": 75,
+            "DEF": 44,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "riz_hojer",
+          "name": "Casper Højer",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [],
+          "nation": "DK",
+          "age": 32,
+          "value": 2.5,
+          "prevClub": "Sparta Prag",
+          "career": [
+            "Sparta Prag",
+            "Çaykur Rizespor"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 64,
+            "PAS": 75,
+            "DRI": 71,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "riz_grbic",
+          "name": "Ivo Grbić",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "HR",
+          "age": 30,
+          "value": 3.0,
+          "prevClub": "Sheffield United",
+          "career": [
+            "Sheffield United",
+            "Çaykur Rizespor"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 44,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "riz_mocsi",
+          "name": "Attila Mocsi",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "HU",
+          "age": 26,
+          "value": 3.5,
+          "prevClub": "Zalaegerszeg",
+          "career": [
+            "Zalaegerszeg",
+            "Çaykur Rizespor"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 46,
+            "PAS": 65,
+            "DRI": 64,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "riz_aliqulov",
+          "name": "Husniddin Aliqulov",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "TR",
+          "age": 27,
+          "value": 3.0,
+          "prevClub": "Nasaf Qarshi",
+          "career": [
+            "Nasaf Qarshi",
+            "Çaykur Rizespor"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 48,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 74,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "riz_taha",
+          "name": "Taha Şahin",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [],
+          "nation": "TR",
+          "age": 26,
+          "value": 4.0,
+          "prevClub": "Manisa FK",
+          "career": [
+            "Manisa FK",
+            "Çaykur Rizespor"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 73,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "riz_hadziahmetovic",
+          "name": "Amir Hadžiahmetović",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BA",
+          "age": 29,
+          "value": 4.5,
+          "prevClub": "Beşiktaş",
+          "career": [
+            "Beşiktaş",
+            "Çaykur Rizespor"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 67,
+            "PAS": 76,
+            "DRI": 74,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "riz_varen",
+          "name": "Dal Varešanović",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [],
+          "nation": "BA",
+          "age": 25,
+          "value": 3.5,
+          "prevClub": "FK Sarajevo",
+          "career": [
+            "FK Sarajevo",
+            "Çaykur Rizespor"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 72,
+            "PAS": 74,
+            "DRI": 76,
+            "DEF": 48,
+            "PHY": 67
+          }
+        }
+      ]
+    },
+    {
+      "code": "GFK",
+      "name": "Gaziantep FK",
+      "short": "GFK",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#C8102E",
+      "secondary": "#111111",
+      "uefaCoeff": 9.5,
+      "budget": 13.0,
+      "players": [
+        {
+          "id": "gfk_maxim",
+          "name": "Alexandru Maxim",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RO",
+          "age": 36,
+          "value": 2.0,
+          "prevClub": "Mainz 05",
+          "career": [
+            "Mainz 05",
+            "Gaziantep FK"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 76,
+            "PAS": 79,
+            "DRI": 78,
+            "DEF": 48,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "gfk_sorescu",
+          "name": "Deian Sorescu",
+          "ovr": 75,
+          "pos": "RM",
+          "alt": [
+            "RB",
+            "RW"
+          ],
+          "nation": "RO",
+          "age": 29,
+          "value": 3.5,
+          "prevClub": "Raków Częstochowa",
+          "career": [
+            "Raków Częstochowa",
+            "Gaziantep FK"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 72,
+            "PAS": 73,
+            "DRI": 76,
+            "DEF": 64,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "gfk_okereke",
+          "name": "David Okereke",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "NG",
+          "age": 29,
+          "value": 4.0,
+          "prevClub": "Cremonese",
+          "career": [
+            "Cremonese",
+            "Gaziantep FK"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 74,
+            "PAS": 65,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "gfk_kozlowski",
+          "name": "Kacper Kozłowski",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "PL",
+          "age": 23,
+          "value": 6.0,
+          "prevClub": "Brighton",
+          "career": [
+            "Brighton",
+            "Gaziantep FK"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 78,
+            "DEF": 62,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "gfk_dioudis",
+          "name": "Sokratis Dioudis",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "GR",
+          "age": 33,
+          "value": 1.5,
+          "prevClub": "Zagłębie Lubin",
+          "career": [
+            "Zagłębie Lubin",
+            "Gaziantep FK"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 69,
+            "DRI": 76,
+            "DEF": 44,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "gfk_viana",
+          "name": "Bruno Viana",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BR",
+          "age": 31,
+          "value": 2.5,
+          "prevClub": "Coritiba",
+          "career": [
+            "Coritiba",
+            "Gaziantep FK"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 45,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 75,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "gfk_kizildag",
+          "name": "Arda Kızıldağ",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "TR",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "Gençlerbirliği",
+          "career": [
+            "Gençlerbirliği",
+            "Gaziantep FK"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 46,
+            "PAS": 64,
+            "DRI": 64,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "gfk_ndiaye",
+          "name": "Badou Ndiaye",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "SN",
+          "age": 36,
+          "value": 1.5,
+          "prevClub": "Pendikspor",
+          "career": [
+            "Pendikspor",
+            "Gaziantep FK"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 67,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 73,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "gfk_lungoyi",
+          "name": "Christopher Lungoyi",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "CH",
+          "age": 26,
+          "value": 2.5,
+          "prevClub": "Juventus",
+          "career": [
+            "Juventus",
+            "Gaziantep FK"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 69,
+            "PAS": 68,
+            "DRI": 75,
+            "DEF": 42,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "gfk_mba",
+          "name": "Cyril Mandouki",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "FR",
+          "age": 35,
+          "value": 1.5,
+          "prevClub": "Paris FC",
+          "career": [
+            "Paris FC",
+            "Gaziantep FK"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 70,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "gfk_salem",
+          "name": "Salem M'Bakata",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "CD",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "Aris Selanik",
+          "career": [
+            "Aris Selanik",
+            "Gaziantep FK"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 55,
+            "PAS": 67,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 74
+          }
+        }
+      ]
+    },
+    {
+      "code": "KOC",
+      "name": "Kocaelispor",
+      "short": "KOC",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#007A33",
+      "secondary": "#111111",
+      "uefaCoeff": 9.0,
+      "budget": 13.0,
+      "players": [
+        {
+          "id": "koc_markao",
+          "name": "Markão",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BR",
+          "age": 30,
+          "value": 3.0,
+          "prevClub": "Al-Ahli",
+          "career": [
+            "Al-Ahli",
+            "Kocaelispor"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 77,
+            "PAS": 64,
+            "DRI": 70,
+            "DEF": 40,
+            "PHY": 84
+          }
+        },
+        {
+          "id": "koc_mendes",
+          "name": "Ryan Mendes",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "LM",
+            "RW"
+          ],
+          "nation": "CV",
+          "age": 36,
+          "value": 1.8,
+          "prevClub": "Fatih Karagümrük",
+          "career": [
+            "Fatih Karagümrük",
+            "Kocaelispor"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 72,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 45,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "koc_pedrinho",
+          "name": "Pedrinho",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "PT",
+          "age": 33,
+          "value": 3.0,
+          "prevClub": "MKE Ankaragücü",
+          "career": [
+            "MKE Ankaragücü",
+            "Kocaelispor"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 76,
+            "DRI": 76,
+            "DEF": 64,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "koc_serhat",
+          "name": "Serhat Öztaşdelen",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "TR",
+          "age": 22,
+          "value": 3.5,
+          "prevClub": "Altınordu",
+          "career": [
+            "Altınordu",
+            "Kocaelispor"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 69,
+            "DRI": 76,
+            "DEF": 44,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "koc_appindangoye",
+          "name": "Aaron Appindangoyé",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "GA",
+          "age": 34,
+          "value": 1.5,
+          "prevClub": "Sivasspor",
+          "career": [
+            "Sivasspor",
+            "Kocaelispor"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 62,
+            "DEF": 74,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "koc_caner",
+          "name": "Caner Osmanpaşa",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "TR",
+          "age": 38,
+          "value": 1.0,
+          "prevClub": "Sivasspor",
+          "career": [
+            "Sivasspor",
+            "Kocaelispor"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 45,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "koc_ahmet",
+          "name": "Ahmet Oğuz",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "TR",
+          "age": 33,
+          "value": 1.8,
+          "prevClub": "Konyaspor",
+          "career": [
+            "Konyaspor",
+            "Kocaelispor"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 60,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "koc_muharrem",
+          "name": "Muharrem Cinan",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "TR",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "Keçiörengücü",
+          "career": [
+            "Keçiörengücü",
+            "Kocaelispor"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "koc_vukovic",
+          "name": "Josip Vuković",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "HR",
+          "age": 34,
+          "value": 1.8,
+          "prevClub": "Pendikspor",
+          "career": [
+            "Pendikspor",
+            "Kocaelispor"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 62,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "koc_ogulcan",
+          "name": "Oğulcan Çağlayan",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "ST",
+            "RM"
+          ],
+          "nation": "TR",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "Kasımpaşa",
+          "career": [
+            "Kasımpaşa",
+            "Kocaelispor"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 72,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 44,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "koc_cihat",
+          "name": "Cihat Çelik",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [],
+          "nation": "TR",
+          "age": 30,
+          "value": 2.2,
+          "prevClub": "İstanbulspor",
+          "career": [
+            "İstanbulspor",
+            "Kocaelispor"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 66,
+            "PAS": 73,
+            "DRI": 73,
+            "DEF": 69,
+            "PHY": 74
+          }
+        }
+      ]
+    },
+    {
+      "code": "GEN",
+      "name": "Gençlerbirliği",
+      "short": "GEN",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#C8102E",
+      "secondary": "#111111",
+      "uefaCoeff": 9.5,
+      "budget": 13.0,
+      "players": [
+        {
+          "id": "gen_salih",
+          "name": "Salih Uçan",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CAM",
+            "CDM"
+          ],
+          "nation": "TR",
+          "age": 32,
+          "value": 4.5,
+          "prevClub": "Beşiktaş",
+          "career": [
+            "Fenerbahçe",
+            "AS Roma",
+            "Empoli",
+            "Alanyaspor",
+            "Beşiktaş",
+            "Gençlerbirliği"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 73,
+            "PAS": 78,
+            "DRI": 77,
+            "DEF": 68,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "gen_goutas",
+          "name": "Dimitrios Goutas",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "GR",
+          "age": 32,
+          "value": 3.5,
+          "prevClub": "Cardiff City",
+          "career": [
+            "Cardiff City",
+            "Gençlerbirliği"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 48,
+            "PAS": 65,
+            "DRI": 64,
+            "DEF": 76,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "gen_gouveia",
+          "name": "Tiago Gouveia",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "RM",
+            "LW"
+          ],
+          "nation": "PT",
+          "age": 25,
+          "value": 6.0,
+          "prevClub": "Benfica",
+          "career": [
+            "Benfica",
+            "Gençlerbirliği"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 72,
+            "PAS": 73,
+            "DRI": 79,
+            "DEF": 46,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "gen_koita",
+          "name": "Sékou Koïta",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ML",
+          "age": 27,
+          "value": 5.5,
+          "prevClub": "CSKA Moskova",
+          "career": [
+            "CSKA Moskova",
+            "Gençlerbirliği"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 75,
+            "PAS": 68,
+            "DRI": 77,
+            "DEF": 39,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "gen_adama",
+          "name": "Adama Traoré",
+          "ovr": 75,
+          "pos": "RM",
+          "alt": [
+            "RW",
+            "CAM"
+          ],
+          "nation": "ML",
+          "age": 31,
+          "value": 4.0,
+          "prevClub": "Ferencváros",
+          "career": [
+            "Ferencváros",
+            "Gençlerbirliği"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 72,
+            "PAS": 74,
+            "DRI": 78,
+            "DEF": 50,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "gen_pereira",
+          "name": "Pedro Pereira",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [],
+          "nation": "PT",
+          "age": 28,
+          "value": 3.5,
+          "prevClub": "AC Monza",
+          "career": [
+            "AC Monza",
+            "Gençlerbirliği"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 60,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "gen_rodrigues",
+          "name": "Kevin Rodrigues",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "PT",
+          "age": 32,
+          "value": 2.5,
+          "prevClub": "Adana Demirspor",
+          "career": [
+            "Adana Demirspor",
+            "Gençlerbirliği"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 63,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "gen_tongya",
+          "name": "Franco Tongya",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "CM",
+            "LW"
+          ],
+          "nation": "IT",
+          "age": 24,
+          "value": 4.0,
+          "prevClub": "Salernitana",
+          "career": [
+            "Salernitana",
+            "Gençlerbirliği"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 71,
+            "PAS": 73,
+            "DRI": 77,
+            "DEF": 48,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "gen_niasse",
+          "name": "Cheikh Niasse",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "SN",
+          "age": 26,
+          "value": 4.5,
+          "prevClub": "Young Boys",
+          "career": [
+            "Young Boys",
+            "Gençlerbirliği"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 62,
+            "PAS": 71,
+            "DRI": 71,
+            "DEF": 75,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "gen_thalisson",
+          "name": "Thalisson Kelven",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BR",
+          "age": 28,
+          "value": 2.5,
+          "prevClub": "Antalyaspor",
+          "career": [
+            "Antalyaspor",
+            "Gençlerbirliği"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 46,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 74,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "gen_erhan",
+          "name": "Erhan Erentürk",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "TR",
+          "age": 31,
+          "value": 1.5,
+          "prevClub": "Konyaspor",
+          "career": [
+            "Konyaspor",
+            "Gençlerbirliği"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 68,
+            "DRI": 75,
+            "DEF": 43,
+            "PHY": 73
+          }
+        }
+      ]
+    },
+    {
+      "code": "AMD",
+      "name": "Amed SK",
+      "short": "AMD",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#006847",
+      "secondary": "#CE1126",
+      "uefaCoeff": 9.0,
+      "budget": 18.0,
+      "players": [
+        {
+          "id": "amd_orban",
+          "name": "Gift Orban",
+          "ovr": 77,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NG",
+          "age": 24,
+          "value": 15.0,
+          "prevClub": "Olympique Lyon",
+          "career": [
+            "Stabæk",
+            "KAA Gent",
+            "Olympique Lyon",
+            "TSG Hoffenheim",
+            "Amed SK"
+          ],
+          "stats": {
+            "PAC": 86,
+            "SHO": 78,
+            "PAS": 67,
+            "DRI": 77,
+            "DEF": 37,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "amd_saba",
+          "name": "Dia Saba",
+          "ovr": 76,
+          "pos": "CAM",
+          "alt": [
+            "RW",
+            "CM"
+          ],
+          "nation": "IL",
+          "age": 34,
+          "value": 4.5,
+          "prevClub": "Maccabi Haifa",
+          "career": [
+            "Maccabi Haifa",
+            "Amed SK"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 77,
+            "PAS": 78,
+            "DRI": 80,
+            "DEF": 44,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "amd_krasniqi",
+          "name": "Ermal Krasniqi",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "LM",
+            "RW"
+          ],
+          "nation": "XK",
+          "age": 28,
+          "value": 4.5,
+          "prevClub": "Sparta Prag",
+          "career": [
+            "Sparta Prag",
+            "Amed SK"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 72,
+            "PAS": 71,
+            "DRI": 78,
+            "DEF": 44,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "amd_raveloson",
+          "name": "Rayan Raveloson",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM",
+            "CB"
+          ],
+          "nation": "MG",
+          "age": 29,
+          "value": 4.0,
+          "prevClub": "AJ Auxerre",
+          "career": [
+            "AJ Auxerre",
+            "Amed SK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 67,
+            "PAS": 74,
+            "DRI": 74,
+            "DEF": 75,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "amd_dellova",
+          "name": "Lumbardh Dellova",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "XK",
+          "age": 27,
+          "value": 3.5,
+          "prevClub": "CSKA Sofya",
+          "career": [
+            "CSKA Sofya",
+            "Amed SK"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 48,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "amd_bates",
+          "name": "David Bates",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SCO",
+          "age": 30,
+          "value": 2.5,
+          "prevClub": "KV Mechelen",
+          "career": [
+            "KV Mechelen",
+            "Amed SK"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 75,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "amd_sor",
+          "name": "Yira Sor",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "RM",
+            "ST"
+          ],
+          "nation": "NG",
+          "age": 26,
+          "value": 4.0,
+          "prevClub": "KRC Genk",
+          "career": [
+            "KRC Genk",
+            "Amed SK"
+          ],
+          "stats": {
+            "PAC": 88,
+            "SHO": 71,
+            "PAS": 67,
+            "DRI": 76,
+            "DEF": 40,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "amd_ballet",
+          "name": "Samuel Ballet",
+          "ovr": 74,
+          "pos": "RM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "CH",
+          "age": 25,
+          "value": 3.0,
+          "prevClub": "Como 1907",
+          "career": [
+            "Como 1907",
+            "Amed SK"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 71,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 46,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "amd_umut",
+          "name": "Cengiz Umut Meraş",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "TR",
+          "age": 30,
+          "value": 1.8,
+          "prevClub": "Eyüpspor",
+          "career": [
+            "Eyüpspor",
+            "Amed SK"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 56,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "amd_furkan",
+          "name": "Furkan Soyalp",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "TR",
+          "age": 31,
+          "value": 1.5,
+          "prevClub": "Gaziantep FK",
+          "career": [
+            "Gaziantep FK",
+            "Amed SK"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 69,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 64,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "amd_murat",
+          "name": "Murat Uçar",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "TR",
+          "age": 35,
+          "value": 1.2,
+          "prevClub": "Eyüpspor",
+          "career": [
+            "Eyüpspor",
+            "Amed SK"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 58,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "amd_nurullah",
+          "name": "Nurullah Aslan",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "TR",
+          "age": 29,
+          "value": 1.5,
+          "prevClub": "Samsunspor",
+          "career": [
+            "Samsunspor",
+            "Amed SK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 68,
+            "DRI": 75,
+            "DEF": 43,
+            "PHY": 73
+          }
+        }
+      ]
+    },
+    {
+      "code": "COR",
+      "name": "Çorum FK",
+      "short": "ÇOR",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#D50000",
+      "secondary": "#111111",
+      "uefaCoeff": 9.0,
+      "budget": 18.0,
+      "players": [
+        {
+          "id": "cor_moukoko",
+          "name": "Youssoufa Moukoko",
+          "ovr": 77,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DE",
+          "age": 22,
+          "value": 14.0,
+          "prevClub": "Borussia Dortmund",
+          "career": [
+            "Borussia Dortmund",
+            "OGC Nice",
+            "Çorum FK"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 78,
+            "PAS": 69,
+            "DRI": 80,
+            "DEF": 38,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "cor_cengiz",
+          "name": "Cengiz Ünder",
+          "ovr": 77,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "TR",
+          "age": 29,
+          "value": 8.5,
+          "prevClub": "Fenerbahçe",
+          "career": [
+            "Başakşehir",
+            "AS Roma",
+            "Leicester City",
+            "Olympique Marsilya",
+            "Fenerbahçe",
+            "Çorum FK"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 78,
+            "PAS": 76,
+            "DRI": 81,
+            "DEF": 40,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "cor_thiam",
+          "name": "Mame Thiam",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "SN",
+          "age": 34,
+          "value": 2.5,
+          "prevClub": "Eyüpspor",
+          "career": [
+            "Eyüpspor",
+            "Çorum FK"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 77,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 42,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "cor_kyziridis",
+          "name": "Alexandros Kyziridis",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "GR",
+          "age": 26,
+          "value": 3.0,
+          "prevClub": "Debreceni VSC",
+          "career": [
+            "Debreceni VSC",
+            "Çorum FK"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 72,
+            "PAS": 72,
+            "DRI": 77,
+            "DEF": 44,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "cor_karlsbakk",
+          "name": "Markus Karlsbakk",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 26,
+          "value": 3.5,
+          "prevClub": "Aalesunds FK",
+          "career": [
+            "Aalesunds FK",
+            "Çorum FK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 75,
+            "DEF": 66,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "cor_ramirez",
+          "name": "Jesús Ramírez",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "VE",
+          "age": 28,
+          "value": 2.5,
+          "prevClub": "Vitória Guimarães",
+          "career": [
+            "Vitória Guimarães",
+            "Çorum FK"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 75,
+            "PAS": 65,
+            "DRI": 72,
+            "DEF": 40,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "cor_toure",
+          "name": "Zargo Touré",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SN",
+          "age": 37,
+          "value": 1.0,
+          "prevClub": "Dijon FCO",
+          "career": [
+            "Dijon FCO",
+            "Çorum FK"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 45,
+            "PAS": 64,
+            "DRI": 64,
+            "DEF": 74,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "cor_landre",
+          "name": "Loïck Landre",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 34,
+          "value": 1.5,
+          "prevClub": "Manisa FK",
+          "career": [
+            "Manisa FK",
+            "Çorum FK"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 44,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "cor_ferhat",
+          "name": "Ferhat Yazgan",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "TR",
+          "age": 34,
+          "value": 1.2,
+          "prevClub": "İstanbulspor",
+          "career": [
+            "İstanbulspor",
+            "Çorum FK"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 64,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "cor_erkan",
+          "name": "Erkan Kaş",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [],
+          "nation": "TR",
+          "age": 35,
+          "value": 0.8,
+          "prevClub": "Konyaspor",
+          "career": [
+            "Konyaspor",
+            "Çorum FK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 70,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "cor_kerem",
+          "name": "Kerem Kalafat",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "TR",
+          "age": 25,
+          "value": 1.8,
+          "prevClub": "Beşiktaş",
+          "career": [
+            "Beşiktaş",
+            "Çorum FK"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 68,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "cor_hasan",
+          "name": "Hasan Hüseyin Akınay",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "TR",
+          "age": 32,
+          "value": 1.2,
+          "prevClub": "Giresunspor",
+          "career": [
+            "Giresunspor",
+            "Çorum FK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 68,
+            "DRI": 75,
+            "DEF": 43,
+            "PHY": 73
+          }
+        }
+      ]
+    },
+    {
+      "code": "ERZ",
+      "name": "Erzurumspor FK",
+      "short": "ERZ",
+      "league": "TUR_1",
+      "country": "TR",
+      "primary": "#0057B8",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 8.5,
+      "budget": 13.0,
+      "players": [
+        {
+          "id": "erz_eren",
+          "name": "Eren Tozlu",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "TR",
+          "age": 35,
+          "value": 1.5,
+          "prevClub": "Giresunspor",
+          "career": [
+            "Giresunspor",
+            "Erzurumspor FK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 76,
+            "PAS": 67,
+            "DRI": 72,
+            "DEF": 40,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "erz_crociata",
+          "name": "Giovanni Crociata",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM",
+            "CDM"
+          ],
+          "nation": "IT",
+          "age": 29,
+          "value": 2.2,
+          "prevClub": "Lecco",
+          "career": [
+            "Lecco",
+            "Erzurumspor FK"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 70,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "erz_mamba",
+          "name": "Streli Mamba",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "ST",
+            "RM"
+          ],
+          "nation": "DE",
+          "age": 32,
+          "value": 2.0,
+          "prevClub": "Dalian Pro",
+          "career": [
+            "Dalian Pro",
+            "Erzurumspor FK"
+          ],
+          "stats": {
+            "PAC": 85,
+            "SHO": 72,
+            "PAS": 67,
+            "DRI": 75,
+            "DEF": 40,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "erz_azubuike",
+          "name": "Okechukwu Azubuike",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NG",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "Başakşehir",
+          "career": [
+            "Başakşehir",
+            "Erzurumspor FK"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 62,
+            "PAS": 71,
+            "DRI": 72,
+            "DEF": 74,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "erz_mustafa",
+          "name": "Mustafa Yumlu",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "TR",
+          "age": 39,
+          "value": 0.8,
+          "prevClub": "Denizlispor",
+          "career": [
+            "Denizlispor",
+            "Erzurumspor FK"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 48,
+            "PAS": 63,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "erz_yakup",
+          "name": "Yakup Kırtay",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "TR",
+          "age": 24,
+          "value": 1.8,
+          "prevClub": "Altyapı",
+          "career": [
+            "Erzurumspor FK Altyapı",
+            "Erzurumspor FK"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 44,
+            "PAS": 63,
+            "DRI": 63,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "erz_orhan",
+          "name": "Orhan Ovacıklı",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "TR",
+          "age": 38,
+          "value": 0.9,
+          "prevClub": "Bandırmaspor",
+          "career": [
+            "Bandırmaspor",
+            "Erzurumspor FK"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 70,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "erz_giorbelidze",
+          "name": "Guram Giorbelidze",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "TR",
+          "age": 30,
+          "value": 1.5,
+          "prevClub": "Vojvodina",
+          "career": [
+            "Vojvodina",
+            "Erzurumspor FK"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "erz_sefa",
+          "name": "Sefa Akgün",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "TR",
+          "age": 26,
+          "value": 1.8,
+          "prevClub": "Kocaelispor",
+          "career": [
+            "Kocaelispor",
+            "Erzurumspor FK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 74,
+            "DRI": 75,
+            "DEF": 52,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "erz_furkan",
+          "name": "Furkan Özhan",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "TR",
+          "age": 26,
+          "value": 1.8,
+          "prevClub": "Altyapı",
+          "career": [
+            "Erzurumspor FK Altyapı",
+            "Erzurumspor FK"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 70,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 44,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "erz_ataberk",
+          "name": "Ataberk Dadakdeniz",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "TR",
+          "age": 27,
+          "value": 2.0,
+          "prevClub": "Antalyaspor",
+          "career": [
+            "Antalyaspor",
+            "Erzurumspor FK"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 69,
+            "DRI": 76,
+            "DEF": 44,
+            "PHY": 74
+          }
+        }
+      ]
+    }
+  ]
+}

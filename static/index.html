@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Süper Lig FC 27 Draft & Quiz — Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div id="toast-container"></div>
+  <div id="reaction-layer"></div>
+
+  <!-- ==================== TOP NAV ==================== -->
+  <header class="topbar">
+    <div class="brand" id="btn-home-logo">
+      <div class="brand-badge">FC27</div>
+      <div>
+        <div class="brand-title">SÜPER LİG DRAFT</div>
+        <div class="brand-sub">EA FC 27 • 18 TAKIM • TRANSFERMARKT & ONLINE</div>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <span id="room-pill" class="room-pill hidden">ODA: <strong id="room-pill-code"></strong></span>
+      <button id="btn-leave" class="btn btn-ghost hidden">Ana Menü</button>
+    </div>
+  </header>
+
+  <!-- ==================== VIEW 1: HOME ==================== -->
+  <main id="view-home" class="view active">
+    <section class="hero">
+      <div class="hero-tag">🇹🇷 2026–27 TRENDYOL SÜPER LİG • EA FC 27 & TRANSFERMARKT</div>
+      <h1>Tüm <span>18 Süper Lig</span> Takımı,<br />5 Farklı Mod & Online Kapışma!</h1>
+      <p>EA FC 27 / SoFIFA reytingleri, Transfermarkt piyasa değerleri ve gerçek transfer geçmişleriyle draft kur, ipuçlu kadro bilmece çöz veya arkadaşlarınla online kapış.</p>
+      <div class="name-box">
+        <label for="input-username">Menajer Adın</label>
+        <input id="input-username" type="text" maxlength="18" placeholder="Örn: Umut, Okan, Mourinho..." value="" />
+      </div>
+    </section>
+
+    <section class="modes-hub">
+      <!-- MODE 1: FC 27 DRAFT -->
+      <div class="panel-card">
+        <div class="panel-badge">MOD 1 • TÜM AVRUPA & SÜPER LİG DRAFT</div>
+        <h2>🏆 FC 27 Draft Turnuvası</h2>
+        <p class="muted">23 Avrupa liginden 5.800+ oyuncu! Gerçek EA FC 27 Lig/Kulüp/Ülke kimyası (0–33) kur ve 4 turlu kupayı kazan.</p>
+        <div class="form-row" style="margin-top:10px;">
+          <label for="solo-league-pool">Draft Havuzu</label>
+          <select id="solo-league-pool">
+            <option value="all_europe">🌍 Tüm Avrupa (23 Lig • 5.800+ Oyuncu)</option>
+            <option value="top5_tur">⭐ Top 5 Lig + Trendyol Süper Lig</option>
+            <option value="tur_only">🇹🇷 Sadece Trendyol Süper Lig</option>
+          </select>
+        </div>
+        <label class="toggle-row">
+          <input type="checkbox" id="solo-specials" checked />
+          <span>Özel Kartlar Açık (TOTW, TOTS, Hero)</span>
+        </label>
+        <button id="btn-start-solo" class="btn btn-primary btn-lg">FC 27 Draft Başlat</button>
+      </div>
+
+      <!-- MODE 2: GÜNCEL AVRUPA & SÜPER LİG TAKIMLARI -->
+      <div class="panel-card">
+        <div class="panel-badge cyan">MOD 2 • 23 LİG • 412 GÜNCEL TAKIM</div>
+        <h2>🏟️ Güncel Avrupa & Süper Lig</h2>
+        <p class="muted">Özel kart yok! 10.12.2026 güncel 412 Avrupa kulübünün FC 27 reytinglerini incele, base draft kur veya dilediğin 2 takımla 2D maç yap.</p>
+        <div class="btn-stack">
+          <button id="btn-start-authentic-draft" class="btn btn-accent btn-lg">⚡ Sadece Güncel FC 27 Base Draft</button>
+          <button id="btn-open-clubs" class="btn btn-outline btn-lg">📋 23 Lig / 412 Takımı İncele & Maç Yap</button>
+        </div>
+      </div>
+
+      <!-- MODE 3: İPUÇLU KADRO BİLMECE (MYSTERY XI) -->
+      <div class="panel-card">
+        <div class="panel-badge purple">MOD 3 • BÖLGE SEÇ & BİL</div>
+        <h2>🕵️ İpuçlu Kadro Bilmece</h2>
+        <p class="muted">Sahadaki 11 bölgeden istediğini seç; FC 27 reytingi, piyasa değeri veya geldiği takım ipuçlarıyla futbolcuyu tahmin et!</p>
+        <div class="mini-form-grid">
+          <div class="form-row">
+            <label for="mystery-focus">Ana İpucu</label>
+            <select id="mystery-focus">
+              <option value="mixed">🎲 Karışık İpuçları</option>
+              <option value="rating">⭐ FC 27 Reytingi</option>
+              <option value="value">💰 Transfermarkt Değeri</option>
+              <option value="transfer">✈️ Geldiği Takım</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="mystery-diff">Zorluk</label>
+            <select id="mystery-diff">
+              <option value="normal">Normal (75+ OVR)</option>
+              <option value="hard">Zor (Tüm 18 Takım)</option>
+            </select>
+          </div>
+        </div>
+        <div class="btn-stack">
+          <button id="btn-start-mystery" class="btn btn-primary btn-lg">🕵️ Kadro Bilmeceye Başla</button>
+          <button id="btn-start-random-quiz" class="btn btn-outline btn-lg">🎲 Rastgele Soru Yağmuru (Sonsuz Mod)</button>
+        </div>
+      </div>
+
+      <!-- MODE 4: TRANSFER ZİNCİRİ (KARİYER YOLU) -->
+      <div class="panel-card">
+        <div class="panel-badge emerald-badge">MOD 4 • KARİYER YOLU</div>
+        <h2>✈️ Transfer Zinciri Modu</h2>
+        <p class="muted">Futbolcunun kariyerindeki kulüp zincirine bak (örn: Lille → Napoli → Galatasaray) ve hangi Süper Lig yıldızı olduğunu bil!</p>
+        <div class="btn-stack">
+          <button id="btn-start-chain" class="btn btn-primary btn-lg">✈️ 10 Turlu Transfer Zinciri</button>
+        </div>
+      </div>
+
+      <!-- MODE 5: DEĞER & REYTİNG KAPIŞMASI (HIGHER OR LOWER) -->
+      <div class="panel-card">
+        <div class="panel-badge gold">MOD 5 • SERİ KAPIŞMA</div>
+        <h2>⚖️ Değer & Reyting Kapışması</h2>
+        <p class="muted">İki Süper Lig yıldızı yan yana gelir: Hangisinin Transfermarkt piyasa değeri veya FC 27 reytingi daha yüksek?</p>
+        <div class="btn-stack">
+          <button id="btn-hl-value" class="btn btn-accent btn-lg">💰 Piyasa Değeri (€) Kapışması</button>
+          <button id="btn-hl-rating" class="btn btn-outline btn-lg">⭐ FC 27 Reyting Kapışması</button>
+        </div>
+      </div>
+
+      <!-- MODE 6: MENAJER KARİYER MODU (OYUNCU AL / SAT) -->
+      <div class="panel-card career-home-card">
+        <div class="panel-badge cyan">MOD 6 • MENAJER KARİYERİ</div>
+        <h2>💼 Süper Lig Kariyer Modu</h2>
+        <p class="muted">18 Süper Lig takımından birinin başına geç! Transfer bütçeni yönet, oyuncu al-sat, gelen teklifleri değerlendir, 34 haftalık 2D maçlarla şampiyon ol!</p>
+        <div class="btn-stack">
+          <button id="btn-career-continue" class="btn btn-primary btn-lg hidden">▶️ Kayıtlı Kariyere Devam Et</button>
+          <button id="btn-career-new" class="btn btn-accent btn-lg">💼 Yeni Kariyer Başlat</button>
+        </div>
+      </div>
+
+      <!-- MODE 7: ONLINE ARKADAŞLARLA OYNA -->
+      <div class="panel-card online-wide">
+        <div class="panel-badge online">MOD 7 • ONLINE MULTIPLAYER (2–8 OYUNCU)</div>
+        <h2>🌐 Arkadaşlarınla Online Oyna</h2>
+        <p class="muted">Oda kur ve davet linkini gönder! Online Draft, Güncel 18 Takım Maçı, İpuçlu Kadro Bilmece veya Transfer Zinciri Yarışı yap.</p>
+
+        <div class="online-tabs">
+          <button class="tab-btn active" data-tab="create">Oda Kur</button>
+          <button class="tab-btn" data-tab="join">Odaya Katıl</button>
+        </div>
+
+        <div id="tab-create" class="tab-content active">
+          <div class="mini-form-grid">
+            <div class="form-row">
+              <label for="select-room-mode">Online Oyun Modu</label>
+              <select id="select-room-mode">
+                <option value="simultaneous">🏆 FC 27 Serbest Draft VS</option>
+                <option value="unique_pool">🔒 FC 27 Tekil Havuz Draft (Aynı Oyuncu Çıkmaz)</option>
+                <option value="authentic_draft">🏟️ Sadece Güncel FC 27 Base Draft (Özel Kartsız)</option>
+                <option value="real_clubs">⚽ Güncel 18 Süper Lig Takımı Maçı</option>
+                <option value="mystery_xi">🕵️ Online İpuçlu Kadro Bilmece Yarışı</option>
+                <option value="transfer_chain">✈️ Online Transfer Zinciri Yarışı</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="online-league-pool">Oyuncu Havuzu</label>
+              <select id="online-league-pool">
+                <option value="all_europe">🌍 Tüm Avrupa (23 Lig)</option>
+                <option value="top5_tur">⭐ Top 5 Lig + Süper Lig</option>
+                <option value="tur_only">🇹🇷 Sadece Süper Lig</option>
+              </select>
+            </div>
+            <div class="form-row" id="online-clue-row" style="display:none;">
+              <label for="online-clue-focus">Bilmece İpucu</label>
+              <select id="online-clue-focus">
+                <option value="mixed">🎲 Karışık İpuçları</option>
+                <option value="rating">⭐ FC 27 Reytingi</option>
+                <option value="value">💰 Piyasa Değeri</option>
+                <option value="transfer">✈️ Geldiği Takım</option>
+              </select>
+            </div>
+          </div>
+          <label class="toggle-row" id="online-specials-row">
+            <input type="checkbox" id="online-specials" checked />
+            <span>Özel Kartlar Açık (TOTW, TOTS, Süper Lig Hero)</span>
+          </label>
+          <button id="btn-create-room" class="btn btn-accent btn-lg">Online Oda Oluştur</button>
+        </div>
+
+        <div id="tab-join" class="tab-content">
+          <div class="form-row">
+            <label for="input-room-code">Oda Kodu</label>
+            <input id="input-room-code" type="text" maxlength="6" placeholder="ÖRN: SL48K" class="code-input" />
+          </div>
+          <button id="btn-join-room" class="btn btn-accent btn-lg">Odaya Katıl</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== VIEW 2: ONLINE LOBBY ==================== -->
+  <section id="view-lobby" class="view">
+    <div class="lobby-grid">
+      <div class="panel-card">
+        <div class="lobby-header">
+          <div>
+            <div class="panel-badge online">ONLINE ODA LOBİSİ</div>
+            <h2>Oda Kodu: <span id="lobby-code" class="highlight-code">-----</span></h2>
+            <p id="lobby-mode-desc" class="muted"></p>
+          </div>
+          <button id="btn-copy-invite" class="btn btn-outline">🔗 Davet Linkini Kopyala</button>
+        </div>
+
+        <div class="players-list-box">
+          <h3>Bağlı Menajerler (<span id="lobby-count">0</span>/8)</h3>
+          <ul id="lobby-players" class="lobby-players"></ul>
+        </div>
+
+        <div class="lobby-actions">
+          <button id="btn-host-start" class="btn btn-primary btn-lg hidden">🚀 Oyunu Başlat</button>
+          <div id="waiting-host-msg" class="muted hidden">Oda kurucusunun oyunu başlatması bekleniyor...</div>
+        </div>
+      </div>
+
+      <div class="panel-card chat-panel">
+        <h3>💬 Oda Sohbeti</h3>
+        <div id="lobby-chat-messages" class="chat-messages"></div>
+        <form id="lobby-chat-form" class="chat-form">
+          <input id="lobby-chat-input" type="text" maxlength="200" placeholder="Mesaj yaz..." autocomplete="off" />
+          <button type="submit" class="btn btn-accent">Gönder</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 3: FORMATION SELECT ==================== -->
+  <section id="view-formation" class="view">
+    <div class="center-header">
+      <div class="hero-tag">ADIM 1 • DİZİLİŞ SEÇİMİ</div>
+      <h2>Takımının Dizilişini Seç</h2>
+      <p class="muted">EA FC 27 Draft'taki gibi sana özel sunulan dizilişlerden birini seçerek başla.</p>
+    </div>
+    <div id="formation-grid" class="formation-grid"></div>
+  </section>
+
+  <!-- ==================== VIEW 4: DRAFT PITCH ==================== -->
+  <section id="view-draft" class="view">
+    <div class="draft-layout">
+      <div class="draft-main">
+        <div class="draft-hud">
+          <div class="hud-stats">
+            <div class="hud-box">
+              <span class="hud-label">REYTİNG</span>
+              <span id="hud-ovr" class="hud-val gold">0</span>
+            </div>
+            <div class="hud-box">
+              <span class="hud-label">KİMYA</span>
+              <span id="hud-chem" class="hud-val emerald">0 / 33</span>
+            </div>
+            <div class="hud-box">
+              <span class="hud-label">DEĞER</span>
+              <span id="hud-value" class="hud-val cyan">€0M</span>
+            </div>
+            <div class="hud-box">
+              <span class="hud-label">DİZİLİŞ</span>
+              <span id="hud-form" class="hud-val">4-3-3</span>
+            </div>
+            <div class="hud-box">
+              <span class="hud-label">SEÇİLEN</span>
+              <span id="hud-picked" class="hud-val">0 / 16</span>
+            </div>
+          </div>
+
+          <div class="hud-actions">
+            <button id="btn-auto-fill" class="btn btn-outline btn-sm">⚡ Hızlı Doldur</button>
+            <button id="btn-finish-draft" class="btn btn-primary" disabled>Kadroyu Onayla</button>
+          </div>
+        </div>
+
+        <div id="swap-hint" class="swap-hint">
+          💡 Boş slota tıkla ve 5 EA FC 27 kartından birini seç. Dolu iki karta sırayla tıklayarak yerlerini değiştirip kimyayı artırabilirsin!
+        </div>
+
+        <div class="pitch-wrapper">
+          <div class="pitch" id="pitch">
+            <div class="pitch-line halfway"></div>
+            <div class="pitch-circle"></div>
+            <div class="pitch-box top"></div>
+            <div class="pitch-box bottom"></div>
+            <div id="pitch-slots"></div>
+          </div>
+        </div>
+
+        <div class="bench-section">
+          <div class="bench-header">
+            <h3>Yedek Kulübesi (5 Yedek)</h3>
+            <span class="muted">Yedeklerin ilk 3 yüksek reytingi kadro reytingine katkı sağlar.</span>
+          </div>
+          <div id="bench-slots" class="bench-slots"></div>
+        </div>
+      </div>
+
+      <aside id="draft-sidebar" class="draft-sidebar hidden">
+        <div class="panel-card compact">
+          <h3>👥 Odadaki Menajerler</h3>
+          <ul id="draft-room-players" class="mini-player-list"></ul>
+        </div>
+        <div class="panel-card compact chat-panel small">
+          <h3>💬 Sohbet</h3>
+          <div id="draft-chat-messages" class="chat-messages"></div>
+          <form id="draft-chat-form" class="chat-form">
+            <input id="draft-chat-input" type="text" maxlength="200" placeholder="Mesaj yaz..." autocomplete="off" />
+            <button type="submit" class="btn btn-accent btn-sm">Gönder</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 5: AVRUPA & SÜPER LİG TAKIMLARI ==================== -->
+  <section id="view-clubs" class="view">
+    <div class="center-header">
+      <div class="hero-tag">2026–27 SEZONU • 23 AVRUPA LİGİ • 412 KULÜP</div>
+      <h2 id="clubs-view-title">Güncel Avrupa & Süper Lig Takımları</h2>
+      <p id="clubs-view-sub" class="muted">Lig seçerek istediğin kulübün güncel FC 27 kadrosunu, piyasa değerlerini ve transfer geçmişini incele ya da 2D maça çık!</p>
+      <div id="clubs-league-bar" style="max-width:380px;margin:14px auto 0;">
+        <select id="clubs-league-filter"></select>
+      </div>
+    </div>
+
+    <div id="clubs-grid" class="clubs-grid"></div>
+
+    <!-- CLUB DETAIL DRAWER -->
+    <div id="club-detail" class="panel-card club-detail hidden">
+      <div class="club-detail-head">
+        <div>
+          <h2 id="cd-name">Galatasaray</h2>
+          <div id="cd-meta" class="muted">81 OVR • 33 Kimya • €315M</div>
+        </div>
+        <div class="club-detail-actions">
+          <select id="cd-opponent" class="opponent-select"></select>
+          <button id="btn-play-club-match" class="btn btn-primary">⚽ Bu Takımla Maç Yap</button>
+          <button id="btn-close-club-detail" class="btn btn-ghost">✕</button>
+        </div>
+      </div>
+      <div class="roster-table-wrap">
+        <table class="roster-table">
+          <thead>
+            <tr>
+              <th>Mevki</th>
+              <th>Oyuncu</th>
+              <th>FC 27 OVR</th>
+              <th>Değer (€)</th>
+              <th>Geldiği Takım</th>
+              <th>Yaş</th>
+              <th>Ülke</th>
+            </tr>
+          </thead>
+          <tbody id="cd-roster-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 6: İPUÇLU KADRO BİLMECE (MYSTERY XI) ==================== -->
+  <section id="view-mystery" class="view">
+    <div class="draft-layout" id="mystery-layout">
+      <div class="draft-main">
+        <div class="draft-hud">
+          <div class="hud-stats">
+            <div class="hud-box">
+              <span class="hud-label">PUAN</span>
+              <span id="my-score" class="hud-val gold">0</span>
+            </div>
+            <div class="hud-box">
+              <span class="hud-label">ÇÖZÜLEN</span>
+              <span id="my-solved" class="hud-val emerald">0 / 11</span>
+            </div>
+            <div class="hud-box">
+              <span class="hud-label">DOĞRU</span>
+              <span id="my-correct" class="hud-val cyan">0</span>
+            </div>
+          </div>
+          <div class="hud-actions">
+            <button id="btn-mystery-random-slot" class="btn btn-primary btn-sm">🎲 Rastgele Bölge Sor</button>
+            <button id="btn-mystery-new" class="btn btn-outline btn-sm">🔄 Yeni Kadro</button>
+            <button id="btn-mystery-reveal-all" class="btn btn-accent btn-sm">👁️ Hepsini Göster</button>
+          </div>
+        </div>
+
+        <div class="swap-hint">
+          🕵️ Sahadaki herhangi bir <strong>?</strong> bölgesine tıkla → FC 27 Reytingi, Transfermarkt Piyasa Değeri veya Geldiği Takım ipucuna bakıp futbolcuyu bil! Daha az ipucu = daha yüksek puan (100 puana kadar).
+        </div>
+
+        <div class="pitch-wrapper">
+          <div class="pitch" id="mystery-pitch">
+            <div class="pitch-line halfway"></div>
+            <div class="pitch-circle"></div>
+            <div class="pitch-box top"></div>
+            <div class="pitch-box bottom"></div>
+            <div id="mystery-pitch-slots"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ONLINE MYSTERY LEADERBOARD -->
+      <aside id="mystery-sidebar" class="draft-sidebar hidden">
+        <div class="panel-card compact">
+          <h3>🏆 Canlı Yarış Skorları</h3>
+          <ul id="mystery-room-players" class="mini-player-list"></ul>
+        </div>
+        <div class="panel-card compact chat-panel small">
+          <h3>💬 Sohbet</h3>
+          <div id="mystery-chat-messages" class="chat-messages"></div>
+          <form id="mystery-chat-form" class="chat-form">
+            <input id="mystery-chat-input" type="text" maxlength="200" placeholder="Mesaj yaz..." autocomplete="off" />
+            <button type="submit" class="btn btn-accent btn-sm">Gönder</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 7: HIGHER OR LOWER (DEĞER / REYTİNG KAPIŞMASI) ==================== -->
+  <section id="view-hl" class="view">
+    <div class="hl-container">
+      <div class="center-header">
+        <div id="hl-tag" class="hero-tag">💰 TRANSFERMARKT PİYASA DEĞERİ KAPIŞMASI</div>
+        <h2 id="hl-title">Hangisi Daha Yüksek?</h2>
+        <div class="hl-scores">
+          <span>🔥 Seri: <strong id="hl-streak">0</strong></span>
+          <span>🏆 Rekor: <strong id="hl-best">0</strong></span>
+        </div>
+      </div>
+
+      <div class="hl-arena">
+        <div id="hl-left" class="hl-card-box"></div>
+        <div class="hl-vs">VS</div>
+        <div id="hl-right" class="hl-card-box"></div>
+      </div>
+
+      <div id="hl-controls" class="hl-controls">
+        <button id="btn-hl-higher" class="btn btn-primary btn-lg">⬆️ DAHA YÜKSEK (veya Eşit)</button>
+        <button id="btn-hl-lower" class="btn btn-accent btn-lg">⬇️ DAHA DÜŞÜK</button>
+      </div>
+
+      <div id="hl-result" class="hl-result hidden">
+        <h3 id="hl-result-text"></h3>
+        <button id="btn-hl-restart" class="btn btn-primary">🔄 Tekrar Oyna</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 7B: TRANSFER ZİNCİRİ & RASTGELE SORU YAĞMURU ==================== -->
+  <section id="view-chain" class="view">
+    <div class="draft-layout" id="chain-layout">
+      <div class="draft-main">
+        <div class="draft-hud">
+          <div class="hud-stats">
+            <div class="hud-box">
+              <span class="hud-label">PUAN</span>
+              <span id="ch-score" class="hud-val gold">0</span>
+            </div>
+            <div class="hud-box">
+              <span class="hud-label">TUR</span>
+              <span id="ch-round" class="hud-val emerald">1 / 10</span>
+            </div>
+            <div class="hud-box">
+              <span class="hud-label">DOĞRU</span>
+              <span id="ch-correct" class="hud-val cyan">0</span>
+            </div>
+          </div>
+          <div class="hud-actions">
+            <button id="btn-chain-restart" class="btn btn-outline btn-sm">🔄 Yeniden Başla</button>
+          </div>
+        </div>
+
+        <div class="panel-card chain-stage">
+          <div id="ch-badge" class="panel-badge">✈️ TRANSFER ZİNCİRİ</div>
+          <h2 id="ch-title">Bu Kariyer Hangi Süper Lig Yıldızına Ait?</h2>
+
+          <div id="ch-chain-flow" class="chain-flow"></div>
+          <div id="ch-clues-box" class="clues-list"></div>
+
+          <div class="clue-actions">
+            <button id="btn-ch-hint" class="btn btn-outline btn-sm">💡 Ekstra İpucu Aç (-20 Puan)</button>
+            <span id="ch-pts-badge" class="pts-badge">Kazanılacak: 100 Puan</span>
+          </div>
+
+          <div class="guess-box">
+            <input id="ch-guess-input" type="text" placeholder="Futbolcu adını yaz (örn: Osimhen, Salah, Vlahović, Kanté...)" autocomplete="off" />
+            <div id="ch-suggestions" class="suggestions-list"></div>
+          </div>
+
+          <div id="ch-feedback" class="my-feedback"></div>
+
+          <div class="chain-footer">
+            <button id="btn-ch-skip" class="btn btn-ghost btn-sm">🏳️ Pas Geç & Sonraki Soru</button>
+            <button id="btn-ch-next" class="btn btn-primary hidden">Sonraki Soru ➡️</button>
+          </div>
+        </div>
+      </div>
+
+      <aside id="chain-sidebar" class="draft-sidebar hidden">
+        <div class="panel-card compact">
+          <h3>🏆 Canlı Transfer Zinciri Skorları</h3>
+          <ul id="chain-room-players" class="mini-player-list"></ul>
+        </div>
+        <div class="panel-card compact chat-panel small">
+          <h3>💬 Sohbet</h3>
+          <div id="chain-chat-messages" class="chat-messages"></div>
+          <form id="chain-chat-form" class="chat-form">
+            <input id="chain-chat-input" type="text" maxlength="200" placeholder="Mesaj yaz..." autocomplete="off" />
+            <button type="submit" class="btn btn-accent btn-sm">Gönder</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 8: LIVE MATCH ARENA ==================== -->
+  <section id="view-match" class="view">
+    <div class="match-container">
+      <div id="match-banner" class="match-banner">SÜPER LİG FC 27 MAÇI</div>
+
+      <div class="scoreboard">
+        <div class="sb-team home">
+          <div id="sb-home-name" class="sb-name">Ev Sahibi</div>
+          <div id="sb-home-meta" class="sb-meta">82 OVR • 28 Kimya</div>
+        </div>
+        <div class="sb-center">
+          <div class="sb-score">
+            <span id="sb-home-score">0</span>
+            <span class="sb-sep">-</span>
+            <span id="sb-away-score">0</span>
+          </div>
+          <div id="sb-minute" class="sb-minute">0'</div>
+        </div>
+        <div class="sb-team away">
+          <div id="sb-away-name" class="sb-name">Deplasman</div>
+          <div id="sb-away-meta" class="sb-meta">81 OVR • 26 Kimya</div>
+        </div>
+      </div>
+
+      <!-- 2D LIVE MATCH SIMULATION CANVAS -->
+      <div class="pitch-2d-wrap">
+        <canvas id="match-2d-canvas" width="760" height="400"></canvas>
+      </div>
+
+      <div class="match-controls">
+        <div class="tactics-bar">
+          <button id="btn-match-pause" class="btn btn-accent btn-sm hidden">⏸️ Durdur & Değişiklik</button>
+          <span class="tactic-title">Zihniyet:</span>
+          <button class="tactic-btn" data-tactic="defensive">🛡️ Defansif</button>
+          <button class="tactic-btn active" data-tactic="balanced">⚖️ Dengeli</button>
+          <button class="tactic-btn" data-tactic="attacking">⚔️ Ofansif</button>
+          <button class="tactic-btn" data-tactic="all_out">🔥 Tüm Güçle</button>
+        </div>
+        <div class="tactics-bar style-bar">
+          <span class="tactic-title">Oyun Stili (FM):</span>
+          <button class="style-btn active" data-style="balanced">⚖️ Dengeli</button>
+          <button class="style-btn" data-style="tiki_taka">🎯 Tiki-Taka</button>
+          <button class="style-btn" data-style="counter">⚡ Kontra Atak</button>
+          <button class="style-btn" data-style="gegenpress">🔥 Gegenpress</button>
+          <button class="style-btn" data-style="wing_play">🪽 Kanat Oyunu</button>
+          <button class="style-btn" data-style="park_bus">🚌 Otobüs Çek</button>
+        </div>
+        <div id="speed-bar" class="tactics-bar speed-bar">
+          <span class="tactic-title">⏩ Maç Hızı:</span>
+          <button class="speed-btn" data-speed="0.5">0.5x</button>
+          <button class="speed-btn active" data-speed="1">1x</button>
+          <button class="speed-btn" data-speed="2">2x</button>
+          <button class="speed-btn" data-speed="4">4x</button>
+        </div>
+        <div id="emoji-bar" class="emoji-bar hidden">
+          <button class="emoji-btn" data-emoji="🔥">🔥</button>
+          <button class="emoji-btn" data-emoji="⚽">⚽</button>
+          <button class="emoji-btn" data-emoji="😱">😱</button>
+          <button class="emoji-btn" data-emoji="👏">👏</button>
+          <button class="emoji-btn" data-emoji="😂">😂</button>
+        </div>
+      </div>
+
+      <!-- LIVE SUBSTITUTION & TACTIC DRAWER -->
+      <div id="live-sub-panel" class="panel-card compact live-sub-panel hidden">
+        <div class="bench-header">
+          <h3>🔄 Canlı Oyuncu Değişikliği (<span id="live-subs-left">5</span>/5 Hak)</h3>
+          <span id="live-sub-hint" class="muted">Önce sahadan çıkaracağın oyuncuyu, sonra yedek kulübesinden alacağın oyuncuyu seç.</span>
+        </div>
+        <div class="live-sub-grid">
+          <div>
+            <div class="sub-col-title">Sahadaki İlk 11</div>
+            <div id="live-starters-list" class="sub-chip-list"></div>
+          </div>
+          <div>
+            <div class="sub-col-title">Yedek Kulübesi</div>
+            <div id="live-bench-list" class="sub-chip-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="match-grid">
+        <div class="panel-card compact">
+          <h3>📊 Maç İstatistikleri</h3>
+          <div class="stat-row">
+            <span id="st-h-poss">50%</span>
+            <span class="stat-name">Topa Sahip Olma</span>
+            <span id="st-a-poss">50%</span>
+          </div>
+          <div class="poss-bar"><div id="poss-fill" style="width: 50%"></div></div>
+
+          <div class="stat-row">
+            <span id="st-h-shots">0</span>
+            <span class="stat-name">Toplam Şut</span>
+            <span id="st-a-shots">0</span>
+          </div>
+          <div class="stat-row">
+            <span id="st-h-ontarget">0</span>
+            <span class="stat-name">İsabetli Şut</span>
+            <span id="st-a-ontarget">0</span>
+          </div>
+          <div class="stat-row">
+            <span id="st-h-xg">0.00</span>
+            <span class="stat-name">Gol Beklentisi (xG)</span>
+            <span id="st-a-xg">0.00</span>
+          </div>
+
+          <div id="motm-box" class="motm-box hidden">
+            ⭐ Maçın Adamı: <strong id="motm-name"></strong>
+          </div>
+        </div>
+
+        <div class="panel-card compact">
+          <h3>🎙️ Canlı Maç Anlatımı</h3>
+          <div id="match-feed" class="match-feed"></div>
+        </div>
+      </div>
+
+      <div id="post-match-panel" class="panel-card post-match hidden">
+        <h2 id="post-match-title">Maç Sona Erdi!</h2>
+        <div id="standings-wrap" class="hidden">
+          <h3>🏆 Online Puan Durumu</h3>
+          <table class="standings-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Menajer</th>
+                <th>G</th>
+                <th>B</th>
+                <th>M</th>
+                <th>AV</th>
+                <th>P</th>
+              </tr>
+            </thead>
+            <tbody id="standings-body"></tbody>
+          </table>
+        </div>
+        <div class="post-match-actions">
+          <button id="btn-career-return" class="btn btn-primary btn-lg hidden">💼 Kariyere Dön</button>
+          <button id="btn-next-solo-round" class="btn btn-primary btn-lg hidden">Sonraki Tura Geç ➡️</button>
+          <button id="btn-rematch" class="btn btn-primary btn-lg hidden">🔄 Yeni Oyun / Rövanş</button>
+          <button id="btn-back-home" class="btn btn-outline btn-lg">Ana Menüye Dön</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 9: MENAJER KARİYER MODU ==================== -->
+  <section id="view-career" class="view">
+    <div class="career-hud">
+      <div class="career-club-head">
+        <span id="cr-crest" class="club-tile-crest">GS</span>
+        <div>
+          <h2 id="cr-club-name">Galatasaray</h2>
+          <div id="cr-season-meta" class="muted">Sezon 1 • Hafta 1 / 34 • 1. Sıra</div>
+        </div>
+      </div>
+      <div class="hud-stats">
+        <div class="hud-box">
+          <span class="hud-label">BÜTÇE</span>
+          <span id="cr-budget" class="hud-val emerald">€45.0M</span>
+        </div>
+        <div class="hud-box">
+          <span class="hud-label">TAKIM OVR</span>
+          <span id="cr-ovr" class="hud-val gold">81</span>
+        </div>
+        <div class="hud-box">
+          <span class="hud-label">KİMYA</span>
+          <span id="cr-chem" class="hud-val cyan">33 / 33</span>
+        </div>
+        <div class="hud-box">
+          <span class="hud-label">MORAL</span>
+          <span id="cr-morale" class="hud-val emerald">80%</span>
+        </div>
+        <div class="hud-box">
+          <span class="hud-label">KADRO</span>
+          <span id="cr-size" class="hud-val">18</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="career-tabs">
+      <button class="ctab-btn active" data-ctab="overview">📊 Ana Ekran & Maç</button>
+      <button class="ctab-btn" data-ctab="uefa">🌍 Avrupa Kupaları & Kupa</button>
+      <button class="ctab-btn" data-ctab="training">🏋️ Antrenman & Taktik</button>
+      <button class="ctab-btn" data-ctab="squad">🧩 İlk 11 & Satış</button>
+      <button class="ctab-btn" data-ctab="market">🛒 Avrupa Transfer Pazarı</button>
+      <button class="ctab-btn" data-ctab="table">🏆 Süper Lig Tablosu</button>
+    </div>
+
+    <!-- TAB 1: OVERVIEW -->
+    <div id="ctab-overview" class="ctab-content active">
+      <div class="career-overview-grid">
+        <div class="panel-card">
+          <div id="cr-next-match-badge" class="panel-badge">SIRADAKİ SÜPER LİG MAÇI</div>
+          <h2 id="cr-next-match-title">Hafta 1: Galatasaray vs Fenerbahçe</h2>
+          <p id="cr-next-match-meta" class="muted">Rakip OVR: 81 • Ev Sahibi</p>
+          <div class="btn-stack" style="margin-top:16px;">
+            <button id="btn-career-play-2d" class="btn btn-primary btn-lg">⚽ Maçı 2D Canlı Oyna</button>
+            <button id="btn-career-sim-week" class="btn btn-outline btn-lg">⏩ Hızlı Simüle Et</button>
+            <button id="btn-career-new-season" class="btn btn-accent btn-lg hidden">🏆 Yeni Sezona Geç (UEFA Kurası)</button>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="panel-badge gold">📩 GELEN TRANSFER TEKLİFİ</div>
+          <div id="cr-offer-box">
+            <p class="muted">Şu an gelen yeni bir transfer teklifi yok. Maç oynadıkça Avrupa ve Süper Lig kulüplerinden oyuncularına teklifler gelecek!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-card" style="margin-top:16px;">
+        <h3>📰 Son Hafta Sonuçları & Haberler</h3>
+        <div id="cr-news-feed" class="cr-news-feed"></div>
+      </div>
+    </div>
+
+    <!-- TAB 1C: UEFA AVRUPA KUPALARI & ZİRAAT TÜRKİYE KUPASI -->
+    <div id="ctab-uefa" class="ctab-content">
+      <div class="panel-card">
+        <div class="uefa-subtabs">
+          <button class="uefa-subtab active" data-ucup="UCL">🏆 UEFA Şampiyonlar Ligi</button>
+          <button class="uefa-subtab" data-ucup="UEL">🟠 UEFA Avrupa Ligi</button>
+          <button class="uefa-subtab" data-ucup="UECL">🟢 UEFA Konferans Ligi</button>
+          <button class="uefa-subtab" data-ucup="ZTK">🇹🇷 Ziraat Türkiye Kupası</button>
+        </div>
+        <div id="cr-uefa-content"></div>
+      </div>
+    </div>
+
+    <!-- TAB 1B: PRE-MATCH TACTICAL TRAINING (FM) -->
+    <div id="ctab-training" class="ctab-content">
+      <div class="panel-card" style="margin-bottom:16px;">
+        <div class="bench-header">
+          <div>
+            <div class="panel-badge">FOOTBALL MANAGER • MAÇ ÖNCESİ HAZIRLIK</div>
+            <h2>🏋️ Haftalık Taktik Antrenmanı</h2>
+          </div>
+          <span id="cr-training-status" class="pts-badge">Bu hafta antrenman hakkın hazır (1/1)</span>
+        </div>
+        <p class="muted" style="margin-bottom:16px;">Maça çıkmadan önce haftalık antrenman programını seç — seçtiğin çalışma bu haftaki 2D maçta takımına doğrudan bonus kazandırır!</p>
+        <div id="cr-training-grid" class="training-grid"></div>
+      </div>
+
+      <div class="panel-card">
+        <h3>🧠 Varsayılan Maç Oyun Felsefen (FM)</h3>
+        <p class="muted" style="margin-bottom:12px;">Maçlara otomatik olarak bu oyun stiliyle başlarsın (maç içinde de anlık değiştirebilirsin).</p>
+        <div id="cr-default-styles" class="tactics-bar">
+          <button class="cr-style-btn active" data-style="balanced">⚖️ Dengeli</button>
+          <button class="cr-style-btn" data-style="tiki_taka">🎯 Tiki-Taka</button>
+          <button class="cr-style-btn" data-style="counter">⚡ Kontra Atak</button>
+          <button class="cr-style-btn" data-style="gegenpress">🔥 Gegenpress</button>
+          <button class="cr-style-btn" data-style="wing_play">🪽 Kanat Oyunu</button>
+          <button class="cr-style-btn" data-style="park_bus">🚌 Otobüs Çek</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 2: SQUAD & SELL (WITH INTERACTIVE İLK 11 TAHTASI) -->
+    <div id="ctab-squad" class="ctab-content">
+      <div class="panel-card" style="margin-bottom:16px;">
+        <div class="bench-header">
+          <h3>🏟️ İlk 11 Taktik Tahtası</h3>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <span class="muted">Diziliş:</span>
+            <select id="cr-formation-select" style="width:auto;min-width:140px;">
+              <option value="4-3-3">4-3-3 Hücum</option>
+              <option value="4-4-2">4-4-2 Klasik</option>
+              <option value="4-2-3-1">4-2-3-1 Geniş</option>
+              <option value="3-5-2">3-5-2 Kontrollü</option>
+              <option value="4-1-2-1-2">4-1-2-1-2 Baklava</option>
+              <option value="4-3-2-1">4-3-2-1 Noel Ağacı</option>
+            </select>
+          </div>
+        </div>
+        <div class="swap-hint" style="margin-bottom:12px;">
+          💡 Sahadaki veya yedek kulübesindeki iki karta sırayla tıklayarak <strong>İlk 11</strong>'ini görsel olarak düzenle!
+        </div>
+        <div class="pitch-wrapper">
+          <div class="pitch">
+            <div class="pitch-line halfway"></div>
+            <div class="pitch-circle"></div>
+            <div class="pitch-box top"></div>
+            <div class="pitch-box bottom"></div>
+            <div id="cr-pitch-slots"></div>
+          </div>
+        </div>
+        <div class="bench-section">
+          <div class="bench-header">
+            <h3>Yedek Kulübesi</h3>
+            <span class="muted">İlk 11'e almak istediğin yedeğe, sonra sahadaki bir oyuncuya tıkla.</span>
+          </div>
+          <div id="cr-bench-slots" class="bench-slots"></div>
+        </div>
+      </div>
+
+      <div class="panel-card">
+        <div class="bench-header">
+          <h3>💸 Kadro Listesi & Oyuncu Satışı</h3>
+          <span class="muted">İstemediğin oyuncuyu satıp transfer bütçene ekle!</span>
+        </div>
+        <div class="roster-table-wrap">
+          <table class="roster-table">
+            <thead>
+              <tr>
+                <th>Rol</th>
+                <th>Mevki</th>
+                <th>Oyuncu</th>
+                <th>FC 27 OVR</th>
+                <th>Kondisyon / Durum</th>
+                <th>Değer (€)</th>
+                <th>Yaş</th>
+                <th>İşlem</th>
+              </tr>
+            </thead>
+            <tbody id="cr-squad-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: TRANSFER MARKET (TÜM AVRUPA 23 LİG) -->
+    <div id="ctab-market" class="ctab-content">
+      <div class="panel-card">
+        <h3>🛒 Avrupa & Süper Lig Transfer Pazarı (5.795 Oyuncu)</h3>
+        <div class="market-filters">
+          <input id="mk-search" type="text" placeholder="Oyuncu veya kulüp ara (Haaland, Yamal, Osimhen...)" />
+          <select id="mk-league">
+            <option value="ALL">🌍 Tüm Avrupa Ligleri (23 Lig)</option>
+          </select>
+          <select id="mk-pos">
+            <option value="">Tüm Mevkiler</option>
+            <option value="GK">Kaleci (GK)</option>
+            <option value="DEF">Defans (CB/LB/RB)</option>
+            <option value="MID">Orta Saha (CDM/CM/CAM/LM/RM)</option>
+            <option value="FWD">Forvet (ST/LW/RW)</option>
+          </select>
+          <select id="mk-max-price">
+            <option value="999">Tüm Fiyatlar</option>
+            <option value="5">€5M altı</option>
+            <option value="15">€15M altı</option>
+            <option value="35">€35M altı</option>
+            <option value="70">€70M altı</option>
+          </select>
+        </div>
+        <div class="roster-table-wrap">
+          <table class="roster-table">
+            <thead>
+              <tr>
+                <th>Mevki</th>
+                <th>Oyuncu</th>
+                <th>Kulüp</th>
+                <th>FC 27 OVR</th>
+                <th>Bonservis (€)</th>
+                <th>Yaş</th>
+                <th>Transfer</th>
+              </tr>
+            </thead>
+            <tbody id="cr-market-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 4: STANDINGS TABLE -->
+    <div id="ctab-table" class="ctab-content">
+      <div class="panel-card">
+        <h3>🏆 Trendyol Süper Lig Puan Durumu</h3>
+        <div class="roster-table-wrap">
+          <table class="standings-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th style="text-align:left;">Takım</th>
+                <th>O</th>
+                <th>G</th>
+                <th>B</th>
+                <th>M</th>
+                <th>A</th>
+                <th>Y</th>
+                <th>AV</th>
+                <th>P</th>
+              </tr>
+            </thead>
+            <tbody id="cr-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MODAL 1: 5-CARD DRAFT PICKER ==================== -->
+  <div id="picker-modal" class="modal hidden">
+    <div class="modal-backdrop" id="picker-backdrop"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <span id="picker-pos-badge" class="pos-pill">ST</span>
+          <h2 id="picker-title">Oyuncu Seç</h2>
+        </div>
+        <button id="btn-close-picker" class="btn btn-ghost">✕</button>
+      </div>
+      <div id="picker-cards" class="picker-cards"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL 2: MYSTERY XI GUESSER ==================== -->
+  <div id="mystery-modal" class="modal hidden">
+    <div class="modal-backdrop" id="mystery-backdrop"></div>
+    <div class="modal-content mystery-modal-box">
+      <div class="modal-header">
+        <div>
+          <span id="my-modal-pos" class="pos-pill">ST</span>
+          <h2>Bu Futbolcu Kim?</h2>
+        </div>
+        <button id="btn-close-mystery" class="btn btn-ghost">✕</button>
+      </div>
+
+      <div id="my-clues-list" class="clues-list"></div>
+
+      <div class="clue-actions">
+        <button id="btn-unlock-clue" class="btn btn-outline btn-sm">💡 Ekstra İpucu Aç (-20 Puan)</button>
+        <span id="my-potential-pts" class="pts-badge">Kazanılacak: 100 Puan</span>
+      </div>
+
+      <div class="guess-box">
+        <input id="my-guess-input" type="text" placeholder="Futbolcu adını yaz (örn: Osimhen, Salah, Kanté...)" autocomplete="off" />
+        <div id="my-suggestions" class="suggestions-list"></div>
+      </div>
+
+      <div id="my-feedback" class="my-feedback"></div>
+
+      <div class="modal-footer-row">
+        <button id="btn-mystery-skip" class="btn btn-ghost btn-sm">🏳️ Pas Geç (Cevabı Gör)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL 3: FM TRANSFER PAZARLIK MASASI ==================== -->
+  <div id="neg-modal" class="modal hidden">
+    <div class="modal-backdrop" id="neg-backdrop"></div>
+    <div class="modal-content mystery-modal-box">
+      <div class="modal-header">
+        <div>
+          <span id="neg-pos-badge" class="pos-pill">ST</span>
+          <h2 id="neg-title">🤝 Transfer Pazarlık Masası</h2>
+        </div>
+        <button id="btn-close-neg" class="btn btn-ghost">✕</button>
+      </div>
+
+      <div id="neg-player-summary" class="neg-summary"></div>
+      <div id="neg-dialogue" class="neg-dialogue"></div>
+
+      <div class="neg-controls">
+        <div class="form-row">
+          <label for="neg-deal-type">Transfer Tipi</label>
+          <select id="neg-deal-type">
+            <option value="buy">💰 Kalıcı Satın Alma (Bonservis)</option>
+            <option value="loan">📋 1 Sezonluk Kiralama (~%20 Kiralama Bedeli + Satın Alma Opsiyonu)</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label><span id="neg-fee-label">Teklifin (Peşin Bonservis)</span>: <strong id="neg-offer-display" style="color:var(--emerald);">€10.0M</strong></label>
+          <input id="neg-offer-range" type="range" min="1" max="100" step="0.5" value="10" style="width:100%;accent-color:var(--emerald);" />
+        </div>
+        <div class="mini-form-grid">
+          <div class="form-row">
+            <label for="neg-sellon">Sonraki Satıştan Pay</label>
+            <select id="neg-sellon">
+              <option value="0">%0 (Pay Yok)</option>
+              <option value="10">%10 Pay</option>
+              <option value="20">%20 Pay</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="neg-bonus">Şampiyonluk / Gol Bonusu</label>
+            <select id="neg-bonus">
+              <option value="0">€0M Bonus</option>
+              <option value="2">+€2.0M Bonus</option>
+              <option value="5">+€5.0M Bonus</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="neg-actions">
+        <button id="btn-neg-submit" class="btn btn-primary btn-lg">📩 Teklifi Gönder</button>
+        <button id="btn-neg-accept-counter" class="btn btn-accent btn-lg hidden">✅ Karşı Teklifi Kabul Et</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/pitch2d.js"></script>
+  <script src="/static/uefa_ui.js"></script>
+  <script src="/static/career.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

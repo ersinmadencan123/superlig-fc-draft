@@ -1,0 +1,5907 @@
+{
+  "league": {
+    "id": "GER_2",
+    "name": "2. Bundesliga",
+    "country": "GER",
+    "tier": 2,
+    "uefaSpots": {
+      "ucl": 0,
+      "uel": 0,
+      "uecl": 0
+    }
+  },
+  "clubs": [
+    {
+      "code": "GER_BSC",
+      "name": "Hertha BSC",
+      "short": "BSC",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#005CA9",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 12.0,
+      "budget": 14.0,
+      "players": [
+        {
+          "id": "ger_bsc_marton_dardai",
+          "name": "Márton Dárdai",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "HU",
+          "age": 24,
+          "value": 4.8,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Hertha BSC"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 46,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 77,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "ger_bsc_brekalo",
+          "name": "Josip Brekalo",
+          "ovr": 76,
+          "pos": "LW",
+          "alt": [
+            "LM",
+            "CAM"
+          ],
+          "nation": "HR",
+          "age": 28,
+          "value": 3.1,
+          "prevClub": "ACF Fiorentina",
+          "career": [
+            "VfL Wolfsburg",
+            "Kasımpaşa",
+            "ACF Fiorentina",
+            "Hertha BSC"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 73,
+            "PAS": 74,
+            "DRI": 78,
+            "DEF": 44,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ger_bsc_leistner",
+          "name": "Toni Leistner",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 36,
+          "value": 0.6,
+          "prevClub": "Sint-Truiden",
+          "career": [
+            "Hamburger SV",
+            "Sint-Truiden",
+            "Hertha BSC"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ger_bsc_gechter",
+          "name": "Linus Gechter",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "DE",
+          "age": 22,
+          "value": 3.6,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Eintracht Braunschweig",
+            "Hertha BSC"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ger_bsc_klemens",
+          "name": "Pascal Klemens",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "DE",
+          "age": 21,
+          "value": 4.1,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Hertha BSC"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 65,
+            "PAS": 74,
+            "DRI": 72,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ger_bsc_demme",
+          "name": "Diego Demme",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 35,
+          "value": 0.6,
+          "prevClub": "Napoli",
+          "career": [
+            "RB Leipzig",
+            "Napoli",
+            "Hertha BSC"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 65,
+            "PAS": 74,
+            "DRI": 72,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ger_bsc_seguin",
+          "name": "Paul Seguin",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DE",
+          "age": 31,
+          "value": 1.4,
+          "prevClub": "FC Schalke 04",
+          "career": [
+            "1. FC Union Berlin",
+            "FC Schalke 04",
+            "Hertha BSC"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 70,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 68,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ger_bsc_gustaf_nilsson",
+          "name": "Gustaf Nilsson",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SE",
+          "age": 29,
+          "value": 2.4,
+          "prevClub": "Club Brugge",
+          "career": [
+            "Union SG",
+            "Club Brugge",
+            "Hertha BSC"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 77,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 37,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_bsc_gersbeck",
+          "name": "Marius Gersbeck",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 31,
+          "value": 1.0,
+          "prevClub": "Karlsruher SC",
+          "career": [
+            "Karlsruher SC",
+            "Hertha BSC"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 68,
+            "DRI": 64,
+            "DEF": 45,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_bsc_zeefuik",
+          "name": "Deyovaisio Zeefuik",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "NL",
+          "age": 28,
+          "value": 1.7,
+          "prevClub": "FC Groningen",
+          "career": [
+            "FC Groningen",
+            "Hertha BSC"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 71,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_bsc_sessa",
+          "name": "Kevin Sessa",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DE",
+          "age": 26,
+          "value": 2.2,
+          "prevClub": "1. FC Heidenheim",
+          "career": [
+            "1. FC Heidenheim",
+            "Hertha BSC"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_bsc_thorsteinsson",
+          "name": "Jón Dagur Þórsteinsson",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "IS",
+          "age": 28,
+          "value": 1.7,
+          "prevClub": "OH Leuven",
+          "career": [
+            "AGF",
+            "OH Leuven",
+            "Hertha BSC"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 42,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "ger_bsc_eitschberger",
+          "name": "Julian Eitschberger",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "DE",
+          "age": 22,
+          "value": 1.9,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Rot-Weiss Essen",
+            "Hertha BSC"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_FCM",
+      "name": "1. FC Magdeburg",
+      "short": "FCM",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#0068B4",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 8.0,
+      "budget": 9.0,
+      "players": [
+        {
+          "id": "ger_fcm_atik",
+          "name": "Barış Atik",
+          "ovr": 76,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "TR",
+          "age": 31,
+          "value": 1.9,
+          "prevClub": "Dynamo Dresden",
+          "career": [
+            "TSG Hoffenheim",
+            "Dynamo Dresden",
+            "1. FC Magdeburg"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 73,
+            "PAS": 74,
+            "DRI": 78,
+            "DEF": 44,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ger_fcm_reimann",
+          "name": "Dominik Reimann",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 29,
+          "value": 2.4,
+          "prevClub": "Holstein Kiel",
+          "career": [
+            "Borussia Dortmund II",
+            "Holstein Kiel",
+            "1. FC Magdeburg"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 69,
+            "DRI": 65,
+            "DEF": 45,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_fcm_kwarteng",
+          "name": "Moritz-Broni Kwarteng",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "DE",
+          "age": 28,
+          "value": 2.4,
+          "prevClub": "VfL Bochum",
+          "career": [
+            "1. FC Magdeburg",
+            "VfL Bochum",
+            "1. FC Magdeburg"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 76,
+            "DRI": 78,
+            "DEF": 49,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ger_fcm_heber",
+          "name": "Daniel Heber",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "Rot-Weiss Essen",
+          "career": [
+            "Rot-Weiss Essen",
+            "1. FC Magdeburg"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_fcm_roko_simic",
+          "name": "Roko Šimić",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "HR",
+          "age": 23,
+          "value": 2.6,
+          "prevClub": "Cardiff City",
+          "career": [
+            "RB Salzburg",
+            "KV Kortrijk",
+            "Cardiff City",
+            "1. FC Magdeburg"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 76,
+            "PAS": 66,
+            "DRI": 72,
+            "DEF": 36,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_fcm_tobias_mueller",
+          "name": "Tobias Müller",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 32,
+          "value": 0.7,
+          "prevClub": "SC Paderborn 07",
+          "career": [
+            "1. FC Magdeburg",
+            "SC Paderborn 07",
+            "1. FC Magdeburg"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_fcm_jaeckel",
+          "name": "Paul Jaeckel",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 28,
+          "value": 1.2,
+          "prevClub": "1. FC Union Berlin",
+          "career": [
+            "Eintracht Braunschweig",
+            "1. FC Union Berlin",
+            "1. FC Magdeburg"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_fcm_macnulty",
+          "name": "Anselmo García MacNulty",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "IE",
+          "age": 23,
+          "value": 1.9,
+          "prevClub": "PEC Zwolle",
+          "career": [
+            "VfL Wolfsburg Youth",
+            "PEC Zwolle",
+            "1. FC Magdeburg"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_fcm_bockhorn",
+          "name": "Herbert Bockhorn",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "DE",
+          "age": 31,
+          "value": 0.7,
+          "prevClub": "VfL Bochum",
+          "career": [
+            "VfL Bochum",
+            "1. FC Magdeburg"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_fcm_musonda",
+          "name": "Lubambo Musonda",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "ZM",
+          "age": 31,
+          "value": 0.7,
+          "prevClub": "AC Horsens",
+          "career": [
+            "Silkeborg IF",
+            "AC Horsens",
+            "1. FC Magdeburg"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_fcm_falko_michel",
+          "name": "Falko Michel",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DE",
+          "age": 25,
+          "value": 1.6,
+          "prevClub": "Borussia Dortmund II",
+          "career": [
+            "Borussia Dortmund II",
+            "1. FC Magdeburg"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_fcm_iyoha",
+          "name": "Emmanuel Iyoha",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "LB"
+          ],
+          "nation": "DE",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "Fortuna Düsseldorf",
+          "career": [
+            "Holstein Kiel",
+            "Fortuna Düsseldorf",
+            "1. FC Magdeburg"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 75,
+            "DEF": 41,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "ger_fcm_felipe_chavez",
+          "name": "Felipe Chávez",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PE",
+          "age": 19,
+          "value": 1.5,
+          "prevClub": "FC Bayern München II",
+          "career": [
+            "FC Bayern München II",
+            "1. FC Magdeburg"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 69,
+            "PAS": 73,
+            "DRI": 75,
+            "DEF": 46,
+            "PHY": 62
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_FCK",
+      "name": "1. FC Kaiserslautern",
+      "short": "FCK",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#C4122E",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 8.0,
+      "budget": 10.0,
+      "players": [
+        {
+          "id": "ger_fck_marlon_ritter",
+          "name": "Marlon Ritter",
+          "ovr": 76,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 32,
+          "value": 1.9,
+          "prevClub": "SC Paderborn 07",
+          "career": [
+            "SC Paderborn 07",
+            "1. FC Kaiserslautern"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 77,
+            "DRI": 79,
+            "DEF": 50,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ger_fck_berisha",
+          "name": "Mërgim Berisha",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DE",
+          "age": 28,
+          "value": 3.1,
+          "prevClub": "TSG Hoffenheim",
+          "career": [
+            "Fenerbahçe",
+            "FC Augsburg",
+            "TSG Hoffenheim",
+            "1. FC Kaiserslautern"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 78,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 38,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ger_fck_krahl",
+          "name": "Julian Krahl",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 26,
+          "value": 3.1,
+          "prevClub": "Viktoria Berlin",
+          "career": [
+            "1. FC Köln II",
+            "Viktoria Berlin",
+            "1. FC Kaiserslautern"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 69,
+            "DRI": 65,
+            "DEF": 45,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_fck_jan_elvedi",
+          "name": "Jan Elvedi",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CH",
+          "age": 30,
+          "value": 2.4,
+          "prevClub": "Jahn Regensburg",
+          "career": [
+            "Jahn Regensburg",
+            "1. FC Kaiserslautern"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ger_fck_jacob_rasmussen",
+          "name": "Jacob Rasmussen",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DK",
+          "age": 29,
+          "value": 2.4,
+          "prevClub": "Brøndby IF",
+          "career": [
+            "ACF Fiorentina",
+            "Feyenoord",
+            "Brøndby IF",
+            "1. FC Kaiserslautern"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ger_fck_gyamfi",
+          "name": "Maxwell Gyamfi",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 26,
+          "value": 2.2,
+          "prevClub": "VfL Osnabrück",
+          "career": [
+            "Hamburger SV II",
+            "VfL Osnabrück",
+            "1. FC Kaiserslautern"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_fck_kunze",
+          "name": "Fabian Kunze",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 28,
+          "value": 1.7,
+          "prevClub": "Hannover 96",
+          "career": [
+            "Arminia Bielefeld",
+            "Hannover 96",
+            "1. FC Kaiserslautern"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 64,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_fck_semih_sahin",
+          "name": "Semih Şahin",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "TR",
+          "age": 27,
+          "value": 2.2,
+          "prevClub": "SV Elversberg",
+          "career": [
+            "TSG Hoffenheim II",
+            "SV Elversberg",
+            "1. FC Kaiserslautern"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_fck_skytta",
+          "name": "Naatan Skyttä",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "FI",
+          "age": 24,
+          "value": 2.6,
+          "prevClub": "USL Dunkerque",
+          "career": [
+            "Toulouse FC",
+            "USL Dunkerque",
+            "1. FC Kaiserslautern"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 71,
+            "PAS": 75,
+            "DRI": 77,
+            "DEF": 48,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "ger_fck_prtajin",
+          "name": "Ivan Prtajin",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "HR",
+          "age": 30,
+          "value": 1.7,
+          "prevClub": "1. FC Union Berlin",
+          "career": [
+            "Wehen Wiesbaden",
+            "1. FC Union Berlin",
+            "1. FC Kaiserslautern"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 76,
+            "PAS": 66,
+            "DRI": 72,
+            "DEF": 36,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_fck_asta",
+          "name": "Simon Asta",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "DE",
+          "age": 25,
+          "value": 1.6,
+          "prevClub": "Greuther Fürth",
+          "career": [
+            "FC Augsburg",
+            "Greuther Fürth",
+            "1. FC Kaiserslautern"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_fck_yardimci",
+          "name": "Erencan Yardımcı",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "TR",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "TSG Hoffenheim",
+          "career": [
+            "Eyüpspor",
+            "Sturm Graz",
+            "TSG Hoffenheim",
+            "1. FC Kaiserslautern"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 36,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_fck_alex_murphy",
+          "name": "Alex Murphy",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "IE",
+          "age": 22,
+          "value": 1.3,
+          "prevClub": "Newcastle United",
+          "career": [
+            "Galway United",
+            "Bolton Wanderers",
+            "Newcastle United",
+            "1. FC Kaiserslautern"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_FCN",
+      "name": "1. FC Nürnberg",
+      "short": "FCN",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#8B0000",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 8.0,
+      "budget": 10.0,
+      "players": [
+        {
+          "id": "ger_fcn_justvan",
+          "name": "Julian Justvan",
+          "ovr": 76,
+          "pos": "CAM",
+          "alt": [
+            "CM",
+            "RW"
+          ],
+          "nation": "DE",
+          "age": 28,
+          "value": 3.1,
+          "prevClub": "TSG Hoffenheim",
+          "career": [
+            "SC Paderborn 07",
+            "TSG Hoffenheim",
+            "1. FC Nürnberg"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 77,
+            "DRI": 79,
+            "DEF": 50,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ger_fcn_mikayil_faye",
+          "name": "Mikayil Faye",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "SN",
+          "age": 22,
+          "value": 3.6,
+          "prevClub": "Stade Rennais",
+          "career": [
+            "FC Barcelona Atlètic",
+            "Stade Rennais",
+            "1. FC Nürnberg"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ger_fcn_boving",
+          "name": "William Bøving",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "CAM",
+            "ST"
+          ],
+          "nation": "DK",
+          "age": 23,
+          "value": 3.6,
+          "prevClub": "1. FSV Mainz 05",
+          "career": [
+            "Sturm Graz",
+            "1. FSV Mainz 05",
+            "1. FC Nürnberg"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 72,
+            "PAS": 73,
+            "DRI": 77,
+            "DEF": 43,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ger_fcn_reichert",
+          "name": "Jan Reichert",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 25,
+          "value": 2.2,
+          "prevClub": "Youth Academy",
+          "career": [
+            "1. FC Nürnberg"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 68,
+            "DRI": 64,
+            "DEF": 45,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_fcn_finn_becker",
+          "name": "Finn Ole Becker",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DE",
+          "age": 26,
+          "value": 2.2,
+          "prevClub": "TSG Hoffenheim",
+          "career": [
+            "FC St. Pauli",
+            "TSG Hoffenheim",
+            "1. FC Nürnberg"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_fcn_kalogeropoulos",
+          "name": "Alexios Kalogeropoulos",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "GR",
+          "age": 22,
+          "value": 1.9,
+          "prevClub": "Olympiacos",
+          "career": [
+            "Volos NPS",
+            "Olympiacos",
+            "1. FC Nürnberg"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_fcn_masouras",
+          "name": "Giannis Masouras",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "GR",
+          "age": 30,
+          "value": 1.2,
+          "prevClub": "Omonia Nicosia",
+          "career": [
+            "Olympiacos",
+            "Omonia Nicosia",
+            "1. FC Nürnberg"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_fcn_markhiev",
+          "name": "Adam Markhiev",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FI",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "Aris Limassol",
+          "career": [
+            "RFS",
+            "Aris Limassol",
+            "1. FC Nürnberg"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 63,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_fcn_lubach",
+          "name": "Rafael Lubach",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [],
+          "nation": "DE",
+          "age": 21,
+          "value": 2.1,
+          "prevClub": "Borussia Dortmund Youth",
+          "career": [
+            "Borussia Dortmund Youth",
+            "1. FC Nürnberg"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_fcn_ghrieb",
+          "name": "Rayan Ghrieb",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 27,
+          "value": 1.6,
+          "prevClub": "EA Guingamp",
+          "career": [
+            "USL Dunkerque",
+            "EA Guingamp",
+            "1. FC Nürnberg"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 75,
+            "DEF": 41,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "ger_fcn_haugen",
+          "name": "Sigurd Haugen",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "AGF",
+          "career": [
+            "Hansa Rostock",
+            "AGF",
+            "1. FC Nürnberg"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 36,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_fcn_mkrtchyan",
+          "name": "Styopa Mkrtchyan",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AM",
+          "age": 23,
+          "value": 1.3,
+          "prevClub": "NK Osijek",
+          "career": [
+            "Ararat-Armenia",
+            "NK Osijek",
+            "1. FC Nürnberg"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 42,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_fcn_ceresoli",
+          "name": "Andrea Ceresoli",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "IT",
+          "age": 23,
+          "value": 1.3,
+          "prevClub": "Atalanta U23",
+          "career": [
+            "Catanzaro",
+            "Atalanta U23",
+            "1. FC Nürnberg"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_WOB",
+      "name": "VfL Wolfsburg",
+      "short": "WOB",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#65B32E",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 24.0,
+      "budget": 25.0,
+      "players": [
+        {
+          "id": "ger_wob_arnold",
+          "name": "Maximilian Arnold",
+          "ovr": 80,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 32,
+          "value": 5.4,
+          "prevClub": "Youth Academy",
+          "career": [
+            "VfL Wolfsburg"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 79,
+            "DRI": 77,
+            "DEF": 80,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "ger_wob_maehle",
+          "name": "Joakim Mæhle",
+          "ovr": 79,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "DK",
+          "age": 29,
+          "value": 7.1,
+          "prevClub": "Atalanta",
+          "career": [
+            "KRC Genk",
+            "Atalanta",
+            "VfL Wolfsburg"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 61,
+            "PAS": 76,
+            "DRI": 77,
+            "DEF": 76,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_wob_vinicius_souza",
+          "name": "Vinícius Souza",
+          "ovr": 79,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BR",
+          "age": 27,
+          "value": 9.4,
+          "prevClub": "Sheffield United",
+          "career": [
+            "RCD Espanyol",
+            "Sheffield United",
+            "VfL Wolfsburg"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 69,
+            "PAS": 78,
+            "DRI": 76,
+            "DEF": 79,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "ger_wob_wellenreuther",
+          "name": "Timon Wellenreuther",
+          "ovr": 78,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 31,
+          "value": 3.3,
+          "prevClub": "Feyenoord",
+          "career": [
+            "Willem II",
+            "Anderlecht",
+            "Feyenoord",
+            "VfL Wolfsburg"
+          ],
+          "stats": {
+            "PAC": 44,
+            "SHO": 36,
+            "PAS": 72,
+            "DRI": 68,
+            "DEF": 46,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_wob_svanberg",
+          "name": "Mattias Svanberg",
+          "ovr": 78,
+          "pos": "CM",
+          "alt": [],
+          "nation": "SE",
+          "age": 27,
+          "value": 7.3,
+          "prevClub": "Bologna FC",
+          "career": [
+            "Malmö FF",
+            "Bologna FC",
+            "VfL Wolfsburg"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 73,
+            "PAS": 79,
+            "DRI": 78,
+            "DEF": 71,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_wob_reese",
+          "name": "Fabian Reese",
+          "ovr": 78,
+          "pos": "LW",
+          "alt": [
+            "LM",
+            "ST"
+          ],
+          "nation": "DE",
+          "age": 29,
+          "value": 5.5,
+          "prevClub": "Hertha BSC",
+          "career": [
+            "Holstein Kiel",
+            "Hertha BSC",
+            "VfL Wolfsburg"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 75,
+            "PAS": 76,
+            "DRI": 80,
+            "DEF": 46,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ger_wob_glatzel",
+          "name": "Robert Glatzel",
+          "ovr": 77,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DE",
+          "age": 32,
+          "value": 2.5,
+          "prevClub": "Hamburger SV",
+          "career": [
+            "Cardiff City",
+            "Hamburger SV",
+            "VfL Wolfsburg"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 79,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 39,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "ger_wob_hauke_wahl",
+          "name": "Hauke Wahl",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 32,
+          "value": 1.9,
+          "prevClub": "FC St. Pauli",
+          "career": [
+            "Holstein Kiel",
+            "FC St. Pauli",
+            "VfL Wolfsburg"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 46,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 77,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "ger_wob_kumbedi",
+          "name": "Saël Kumbedi",
+          "ovr": 76,
+          "pos": "RB",
+          "alt": [],
+          "nation": "FR",
+          "age": 21,
+          "value": 5.5,
+          "prevClub": "Olympique Lyonnais",
+          "career": [
+            "Le Havre",
+            "Olympique Lyonnais",
+            "VfL Wolfsburg"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 58,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ger_wob_gerhardt",
+          "name": "Yannick Gerhardt",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "LB",
+            "CDM"
+          ],
+          "nation": "DE",
+          "age": 32,
+          "value": 1.9,
+          "prevClub": "1. FC Köln",
+          "career": [
+            "1. FC Köln",
+            "VfL Wolfsburg"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 77,
+            "DRI": 76,
+            "DEF": 69,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_wob_zehnter",
+          "name": "Aaron Zehnter",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "DE",
+          "age": 22,
+          "value": 3.6,
+          "prevClub": "SC Paderborn 07",
+          "career": [
+            "FC Augsburg",
+            "SC Paderborn 07",
+            "VfL Wolfsburg"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 57,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_wob_bence_dardai",
+          "name": "Bence Dárdai",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 20,
+          "value": 4.1,
+          "prevClub": "Hertha BSC",
+          "career": [
+            "Hertha BSC",
+            "VfL Wolfsburg"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 76,
+            "DRI": 78,
+            "DEF": 49,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ger_wob_bernhardsson",
+          "name": "Alexander Bernhardsson",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "SE",
+          "age": 28,
+          "value": 1.7,
+          "prevClub": "Holstein Kiel",
+          "career": [
+            "IF Elfsborg",
+            "Holstein Kiel",
+            "VfL Wolfsburg"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 42,
+            "PHY": 64
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_BOC",
+      "name": "VfL Bochum",
+      "short": "BOC",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#005CA9",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 14.0,
+      "budget": 14.0,
+      "players": [
+        {
+          "id": "ger_boc_timo_horn",
+          "name": "Timo Horn",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 33,
+          "value": 1.4,
+          "prevClub": "RB Salzburg",
+          "career": [
+            "1. FC Köln",
+            "RB Salzburg",
+            "VfL Bochum"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 69,
+            "DRI": 65,
+            "DEF": 45,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_boc_mets",
+          "name": "Karol Mets",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "EE",
+          "age": 33,
+          "value": 1.4,
+          "prevClub": "FC St. Pauli",
+          "career": [
+            "FC Zürich",
+            "FC St. Pauli",
+            "VfL Bochum"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ger_boc_wittek",
+          "name": "Maximilian Wittek",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "DE",
+          "age": 31,
+          "value": 1.4,
+          "prevClub": "Vitesse",
+          "career": [
+            "Greuther Fürth",
+            "Vitesse",
+            "VfL Bochum"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 57,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_boc_miyoshi",
+          "name": "Koji Miyoshi",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "JP",
+          "age": 29,
+          "value": 2.4,
+          "prevClub": "Birmingham City",
+          "career": [
+            "Royal Antwerp",
+            "Birmingham City",
+            "VfL Bochum"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 76,
+            "DRI": 78,
+            "DEF": 49,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ger_boc_steuckers",
+          "name": "Jarne Steuckers",
+          "ovr": 75,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "BE",
+          "age": 24,
+          "value": 3.6,
+          "prevClub": "KRC Genk",
+          "career": [
+            "Sint-Truiden",
+            "KRC Genk",
+            "VfL Bochum"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 72,
+            "PAS": 73,
+            "DRI": 77,
+            "DEF": 43,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ger_boc_philipp_hofmann",
+          "name": "Philipp Hofmann",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DE",
+          "age": 33,
+          "value": 1.4,
+          "prevClub": "Karlsruher SC",
+          "career": [
+            "Karlsruher SC",
+            "VfL Bochum"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 77,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 37,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_boc_klaiber",
+          "name": "Sean Klaiber",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [],
+          "nation": "SR",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "Brøndby IF",
+          "career": [
+            "Ajax",
+            "FC Utrecht",
+            "Brøndby IF",
+            "VfL Bochum"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 71,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_boc_cokaj",
+          "name": "Enis Çokaj",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AL",
+          "age": 27,
+          "value": 2.2,
+          "prevClub": "Panathinaikos",
+          "career": [
+            "NK Lokomotiva",
+            "NK Osijek",
+            "Panathinaikos",
+            "VfL Bochum"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 64,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_boc_patino",
+          "name": "Charlie Patiño",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ENG",
+          "age": 23,
+          "value": 2.6,
+          "prevClub": "Deportivo La Coruña",
+          "career": [
+            "Arsenal",
+            "Swansea City",
+            "Deportivo La Coruña",
+            "VfL Bochum"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_boc_holtmann",
+          "name": "Gerrit Holtmann",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "PH",
+          "age": 31,
+          "value": 1.0,
+          "prevClub": "1. FSV Mainz 05",
+          "career": [
+            "SV Darmstadt 98",
+            "1. FSV Mainz 05",
+            "VfL Bochum"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 42,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "ger_boc_strompf",
+          "name": "Philipp Strompf",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 28,
+          "value": 1.2,
+          "prevClub": "SSV Ulm 1846",
+          "career": [
+            "Eintracht Braunschweig",
+            "SSV Ulm 1846",
+            "VfL Bochum"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_boc_pannewig",
+          "name": "Mats Pannewig",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [],
+          "nation": "DE",
+          "age": 22,
+          "value": 1.9,
+          "prevClub": "Youth Academy",
+          "career": [
+            "VfL Bochum"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_boc_c_rasmussen",
+          "name": "Christian Rasmussen",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "DK",
+          "age": 23,
+          "value": 1.9,
+          "prevClub": "Ajax",
+          "career": [
+            "FC Nordsjælland",
+            "Ajax",
+            "VfL Bochum"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 75,
+            "DEF": 41,
+            "PHY": 63
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_DSC",
+      "name": "Arminia Bielefeld",
+      "short": "DSC",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#004E9E",
+      "secondary": "#000000",
+      "uefaCoeff": 8.0,
+      "budget": 7.5,
+      "players": [
+        {
+          "id": "ger_dsc_mehlem",
+          "name": "Marvin Mehlem",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 29,
+          "value": 2.4,
+          "prevClub": "Hull City",
+          "career": [
+            "SV Darmstadt 98",
+            "SC Paderborn 07",
+            "Hull City",
+            "Arminia Bielefeld"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 76,
+            "DRI": 78,
+            "DEF": 49,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ger_dsc_max_bauer",
+          "name": "Maximilian Bauer",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 26,
+          "value": 2.2,
+          "prevClub": "FC Augsburg",
+          "career": [
+            "Greuther Fürth",
+            "1. FC Kaiserslautern",
+            "FC Augsburg",
+            "Arminia Bielefeld"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_dsc_kersken",
+          "name": "Jonas Kersken",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 26,
+          "value": 1.6,
+          "prevClub": "Borussia Mönchengladbach",
+          "career": [
+            "SV Meppen",
+            "Borussia Mönchengladbach",
+            "Arminia Bielefeld"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 67,
+            "DRI": 63,
+            "DEF": 45,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_dsc_grosser",
+          "name": "Maximilian Großer",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DE",
+          "age": 25,
+          "value": 1.6,
+          "prevClub": "Hamburger SV II",
+          "career": [
+            "Hamburger SV II",
+            "Arminia Bielefeld"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_dsc_corboz",
+          "name": "Mael Corboz",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "US",
+          "age": 32,
+          "value": 0.7,
+          "prevClub": "SC Verl",
+          "career": [
+            "Go Ahead Eagles",
+            "SC Verl",
+            "Arminia Bielefeld"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_dsc_woerl",
+          "name": "Marius Wörl",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DE",
+          "age": 22,
+          "value": 1.9,
+          "prevClub": "Hannover 96",
+          "career": [
+            "1860 München",
+            "Hannover 96",
+            "Arminia Bielefeld"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_dsc_rochelt",
+          "name": "Jannik Rochelt",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DE",
+          "age": 28,
+          "value": 1.2,
+          "prevClub": "Hannover 96",
+          "career": [
+            "SV Elversberg",
+            "Hannover 96",
+            "Arminia Bielefeld"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 75,
+            "DEF": 41,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "ger_dsc_joel_felix",
+          "name": "Joel Felix",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DK",
+          "age": 28,
+          "value": 0.8,
+          "prevClub": "Silkeborg IF",
+          "career": [
+            "Næstved BK",
+            "Silkeborg IF",
+            "Arminia Bielefeld"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 42,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_dsc_handwerker",
+          "name": "Tim Handwerker",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [],
+          "nation": "DE",
+          "age": 28,
+          "value": 0.8,
+          "prevClub": "Jahn Regensburg",
+          "career": [
+            "1. FC Nürnberg",
+            "Jahn Regensburg",
+            "Arminia Bielefeld"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ger_dsc_koudossou",
+          "name": "Henri Koudossou",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "DE",
+          "age": 27,
+          "value": 1.1,
+          "prevClub": "FC Augsburg",
+          "career": [
+            "ADO Den Haag",
+            "FC Augsburg",
+            "Arminia Bielefeld"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ger_dsc_sarenren_bazee",
+          "name": "Noah Sarenren Bazee",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "NG",
+          "age": 30,
+          "value": 0.8,
+          "prevClub": "FC Augsburg",
+          "career": [
+            "Hannover 96",
+            "FC Augsburg",
+            "Arminia Bielefeld"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 40,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "ger_dsc_grodowski",
+          "name": "Joel Grodowski",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "DE",
+          "age": 29,
+          "value": 0.8,
+          "prevClub": "Preußen Münster",
+          "career": [
+            "SC Verl",
+            "Preußen Münster",
+            "Arminia Bielefeld"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 64,
+            "DRI": 70,
+            "DEF": 36,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_HDH",
+      "name": "1. FC Heidenheim",
+      "short": "HDH",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#E2001A",
+      "secondary": "#003D7C",
+      "uefaCoeff": 22.0,
+      "budget": 16.0,
+      "players": [
+        {
+          "id": "ger_hdh_mainka",
+          "name": "Patrick Mainka",
+          "ovr": 77,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 32,
+          "value": 2.5,
+          "prevClub": "Borussia Dortmund II",
+          "career": [
+            "Borussia Dortmund II",
+            "1. FC Heidenheim"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 47,
+            "PAS": 65,
+            "DRI": 64,
+            "DEF": 78,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "ger_hdh_schoeppner",
+          "name": "Jan Schöppner",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DE",
+          "age": 27,
+          "value": 4.2,
+          "prevClub": "SC Verl",
+          "career": [
+            "SC Verl",
+            "1. FC Heidenheim"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 77,
+            "DRI": 76,
+            "DEF": 69,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_hdh_siersleben",
+          "name": "Tim Siersleben",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 26,
+          "value": 3.1,
+          "prevClub": "VfL Wolfsburg",
+          "career": [
+            "VfL Wolfsburg",
+            "1. FC Heidenheim"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ger_hdh_gimber",
+          "name": "Benedikt Gimber",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DE",
+          "age": 29,
+          "value": 2.4,
+          "prevClub": "Jahn Regensburg",
+          "career": [
+            "Jahn Regensburg",
+            "1. FC Heidenheim"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ger_hdh_foehrenbach",
+          "name": "Jonas Föhrenbach",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [],
+          "nation": "DE",
+          "age": 30,
+          "value": 2.4,
+          "prevClub": "SC Freiburg",
+          "career": [
+            "Jahn Regensburg",
+            "SC Freiburg",
+            "1. FC Heidenheim"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 57,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_hdh_pacarada",
+          "name": "Leart Paçarada",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "XK",
+          "age": 32,
+          "value": 1.4,
+          "prevClub": "1. FC Köln",
+          "career": [
+            "FC St. Pauli",
+            "1. FC Köln",
+            "1. FC Heidenheim"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 57,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_hdh_adrian_beck",
+          "name": "Adrian Beck",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 29,
+          "value": 2.4,
+          "prevClub": "SSV Ulm 1846",
+          "career": [
+            "SSV Ulm 1846",
+            "1. FC Heidenheim"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 76,
+            "DRI": 78,
+            "DEF": 49,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ger_hdh_zivzivadze",
+          "name": "Budu Zivzivadze",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "GE",
+          "age": 32,
+          "value": 1.4,
+          "prevClub": "Karlsruher SC",
+          "career": [
+            "Fehérvár FC",
+            "Karlsruher SC",
+            "1. FC Heidenheim"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 77,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 37,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_hdh_busch",
+          "name": "Marnon Busch",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [],
+          "nation": "DE",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "SV Werder Bremen",
+          "career": [
+            "1860 München",
+            "SV Werder Bremen",
+            "1. FC Heidenheim"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 71,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_hdh_kerber",
+          "name": "Luca Kerber",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [],
+          "nation": "DE",
+          "age": 24,
+          "value": 2.6,
+          "prevClub": "1. FC Saarbrücken",
+          "career": [
+            "1. FC Saarbrücken",
+            "1. FC Heidenheim"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_hdh_honsak",
+          "name": "Mathias Honsak",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "AT",
+          "age": 30,
+          "value": 1.7,
+          "prevClub": "SV Darmstadt 98",
+          "career": [
+            "RB Salzburg",
+            "SV Darmstadt 98",
+            "1. FC Heidenheim"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 42,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "ger_hdh_sirlord_conteh",
+          "name": "Sirlord Conteh",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "DE",
+          "age": 30,
+          "value": 1.7,
+          "prevClub": "SC Paderborn 07",
+          "career": [
+            "1. FC Magdeburg",
+            "SC Paderborn 07",
+            "1. FC Heidenheim"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 42,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "ger_hdh_feller",
+          "name": "Frank Feller",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 22,
+          "value": 1.9,
+          "prevClub": "Youth Academy",
+          "career": [
+            "1. FC Heidenheim"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 67,
+            "DRI": 63,
+            "DEF": 45,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_H96",
+      "name": "Hannover 96",
+      "short": "H96",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#1E8449",
+      "secondary": "#000000",
+      "uefaCoeff": 10.0,
+      "budget": 11.0,
+      "players": [
+        {
+          "id": "ger_h96_hartel",
+          "name": "Marcel Hartel",
+          "ovr": 77,
+          "pos": "CAM",
+          "alt": [
+            "CM",
+            "LW"
+          ],
+          "nation": "DE",
+          "age": 30,
+          "value": 4.2,
+          "prevClub": "St. Louis City SC",
+          "career": [
+            "FC St. Pauli",
+            "St. Louis City SC",
+            "Hannover 96"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 74,
+            "PAS": 78,
+            "DRI": 80,
+            "DEF": 51,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ger_h96_tomiak",
+          "name": "Boris Tomiak",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DE",
+          "age": 28,
+          "value": 2.4,
+          "prevClub": "1. FC Kaiserslautern",
+          "career": [
+            "Fortuna Düsseldorf II",
+            "1. FC Kaiserslautern",
+            "Hannover 96"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ger_h96_loretz",
+          "name": "Pascal Loretz",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CH",
+          "age": 23,
+          "value": 2.6,
+          "prevClub": "FC Luzern",
+          "career": [
+            "FC Luzern",
+            "Hannover 96"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 68,
+            "DRI": 64,
+            "DEF": 45,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_h96_ghita",
+          "name": "Virgil Ghiță",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RO",
+          "age": 28,
+          "value": 1.7,
+          "prevClub": "Cracovia",
+          "career": [
+            "Farul Constanța",
+            "Cracovia",
+            "Hannover 96"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_h96_bundu",
+          "name": "Mustapha Bundu",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "SL",
+          "age": 29,
+          "value": 1.7,
+          "prevClub": "Plymouth Argyle",
+          "career": [
+            "Anderlecht",
+            "Plymouth Argyle",
+            "Hannover 96"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 76,
+            "PAS": 66,
+            "DRI": 72,
+            "DEF": 36,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_h96_hugonet",
+          "name": "Jean Hugonet",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 27,
+          "value": 1.6,
+          "prevClub": "1. FC Magdeburg",
+          "career": [
+            "Austria Lustenau",
+            "1. FC Magdeburg",
+            "Hannover 96"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_h96_neubauer",
+          "name": "Maurice Neubauer",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "DE",
+          "age": 30,
+          "value": 1.2,
+          "prevClub": "SV Elversberg",
+          "career": [
+            "FC Ingolstadt 04",
+            "SV Elversberg",
+            "Hannover 96"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_h96_thordarson",
+          "name": "Stefán Teitur Þórðarson",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IS",
+          "age": 28,
+          "value": 1.2,
+          "prevClub": "Preston North End",
+          "career": [
+            "Silkeborg IF",
+            "Preston North End",
+            "Hannover 96"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_h96_taibi",
+          "name": "Waniss Taïbi",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "Rodez AF",
+          "career": [
+            "Angers SCO",
+            "Rodez AF",
+            "Hannover 96"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_h96_gindorf",
+          "name": "Lars Gindorf",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "ST"
+          ],
+          "nation": "DE",
+          "age": 25,
+          "value": 1.6,
+          "prevClub": "Youth Academy",
+          "career": [
+            "Memmingen",
+            "Hannover 96"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 74,
+            "DRI": 76,
+            "DEF": 47,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "ger_h96_matsuda",
+          "name": "Hayate Matsuda",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "JP",
+          "age": 23,
+          "value": 1.3,
+          "prevClub": "Mito HollyHock",
+          "career": [
+            "Mito HollyHock",
+            "Hannover 96"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ger_h96_roggow",
+          "name": "Franz Roggow",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 24,
+          "value": 1.3,
+          "prevClub": "Borussia Dortmund II",
+          "career": [
+            "FC St. Pauli Youth",
+            "Borussia Dortmund II",
+            "Hannover 96"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 62,
+            "PAS": 71,
+            "DRI": 69,
+            "DEF": 72,
+            "PHY": 73
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_STP",
+      "name": "FC St. Pauli",
+      "short": "STP",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#624839",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 14.0,
+      "budget": 14.0,
+      "players": [
+        {
+          "id": "ger_stp_eric_smith",
+          "name": "Eric Smith",
+          "ovr": 77,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "SE",
+          "age": 29,
+          "value": 4.2,
+          "prevClub": "KAA Gent",
+          "career": [
+            "IFK Norrköping",
+            "KAA Gent",
+            "FC St. Pauli"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 47,
+            "PAS": 65,
+            "DRI": 64,
+            "DEF": 78,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "ger_stp_fujita",
+          "name": "Joel Chima Fujita",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "JP",
+          "age": 24,
+          "value": 3.6,
+          "prevClub": "Sint-Truiden",
+          "career": [
+            "Yokohama F. Marinos",
+            "Sint-Truiden",
+            "FC St. Pauli"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 70,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 68,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ger_stp_pereira_lage",
+          "name": "Mathias Pereira Lage",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "LM",
+            "CAM"
+          ],
+          "nation": "PT",
+          "age": 30,
+          "value": 2.4,
+          "prevClub": "Stade Brestois",
+          "career": [
+            "Angers SCO",
+            "Stade Brestois",
+            "FC St. Pauli"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 72,
+            "PAS": 73,
+            "DRI": 77,
+            "DEF": 43,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ger_stp_hrgota",
+          "name": "Branimir Hrgota",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "ST"
+          ],
+          "nation": "SE",
+          "age": 33,
+          "value": 1.4,
+          "prevClub": "Greuther Fürth",
+          "career": [
+            "Eintracht Frankfurt",
+            "Greuther Fürth",
+            "FC St. Pauli"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 76,
+            "DRI": 78,
+            "DEF": 49,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ger_stp_kaars",
+          "name": "Martijn Kaars",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "NL",
+          "age": 27,
+          "value": 3.1,
+          "prevClub": "1. FC Magdeburg",
+          "career": [
+            "Helmond Sport",
+            "1. FC Magdeburg",
+            "FC St. Pauli"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 77,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 37,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_stp_mitov",
+          "name": "Dimitar Mitov",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "BG",
+          "age": 29,
+          "value": 1.7,
+          "prevClub": "Aberdeen",
+          "career": [
+            "St Johnstone",
+            "Aberdeen",
+            "FC St. Pauli"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 68,
+            "DRI": 64,
+            "DEF": 45,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_stp_nemeth",
+          "name": "David Nemeth",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 25,
+          "value": 2.2,
+          "prevClub": "1. FSV Mainz 05",
+          "career": [
+            "Sturm Graz",
+            "1. FSV Mainz 05",
+            "FC St. Pauli"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_stp_pyrka",
+          "name": "Arkadiusz Pyrka",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "PL",
+          "age": 24,
+          "value": 2.6,
+          "prevClub": "Piast Gliwice",
+          "career": [
+            "Piast Gliwice",
+            "FC St. Pauli"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 56,
+            "PAS": 71,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_stp_metcalfe",
+          "name": "Connor Metcalfe",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "RM"
+          ],
+          "nation": "AU",
+          "age": 27,
+          "value": 2.2,
+          "prevClub": "Melbourne City",
+          "career": [
+            "Melbourne City",
+            "FC St. Pauli"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_stp_dzwigala",
+          "name": "Adam Dźwigała",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 31,
+          "value": 0.7,
+          "prevClub": "CD Aves",
+          "career": [
+            "Wisła Płock",
+            "CD Aves",
+            "FC St. Pauli"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_stp_ritzka",
+          "name": "Lars Ritzka",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "DE",
+          "age": 28,
+          "value": 1.2,
+          "prevClub": "SC Verl",
+          "career": [
+            "Hannover 96 II",
+            "SC Verl",
+            "FC St. Pauli"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_stp_oppie",
+          "name": "Louis Oppie",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "DE",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "Arminia Bielefeld",
+          "career": [
+            "Hannover 96 II",
+            "Arminia Bielefeld",
+            "FC St. Pauli"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_stp_ricky_jade_jones",
+          "name": "Ricky-Jade Jones",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "ENG",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "Peterborough United",
+          "career": [
+            "Peterborough United",
+            "FC St. Pauli"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 36,
+            "PHY": 73
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_SGD",
+      "name": "Dynamo Dresden",
+      "short": "SGD",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#F3C300",
+      "secondary": "#000000",
+      "uefaCoeff": 7.0,
+      "budget": 7.5,
+      "players": [
+        {
+          "id": "ger_sgd_robert_wagner",
+          "name": "Robert Wagner",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DE",
+          "age": 23,
+          "value": 2.6,
+          "prevClub": "SC Freiburg",
+          "career": [
+            "Greuther Fürth",
+            "FC St. Pauli",
+            "SC Freiburg",
+            "Dynamo Dresden"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_sgd_schreiber",
+          "name": "Tim Schreiber",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "RB Leipzig",
+          "career": [
+            "Holstein Kiel",
+            "1. FC Saarbrücken",
+            "RB Leipzig",
+            "Dynamo Dresden"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 67,
+            "DRI": 63,
+            "DEF": 45,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_sgd_kenneth_schmidt",
+          "name": "Kenneth Schmidt",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "SC Freiburg",
+          "career": [
+            "Hannover 96",
+            "SC Freiburg",
+            "Dynamo Dresden"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_sgd_rapp",
+          "name": "Nicolai Rapp",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "DE",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "Karlsruher SC",
+          "career": [
+            "SV Werder Bremen",
+            "Karlsruher SC",
+            "Dynamo Dresden"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 63,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_sgd_hauptmann",
+          "name": "Niklas Hauptmann",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DE",
+          "age": 30,
+          "value": 1.2,
+          "prevClub": "1. FC Köln",
+          "career": [
+            "Holstein Kiel",
+            "1. FC Köln",
+            "Dynamo Dresden"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_sgd_bobzien",
+          "name": "Ben Bobzien",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "DE",
+          "age": 23,
+          "value": 1.9,
+          "prevClub": "1. FSV Mainz 05",
+          "career": [
+            "Austria Lustenau",
+            "Austria Klagenfurt",
+            "1. FSV Mainz 05",
+            "Dynamo Dresden"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 36,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_sgd_daferner",
+          "name": "Christoph Daferner",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DE",
+          "age": 28,
+          "value": 1.2,
+          "prevClub": "1. FC Nürnberg",
+          "career": [
+            "Fortuna Düsseldorf",
+            "1. FC Nürnberg",
+            "Dynamo Dresden"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 36,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_sgd_boeder",
+          "name": "Lukas Boeder",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "DE",
+          "age": 29,
+          "value": 0.8,
+          "prevClub": "1. FC Saarbrücken",
+          "career": [
+            "Hallescher FC",
+            "1. FC Saarbrücken",
+            "Dynamo Dresden"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 42,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_sgd_buenning",
+          "name": "Lars Bünning",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 28,
+          "value": 0.8,
+          "prevClub": "1. FC Kaiserslautern",
+          "career": [
+            "SV Meppen",
+            "1. FC Kaiserslautern",
+            "Dynamo Dresden"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 42,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_sgd_ezeh",
+          "name": "Brooklyn Ezeh",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "DE",
+          "age": 25,
+          "value": 1.1,
+          "prevClub": "Hannover 96",
+          "career": [
+            "SV Wehen Wiesbaden",
+            "Hannover 96",
+            "Dynamo Dresden"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ger_sgd_sterner",
+          "name": "Jonas Sterner",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "DE",
+          "age": 24,
+          "value": 1.3,
+          "prevClub": "Holstein Kiel",
+          "career": [
+            "Holstein Kiel",
+            "Dynamo Dresden"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ger_sgd_froeling",
+          "name": "Nils Fröling",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "SE",
+          "age": 26,
+          "value": 1.1,
+          "prevClub": "Hansa Rostock",
+          "career": [
+            "Kalmar FF",
+            "Hansa Rostock",
+            "Dynamo Dresden"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 40,
+            "PHY": 62
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_EBS",
+      "name": "Eintracht Braunschweig",
+      "short": "EBS",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#FFD600",
+      "secondary": "#004B9B",
+      "uefaCoeff": 7.0,
+      "budget": 7.5,
+      "players": [
+        {
+          "id": "ger_ebs_rt_hoffmann",
+          "name": "Ron-Thorben Hoffmann",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 27,
+          "value": 2.2,
+          "prevClub": "FC Schalke 04",
+          "career": [
+            "FC Bayern München II",
+            "Eintracht Braunschweig",
+            "FC Schalke 04",
+            "Eintracht Braunschweig"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 68,
+            "DRI": 64,
+            "DEF": 45,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_ebs_flick",
+          "name": "Florian Flick",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "DE",
+          "age": 26,
+          "value": 2.2,
+          "prevClub": "1. FC Nürnberg",
+          "career": [
+            "FC Schalke 04",
+            "1. FC Nürnberg",
+            "Eintracht Braunschweig"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 64,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_ebs_tempelmann",
+          "name": "Lino Tempelmann",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DE",
+          "age": 27,
+          "value": 2.2,
+          "prevClub": "FC Schalke 04",
+          "career": [
+            "1. FC Nürnberg",
+            "FC Schalke 04",
+            "Eintracht Braunschweig"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_ebs_katterbach",
+          "name": "Noah Katterbach",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "DE",
+          "age": 25,
+          "value": 1.6,
+          "prevClub": "Hamburger SV",
+          "career": [
+            "1. FC Köln",
+            "FC Basel",
+            "Hamburger SV",
+            "Eintracht Braunschweig"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_ebs_mehmet_aydin",
+          "name": "Mehmet Aydın",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "TR",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "FC Schalke 04",
+          "career": [
+            "Trabzonspor",
+            "FC Schalke 04",
+            "Eintracht Braunschweig"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_ebs_max_marie",
+          "name": "Max Marie",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 22,
+          "value": 1.9,
+          "prevClub": "FC St. Pauli II",
+          "career": [
+            "FC St. Pauli II",
+            "Eintracht Braunschweig"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 74,
+            "DRI": 76,
+            "DEF": 47,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "ger_ebs_opoku",
+          "name": "Aaron Opoku",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "DE",
+          "age": 27,
+          "value": 1.6,
+          "prevClub": "1. FC Kaiserslautern",
+          "career": [
+            "Hamburger SV",
+            "1. FC Kaiserslautern",
+            "Eintracht Braunschweig"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 75,
+            "DEF": 41,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "ger_ebs_mijatovic",
+          "name": "Jovan Mijatović",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "RS",
+          "age": 21,
+          "value": 2.1,
+          "prevClub": "New York City FC",
+          "career": [
+            "Crvena Zvezda",
+            "OH Leuven",
+            "New York City FC",
+            "Eintracht Braunschweig"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 36,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_ebs_entrup",
+          "name": "Maximilian Entrup",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AT",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "LASK",
+          "career": [
+            "TSV Hartberg",
+            "LASK",
+            "Eintracht Braunschweig"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 36,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_ebs_ehlers",
+          "name": "Kevin Ehlers",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 25,
+          "value": 1.1,
+          "prevClub": "Dynamo Dresden",
+          "career": [
+            "Dynamo Dresden",
+            "Eintracht Braunschweig"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 42,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_ebs_andi_hoti",
+          "name": "Andi Hoti",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "XK",
+          "age": 23,
+          "value": 1.3,
+          "prevClub": "1. FC Magdeburg",
+          "career": [
+            "Inter Youth",
+            "Dynamo Dresden",
+            "1. FC Magdeburg",
+            "Eintracht Braunschweig"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 42,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_ebs_heusser",
+          "name": "Robin Heußer",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [],
+          "nation": "DE",
+          "age": 28,
+          "value": 0.8,
+          "prevClub": "Karlsruher SC",
+          "career": [
+            "SV Wehen Wiesbaden",
+            "Karlsruher SC",
+            "Eintracht Braunschweig"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 67,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 65,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_SVD",
+      "name": "SV Darmstadt 98",
+      "short": "SVD",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#004E9E",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 10.0,
+      "budget": 10.0,
+      "players": [
+        {
+          "id": "ger_svd_schuhen",
+          "name": "Marcel Schuhen",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 33,
+          "value": 1.4,
+          "prevClub": "SV Sandhausen",
+          "career": [
+            "SV Sandhausen",
+            "SV Darmstadt 98"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 69,
+            "DRI": 65,
+            "DEF": 45,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_svd_patric_pfeiffer",
+          "name": "Patric Pfeiffer",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "GH",
+          "age": 27,
+          "value": 3.1,
+          "prevClub": "FC Augsburg",
+          "career": [
+            "SV Darmstadt 98",
+            "Young Boys",
+            "FC Augsburg",
+            "SV Darmstadt 98"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ger_svd_weisshaupt",
+          "name": "Noah Weißhaupt",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "LM",
+            "RW"
+          ],
+          "nation": "DE",
+          "age": 25,
+          "value": 3.1,
+          "prevClub": "SC Freiburg",
+          "career": [
+            "FC St. Pauli",
+            "SC Freiburg",
+            "SV Darmstadt 98"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 72,
+            "PAS": 73,
+            "DRI": 77,
+            "DEF": 43,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ger_svd_vukotic",
+          "name": "Aleksandar Vukotić",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RS",
+          "age": 31,
+          "value": 1.0,
+          "prevClub": "SV Wehen Wiesbaden",
+          "career": [
+            "SK Beveren",
+            "SV Wehen Wiesbaden",
+            "SV Darmstadt 98"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_svd_maglica",
+          "name": "Matej Maglica",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "HR",
+          "age": 28,
+          "value": 1.7,
+          "prevClub": "VfB Stuttgart",
+          "career": [
+            "FC St. Gallen",
+            "VfB Stuttgart",
+            "SV Darmstadt 98"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_svd_nuernberger",
+          "name": "Fabian Nürnberger",
+          "ovr": 74,
+          "pos": "LM",
+          "alt": [
+            "LB",
+            "CM"
+          ],
+          "nation": "BG",
+          "age": 27,
+          "value": 2.2,
+          "prevClub": "1. FC Nürnberg",
+          "career": [
+            "1. FC Nürnberg",
+            "SV Darmstadt 98"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 42,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "ger_svd_klefisch",
+          "name": "Kai Klefisch",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 27,
+          "value": 2.2,
+          "prevClub": "SC Paderborn 07",
+          "career": [
+            "Viktoria Köln",
+            "SC Paderborn 07",
+            "SV Darmstadt 98"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 64,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_svd_marseiler",
+          "name": "Luca Marseiler",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "DE",
+          "age": 29,
+          "value": 1.7,
+          "prevClub": "Viktoria Köln",
+          "career": [
+            "SC Paderborn 07",
+            "Viktoria Köln",
+            "SV Darmstadt 98"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 42,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "ger_svd_bader",
+          "name": "Matthias Bader",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "DE",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "1. FC Köln",
+          "career": [
+            "Karlsruher SC",
+            "1. FC Köln",
+            "SV Darmstadt 98"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_svd_kleinhansl",
+          "name": "Florian Kleinhansl",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "DE",
+          "age": 26,
+          "value": 1.6,
+          "prevClub": "1. FC Kaiserslautern",
+          "career": [
+            "VfL Osnabrück",
+            "1. FC Kaiserslautern",
+            "SV Darmstadt 98"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_svd_papela",
+          "name": "Merveille Papela",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DE",
+          "age": 25,
+          "value": 1.6,
+          "prevClub": "1. FSV Mainz 05",
+          "career": [
+            "SV Sandhausen",
+            "1. FSV Mainz 05",
+            "SV Darmstadt 98"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_svd_akiyama",
+          "name": "Hiroki Akiyama",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [],
+          "nation": "JP",
+          "age": 26,
+          "value": 1.6,
+          "prevClub": "Albirex Niigata",
+          "career": [
+            "Albirex Niigata",
+            "SV Darmstadt 98"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_svd_lakenmacher",
+          "name": "Fynn Lakenmacher",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DE",
+          "age": 26,
+          "value": 1.1,
+          "prevClub": "1860 München",
+          "career": [
+            "TSV Havelse",
+            "1860 München",
+            "SV Darmstadt 98"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 64,
+            "DRI": 70,
+            "DEF": 36,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_KSV",
+      "name": "Holstein Kiel",
+      "short": "KSV",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#004B9B",
+      "secondary": "#E30613",
+      "uefaCoeff": 12.0,
+      "budget": 12.0,
+      "players": [
+        {
+          "id": "ger_ksv_schonlau",
+          "name": "Sebastian Schonlau",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 32,
+          "value": 1.4,
+          "prevClub": "Hamburger SV",
+          "career": [
+            "SC Paderborn 07",
+            "Hamburger SV",
+            "Holstein Kiel"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 63,
+            "DRI": 62,
+            "DEF": 76,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ger_ksv_tolkin",
+          "name": "John Tolkin",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "US",
+          "age": 24,
+          "value": 3.6,
+          "prevClub": "New York Red Bulls",
+          "career": [
+            "New York Red Bulls",
+            "Holstein Kiel"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 57,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ger_ksv_meffert",
+          "name": "Jonas Meffert",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 32,
+          "value": 1.4,
+          "prevClub": "Hamburger SV",
+          "career": [
+            "Holstein Kiel",
+            "Hamburger SV",
+            "Holstein Kiel"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 65,
+            "PAS": 74,
+            "DRI": 72,
+            "DEF": 75,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ger_ksv_skrzybski",
+          "name": "Steven Skrzybski",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "ST",
+            "RW"
+          ],
+          "nation": "DE",
+          "age": 34,
+          "value": 0.6,
+          "prevClub": "FC Schalke 04",
+          "career": [
+            "1. FC Union Berlin",
+            "FC Schalke 04",
+            "Holstein Kiel"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 76,
+            "DRI": 78,
+            "DEF": 49,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ger_ksv_weiner",
+          "name": "Timon Weiner",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 27,
+          "value": 2.2,
+          "prevClub": "Youth Academy",
+          "career": [
+            "1. FC Magdeburg",
+            "Holstein Kiel"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 68,
+            "DRI": 64,
+            "DEF": 45,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_ksv_zec",
+          "name": "David Zec",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SI",
+          "age": 26,
+          "value": 2.2,
+          "prevClub": "NK Celje",
+          "career": [
+            "SL Benfica B",
+            "NK Celje",
+            "Holstein Kiel"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_ksv_harres",
+          "name": "Phil Harres",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DE",
+          "age": 24,
+          "value": 2.6,
+          "prevClub": "FC 08 Homburg",
+          "career": [
+            "Dynamo Dresden Youth",
+            "FC 08 Homburg",
+            "Holstein Kiel"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 76,
+            "PAS": 66,
+            "DRI": 72,
+            "DEF": 36,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_ksv_kapralik",
+          "name": "Adrián Kaprálik",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "SK",
+          "age": 24,
+          "value": 2.6,
+          "prevClub": "MŠK Žilina",
+          "career": [
+            "Górnik Zabrze",
+            "MŠK Žilina",
+            "Holstein Kiel"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 42,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "ger_ksv_rosenboom",
+          "name": "Lasse Rosenboom",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "DE",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "SV Werder Bremen II",
+          "career": [
+            "SV Werder Bremen II",
+            "Holstein Kiel"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_ksv_sekine",
+          "name": "Hiroki Sekine",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "JP",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "Stade de Reims",
+          "career": [
+            "Kashiwa Reysol",
+            "Stade de Reims",
+            "Holstein Kiel"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_ksv_alidou",
+          "name": "Faride Alidou",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "DE",
+          "age": 25,
+          "value": 1.6,
+          "prevClub": "1. FC Kaiserslautern",
+          "career": [
+            "Eintracht Frankfurt",
+            "Hellas Verona",
+            "1. FC Kaiserslautern",
+            "Holstein Kiel"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 75,
+            "DEF": 41,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "ger_ksv_davidsen",
+          "name": "Kasper Davidsen",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DK",
+          "age": 21,
+          "value": 1.5,
+          "prevClub": "AaB",
+          "career": [
+            "AaB",
+            "Holstein Kiel"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 67,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_ksv_kelati",
+          "name": "Andu Kelati",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DE",
+          "age": 24,
+          "value": 1.3,
+          "prevClub": "TSG Hoffenheim II",
+          "career": [
+            "FSV Frankfurt",
+            "TSG Hoffenheim II",
+            "Holstein Kiel"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 40,
+            "PHY": 62
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_FCE",
+      "name": "Energie Cottbus",
+      "short": "FCE",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 5.0,
+      "budget": 6.0,
+      "players": [
+        {
+          "id": "ger_fce_bittencourt",
+          "name": "Leonardo Bittencourt",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DE",
+          "age": 32,
+          "value": 1.4,
+          "prevClub": "SV Werder Bremen",
+          "career": [
+            "1. FC Köln",
+            "TSG Hoffenheim",
+            "SV Werder Bremen",
+            "Energie Cottbus"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 70,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 68,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ger_fce_lotka",
+          "name": "Marcel Lotka",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "PL",
+          "age": 25,
+          "value": 1.6,
+          "prevClub": "Borussia Dortmund II",
+          "career": [
+            "Hertha BSC",
+            "Borussia Dortmund II",
+            "Energie Cottbus"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 67,
+            "DRI": 63,
+            "DEF": 45,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_fce_cigerci",
+          "name": "Tolcay Ciğerci",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "TR",
+          "age": 31,
+          "value": 0.7,
+          "prevClub": "VSG Altglienicke",
+          "career": [
+            "Samsunspor",
+            "VSG Altglienicke",
+            "Energie Cottbus"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 74,
+            "DRI": 76,
+            "DEF": 47,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "ger_fce_guwara",
+          "name": "Leon Guwara",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [],
+          "nation": "GM",
+          "age": 30,
+          "value": 0.8,
+          "prevClub": "FC Ingolstadt 04",
+          "career": [
+            "Jahn Regensburg",
+            "FC Ingolstadt 04",
+            "Energie Cottbus"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ger_fce_lucoqui",
+          "name": "Anderson Lucoqui",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [],
+          "nation": "AO",
+          "age": 29,
+          "value": 0.8,
+          "prevClub": "1860 München",
+          "career": [
+            "1. FSV Mainz 05",
+            "Eintracht Braunschweig",
+            "1860 München",
+            "Energie Cottbus"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ger_fce_guttau",
+          "name": "Julian Guttau",
+          "ovr": 72,
+          "pos": "LM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DE",
+          "age": 27,
+          "value": 1.1,
+          "prevClub": "1860 München",
+          "career": [
+            "Hallescher FC",
+            "SC Freiburg II",
+            "1860 München",
+            "Energie Cottbus"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 40,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "ger_fce_copado",
+          "name": "Lucas Copado",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "DE",
+          "age": 22,
+          "value": 1.3,
+          "prevClub": "LASK",
+          "career": [
+            "FC Bayern München II",
+            "Energie Cottbus",
+            "LASK",
+            "Energie Cottbus"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 69,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 40,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "ger_fce_engelhardt",
+          "name": "Erik Engelhardt",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DE",
+          "age": 28,
+          "value": 0.8,
+          "prevClub": "VfL Osnabrück",
+          "career": [
+            "Energie Cottbus",
+            "VfL Osnabrück",
+            "Energie Cottbus"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 64,
+            "DRI": 70,
+            "DEF": 36,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ger_fce_campulka",
+          "name": "Tim Campulka",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 27,
+          "value": 0.8,
+          "prevClub": "Chemnitzer FC",
+          "career": [
+            "Chemnitzer FC",
+            "Energie Cottbus"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 42,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ger_fce_ryan_malone",
+          "name": "Ryan Malone",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "US",
+          "age": 34,
+          "value": 0.5,
+          "prevClub": "FC Ingolstadt 04",
+          "career": [
+            "Hansa Rostock",
+            "FC Ingolstadt 04",
+            "Energie Cottbus"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 42,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ger_fce_rorig",
+          "name": "Henry Rorig",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [],
+          "nation": "DE",
+          "age": 26,
+          "value": 0.8,
+          "prevClub": "VfL Osnabrück",
+          "career": [
+            "1. FC Magdeburg",
+            "VfL Osnabrück",
+            "Energie Cottbus"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 55,
+            "PAS": 68,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ger_fce_pelivan",
+          "name": "Dominik Pelivan",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "DE",
+          "age": 30,
+          "value": 0.6,
+          "prevClub": "Chemnitzer FC",
+          "career": [
+            "Chemnitzer FC",
+            "Energie Cottbus"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 61,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 71,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_SGF",
+      "name": "SpVgg Greuther Fürth",
+      "short": "SGF",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#008D36",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 8.0,
+      "budget": 8.0,
+      "players": [
+        {
+          "id": "ger_sgf_siebatcheu",
+          "name": "Jordan Siebatcheu",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "US",
+          "age": 30,
+          "value": 2.4,
+          "prevClub": "Stade de Reims",
+          "career": [
+            "1. FC Union Berlin",
+            "Borussia Mönchengladbach",
+            "Stade de Reims",
+            "SpVgg Greuther Fürth"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 77,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 37,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_sgf_appelkamp",
+          "name": "Shinta Appelkamp",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 26,
+          "value": 2.2,
+          "prevClub": "Fortuna Düsseldorf",
+          "career": [
+            "Fortuna Düsseldorf",
+            "SpVgg Greuther Fürth"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 71,
+            "PAS": 75,
+            "DRI": 77,
+            "DEF": 48,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "ger_sgf_heuer",
+          "name": "Jannis Heuer",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 27,
+          "value": 1.6,
+          "prevClub": "1. FC Kaiserslautern",
+          "career": [
+            "SC Paderborn 07",
+            "1. FC Kaiserslautern",
+            "SpVgg Greuther Fürth"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_sgf_blank",
+          "name": "Hendry Blank",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 22,
+          "value": 1.9,
+          "prevClub": "RB Salzburg",
+          "career": [
+            "Borussia Dortmund II",
+            "RB Salzburg",
+            "SpVgg Greuther Fürth"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_sgf_luca_itter",
+          "name": "Luca Itter",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "DE",
+          "age": 27,
+          "value": 1.6,
+          "prevClub": "SC Freiburg",
+          "career": [
+            "VfL Wolfsburg",
+            "SC Freiburg",
+            "SpVgg Greuther Fürth"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_sgf_paul_will",
+          "name": "Paul Will",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 27,
+          "value": 1.6,
+          "prevClub": "SV Darmstadt 98",
+          "career": [
+            "Dynamo Dresden",
+            "SV Darmstadt 98",
+            "SpVgg Greuther Fürth"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 63,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_sgf_pohlmann",
+          "name": "Ole Pohlmann",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DE",
+          "age": 25,
+          "value": 1.6,
+          "prevClub": "Rio Ave",
+          "career": [
+            "Borussia Dortmund II",
+            "Rio Ave",
+            "SpVgg Greuther Fürth"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 68,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 66,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_sgf_felix_klaus",
+          "name": "Felix Klaus",
+          "ovr": 73,
+          "pos": "RM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "DE",
+          "age": 34,
+          "value": 0.5,
+          "prevClub": "Fortuna Düsseldorf",
+          "career": [
+            "VfL Wolfsburg",
+            "Fortuna Düsseldorf",
+            "SpVgg Greuther Fürth"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 75,
+            "DEF": 41,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "ger_sgf_srbeny",
+          "name": "Dennis Srbeny",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DE",
+          "age": 32,
+          "value": 0.7,
+          "prevClub": "SC Paderborn 07",
+          "career": [
+            "Norwich City",
+            "SC Paderborn 07",
+            "SpVgg Greuther Fürth"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 36,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_sgf_dehm",
+          "name": "Jannik Dehm",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "DE",
+          "age": 30,
+          "value": 0.8,
+          "prevClub": "Hannover 96",
+          "career": [
+            "Holstein Kiel",
+            "Hannover 96",
+            "SpVgg Greuther Fürth"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ger_sgf_banse",
+          "name": "Sacha Bansé",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BF",
+          "age": 25,
+          "value": 1.1,
+          "prevClub": "Standard Liège",
+          "career": [
+            "Valenciennes",
+            "Standard Liège",
+            "SpVgg Greuther Fürth"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 62,
+            "PAS": 71,
+            "DRI": 69,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_sgf_ortag",
+          "name": "Christian Ortag",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 31,
+          "value": 0.5,
+          "prevClub": "SSV Ulm 1846",
+          "career": [
+            "Stuttgarter Kickers",
+            "SSV Ulm 1846",
+            "SpVgg Greuther Fürth"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 65,
+            "DRI": 61,
+            "DEF": 45,
+            "PHY": 67
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_OSN",
+      "name": "VfL Osnabrück",
+      "short": "OSN",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#5B2C83",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 5.0,
+      "budget": 6.0,
+      "players": [
+        {
+          "id": "ger_osn_kyereh",
+          "name": "Daniel-Kofi Kyereh",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "ST",
+            "LW"
+          ],
+          "nation": "GH",
+          "age": 30,
+          "value": 2.4,
+          "prevClub": "SC Freiburg",
+          "career": [
+            "FC St. Pauli",
+            "SC Freiburg",
+            "VfL Osnabrück"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 76,
+            "DRI": 78,
+            "DEF": 49,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ger_osn_flach",
+          "name": "Leon Flach",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM",
+            "LB"
+          ],
+          "nation": "US",
+          "age": 25,
+          "value": 1.6,
+          "prevClub": "Jagiellonia Białystok",
+          "career": [
+            "FC St. Pauli",
+            "Philadelphia Union",
+            "Jagiellonia Białystok",
+            "VfL Osnabrück"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 63,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_osn_krumrey",
+          "name": "Jonas Krumrey",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 23,
+          "value": 1.3,
+          "prevClub": "RB Salzburg",
+          "career": [
+            "Lyngby BK",
+            "RB Salzburg",
+            "VfL Osnabrück"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 66,
+            "DRI": 62,
+            "DEF": 45,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ger_osn_jannik_mueller",
+          "name": "Jannik Müller",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 32,
+          "value": 0.5,
+          "prevClub": "SV Darmstadt 98",
+          "career": [
+            "DAC Dunajská Streda",
+            "SV Darmstadt 98",
+            "VfL Osnabrück"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 42,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_osn_faber",
+          "name": "Konrad Faber",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "DE",
+          "age": 29,
+          "value": 0.8,
+          "prevClub": "FC St. Gallen",
+          "career": [
+            "Jahn Regensburg",
+            "FC St. Gallen",
+            "VfL Osnabrück"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ger_osn_jonathan_gomez",
+          "name": "Jonathan Gómez",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [],
+          "nation": "MX",
+          "age": 23,
+          "value": 1.3,
+          "prevClub": "PAOK",
+          "career": [
+            "Real Sociedad B",
+            "CD Mirandés",
+            "PAOK",
+            "VfL Osnabrück"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ger_osn_meissner",
+          "name": "Robin Meißner",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "DE",
+          "age": 27,
+          "value": 1.1,
+          "prevClub": "Dynamo Dresden",
+          "career": [
+            "Hamburger SV",
+            "Dynamo Dresden",
+            "VfL Osnabrück"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 64,
+            "DRI": 70,
+            "DEF": 36,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ger_osn_wiemann",
+          "name": "Niklas Wiemann",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 27,
+          "value": 0.8,
+          "prevClub": "SV Rödinghausen",
+          "career": [
+            "SV Rödinghausen",
+            "VfL Osnabrück"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 42,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ger_osn_abu_hanna",
+          "name": "Joel Abu Hanna",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "IL",
+          "age": 28,
+          "value": 0.6,
+          "prevClub": "Levadiakos",
+          "career": [
+            "1. FC Magdeburg",
+            "Legia Warszawa",
+            "Levadiakos",
+            "VfL Osnabrück"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 42,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ger_osn_jacobsen",
+          "name": "Bjarke Jacobsen",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DK",
+          "age": 33,
+          "value": 0.5,
+          "prevClub": "SV Wehen Wiesbaden",
+          "career": [
+            "AC Horsens",
+            "SV Wehen Wiesbaden",
+            "VfL Osnabrück"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 61,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ger_osn_kopacz",
+          "name": "David Kopacz",
+          "ovr": 71,
+          "pos": "RM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "PL",
+          "age": 27,
+          "value": 0.8,
+          "prevClub": "FC Ingolstadt 04",
+          "career": [
+            "Würzburger Kickers",
+            "FC Ingolstadt 04",
+            "VfL Osnabrück"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 68,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "ger_osn_raimund",
+          "name": "Luca Raimund",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "DE",
+          "age": 21,
+          "value": 1.1,
+          "prevClub": "VfB Stuttgart II",
+          "career": [
+            "VfB Stuttgart II",
+            "VfL Osnabrück"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 68,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 61
+          }
+        }
+      ]
+    },
+    {
+      "code": "GER_KSC",
+      "name": "Karlsruher SC",
+      "short": "KSC",
+      "league": "GER_2",
+      "country": "GER",
+      "primary": "#003D7C",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 8.0,
+      "budget": 9.0,
+      "players": [
+        {
+          "id": "ger_ksc_wanitzek",
+          "name": "Marvin Wanitzek",
+          "ovr": 77,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 33,
+          "value": 2.5,
+          "prevClub": "VfB Stuttgart II",
+          "career": [
+            "VfB Stuttgart II",
+            "Karlsruher SC"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 74,
+            "PAS": 78,
+            "DRI": 80,
+            "DEF": 51,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ger_ksc_bernat",
+          "name": "Hans Christian Bernat",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DK",
+          "age": 26,
+          "value": 2.2,
+          "prevClub": "Botev Plovdiv",
+          "career": [
+            "Odense BK",
+            "Botev Plovdiv",
+            "Karlsruher SC"
+          ],
+          "stats": {
+            "PAC": 42,
+            "SHO": 35,
+            "PAS": 68,
+            "DRI": 64,
+            "DEF": 45,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ger_ksc_franke",
+          "name": "Marcel Franke",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 33,
+          "value": 1.0,
+          "prevClub": "Hannover 96",
+          "career": [
+            "SV Darmstadt 98",
+            "Hannover 96",
+            "Karlsruher SC"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ger_ksc_kobald",
+          "name": "Christoph Kobald",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "Wiener Neustadt",
+          "career": [
+            "Wiener Neustadt",
+            "Karlsruher SC"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_ksc_beifus",
+          "name": "Marcel Beifus",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "FC St. Pauli",
+          "career": [
+            "VfL Wolfsburg Youth",
+            "FC St. Pauli",
+            "Karlsruher SC"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 43,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ger_ksc_seb_jung",
+          "name": "Sebastian Jung",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "DE",
+          "age": 36,
+          "value": 0.5,
+          "prevClub": "Hannover 96",
+          "career": [
+            "VfL Wolfsburg",
+            "Hannover 96",
+            "Karlsruher SC"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 70,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_ksc_egloff",
+          "name": "Lilian Egloff",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "VfB Stuttgart",
+          "career": [
+            "VfB Stuttgart",
+            "Karlsruher SC"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 74,
+            "DRI": 76,
+            "DEF": 47,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "ger_ksc_fukuda",
+          "name": "Shio Fukuda",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "JP",
+          "age": 22,
+          "value": 1.9,
+          "prevClub": "Borussia Mönchengladbach",
+          "career": [
+            "Borussia Mönchengladbach",
+            "Karlsruher SC"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 36,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_ksc_kwon",
+          "name": "Kwon Hyeok-kyu",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "KR",
+          "age": 25,
+          "value": 1.1,
+          "prevClub": "Celtic",
+          "career": [
+            "Busan IPark",
+            "Hibernian",
+            "Celtic",
+            "Karlsruher SC"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 62,
+            "PAS": 71,
+            "DRI": 69,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_ksc_vaananen",
+          "name": "Santeri Väänänen",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FI",
+          "age": 24,
+          "value": 1.3,
+          "prevClub": "Rosenborg BK",
+          "career": [
+            "HJK Helsinki",
+            "Rosenborg BK",
+            "Karlsruher SC"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 62,
+            "PAS": 71,
+            "DRI": 69,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ger_ksc_civeja",
+          "name": "Tim Civeja",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "AL",
+          "age": 24,
+          "value": 1.3,
+          "prevClub": "1. FC Saarbrücken",
+          "career": [
+            "FC Augsburg",
+            "1. FC Saarbrücken",
+            "Karlsruher SC"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 67,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ger_ksc_deniz_ofli",
+          "name": "Deniz Ofli",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "TR",
+          "age": 19,
+          "value": 1.1,
+          "prevClub": "FC Bayern München II",
+          "career": [
+            "FC Bayern München II",
+            "Karlsruher SC"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 55,
+            "PAS": 68,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 67
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6571 @@
+{
+  "league": {
+    "id": "ITA_2",
+    "name": "Serie B",
+    "country": "ITA",
+    "tier": 2,
+    "uefaSpots": {
+      "ucl": 0,
+      "uel": 0,
+      "uecl": 0
+    }
+  },
+  "clubs": [
+    {
+      "code": "ITA_PAL",
+      "name": "Palermo",
+      "short": "PAL",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#F49AC1",
+      "secondary": "#000000",
+      "uefaCoeff": 0.0,
+      "budget": 18.0,
+      "players": [
+        {
+          "id": "ita_pal_mattia_perin",
+          "name": "Mattia Perin",
+          "ovr": 78,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 34,
+          "value": 2.1,
+          "prevClub": "Juventus",
+          "career": [
+            "Genoa",
+            "Juventus",
+            "Palermo"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 70,
+            "DRI": 79,
+            "DEF": 46,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "ita_pal_joel_pohjanpalo",
+          "name": "Joel Pohjanpalo",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FI",
+          "age": 32,
+          "value": 2.7,
+          "prevClub": "Venezia",
+          "career": [
+            "Bayer Leverkusen",
+            "Venezia",
+            "Palermo"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 78,
+            "PAS": 65,
+            "DRI": 74,
+            "DEF": 34,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ita_pal_gabriel_strefezza",
+          "name": "Gabriel Strefezza",
+          "ovr": 76,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "BR",
+          "age": 29,
+          "value": 3.9,
+          "prevClub": "Como",
+          "career": [
+            "SPAL",
+            "Lecce",
+            "Como",
+            "Palermo"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 74,
+            "PAS": 73,
+            "DRI": 80,
+            "DEF": 41,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ita_pal_antonio_palumbo",
+          "name": "Antonio Palumbo",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "IT",
+          "age": 30,
+          "value": 2.3,
+          "prevClub": "Modena",
+          "career": [
+            "Ternana",
+            "Modena",
+            "Palermo"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_pal_filippo_ranocchia",
+          "name": "Filippo Ranocchia",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "IT",
+          "age": 25,
+          "value": 2.8,
+          "prevClub": "Juventus",
+          "career": [
+            "Juventus",
+            "Empoli",
+            "Palermo"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_pal_hernani",
+          "name": "Hernani",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BR",
+          "age": 32,
+          "value": 1.6,
+          "prevClub": "Parma",
+          "career": [
+            "Zenit",
+            "Parma",
+            "Palermo"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 60,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ita_pal_mattia_bani",
+          "name": "Mattia Bani",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 33,
+          "value": 1.6,
+          "prevClub": "Genoa",
+          "career": [
+            "Bologna",
+            "Genoa",
+            "Palermo"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 42,
+            "PAS": 58,
+            "DRI": 59,
+            "DEF": 76,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ita_pal_tommaso_augello",
+          "name": "Tommaso Augello",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [],
+          "nation": "IT",
+          "age": 32,
+          "value": 1.6,
+          "prevClub": "Cagliari",
+          "career": [
+            "Sampdoria",
+            "Cagliari",
+            "Palermo"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 56,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_pal_pietro_ceccaroni",
+          "name": "Pietro Ceccaroni",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 30,
+          "value": 1.7,
+          "prevClub": "Venezia",
+          "career": [
+            "Venezia",
+            "Lecce",
+            "Palermo"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 41,
+            "PAS": 57,
+            "DRI": 58,
+            "DEF": 75,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ita_pal_niccolo_pierozzi",
+          "name": "Niccolò Pierozzi",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "IT",
+          "age": 25,
+          "value": 1.5,
+          "prevClub": "Fiorentina",
+          "career": [
+            "Fiorentina",
+            "Salernitana",
+            "Palermo"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_pal_jacopo_segre",
+          "name": "Jacopo Segre",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IT",
+          "age": 29,
+          "value": 1.7,
+          "prevClub": "Torino",
+          "career": [
+            "Torino",
+            "Perugia",
+            "Palermo"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 65,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_pal_dennis_johnsen",
+          "name": "Dennis Johnsen",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "NO",
+          "age": 28,
+          "value": 2.1,
+          "prevClub": "Cremonese",
+          "career": [
+            "Venezia",
+            "Cremonese",
+            "Palermo"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 71,
+            "PAS": 70,
+            "DRI": 77,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "ita_pal_jesse_joronen",
+          "name": "Jesse Joronen",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "FI",
+          "age": 33,
+          "value": 0.8,
+          "prevClub": "Venezia",
+          "career": [
+            "Brescia",
+            "Venezia",
+            "Palermo"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 69,
+            "PAS": 64,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_CRE",
+      "name": "Cremonese",
+      "short": "CRE",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#A6192E",
+      "secondary": "#8A8D8F",
+      "uefaCoeff": 0.0,
+      "budget": 15.0,
+      "players": [
+        {
+          "id": "ita_cre_federico_baschirotto",
+          "name": "Federico Baschirotto",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "IT",
+          "age": 30,
+          "value": 3.9,
+          "prevClub": "Lecce",
+          "career": [
+            "Ascoli",
+            "Lecce",
+            "Cremonese"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 44,
+            "PAS": 60,
+            "DRI": 61,
+            "DEF": 78,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "ita_cre_sebastiano_luperto",
+          "name": "Sebastiano Luperto",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 30,
+          "value": 3.9,
+          "prevClub": "Cagliari",
+          "career": [
+            "Napoli",
+            "Empoli",
+            "Cagliari",
+            "Cremonese"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 44,
+            "PAS": 60,
+            "DRI": 61,
+            "DEF": 78,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "ita_cre_jari_vandeputte",
+          "name": "Jari Vandeputte",
+          "ovr": 75,
+          "pos": "LM",
+          "alt": [
+            "CAM",
+            "LW"
+          ],
+          "nation": "BE",
+          "age": 30,
+          "value": 3.0,
+          "prevClub": "Catanzaro",
+          "career": [
+            "Vicenza",
+            "Catanzaro",
+            "Cremonese"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 69,
+            "PAS": 73,
+            "DRI": 77,
+            "DEF": 57,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_cre_federico_bonazzoli",
+          "name": "Federico Bonazzoli",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 29,
+          "value": 2.3,
+          "prevClub": "Salernitana",
+          "career": [
+            "Sampdoria",
+            "Salernitana",
+            "Cremonese"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 76,
+            "PAS": 63,
+            "DRI": 72,
+            "DEF": 32,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_cre_morten_thorsby",
+          "name": "Morten Thorsby",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "NO",
+          "age": 30,
+          "value": 2.3,
+          "prevClub": "Genoa",
+          "career": [
+            "Sampdoria",
+            "Union Berlin",
+            "Genoa",
+            "Cremonese"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_cre_giuseppe_pezzella",
+          "name": "Giuseppe Pezzella",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "IT",
+          "age": 29,
+          "value": 1.7,
+          "prevClub": "Empoli",
+          "career": [
+            "Parma",
+            "Empoli",
+            "Cremonese"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_cre_andrea_fulignati",
+          "name": "Andrea Fulignati",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 32,
+          "value": 1.2,
+          "prevClub": "Catanzaro",
+          "career": [
+            "Perugia",
+            "Catanzaro",
+            "Cremonese"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 70,
+            "PAS": 65,
+            "DRI": 74,
+            "DEF": 41,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_cre_michele_collocolo",
+          "name": "Michele Collocolo",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IT",
+          "age": 27,
+          "value": 2.1,
+          "prevClub": "Ascoli",
+          "career": [
+            "Cesena",
+            "Ascoli",
+            "Cremonese"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 65,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_cre_tommaso_barbieri",
+          "name": "Tommaso Barbieri",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "IT",
+          "age": 24,
+          "value": 1.7,
+          "prevClub": "Juventus",
+          "career": [
+            "Juventus",
+            "Pisa",
+            "Cremonese"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_cre_matteo_bianchetti",
+          "name": "Matteo Bianchetti",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 33,
+          "value": 0.8,
+          "prevClub": "Hellas Verona",
+          "career": [
+            "Hellas Verona",
+            "Cremonese"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 40,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 74,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_cre_salvatore_elia",
+          "name": "Salvatore Elia",
+          "ovr": 72,
+          "pos": "RM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "IT",
+          "age": 27,
+          "value": 1.5,
+          "prevClub": "Spezia",
+          "career": [
+            "Atalanta",
+            "Spezia",
+            "Cremonese"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 66,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 54,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "ita_cre_manuel_de_luca",
+          "name": "Manuel De Luca",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 28,
+          "value": 1.5,
+          "prevClub": "Sampdoria",
+          "career": [
+            "Perugia",
+            "Sampdoria",
+            "Cremonese"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 61,
+            "DRI": 70,
+            "DEF": 30,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_cre_marco_nasti",
+          "name": "Marco Nasti",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 23,
+          "value": 1.3,
+          "prevClub": "AC Milan",
+          "career": [
+            "AC Milan",
+            "Bari",
+            "Cremonese"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 29,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_VER",
+      "name": "Hellas Verona",
+      "short": "VER",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#003399",
+      "secondary": "#FFCC00",
+      "uefaCoeff": 0.0,
+      "budget": 15.0,
+      "players": [
+        {
+          "id": "ita_ver_tomas_suslov",
+          "name": "Tomáš Suslov",
+          "ovr": 77,
+          "pos": "CAM",
+          "alt": [
+            "RW",
+            "CM"
+          ],
+          "nation": "SK",
+          "age": 24,
+          "value": 7.3,
+          "prevClub": "FC Groningen",
+          "career": [
+            "FC Groningen",
+            "Hellas Verona"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 74,
+            "PAS": 79,
+            "DRI": 80,
+            "DEF": 52,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ita_ver_suat_serdar",
+          "name": "Suat Serdar",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "DE",
+          "age": 29,
+          "value": 3.9,
+          "prevClub": "Hertha BSC",
+          "career": [
+            "Schalke 04",
+            "Hertha BSC",
+            "Hellas Verona"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 69,
+            "PAS": 77,
+            "DRI": 76,
+            "DEF": 68,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_ver_abdou_harroui",
+          "name": "Abdou Harroui",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "MA",
+          "age": 28,
+          "value": 2.8,
+          "prevClub": "Frosinone",
+          "career": [
+            "Sassuolo",
+            "Frosinone",
+            "Hellas Verona"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 71,
+            "PAS": 76,
+            "DRI": 77,
+            "DEF": 49,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "ita_ver_domagoj_bradaric",
+          "name": "Domagoj Bradarić",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [],
+          "nation": "HR",
+          "age": 27,
+          "value": 2.8,
+          "prevClub": "Salernitana",
+          "career": [
+            "Lille",
+            "Salernitana",
+            "Hellas Verona"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 56,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_ver_gabriele_zappa",
+          "name": "Gabriele Zappa",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [],
+          "nation": "IT",
+          "age": 26,
+          "value": 2.8,
+          "prevClub": "Cagliari",
+          "career": [
+            "Pescara",
+            "Cagliari",
+            "Hellas Verona"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 56,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_ver_pawel_dawidowicz",
+          "name": "Paweł Dawidowicz",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PL",
+          "age": 31,
+          "value": 1.6,
+          "prevClub": "Benfica",
+          "career": [
+            "Palermo",
+            "Hellas Verona"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 42,
+            "PAS": 58,
+            "DRI": 59,
+            "DEF": 76,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ita_ver_amin_sarr",
+          "name": "Amin Sarr",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SE",
+          "age": 25,
+          "value": 2.1,
+          "prevClub": "Lyon",
+          "career": [
+            "Heerenveen",
+            "Lyon",
+            "Hellas Verona"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 62,
+            "DRI": 71,
+            "DEF": 31,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_ver_samuele_mulattieri",
+          "name": "Samuele Mulattieri",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 26,
+          "value": 2.1,
+          "prevClub": "Sassuolo",
+          "career": [
+            "Inter Milan",
+            "Frosinone",
+            "Sassuolo",
+            "Hellas Verona"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 62,
+            "DRI": 71,
+            "DEF": 31,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_ver_grigoris_kastanos",
+          "name": "Grigoris Kastanos",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "GR",
+          "age": 28,
+          "value": 2.1,
+          "prevClub": "Salernitana",
+          "career": [
+            "Juventus",
+            "Salernitana",
+            "Hellas Verona"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 48,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "ita_ver_martin_frese",
+          "name": "Martin Frese",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "DK",
+          "age": 28,
+          "value": 2.1,
+          "prevClub": "FC Nordsjælland",
+          "career": [
+            "FC Nordsjælland",
+            "Hellas Verona"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_ver_tobias_slotsager",
+          "name": "Tobias Slotsager",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DK",
+          "age": 20,
+          "value": 2.0,
+          "prevClub": "OB",
+          "career": [
+            "OB",
+            "Hellas Verona"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 40,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 74,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_ver_daniel_mosquera",
+          "name": "Daniel Mosquera",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CO",
+          "age": 27,
+          "value": 1.5,
+          "prevClub": "América de Cali",
+          "career": [
+            "Bucaramanga",
+            "Hellas Verona"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 61,
+            "DRI": 70,
+            "DEF": 30,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_ver_nicola_leali",
+          "name": "Nicola Leali",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 33,
+          "value": 0.8,
+          "prevClub": "Genoa",
+          "career": [
+            "Ascoli",
+            "Genoa",
+            "Hellas Verona"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 69,
+            "PAS": 64,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_PIS",
+      "name": "Pisa",
+      "short": "PIS",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#00338D",
+      "secondary": "#000000",
+      "uefaCoeff": 0.0,
+      "budget": 13.0,
+      "players": [
+        {
+          "id": "ita_pis_matteo_tramoni",
+          "name": "Matteo Tramoni",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "FR",
+          "age": 26,
+          "value": 3.8,
+          "prevClub": "Cagliari",
+          "career": [
+            "Cagliari",
+            "Brescia",
+            "Pisa"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 77,
+            "DRI": 78,
+            "DEF": 50,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "ita_pis_simone_scuffet",
+          "name": "Simone Scuffet",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 30,
+          "value": 2.3,
+          "prevClub": "Cagliari",
+          "career": [
+            "Udinese",
+            "CFR Cluj",
+            "Cagliari",
+            "Pisa"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 71,
+            "PAS": 66,
+            "DRI": 75,
+            "DEF": 42,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_pis_felipe_loyola",
+          "name": "Felipe Loyola",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "RB",
+            "CDM"
+          ],
+          "nation": "CL",
+          "age": 26,
+          "value": 2.8,
+          "prevClub": "Independiente",
+          "career": [
+            "Huachipato",
+            "Independiente",
+            "Pisa"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_pis_simone_canestrelli",
+          "name": "Simone Canestrelli",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 26,
+          "value": 2.1,
+          "prevClub": "Empoli",
+          "career": [
+            "Empoli",
+            "Crotone",
+            "Pisa"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 41,
+            "PAS": 57,
+            "DRI": 58,
+            "DEF": 75,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ita_pis_mehdi_leris",
+          "name": "Mehdi Léris",
+          "ovr": 73,
+          "pos": "RM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "DZ",
+          "age": 28,
+          "value": 2.1,
+          "prevClub": "Stoke City",
+          "career": [
+            "Sampdoria",
+            "Stoke City",
+            "Pisa"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 67,
+            "PAS": 71,
+            "DRI": 75,
+            "DEF": 55,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "ita_pis_stefano_moreo",
+          "name": "Stefano Moreo",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "IT",
+          "age": 33,
+          "value": 0.8,
+          "prevClub": "Brescia",
+          "career": [
+            "Empoli",
+            "Brescia",
+            "Pisa"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 61,
+            "DRI": 70,
+            "DEF": 30,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_pis_samuele_angori",
+          "name": "Samuele Angori",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [],
+          "nation": "IT",
+          "age": 23,
+          "value": 1.7,
+          "prevClub": "Empoli",
+          "career": [
+            "Perugia",
+            "Empoli",
+            "Pisa"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_pis_tomas_esteves",
+          "name": "Tomás Esteves",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "PT",
+          "age": 24,
+          "value": 1.7,
+          "prevClub": "FC Porto",
+          "career": [
+            "FC Porto",
+            "Reading",
+            "Pisa"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_pis_gabriele_piccinini",
+          "name": "Gabriele Piccinini",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IT",
+          "age": 25,
+          "value": 1.5,
+          "prevClub": "Fiorenzuola",
+          "career": [
+            "Fiorenzuola",
+            "Pisa"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 64,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ita_pis_antonio_caracciolo",
+          "name": "Antonio Caracciolo",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 36,
+          "value": 0.3,
+          "prevClub": "Cremonese",
+          "career": [
+            "Hellas Verona",
+            "Cremonese",
+            "Pisa"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 39,
+            "PAS": 55,
+            "DRI": 56,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_pis_i_sak_vural",
+          "name": "İsak Vural",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "TR",
+          "age": 20,
+          "value": 1.5,
+          "prevClub": "Frosinone",
+          "career": [
+            "Hammarby",
+            "Frosinone",
+            "Pisa"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 46,
+            "PHY": 59
+          }
+        },
+        {
+          "id": "ita_pis_andrea_petagna",
+          "name": "Andrea Petagna",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 31,
+          "value": 0.8,
+          "prevClub": "Monza",
+          "career": [
+            "SPAL",
+            "Napoli",
+            "Monza",
+            "Pisa"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 61,
+            "DRI": 70,
+            "DEF": 30,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_pis_rosen_bozhinov",
+          "name": "Rosen Bozhinov",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BG",
+          "age": 21,
+          "value": 1.2,
+          "prevClub": "Royal Antwerp",
+          "career": [
+            "CSKA 1948",
+            "Royal Antwerp",
+            "Pisa"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 38,
+            "PAS": 54,
+            "DRI": 55,
+            "DEF": 72,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_SAM",
+      "name": "Sampdoria",
+      "short": "SAM",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#0053A0",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 0.0,
+      "budget": 14.0,
+      "players": [
+        {
+          "id": "ita_sam_gennaro_tutino",
+          "name": "Gennaro Tutino",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "IT",
+          "age": 30,
+          "value": 3.0,
+          "prevClub": "Cosenza",
+          "career": [
+            "Napoli",
+            "Parma",
+            "Cosenza",
+            "Sampdoria"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 77,
+            "PAS": 64,
+            "DRI": 73,
+            "DEF": 33,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_sam_salvatore_esposito",
+          "name": "Salvatore Esposito",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "IT",
+          "age": 26,
+          "value": 3.8,
+          "prevClub": "Spezia",
+          "career": [
+            "SPAL",
+            "Spezia",
+            "Sampdoria"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 61,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ita_sam_lorenzo_insigne",
+          "name": "Lorenzo Insigne",
+          "ovr": 75,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "IT",
+          "age": 35,
+          "value": 0.9,
+          "prevClub": "Toronto FC",
+          "career": [
+            "Napoli",
+            "Toronto FC",
+            "Sampdoria"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 73,
+            "PAS": 72,
+            "DRI": 79,
+            "DEF": 40,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "ita_sam_yari_verschaeren",
+          "name": "Yari Verschaeren",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BE",
+          "age": 25,
+          "value": 2.8,
+          "prevClub": "Anderlecht",
+          "career": [
+            "Anderlecht",
+            "Sampdoria"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 71,
+            "PAS": 76,
+            "DRI": 77,
+            "DEF": 49,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "ita_sam_antoine_makoumbou",
+          "name": "Antoine Makoumbou",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 28,
+          "value": 2.8,
+          "prevClub": "Cagliari",
+          "career": [
+            "Maribor",
+            "Cagliari",
+            "Sampdoria"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 60,
+            "PAS": 72,
+            "DRI": 70,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ita_sam_mattia_viti",
+          "name": "Mattia Viti",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 24,
+          "value": 3.3,
+          "prevClub": "Nice",
+          "career": [
+            "Empoli",
+            "Nice",
+            "Sampdoria"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 42,
+            "PAS": 58,
+            "DRI": 59,
+            "DEF": 76,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "ita_sam_kevin_mbabu",
+          "name": "Kevin Mbabu",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "CH",
+          "age": 31,
+          "value": 1.2,
+          "prevClub": "Midtjylland",
+          "career": [
+            "VfL Wolfsburg",
+            "Fulham",
+            "Midtjylland",
+            "Sampdoria"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_sam_bjorn_meijer",
+          "name": "Bjorn Meijer",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "NL",
+          "age": 23,
+          "value": 2.4,
+          "prevClub": "Club Brugge",
+          "career": [
+            "FC Groningen",
+            "Club Brugge",
+            "Sampdoria"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_sam_liam_henderson",
+          "name": "Liam Henderson",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "SCO",
+          "age": 30,
+          "value": 1.2,
+          "prevClub": "Empoli",
+          "career": [
+            "Bari",
+            "Empoli",
+            "Sampdoria"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 64,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ita_sam_alessandro_bellemo",
+          "name": "Alessandro Bellemo",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "IT",
+          "age": 31,
+          "value": 0.8,
+          "prevClub": "Como",
+          "career": [
+            "SPAL",
+            "Como",
+            "Sampdoria"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_sam_peter_vindahl",
+          "name": "Peter Vindahl",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DK",
+          "age": 28,
+          "value": 2.1,
+          "prevClub": "Sparta Prague",
+          "career": [
+            "AZ Alkmaar",
+            "Sparta Prague",
+            "Sampdoria"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 70,
+            "PAS": 65,
+            "DRI": 74,
+            "DEF": 41,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_sam_stefan_gartenmann",
+          "name": "Stefan Gartenmann",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CH",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "Ferencváros",
+          "career": [
+            "Midtjylland",
+            "Ferencváros",
+            "Sampdoria"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 40,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 74,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_sam_tobias_lauritsen",
+          "name": "Tobias Lauritsen",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "NO",
+          "age": 29,
+          "value": 1.7,
+          "prevClub": "Sparta Rotterdam",
+          "career": [
+            "Odds BK",
+            "Sparta Rotterdam",
+            "Sampdoria"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 62,
+            "DRI": 71,
+            "DEF": 31,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_EMP",
+      "name": "Empoli",
+      "short": "EMP",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#00579C",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 0.0,
+      "budget": 12.0,
+      "players": [
+        {
+          "id": "ita_emp_stiven_shpendi",
+          "name": "Stiven Shpendi",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AL",
+          "age": 23,
+          "value": 2.4,
+          "prevClub": "Cesena",
+          "career": [
+            "Cesena",
+            "Empoli"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 75,
+            "PAS": 62,
+            "DRI": 71,
+            "DEF": 31,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_emp_gerard_yepes",
+          "name": "Gerard Yepes",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ES",
+          "age": 24,
+          "value": 2.4,
+          "prevClub": "Sampdoria",
+          "career": [
+            "Sampdoria",
+            "Empoli"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 59,
+            "PAS": 71,
+            "DRI": 69,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_emp_filippo_bandinelli",
+          "name": "Filippo Bandinelli",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IT",
+          "age": 31,
+          "value": 1.2,
+          "prevClub": "Spezia",
+          "career": [
+            "Empoli",
+            "Spezia",
+            "Empoli"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 65,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_emp_duccio_degli_innocenti",
+          "name": "Duccio Degli Innocenti",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "IT",
+          "age": 23,
+          "value": 1.7,
+          "prevClub": "Spezia",
+          "career": [
+            "Empoli",
+            "Lecco",
+            "Spezia",
+            "Empoli"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 64,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ita_emp_simone_romagnoli",
+          "name": "Simone Romagnoli",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 36,
+          "value": 0.4,
+          "prevClub": "Sampdoria",
+          "career": [
+            "Empoli",
+            "Frosinone",
+            "Sampdoria",
+            "Empoli"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 40,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 74,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_emp_marco_curto",
+          "name": "Marco Curto",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 27,
+          "value": 1.1,
+          "prevClub": "Como",
+          "career": [
+            "Südtirol",
+            "Como",
+            "Empoli"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 39,
+            "PAS": 55,
+            "DRI": 56,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_emp_niccolo_corrado",
+          "name": "Niccolò Corrado",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "IT",
+          "age": 26,
+          "value": 1.1,
+          "prevClub": "Brescia",
+          "career": [
+            "Inter Milan",
+            "Ternana",
+            "Brescia",
+            "Empoli"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ita_emp_joseph_ceesay",
+          "name": "Joseph Ceesay",
+          "ovr": 71,
+          "pos": "RM",
+          "alt": [
+            "RB"
+          ],
+          "nation": "SE",
+          "age": 28,
+          "value": 1.1,
+          "prevClub": "Malmö FF",
+          "career": [
+            "Malmö FF",
+            "Cesena",
+            "Empoli"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 65,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 53,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "ita_emp_luca_magnino",
+          "name": "Luca Magnino",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "IT",
+          "age": 29,
+          "value": 0.9,
+          "prevClub": "Modena",
+          "career": [
+            "Pordenone",
+            "Modena",
+            "Empoli"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 57,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_emp_filippo_distefano",
+          "name": "Filippo Distefano",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "IT",
+          "age": 23,
+          "value": 1.3,
+          "prevClub": "Fiorentina",
+          "career": [
+            "Fiorentina",
+            "Frosinone",
+            "Empoli"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 29,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_emp_samuele_perisan",
+          "name": "Samuele Perisan",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 29,
+          "value": 0.9,
+          "prevClub": "Pordenone",
+          "career": [
+            "Udinese",
+            "Pordenone",
+            "Empoli"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 68,
+            "PAS": 63,
+            "DRI": 72,
+            "DEF": 39,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_emp_cristian_cauz",
+          "name": "Cristian Cauz",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "IT",
+          "age": 30,
+          "value": 0.7,
+          "prevClub": "Modena",
+          "career": [
+            "Reggiana",
+            "Modena",
+            "Empoli"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 38,
+            "PAS": 54,
+            "DRI": 55,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_emp_edoardo_saporiti",
+          "name": "Edoardo Saporiti",
+          "ovr": 70,
+          "pos": "CAM",
+          "alt": [],
+          "nation": "IT",
+          "age": 25,
+          "value": 0.9,
+          "prevClub": "Lucchese",
+          "career": [
+            "Modena",
+            "Lucchese",
+            "Empoli"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 45,
+            "PHY": 58
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_CAT",
+      "name": "Catanzaro",
+      "short": "CAT",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#D40000",
+      "secondary": "#FFD700",
+      "uefaCoeff": 0.0,
+      "budget": 11.0,
+      "players": [
+        {
+          "id": "ita_cat_pietro_iemmello",
+          "name": "Pietro Iemmello",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 34,
+          "value": 0.9,
+          "prevClub": "Frosinone",
+          "career": [
+            "Foggia",
+            "Benevento",
+            "Frosinone",
+            "Catanzaro"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 77,
+            "PAS": 64,
+            "DRI": 73,
+            "DEF": 33,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_cat_simone_pafundi",
+          "name": "Simone Pafundi",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "IT",
+          "age": 20,
+          "value": 3.8,
+          "prevClub": "Udinese",
+          "career": [
+            "Udinese",
+            "Lausanne-Sport",
+            "Catanzaro"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 71,
+            "PAS": 76,
+            "DRI": 77,
+            "DEF": 49,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "ita_cat_jacopo_petriccione",
+          "name": "Jacopo Petriccione",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "IT",
+          "age": 31,
+          "value": 1.2,
+          "prevClub": "Crotone",
+          "career": [
+            "Lecce",
+            "Crotone",
+            "Catanzaro"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 59,
+            "PAS": 71,
+            "DRI": 69,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_cat_mirko_pigliacelli",
+          "name": "Mirko Pigliacelli",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 33,
+          "value": 1.2,
+          "prevClub": "Palermo",
+          "career": [
+            "Universitatea Craiova",
+            "Palermo",
+            "Catanzaro"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 70,
+            "PAS": 65,
+            "DRI": 74,
+            "DEF": 41,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_cat_mehdi_dorval",
+          "name": "Mehdi Dorval",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "DZ",
+          "age": 25,
+          "value": 2.1,
+          "prevClub": "Bari",
+          "career": [
+            "Cerignola",
+            "Bari",
+            "Catanzaro"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_cat_matias_antonini",
+          "name": "Matias Antonini",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BR",
+          "age": 28,
+          "value": 1.5,
+          "prevClub": "Taranto",
+          "career": [
+            "Ravenna",
+            "Taranto",
+            "Catanzaro"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 40,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 74,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_cat_antonio_candela",
+          "name": "Antonio Candela",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "IT",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "Venezia",
+          "career": [
+            "Genoa",
+            "Venezia",
+            "Catanzaro"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_cat_federico_di_francesco",
+          "name": "Federico Di Francesco",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "IT",
+          "age": 32,
+          "value": 1.2,
+          "prevClub": "Palermo",
+          "career": [
+            "SPAL",
+            "Lecce",
+            "Palermo",
+            "Catanzaro"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 71,
+            "PAS": 70,
+            "DRI": 77,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "ita_cat_samuel_giovane",
+          "name": "Samuel Giovane",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "LB"
+          ],
+          "nation": "IT",
+          "age": 23,
+          "value": 1.3,
+          "prevClub": "Atalanta",
+          "career": [
+            "Atalanta",
+            "Ascoli",
+            "Carrarese",
+            "Catanzaro"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_cat_marco_imperiale",
+          "name": "Marco Imperiale",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "IT",
+          "age": 27,
+          "value": 0.9,
+          "prevClub": "Carrarese",
+          "career": [
+            "Empoli",
+            "Carrarese",
+            "Catanzaro"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 67,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_cat_emanuele_pecorino",
+          "name": "Emanuele Pecorino",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 25,
+          "value": 0.9,
+          "prevClub": "Juventus",
+          "career": [
+            "Juventus",
+            "Südtirol",
+            "Frosinone",
+            "Catanzaro"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 72,
+            "PAS": 59,
+            "DRI": 68,
+            "DEF": 28,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_cat_nicola_mosti",
+          "name": "Nicola Mosti",
+          "ovr": 70,
+          "pos": "CAM",
+          "alt": [],
+          "nation": "IT",
+          "age": 28,
+          "value": 0.9,
+          "prevClub": "Juve Stabia",
+          "career": [
+            "Modena",
+            "Juve Stabia",
+            "Catanzaro"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 45,
+            "PHY": 58
+          }
+        },
+        {
+          "id": "ita_cat_marco_ruggero",
+          "name": "Marco Ruggero",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 26,
+          "value": 0.7,
+          "prevClub": "Juve Stabia",
+          "career": [
+            "Virtus Verona",
+            "Juve Stabia",
+            "Catanzaro"
+          ],
+          "stats": {
+            "PAC": 58,
+            "SHO": 37,
+            "PAS": 53,
+            "DRI": 54,
+            "DEF": 71,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_MOD",
+      "name": "Modena",
+      "short": "MOD",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#FFE600",
+      "secondary": "#003399",
+      "uefaCoeff": 0.0,
+      "budget": 11.0,
+      "players": [
+        {
+          "id": "ita_mod_andrea_belotti",
+          "name": "Andrea Belotti",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 32,
+          "value": 1.6,
+          "prevClub": "Como",
+          "career": [
+            "Torino",
+            "AS Roma",
+            "Como",
+            "Modena"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 76,
+            "PAS": 63,
+            "DRI": 72,
+            "DEF": 32,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_mod_alessandro_bianco",
+          "name": "Alessandro Bianco",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "IT",
+          "age": 24,
+          "value": 2.4,
+          "prevClub": "Fiorentina",
+          "career": [
+            "Fiorentina",
+            "Monza",
+            "Modena"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 65,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_mod_giuseppe_caso",
+          "name": "Giuseppe Caso",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [],
+          "nation": "IT",
+          "age": 28,
+          "value": 2.1,
+          "prevClub": "Frosinone",
+          "career": [
+            "Cosenza",
+            "Frosinone",
+            "Modena"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 71,
+            "PAS": 70,
+            "DRI": 77,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "ita_mod_paulo_azzi",
+          "name": "Paulo Azzi",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "RB",
+            "LM"
+          ],
+          "nation": "BR",
+          "age": 32,
+          "value": 0.8,
+          "prevClub": "Cagliari",
+          "career": [
+            "Modena",
+            "Cagliari",
+            "Cremonese",
+            "Modena"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_mod_leandro_chichizola",
+          "name": "Leandro Chichizola",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AR",
+          "age": 36,
+          "value": 0.4,
+          "prevClub": "Parma",
+          "career": [
+            "Spezia",
+            "Parma",
+            "Modena"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 69,
+            "PAS": 64,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_mod_gaston_brugman",
+          "name": "Gastón Brugman",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "UY",
+          "age": 34,
+          "value": 0.4,
+          "prevClub": "LA Galaxy",
+          "career": [
+            "Pescara",
+            "Parma",
+            "LA Galaxy",
+            "Modena"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_mod_davide_adorni",
+          "name": "Davide Adorni",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 34,
+          "value": 0.4,
+          "prevClub": "Brescia",
+          "career": [
+            "Cittadella",
+            "Brescia",
+            "Modena"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 40,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 74,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_mod_giuseppe_ambrosino",
+          "name": "Giuseppe Ambrosino",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "IT",
+          "age": 23,
+          "value": 1.7,
+          "prevClub": "Napoli",
+          "career": [
+            "Napoli",
+            "Catanzaro",
+            "Frosinone",
+            "Modena"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 61,
+            "DRI": 70,
+            "DEF": 30,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_mod_francesco_zampano",
+          "name": "Francesco Zampano",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "IT",
+          "age": 33,
+          "value": 0.6,
+          "prevClub": "Venezia",
+          "career": [
+            "Pescara",
+            "Frosinone",
+            "Venezia",
+            "Modena"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ita_mod_simone_santoro",
+          "name": "Simone Santoro",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IT",
+          "age": 27,
+          "value": 1.1,
+          "prevClub": "Perugia",
+          "career": [
+            "Teramo",
+            "Perugia",
+            "Modena"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_mod_alessandro_sersanti",
+          "name": "Alessandro Sersanti",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IT",
+          "age": 24,
+          "value": 1.3,
+          "prevClub": "Juventus",
+          "career": [
+            "Juventus",
+            "Lecco",
+            "Reggiana",
+            "Modena"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_mod_giacomo_olzer",
+          "name": "Giacomo Olzer",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [],
+          "nation": "IT",
+          "age": 25,
+          "value": 1.1,
+          "prevClub": "Brescia",
+          "career": [
+            "AC Milan",
+            "Brescia",
+            "Modena"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 46,
+            "PHY": 59
+          }
+        },
+        {
+          "id": "ita_mod_francesco_folino",
+          "name": "Francesco Folino",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 24,
+          "value": 1.0,
+          "prevClub": "Juve Stabia",
+          "career": [
+            "Carrarese",
+            "Juve Stabia",
+            "Modena"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 38,
+            "PAS": 54,
+            "DRI": 55,
+            "DEF": 72,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_CES",
+      "name": "Cesena",
+      "short": "CES",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#000000",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 0.0,
+      "budget": 10.5,
+      "players": [
+        {
+          "id": "ita_ces_cristian_shpendi",
+          "name": "Cristian Shpendi",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AL",
+          "age": 23,
+          "value": 4.3,
+          "prevClub": "Cesena",
+          "career": [
+            "Cesena"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 77,
+            "PAS": 64,
+            "DRI": 73,
+            "DEF": 33,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_ces_jonathan_klinsmann",
+          "name": "Jonathan Klinsmann",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "US",
+          "age": 29,
+          "value": 1.7,
+          "prevClub": "LA Galaxy",
+          "career": [
+            "St. Gallen",
+            "LA Galaxy",
+            "Cesena"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 70,
+            "PAS": 65,
+            "DRI": 74,
+            "DEF": 41,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_ces_dimitri_bisoli",
+          "name": "Dimitri Bisoli",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IT",
+          "age": 32,
+          "value": 1.2,
+          "prevClub": "Brescia",
+          "career": [
+            "Fidelis Andria",
+            "Brescia",
+            "Cesena"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 65,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_ces_massimiliano_mangraviti",
+          "name": "Massimiliano Mangraviti",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 28,
+          "value": 1.5,
+          "prevClub": "Brescia",
+          "career": [
+            "Brescia",
+            "Cesena"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 40,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 74,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_ces_andrea_ciofi",
+          "name": "Andrea Ciofi",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "IT",
+          "age": 27,
+          "value": 1.5,
+          "prevClub": "Cesena",
+          "career": [
+            "AS Roma",
+            "Cesena"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 40,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 74,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_ces_gianluca_frabotta",
+          "name": "Gianluca Frabotta",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [],
+          "nation": "IT",
+          "age": 27,
+          "value": 1.5,
+          "prevClub": "West Bromwich Albion",
+          "career": [
+            "Juventus",
+            "Cosenza",
+            "West Bromwich Albion",
+            "Cesena"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_ces_mihajlo_ilic",
+          "name": "Mihajlo Ilić",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RS",
+          "age": 23,
+          "value": 1.7,
+          "prevClub": "Bologna",
+          "career": [
+            "Partizan",
+            "Bologna",
+            "Cesena"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 40,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 74,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_ces_matteo_francesconi",
+          "name": "Matteo Francesconi",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "IT",
+          "age": 22,
+          "value": 1.3,
+          "prevClub": "Cesena",
+          "career": [
+            "Cesena"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 57,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_ces_riccardo_pagano",
+          "name": "Riccardo Pagano",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "IT",
+          "age": 22,
+          "value": 1.3,
+          "prevClub": "AS Roma",
+          "career": [
+            "AS Roma",
+            "Catanzaro",
+            "Cesena"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 46,
+            "PHY": 59
+          }
+        },
+        {
+          "id": "ita_ces_antonio_fiori",
+          "name": "Antonio Fiori",
+          "ovr": 71,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "IT",
+          "age": 23,
+          "value": 1.3,
+          "prevClub": "Mantova",
+          "career": [
+            "SPAL",
+            "Mantova",
+            "Cesena"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 69,
+            "PAS": 68,
+            "DRI": 75,
+            "DEF": 36,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "ita_ces_marco_dalla_vecchia",
+          "name": "Marco Dalla Vecchia",
+          "ovr": 69,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IT",
+          "age": 21,
+          "value": 0.9,
+          "prevClub": "Torino",
+          "career": [
+            "Torino",
+            "Cesena"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 62,
+            "PAS": 70,
+            "DRI": 69,
+            "DEF": 61,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "ita_ces_alessandro_debenedetti",
+          "name": "Alessandro Debenedetti",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 23,
+          "value": 0.8,
+          "prevClub": "Genoa",
+          "career": [
+            "Genoa",
+            "Mantova",
+            "Cesena"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 71,
+            "PAS": 58,
+            "DRI": 67,
+            "DEF": 27,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ita_ces_jacopo_gelli",
+          "name": "Jacopo Gelli",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 25,
+          "value": 0.7,
+          "prevClub": "Trapani",
+          "career": [
+            "AlbinoLeffe",
+            "Trapani",
+            "Cesena"
+          ],
+          "stats": {
+            "PAC": 58,
+            "SHO": 37,
+            "PAS": 53,
+            "DRI": 54,
+            "DEF": 71,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_JST",
+      "name": "Juve Stabia",
+      "short": "JST",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#FFCC00",
+      "secondary": "#002B5C",
+      "uefaCoeff": 0.0,
+      "budget": 8.5,
+      "players": [
+        {
+          "id": "ita_jst_giuseppe_sibilli",
+          "name": "Giuseppe Sibilli",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "LW",
+            "ST"
+          ],
+          "nation": "IT",
+          "age": 30,
+          "value": 1.7,
+          "prevClub": "Bari",
+          "career": [
+            "Pisa",
+            "Bari",
+            "Juve Stabia"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 48,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "ita_jst_leonardo_candellone",
+          "name": "Leonardo Candellone",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "Napoli",
+          "career": [
+            "Torino",
+            "Pordenone",
+            "Napoli",
+            "Juve Stabia"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 61,
+            "DRI": 70,
+            "DEF": 30,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_jst_marco_bellich",
+          "name": "Marco Bellich",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 27,
+          "value": 1.5,
+          "prevClub": "Vicenza",
+          "career": [
+            "Novara",
+            "Vicenza",
+            "Juve Stabia"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 40,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 74,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_jst_davide_buglio",
+          "name": "Davide Buglio",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "IT",
+          "age": 28,
+          "value": 1.1,
+          "prevClub": "Siena",
+          "career": [
+            "Empoli",
+            "Siena",
+            "Juve Stabia"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_jst_kevin_piscopo",
+          "name": "Kevin Piscopo",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "RW",
+            "ST"
+          ],
+          "nation": "IT",
+          "age": 28,
+          "value": 1.1,
+          "prevClub": "Pordenone",
+          "career": [
+            "Empoli",
+            "Pordenone",
+            "Juve Stabia"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 46,
+            "PHY": 59
+          }
+        },
+        {
+          "id": "ita_jst_christian_pierobon",
+          "name": "Christian Pierobon",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IT",
+          "age": 24,
+          "value": 1.3,
+          "prevClub": "Hellas Verona",
+          "career": [
+            "Hellas Verona",
+            "Triestina",
+            "Juve Stabia"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_jst_davide_bettella",
+          "name": "Davide Bettella",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 26,
+          "value": 1.1,
+          "prevClub": "Frosinone",
+          "career": [
+            "Atalanta",
+            "Monza",
+            "Frosinone",
+            "Juve Stabia"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 39,
+            "PAS": 55,
+            "DRI": 56,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_jst_paolo_vismara",
+          "name": "Paolo Vismara",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 23,
+          "value": 1.3,
+          "prevClub": "Atalanta",
+          "career": [
+            "Atalanta",
+            "Sampdoria",
+            "Juve Stabia"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 68,
+            "PAS": 63,
+            "DRI": 72,
+            "DEF": 39,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_jst_sana_fernandes",
+          "name": "Sana Fernandes",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "PT",
+          "age": 20,
+          "value": 1.2,
+          "prevClub": "Lazio",
+          "career": [
+            "Lazio",
+            "NAC Breda",
+            "Juve Stabia"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 68,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 35,
+            "PHY": 59
+          }
+        },
+        {
+          "id": "ita_jst_manuel_ricciardi",
+          "name": "Manuel Ricciardi",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "IT",
+          "age": 26,
+          "value": 0.9,
+          "prevClub": "Cosenza",
+          "career": [
+            "Avellino",
+            "Cosenza",
+            "Juve Stabia"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 67,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_jst_federico_artioli",
+          "name": "Federico Artioli",
+          "ovr": 69,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "IT",
+          "age": 25,
+          "value": 0.7,
+          "prevClub": "Sassuolo",
+          "career": [
+            "Sassuolo",
+            "Pergolettese",
+            "Juve Stabia"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 55,
+            "PAS": 67,
+            "DRI": 65,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_jst_tommaso_maggioni",
+          "name": "Tommaso Maggioni",
+          "ovr": 69,
+          "pos": "LB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "IT",
+          "age": 25,
+          "value": 0.7,
+          "prevClub": "Mantova",
+          "career": [
+            "Modena",
+            "Mantova",
+            "Juve Stabia"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 51,
+            "PAS": 65,
+            "DRI": 67,
+            "DEF": 66,
+            "PHY": 65
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_AVE",
+      "name": "Avellino",
+      "short": "AVE",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#00853E",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 0.0,
+      "budget": 9.0,
+      "players": [
+        {
+          "id": "ita_ave_walid_cheddira",
+          "name": "Walid Cheddira",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "MA",
+          "age": 28,
+          "value": 2.8,
+          "prevClub": "Napoli",
+          "career": [
+            "Bari",
+            "Frosinone",
+            "Espanyol",
+            "Avellino"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 76,
+            "PAS": 63,
+            "DRI": 72,
+            "DEF": 32,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_ave_armando_izzo",
+          "name": "Armando Izzo",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 34,
+          "value": 0.5,
+          "prevClub": "Monza",
+          "career": [
+            "Genoa",
+            "Torino",
+            "Monza",
+            "Avellino"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 41,
+            "PAS": 57,
+            "DRI": 58,
+            "DEF": 75,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ita_ave_luca_di_maggio",
+          "name": "Luca Di Maggio",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "IT",
+          "age": 21,
+          "value": 1.5,
+          "prevClub": "Inter Milan",
+          "career": [
+            "Inter Milan",
+            "Perugia",
+            "Avellino"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_ave_giacomo_faticanti",
+          "name": "Giacomo Faticanti",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "IT",
+          "age": 22,
+          "value": 1.3,
+          "prevClub": "Lecce",
+          "career": [
+            "AS Roma",
+            "Lecce",
+            "Juventus",
+            "Avellino"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 57,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_ave_filippo_missori",
+          "name": "Filippo Missori",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [],
+          "nation": "IT",
+          "age": 22,
+          "value": 1.0,
+          "prevClub": "Sassuolo",
+          "career": [
+            "AS Roma",
+            "Sassuolo",
+            "Avellino"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 67,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_ave_tommaso_martinelli",
+          "name": "Tommaso Martinelli",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 20,
+          "value": 1.2,
+          "prevClub": "Fiorentina",
+          "career": [
+            "Fiorentina",
+            "Avellino"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 67,
+            "PAS": 62,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_ave_giuseppe_panico",
+          "name": "Giuseppe Panico",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "IT",
+          "age": 29,
+          "value": 0.7,
+          "prevClub": "Carrarese",
+          "career": [
+            "Cittadella",
+            "Carrarese",
+            "Avellino"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 68,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 35,
+            "PHY": 59
+          }
+        },
+        {
+          "id": "ita_ave_alessio_tribuzzi",
+          "name": "Alessio Tribuzzi",
+          "ovr": 70,
+          "pos": "RM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "IT",
+          "age": 28,
+          "value": 0.9,
+          "prevClub": "Crotone",
+          "career": [
+            "Frosinone",
+            "Crotone",
+            "Avellino"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 64,
+            "PAS": 68,
+            "DRI": 72,
+            "DEF": 52,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "ita_ave_patrick_enrici",
+          "name": "Patrick Enrici",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 25,
+          "value": 0.9,
+          "prevClub": "Taranto",
+          "career": [
+            "Lecco",
+            "Taranto",
+            "Avellino"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 38,
+            "PAS": 54,
+            "DRI": 55,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_ave_tommaso_cancellotti",
+          "name": "Tommaso Cancellotti",
+          "ovr": 69,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "IT",
+          "age": 34,
+          "value": 0.3,
+          "prevClub": "Pescara",
+          "career": [
+            "Perugia",
+            "Pescara",
+            "Avellino"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 51,
+            "PAS": 65,
+            "DRI": 67,
+            "DEF": 66,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ita_ave_brando_moruzzi",
+          "name": "Brando Moruzzi",
+          "ovr": 68,
+          "pos": "LB",
+          "alt": [],
+          "nation": "IT",
+          "age": 22,
+          "value": 0.6,
+          "prevClub": "Juventus",
+          "career": [
+            "Juventus",
+            "Pescara",
+            "Avellino"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 50,
+            "PAS": 64,
+            "DRI": 66,
+            "DEF": 65,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "ita_ave_michael_venturi",
+          "name": "Michael Venturi",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 27,
+          "value": 0.7,
+          "prevClub": "Cosenza",
+          "career": [
+            "Carpi",
+            "Cosenza",
+            "Avellino"
+          ],
+          "stats": {
+            "PAC": 58,
+            "SHO": 37,
+            "PAS": 53,
+            "DRI": 54,
+            "DEF": 71,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_PAD",
+      "name": "Padova",
+      "short": "PAD",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 0.0,
+      "budget": 10.0,
+      "players": [
+        {
+          "id": "ita_pad_gianluca_caprari",
+          "name": "Gianluca Caprari",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "LW",
+            "ST"
+          ],
+          "nation": "IT",
+          "age": 33,
+          "value": 1.6,
+          "prevClub": "Monza",
+          "career": [
+            "Sampdoria",
+            "Hellas Verona",
+            "Monza",
+            "Padova"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 71,
+            "PAS": 76,
+            "DRI": 77,
+            "DEF": 49,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "ita_pad_matteo_lovato",
+          "name": "Matteo Lovato",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 26,
+          "value": 2.1,
+          "prevClub": "Salernitana",
+          "career": [
+            "Hellas Verona",
+            "Atalanta",
+            "Salernitana",
+            "Padova"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 41,
+            "PAS": 57,
+            "DRI": 58,
+            "DEF": 75,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "ita_pad_luca_zanimacchia",
+          "name": "Luca Zanimacchia",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "IT",
+          "age": 28,
+          "value": 2.1,
+          "prevClub": "Cremonese",
+          "career": [
+            "Juventus",
+            "Cremonese",
+            "Padova"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 71,
+            "PAS": 70,
+            "DRI": 77,
+            "DEF": 38,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "ita_pad_marco_pompetti",
+          "name": "Marco Pompetti",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "IT",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "Catanzaro",
+          "career": [
+            "Inter Milan",
+            "Catanzaro",
+            "Padova"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_pad_alessandro_sorrentino",
+          "name": "Alessandro Sorrentino",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 24,
+          "value": 1.7,
+          "prevClub": "Monza",
+          "career": [
+            "Pescara",
+            "Monza",
+            "Padova"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 69,
+            "PAS": 64,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_pad_luca_moro",
+          "name": "Luca Moro",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 25,
+          "value": 1.1,
+          "prevClub": "Sassuolo",
+          "career": [
+            "Sassuolo",
+            "Frosinone",
+            "Spezia",
+            "Padova"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 29,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_pad_gabriele_artistico",
+          "name": "Gabriele Artistico",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 24,
+          "value": 1.3,
+          "prevClub": "Lazio",
+          "career": [
+            "Virtus Francavilla",
+            "Lazio",
+            "Cosenza",
+            "Padova"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 29,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_pad_kevin_lasagna",
+          "name": "Kevin Lasagna",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 34,
+          "value": 0.3,
+          "prevClub": "Hellas Verona",
+          "career": [
+            "Udinese",
+            "Hellas Verona",
+            "Bari",
+            "Padova"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 29,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_pad_alessandro_dellavalle",
+          "name": "Alessandro Dellavalle",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 22,
+          "value": 1.3,
+          "prevClub": "Torino",
+          "career": [
+            "Torino",
+            "Modena",
+            "Padova"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 39,
+            "PAS": 55,
+            "DRI": 56,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_pad_emanuele_zuelli",
+          "name": "Emanuele Zuelli",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "IT",
+          "age": 25,
+          "value": 0.9,
+          "prevClub": "Carrarese",
+          "career": [
+            "Chievo",
+            "Pisa",
+            "Carrarese",
+            "Padova"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 63,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 62,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ita_pad_nicolas_galazzi",
+          "name": "Nicolas Galazzi",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "IT",
+          "age": 25,
+          "value": 1.1,
+          "prevClub": "Brescia",
+          "career": [
+            "Venezia",
+            "Brescia",
+            "Padova"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 46,
+            "PHY": 59
+          }
+        },
+        {
+          "id": "ita_pad_lorenzo_carissoni",
+          "name": "Lorenzo Carissoni",
+          "ovr": 69,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "IT",
+          "age": 29,
+          "value": 0.5,
+          "prevClub": "Cittadella",
+          "career": [
+            "Latina",
+            "Cittadella",
+            "Padova"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 51,
+            "PAS": 65,
+            "DRI": 67,
+            "DEF": 66,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ita_pad_matteo_cocchi",
+          "name": "Matteo Cocchi",
+          "ovr": 69,
+          "pos": "LB",
+          "alt": [],
+          "nation": "IT",
+          "age": 19,
+          "value": 0.9,
+          "prevClub": "Inter Milan",
+          "career": [
+            "Inter Milan",
+            "Padova"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 51,
+            "PAS": 65,
+            "DRI": 67,
+            "DEF": 66,
+            "PHY": 65
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_MAN",
+      "name": "Mantova",
+      "short": "MAN",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#D4001A",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 0.0,
+      "budget": 8.5,
+      "players": [
+        {
+          "id": "ita_man_rares_ilie",
+          "name": "Rareș Ilie",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "RO",
+          "age": 23,
+          "value": 2.4,
+          "prevClub": "Nice",
+          "career": [
+            "Rapid București",
+            "Nice",
+            "Catanzaro",
+            "Mantova"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 48,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "ita_man_francesco_bardi",
+          "name": "Francesco Bardi",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 34,
+          "value": 0.4,
+          "prevClub": "Reggiana",
+          "career": [
+            "Frosinone",
+            "Bologna",
+            "Reggiana",
+            "Mantova"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 69,
+            "PAS": 64,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_man_alessio_castellini",
+          "name": "Alessio Castellini",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "IT",
+          "age": 23,
+          "value": 1.7,
+          "prevClub": "Catania",
+          "career": [
+            "Brescia",
+            "Catania",
+            "Mantova"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 40,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 74,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_man_simone_trimboli",
+          "name": "Simone Trimboli",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "IT",
+          "age": 24,
+          "value": 1.7,
+          "prevClub": "Sampdoria",
+          "career": [
+            "Sampdoria",
+            "Ferencváros",
+            "Mantova"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 64,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ita_man_davide_bragantini",
+          "name": "Davide Bragantini",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [],
+          "nation": "IT",
+          "age": 23,
+          "value": 1.7,
+          "prevClub": "Hellas Verona",
+          "career": [
+            "Hellas Verona",
+            "Mantova"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 70,
+            "PAS": 69,
+            "DRI": 76,
+            "DEF": 37,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "ita_man_vanja_vlahovic",
+          "name": "Vanja Vlahović",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "RS",
+          "age": 22,
+          "value": 1.3,
+          "prevClub": "Atalanta",
+          "career": [
+            "Partizan",
+            "Atalanta",
+            "Mantova"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 29,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_man_lorenzo_ignacchiti",
+          "name": "Lorenzo Ignacchiti",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "IT",
+          "age": 22,
+          "value": 1.3,
+          "prevClub": "Empoli",
+          "career": [
+            "Empoli",
+            "Reggiana",
+            "Mantova"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_man_andrea_meroni",
+          "name": "Andrea Meroni",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 29,
+          "value": 0.9,
+          "prevClub": "Reggiana",
+          "career": [
+            "Pisa",
+            "Cosenza",
+            "Reggiana",
+            "Mantova"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 39,
+            "PAS": 55,
+            "DRI": 56,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_man_ettore_gliozzi",
+          "name": "Ettore Gliozzi",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 31,
+          "value": 0.6,
+          "prevClub": "Modena",
+          "career": [
+            "Como",
+            "Pisa",
+            "Modena",
+            "Mantova"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 29,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_man_francesco_ruocco",
+          "name": "Francesco Ruocco",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [],
+          "nation": "IT",
+          "age": 25,
+          "value": 0.9,
+          "prevClub": "Torres",
+          "career": [
+            "Brescia",
+            "Torres",
+            "Mantova"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 68,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 35,
+            "PHY": 59
+          }
+        },
+        {
+          "id": "ita_man_david_wieser",
+          "name": "David Wieser",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IT",
+          "age": 24,
+          "value": 1.0,
+          "prevClub": "Inter Milan",
+          "career": [
+            "Inter Milan",
+            "Pro Sesto",
+            "Mantova"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 63,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 62,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ita_man_stefano_cella",
+          "name": "Stefano Cella",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 25,
+          "value": 0.7,
+          "prevClub": "Cremonese",
+          "career": [
+            "Cremonese",
+            "Ancona",
+            "Mantova"
+          ],
+          "stats": {
+            "PAC": 58,
+            "SHO": 37,
+            "PAS": 53,
+            "DRI": 54,
+            "DEF": 71,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_CAR",
+      "name": "Carrarese",
+      "short": "CAR",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#004A99",
+      "secondary": "#FFD700",
+      "uefaCoeff": 0.0,
+      "budget": 8.0,
+      "players": [
+        {
+          "id": "ita_car_nicolas_schiavi",
+          "name": "Nicolás Schiavi",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "AR",
+          "age": 31,
+          "value": 1.2,
+          "prevClub": "Juve Stabia",
+          "career": [
+            "Novara",
+            "Juve Stabia",
+            "Carrarese"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 65,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_car_matthias_braunoder",
+          "name": "Matthias Braunöder",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AT",
+          "age": 24,
+          "value": 2.4,
+          "prevClub": "Como",
+          "career": [
+            "Austria Wien",
+            "Como",
+            "Carrarese"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 59,
+            "PAS": 71,
+            "DRI": 69,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "ita_car_semuel_pizzignacco",
+          "name": "Semuel Pizzignacco",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 25,
+          "value": 1.5,
+          "prevClub": "Monza",
+          "career": [
+            "Vicenza",
+            "Feralpisalò",
+            "Monza",
+            "Carrarese"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 69,
+            "PAS": 64,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_car_luka_topalovic",
+          "name": "Luka Topalović",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "SI",
+          "age": 20,
+          "value": 1.5,
+          "prevClub": "Inter Milan",
+          "career": [
+            "Domžale",
+            "Inter Milan",
+            "Carrarese"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 46,
+            "PHY": 59
+          }
+        },
+        {
+          "id": "ita_car_fabio_abiuso",
+          "name": "Fabio Abiuso",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 23,
+          "value": 1.3,
+          "prevClub": "Modena",
+          "career": [
+            "Modena",
+            "Sampdoria",
+            "Carrarese"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 29,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_car_nicholas_bonfanti",
+          "name": "Nicholas Bonfanti",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 24,
+          "value": 1.3,
+          "prevClub": "Pisa",
+          "career": [
+            "Modena",
+            "Pisa",
+            "Bari",
+            "Carrarese"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 29,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_car_colin_dagba",
+          "name": "Colin Dagba",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [],
+          "nation": "FR",
+          "age": 28,
+          "value": 1.1,
+          "prevClub": "Beerschot",
+          "career": [
+            "PSG",
+            "Auxerre",
+            "Beerschot",
+            "Carrarese"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ita_car_jonas_rouhi",
+          "name": "Jonas Rouhi",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "SE",
+          "age": 22,
+          "value": 1.0,
+          "prevClub": "Juventus",
+          "career": [
+            "Juventus",
+            "Carrarese"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 67,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_car_filippo_oliana",
+          "name": "Filippo Oliana",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 27,
+          "value": 0.9,
+          "prevClub": "Sestri Levante",
+          "career": [
+            "Sampdoria",
+            "Sestri Levante",
+            "Carrarese"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 38,
+            "PAS": 54,
+            "DRI": 55,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_car_fabio_ruggeri",
+          "name": "Fabio Ruggeri",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 22,
+          "value": 1.0,
+          "prevClub": "Lazio",
+          "career": [
+            "Lazio",
+            "Salernitana",
+            "Carrarese"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 38,
+            "PAS": 54,
+            "DRI": 55,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_car_gabriele_parlanti",
+          "name": "Gabriele Parlanti",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IT",
+          "age": 22,
+          "value": 1.0,
+          "prevClub": "Feyenoord",
+          "career": [
+            "Triestina",
+            "Feyenoord",
+            "Carrarese"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 63,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 62,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ita_car_tommaso_rubino",
+          "name": "Tommaso Rubino",
+          "ovr": 69,
+          "pos": "CAM",
+          "alt": [
+            "ST"
+          ],
+          "nation": "IT",
+          "age": 20,
+          "value": 0.9,
+          "prevClub": "Fiorentina",
+          "career": [
+            "Fiorentina",
+            "Carrarese"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 71,
+            "DRI": 72,
+            "DEF": 44,
+            "PHY": 57
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_SUD",
+      "name": "Südtirol",
+      "short": "SUD",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#D6001C",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 0.0,
+      "budget": 8.0,
+      "players": [
+        {
+          "id": "ita_sud_alessio_cragno",
+          "name": "Alessio Cragno",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 32,
+          "value": 1.2,
+          "prevClub": "Monza",
+          "career": [
+            "Cagliari",
+            "Monza",
+            "Sampdoria",
+            "Südtirol"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 70,
+            "PAS": 65,
+            "DRI": 74,
+            "DEF": 41,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_sud_kevin_zeroli",
+          "name": "Kevin Zeroli",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "IT",
+          "age": 21,
+          "value": 2.0,
+          "prevClub": "AC Milan",
+          "career": [
+            "AC Milan",
+            "Monza",
+            "Südtirol"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 65,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 64,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ita_sud_fabian_tait",
+          "name": "Fabian Tait",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "RB"
+          ],
+          "nation": "IT",
+          "age": 33,
+          "value": 0.6,
+          "prevClub": "Mezzocorona",
+          "career": [
+            "Mezzocorona",
+            "Südtirol"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_sud_niklas_pyyhtia",
+          "name": "Niklas Pyyhtiä",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "FI",
+          "age": 23,
+          "value": 1.3,
+          "prevClub": "Bologna",
+          "career": [
+            "Bologna",
+            "Ternana",
+            "Südtirol"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_sud_davide_veroli",
+          "name": "Davide Veroli",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "IT",
+          "age": 23,
+          "value": 1.3,
+          "prevClub": "Cagliari",
+          "career": [
+            "Cagliari",
+            "Catanzaro",
+            "Sampdoria",
+            "Südtirol"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 39,
+            "PAS": 55,
+            "DRI": 56,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_sud_andrea_giorgini",
+          "name": "Andrea Giorgini",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 24,
+          "value": 1.3,
+          "prevClub": "Latina",
+          "career": [
+            "Latina",
+            "Südtirol"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 39,
+            "PAS": 55,
+            "DRI": 56,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_sud_aljosa_vasic",
+          "name": "Aljoša Vasić",
+          "ovr": 70,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RS",
+          "age": 24,
+          "value": 1.0,
+          "prevClub": "Palermo",
+          "career": [
+            "Padova",
+            "Palermo",
+            "Südtirol"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 45,
+            "PHY": 58
+          }
+        },
+        {
+          "id": "ita_sud_hamza_el_kaouakibi",
+          "name": "Hamza El Kaouakibi",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "MA",
+          "age": 28,
+          "value": 0.9,
+          "prevClub": "Benevento",
+          "career": [
+            "Pordenone",
+            "Benevento",
+            "Südtirol"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 67,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_sud_simone_davi",
+          "name": "Simone Davi",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "IT",
+          "age": 27,
+          "value": 0.9,
+          "prevClub": "Virtus Bolzano",
+          "career": [
+            "Virtus Bolzano",
+            "Südtirol"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 67,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_sud_marco_varnier",
+          "name": "Marco Varnier",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 28,
+          "value": 0.9,
+          "prevClub": "Atalanta",
+          "career": [
+            "Cittadella",
+            "Atalanta",
+            "Juve Stabia",
+            "Südtirol"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 38,
+            "PAS": 54,
+            "DRI": 55,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_sud_rares_burnete",
+          "name": "Rareș Burnete",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "RO",
+          "age": 22,
+          "value": 1.0,
+          "prevClub": "Lecce",
+          "career": [
+            "Lecce",
+            "Südtirol"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 72,
+            "PAS": 59,
+            "DRI": 68,
+            "DEF": 28,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_sud_alvin_okoro",
+          "name": "Alvin Okoro",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "IT",
+          "age": 21,
+          "value": 0.9,
+          "prevClub": "Venezia",
+          "career": [
+            "Venezia",
+            "Vis Pesaro",
+            "Südtirol"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 71,
+            "PAS": 58,
+            "DRI": 67,
+            "DEF": 27,
+            "PHY": 67
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_ENT",
+      "name": "Virtus Entella",
+      "short": "ENT",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#75B2DD",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 0.0,
+      "budget": 7.5,
+      "players": [
+        {
+          "id": "ita_ent_leonardo_benedetti",
+          "name": "Leonardo Benedetti",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IT",
+          "age": 26,
+          "value": 1.1,
+          "prevClub": "Sampdoria",
+          "career": [
+            "Spezia",
+            "Bari",
+            "Sampdoria",
+            "Virtus Entella"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_ent_francesco_forte",
+          "name": "Francesco Forte",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 33,
+          "value": 0.6,
+          "prevClub": "Ascoli",
+          "career": [
+            "Venezia",
+            "Benevento",
+            "Ascoli",
+            "Virtus Entella"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 29,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_ent_riccardo_turicchia",
+          "name": "Riccardo Turicchia",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "IT",
+          "age": 23,
+          "value": 1.0,
+          "prevClub": "Juventus",
+          "career": [
+            "Juventus",
+            "Catanzaro",
+            "Virtus Entella"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 67,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_ent_luca_vignali",
+          "name": "Luca Vignali",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "IT",
+          "age": 30,
+          "value": 0.7,
+          "prevClub": "Spezia",
+          "career": [
+            "Como",
+            "Spezia",
+            "Virtus Entella"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 67,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_ent_andrea_franzoni",
+          "name": "Andrea Franzoni",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IT",
+          "age": 29,
+          "value": 0.7,
+          "prevClub": "Giana Erminio",
+          "career": [
+            "Giana Erminio",
+            "Virtus Entella"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 63,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 62,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ita_ent_andrea_tiritiello",
+          "name": "Andrea Tiritiello",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 31,
+          "value": 0.5,
+          "prevClub": "Lucchese",
+          "career": [
+            "Cosenza",
+            "Lucchese",
+            "Virtus Entella"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 38,
+            "PAS": 54,
+            "DRI": 55,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_ent_simone_colombi",
+          "name": "Simone Colombi",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 35,
+          "value": 0.3,
+          "prevClub": "Rimini",
+          "career": [
+            "Parma",
+            "Reggina",
+            "Rimini",
+            "Virtus Entella"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 67,
+            "PAS": 62,
+            "DRI": 71,
+            "DEF": 38,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_ent_niccolo_squizzato",
+          "name": "Niccolò Squizzato",
+          "ovr": 69,
+          "pos": "CDM",
+          "alt": [],
+          "nation": "IT",
+          "age": 24,
+          "value": 0.8,
+          "prevClub": "Pescara",
+          "career": [
+            "Inter Milan",
+            "Pescara",
+            "Virtus Entella"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 55,
+            "PAS": 67,
+            "DRI": 65,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_ent_stefano_di_mario",
+          "name": "Stefano Di Mario",
+          "ovr": 69,
+          "pos": "LM",
+          "alt": [
+            "LB"
+          ],
+          "nation": "IT",
+          "age": 22,
+          "value": 0.8,
+          "prevClub": "Virtus Entella",
+          "career": [
+            "Virtus Entella"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 63,
+            "PAS": 67,
+            "DRI": 71,
+            "DEF": 51,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "ita_ent_luigi_cuppone",
+          "name": "Luigi Cuppone",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 29,
+          "value": 0.5,
+          "prevClub": "Audace Cerignola",
+          "career": [
+            "Pescara",
+            "Audace Cerignola",
+            "Virtus Entella"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 71,
+            "PAS": 58,
+            "DRI": 67,
+            "DEF": 27,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ita_ent_luca_parodi",
+          "name": "Luca Parodi",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "IT",
+          "age": 31,
+          "value": 0.4,
+          "prevClub": "Alessandria",
+          "career": [
+            "Cittadella",
+            "Alessandria",
+            "Virtus Entella"
+          ],
+          "stats": {
+            "PAC": 58,
+            "SHO": 37,
+            "PAS": 53,
+            "DRI": 54,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_ent_ivan_marconi",
+          "name": "Ivan Marconi",
+          "ovr": 68,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 37,
+          "value": 0.3,
+          "prevClub": "Palermo",
+          "career": [
+            "Monza",
+            "Palermo",
+            "Virtus Entella"
+          ],
+          "stats": {
+            "PAC": 57,
+            "SHO": 36,
+            "PAS": 52,
+            "DRI": 53,
+            "DEF": 70,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_VIC",
+      "name": "LR Vicenza",
+      "short": "VIC",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 0.0,
+      "budget": 9.5,
+      "players": [
+        {
+          "id": "ita_vic_riccardo_marchizza",
+          "name": "Riccardo Marchizza",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "IT",
+          "age": 28,
+          "value": 2.1,
+          "prevClub": "Frosinone",
+          "career": [
+            "Sassuolo",
+            "Empoli",
+            "Frosinone",
+            "LR Vicenza"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_vic_gabriele_moncini",
+          "name": "Gabriele Moncini",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 30,
+          "value": 1.2,
+          "prevClub": "Brescia",
+          "career": [
+            "SPAL",
+            "Benevento",
+            "Brescia",
+            "LR Vicenza"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 74,
+            "PAS": 61,
+            "DRI": 70,
+            "DEF": 30,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_vic_mattia_valoti",
+          "name": "Mattia Valoti",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "IT",
+          "age": 33,
+          "value": 0.8,
+          "prevClub": "Cremonese",
+          "career": [
+            "SPAL",
+            "Monza",
+            "Cremonese",
+            "LR Vicenza"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 69,
+            "PAS": 74,
+            "DRI": 75,
+            "DEF": 47,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "ita_vic_riccardo_gagno",
+          "name": "Riccardo Gagno",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 29,
+          "value": 0.9,
+          "prevClub": "Modena",
+          "career": [
+            "Ternana",
+            "Modena",
+            "LR Vicenza"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 68,
+            "PAS": 63,
+            "DRI": 72,
+            "DEF": 39,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_vic_marco_carraro",
+          "name": "Marco Carraro",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "IT",
+          "age": 28,
+          "value": 1.1,
+          "prevClub": "SPAL",
+          "career": [
+            "Atalanta",
+            "Cosenza",
+            "SPAL",
+            "LR Vicenza"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 57,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_vic_maxime_leverbe",
+          "name": "Maxime Leverbe",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 29,
+          "value": 0.9,
+          "prevClub": "Pisa",
+          "career": [
+            "Chievo",
+            "Pisa",
+            "LR Vicenza"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 39,
+            "PAS": 55,
+            "DRI": 56,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_vic_andrea_papetti",
+          "name": "Andrea Papetti",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 24,
+          "value": 1.0,
+          "prevClub": "Brescia",
+          "career": [
+            "Brescia",
+            "LR Vicenza"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 38,
+            "PAS": 54,
+            "DRI": 55,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_vic_tommaso_corazza",
+          "name": "Tommaso Corazza",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "IT",
+          "age": 22,
+          "value": 1.0,
+          "prevClub": "Bologna",
+          "career": [
+            "Bologna",
+            "Salernitana",
+            "LR Vicenza"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 67,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_vic_nicola_rauti",
+          "name": "Nicola Rauti",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "IT",
+          "age": 26,
+          "value": 0.9,
+          "prevClub": "Torino",
+          "career": [
+            "Torino",
+            "Südtirol",
+            "LR Vicenza"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 72,
+            "PAS": 59,
+            "DRI": 68,
+            "DEF": 28,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_vic_claudio_morra",
+          "name": "Claudio Morra",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 31,
+          "value": 0.5,
+          "prevClub": "Rimini",
+          "career": [
+            "Pordenone",
+            "Rimini",
+            "LR Vicenza"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 72,
+            "PAS": 59,
+            "DRI": 68,
+            "DEF": 28,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_vic_loris_zonta",
+          "name": "Loris Zonta",
+          "ovr": 69,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IT",
+          "age": 29,
+          "value": 0.5,
+          "prevClub": "Taranto",
+          "career": [
+            "Inter Milan",
+            "LR Vicenza"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 62,
+            "PAS": 70,
+            "DRI": 69,
+            "DEF": 61,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "ita_vic_giuseppe_cuomo",
+          "name": "Giuseppe Cuomo",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 28,
+          "value": 0.7,
+          "prevClub": "Südtirol",
+          "career": [
+            "Crotone",
+            "Südtirol",
+            "LR Vicenza"
+          ],
+          "stats": {
+            "PAC": 58,
+            "SHO": 37,
+            "PAS": 53,
+            "DRI": 54,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_vic_raul_talarico",
+          "name": "Raul Talarico",
+          "ovr": 69,
+          "pos": "RM",
+          "alt": [
+            "RB"
+          ],
+          "nation": "IT",
+          "age": 24,
+          "value": 0.8,
+          "prevClub": "Virtus Verona",
+          "career": [
+            "LR Vicenza"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 63,
+            "PAS": 67,
+            "DRI": 71,
+            "DEF": 51,
+            "PHY": 60
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_ARE",
+      "name": "Arezzo",
+      "short": "ARE",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#800020",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 0.0,
+      "budget": 7.5,
+      "players": [
+        {
+          "id": "ita_are_alberto_cerri",
+          "name": "Alberto Cerri",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 30,
+          "value": 0.9,
+          "prevClub": "Como",
+          "career": [
+            "Cagliari",
+            "Como",
+            "Salernitana",
+            "Arezzo"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 29,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_are_artur_ionita",
+          "name": "Artur Ioniță",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "RO",
+          "age": 36,
+          "value": 0.3,
+          "prevClub": "Lecco",
+          "career": [
+            "Cagliari",
+            "Benevento",
+            "Pisa",
+            "Arezzo"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_are_gianmarco_ferrari",
+          "name": "Gianmarco Ferrari",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 34,
+          "value": 0.3,
+          "prevClub": "Salernitana",
+          "career": [
+            "Sassuolo",
+            "Salernitana",
+            "Arezzo"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 39,
+            "PAS": 55,
+            "DRI": 56,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_are_julian_illanes",
+          "name": "Julián Illanes",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AR",
+          "age": 29,
+          "value": 0.7,
+          "prevClub": "Carrarese",
+          "career": [
+            "Fiorentina",
+            "Avellino",
+            "Carrarese",
+            "Arezzo"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 38,
+            "PAS": 54,
+            "DRI": 55,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_are_mattia_viviani",
+          "name": "Mattia Viviani",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "IT",
+          "age": 26,
+          "value": 0.9,
+          "prevClub": "Benevento",
+          "career": [
+            "Brescia",
+            "Benevento",
+            "Cosenza",
+            "Arezzo"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 56,
+            "PAS": 68,
+            "DRI": 66,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_are_emiliano_pattarello",
+          "name": "Emiliano Pattarello",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [],
+          "nation": "IT",
+          "age": 27,
+          "value": 0.9,
+          "prevClub": "Trento",
+          "career": [
+            "Bologna",
+            "Trento",
+            "Arezzo"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 68,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 35,
+            "PHY": 59
+          }
+        },
+        {
+          "id": "ita_are_leonardo_mancuso",
+          "name": "Leonardo Mancuso",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 34,
+          "value": 0.3,
+          "prevClub": "Mantova",
+          "career": [
+            "Empoli",
+            "Monza",
+            "Mantova",
+            "Arezzo"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 72,
+            "PAS": 59,
+            "DRI": 68,
+            "DEF": 28,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_are_alessandro_arena",
+          "name": "Alessandro Arena",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "IT",
+          "age": 26,
+          "value": 0.9,
+          "prevClub": "Pisa",
+          "career": [
+            "Gubbio",
+            "Pisa",
+            "Arezzo"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 68,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 35,
+            "PHY": 59
+          }
+        },
+        {
+          "id": "ita_are_alessandro_nunziante",
+          "name": "Alessandro Nunziante",
+          "ovr": 69,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 19,
+          "value": 0.9,
+          "prevClub": "Benevento",
+          "career": [
+            "Benevento",
+            "Arezzo"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 66,
+            "PAS": 61,
+            "DRI": 70,
+            "DEF": 37,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ita_are_mauro_coppolaro",
+          "name": "Mauro Coppolaro",
+          "ovr": 69,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "IT",
+          "age": 29,
+          "value": 0.5,
+          "prevClub": "Modena",
+          "career": [
+            "Virtus Entella",
+            "Modena",
+            "Arezzo"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 51,
+            "PAS": 65,
+            "DRI": 67,
+            "DEF": 66,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ita_are_luca_chierico",
+          "name": "Luca Chierico",
+          "ovr": 69,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IT",
+          "age": 25,
+          "value": 0.7,
+          "prevClub": "Genoa",
+          "career": [
+            "Genoa",
+            "Gubbio",
+            "Arezzo"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 62,
+            "PAS": 70,
+            "DRI": 69,
+            "DEF": 61,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "ita_are_samuele_righetti",
+          "name": "Samuele Righetti",
+          "ovr": 68,
+          "pos": "LB",
+          "alt": [],
+          "nation": "IT",
+          "age": 25,
+          "value": 0.5,
+          "prevClub": "Perugia",
+          "career": [
+            "Perugia",
+            "Lumezzane",
+            "Arezzo"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 50,
+            "PAS": 64,
+            "DRI": 66,
+            "DEF": 65,
+            "PHY": 64
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_BEN",
+      "name": "Benevento",
+      "short": "BEN",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#FFD100",
+      "secondary": "#E30613",
+      "uefaCoeff": 0.0,
+      "budget": 8.5,
+      "players": [
+        {
+          "id": "ita_ben_simone_verdi",
+          "name": "Simone Verdi",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "IT",
+          "age": 34,
+          "value": 0.4,
+          "prevClub": "Como",
+          "career": [
+            "Bologna",
+            "Torino",
+            "Como",
+            "Benevento"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 69,
+            "PAS": 74,
+            "DRI": 75,
+            "DEF": 47,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "ita_ben_leonardo_sernicola",
+          "name": "Leonardo Sernicola",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "IT",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "Cremonese",
+          "career": [
+            "Sassuolo",
+            "Cremonese",
+            "Pisa",
+            "Benevento"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_ben_pietro_beruatto",
+          "name": "Pietro Beruatto",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "IT",
+          "age": 28,
+          "value": 1.1,
+          "prevClub": "Pisa",
+          "career": [
+            "Juventus",
+            "Pisa",
+            "Sampdoria",
+            "Benevento"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ita_ben_luca_caldirola",
+          "name": "Luca Caldirola",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 35,
+          "value": 0.3,
+          "prevClub": "Monza",
+          "career": [
+            "Werder Bremen",
+            "Benevento",
+            "Monza",
+            "Benevento"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 39,
+            "PAS": 55,
+            "DRI": 56,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_ben_christian_kouan",
+          "name": "Christian Kouan",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "CI",
+          "age": 27,
+          "value": 1.1,
+          "prevClub": "Cosenza",
+          "career": [
+            "Perugia",
+            "Cosenza",
+            "Benevento"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "ita_ben_mattia_maita",
+          "name": "Mattia Maita",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "IT",
+          "age": 32,
+          "value": 0.5,
+          "prevClub": "Bari",
+          "career": [
+            "Catanzaro",
+            "Bari",
+            "Benevento"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 63,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 62,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ita_ben_davide_lamesta",
+          "name": "Davide Lamesta",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [],
+          "nation": "IT",
+          "age": 26,
+          "value": 0.9,
+          "prevClub": "Rimini",
+          "career": [
+            "Alessandria",
+            "Rimini",
+            "Benevento"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 68,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 35,
+            "PHY": 59
+          }
+        },
+        {
+          "id": "ita_ben_marco_tumminello",
+          "name": "Marco Tumminello",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 28,
+          "value": 0.9,
+          "prevClub": "Crotone",
+          "career": [
+            "AS Roma",
+            "Atalanta",
+            "Crotone",
+            "Benevento"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 72,
+            "PAS": 59,
+            "DRI": 68,
+            "DEF": 28,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_ben_luigi_cherubini",
+          "name": "Luigi Cherubini",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [],
+          "nation": "IT",
+          "age": 22,
+          "value": 1.0,
+          "prevClub": "AS Roma",
+          "career": [
+            "AS Roma",
+            "Carrarese",
+            "Benevento"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 68,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 35,
+            "PHY": 59
+          }
+        },
+        {
+          "id": "ita_ben_christian_dalle_mura",
+          "name": "Christian Dalle Mura",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 24,
+          "value": 0.8,
+          "prevClub": "Cosenza",
+          "career": [
+            "Fiorentina",
+            "Ternana",
+            "Cosenza",
+            "Benevento"
+          ],
+          "stats": {
+            "PAC": 58,
+            "SHO": 37,
+            "PAS": 53,
+            "DRI": 54,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "ita_ben_stefano_scognamillo",
+          "name": "Stefano Scognamillo",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 32,
+          "value": 0.5,
+          "prevClub": "Catanzaro",
+          "career": [
+            "Alessandria",
+            "Catanzaro",
+            "Benevento"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 38,
+            "PAS": 54,
+            "DRI": 55,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_ben_edoardo_pierozzi",
+          "name": "Edoardo Pierozzi",
+          "ovr": 69,
+          "pos": "RB",
+          "alt": [],
+          "nation": "IT",
+          "age": 25,
+          "value": 0.7,
+          "prevClub": "Fiorentina",
+          "career": [
+            "Fiorentina",
+            "Pescara",
+            "Benevento"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 51,
+            "PAS": 65,
+            "DRI": 67,
+            "DEF": 66,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ita_ben_gianmarco_vannucchi",
+          "name": "Gianmarco Vannucchi",
+          "ovr": 69,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 31,
+          "value": 0.4,
+          "prevClub": "Ternana",
+          "career": [
+            "Salernitana",
+            "Taranto",
+            "Ternana",
+            "Benevento"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 66,
+            "PAS": 61,
+            "DRI": 70,
+            "DEF": 37,
+            "PHY": 67
+          }
+        }
+      ]
+    },
+    {
+      "code": "ITA_ASC",
+      "name": "Ascoli",
+      "short": "ASC",
+      "league": "ITA_2",
+      "country": "ITA",
+      "primary": "#000000",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 0.0,
+      "budget": 8.5,
+      "players": [
+        {
+          "id": "ita_asc_matteo_brunori",
+          "name": "Matteo Brunori",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 32,
+          "value": 1.6,
+          "prevClub": "Palermo",
+          "career": [
+            "Juventus",
+            "Virtus Entella",
+            "Palermo",
+            "Ascoli"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 76,
+            "PAS": 63,
+            "DRI": 72,
+            "DEF": 32,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "ita_asc_lorenzo_venuti",
+          "name": "Lorenzo Venuti",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "IT",
+          "age": 31,
+          "value": 0.6,
+          "prevClub": "Sampdoria",
+          "career": [
+            "Fiorentina",
+            "Lecce",
+            "Sampdoria",
+            "Ascoli"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "ita_asc_gennaro_acampora",
+          "name": "Gennaro Acampora",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [],
+          "nation": "IT",
+          "age": 32,
+          "value": 0.5,
+          "prevClub": "Benevento",
+          "career": [
+            "Spezia",
+            "Benevento",
+            "Bari",
+            "Ascoli"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 63,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 62,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ita_asc_tommaso_milanese",
+          "name": "Tommaso Milanese",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "IT",
+          "age": 24,
+          "value": 1.0,
+          "prevClub": "Cremonese",
+          "career": [
+            "AS Roma",
+            "Cremonese",
+            "Carrarese",
+            "Ascoli"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 63,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 62,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ita_asc_simone_d_uffizi",
+          "name": "Simone D'Uffizi",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "IT",
+          "age": 22,
+          "value": 1.0,
+          "prevClub": "Viterbese",
+          "career": [
+            "Viterbese",
+            "Ascoli"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 68,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 35,
+            "PHY": 59
+          }
+        },
+        {
+          "id": "ita_asc_marcos_curado",
+          "name": "Marcos Curado",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AR",
+          "age": 31,
+          "value": 0.5,
+          "prevClub": "Catania",
+          "career": [
+            "Genoa",
+            "Perugia",
+            "Catania",
+            "Ascoli"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 38,
+            "PAS": 54,
+            "DRI": 55,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "ita_asc_andrea_oliveri",
+          "name": "Andrea Oliveri",
+          "ovr": 70,
+          "pos": "RM",
+          "alt": [
+            "RB",
+            "CM"
+          ],
+          "nation": "IT",
+          "age": 23,
+          "value": 1.0,
+          "prevClub": "Atalanta",
+          "career": [
+            "Atalanta",
+            "Catanzaro",
+            "Bari",
+            "Ascoli"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 64,
+            "PAS": 68,
+            "DRI": 72,
+            "DEF": 52,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "ita_asc_gabriele_gori",
+          "name": "Gabriele Gori",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "IT",
+          "age": 27,
+          "value": 0.9,
+          "prevClub": "Avellino",
+          "career": [
+            "Fiorentina",
+            "Reggina",
+            "Avellino",
+            "Ascoli"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 72,
+            "PAS": 59,
+            "DRI": 68,
+            "DEF": 28,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "ita_asc_samuele_damiani",
+          "name": "Samuele Damiani",
+          "ovr": 69,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "IT",
+          "age": 28,
+          "value": 0.7,
+          "prevClub": "Palermo",
+          "career": [
+            "Empoli",
+            "Palermo",
+            "Ternana",
+            "Ascoli"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 55,
+            "PAS": 67,
+            "DRI": 65,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_asc_abdoul_guiebre",
+          "name": "Abdoul Guiebré",
+          "ovr": 69,
+          "pos": "LB",
+          "alt": [],
+          "nation": "BF",
+          "age": 29,
+          "value": 0.5,
+          "prevClub": "Modena",
+          "career": [
+            "Monopoli",
+            "Modena",
+            " Torres",
+            "Ascoli"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 51,
+            "PAS": 65,
+            "DRI": 67,
+            "DEF": 66,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "ita_asc_nicholas_rizzo",
+          "name": "Nicholas Rizzo",
+          "ovr": 68,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 26,
+          "value": 0.5,
+          "prevClub": "Triestina",
+          "career": [
+            "Genoa",
+            "Triestina",
+            "Ascoli"
+          ],
+          "stats": {
+            "PAC": 57,
+            "SHO": 36,
+            "PAS": 52,
+            "DRI": 53,
+            "DEF": 70,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "ita_asc_samuele_vitale",
+          "name": "Samuele Vitale",
+          "ovr": 68,
+          "pos": "GK",
+          "alt": [],
+          "nation": "IT",
+          "age": 24,
+          "value": 0.6,
+          "prevClub": "Monopoli",
+          "career": [
+            "Sassuolo",
+            "Monopoli",
+            "Ascoli"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 65,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 36,
+            "PHY": 66
+          }
+        }
+      ]
+    }
+  ]
+}

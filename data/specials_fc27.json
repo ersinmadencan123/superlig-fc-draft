@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "tots_salah",
+    "name": "Mohamed Salah",
+    "ovr": 94,
+    "pos": "RW",
+    "alt": [
+      "RM",
+      "ST"
+    ],
+    "club": "TS",
+    "league": "TUR_1",
+    "nation": "EG",
+    "age": 34,
+    "value": 40.0,
+    "prevClub": "Liverpool",
+    "career": [
+      "Liverpool",
+      "Trabzonspor"
+    ],
+    "card": "tots",
+    "stats": {
+      "PAC": 94,
+      "SHO": 94,
+      "PAS": 91,
+      "DRI": 95,
+      "DEF": 54,
+      "PHY": 84
+    }
+  },
+  {
+    "id": "tots_osimhen",
+    "name": "Victor Osimhen",
+    "ovr": 93,
+    "pos": "ST",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "NG",
+    "age": 27,
+    "value": 75.0,
+    "prevClub": "Napoli",
+    "career": [
+      "Napoli",
+      "Galatasaray"
+    ],
+    "card": "tots",
+    "stats": {
+      "PAC": 96,
+      "SHO": 93,
+      "PAS": 79,
+      "DRI": 90,
+      "DEF": 52,
+      "PHY": 92
+    }
+  },
+  {
+    "id": "tots_kante",
+    "name": "N'Golo Kanté",
+    "ovr": 91,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "FR",
+    "age": 35,
+    "value": 12.0,
+    "prevClub": "Al-Ittihad",
+    "career": [
+      "Al-Ittihad",
+      "Fenerbahçe"
+    ],
+    "card": "tots",
+    "stats": {
+      "PAC": 85,
+      "SHO": 77,
+      "PAS": 88,
+      "DRI": 90,
+      "DEF": 93,
+      "PHY": 91
+    }
+  },
+  {
+    "id": "tots_leao",
+    "name": "Rafael Leão",
+    "ovr": 91,
+    "pos": "LW",
+    "alt": [
+      "LM",
+      "ST"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "PT",
+    "age": 27,
+    "value": 55.0,
+    "prevClub": "AC Milan",
+    "career": [
+      "AC Milan",
+      "Galatasaray"
+    ],
+    "card": "tots",
+    "stats": {
+      "PAC": 97,
+      "SHO": 88,
+      "PAS": 86,
+      "DRI": 94,
+      "DEF": 44,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "tots_orkun",
+    "name": "Orkun Kökçü",
+    "ovr": 90,
+    "pos": "CM",
+    "alt": [
+      "CAM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 25,
+    "value": 28.0,
+    "prevClub": "Benfica",
+    "career": [
+      "Benfica",
+      "Beşiktaş"
+    ],
+    "card": "tots",
+    "stats": {
+      "PAC": 83,
+      "SHO": 89,
+      "PAS": 93,
+      "DRI": 91,
+      "DEF": 79,
+      "PHY": 84
+    }
+  },
+  {
+    "id": "tots_ederson",
+    "name": "Ederson",
+    "ovr": 90,
+    "pos": "GK",
+    "alt": [],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 33,
+    "value": 22.0,
+    "prevClub": "Manchester City",
+    "career": [
+      "Manchester City",
+      "Fenerbahçe"
+    ],
+    "card": "tots",
+    "stats": {
+      "PAC": 90,
+      "SHO": 88,
+      "PAS": 95,
+      "DRI": 92,
+      "DEF": 68,
+      "PHY": 89
+    }
+  },
+  {
+    "id": "totw_greenwood",
+    "name": "Mason Greenwood",
+    "ovr": 87,
+    "pos": "RW",
+    "alt": [
+      "RM",
+      "ST"
+    ],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "ENG",
+    "age": 25,
+    "value": 38.0,
+    "prevClub": "Olympique Marsilya",
+    "career": [
+      "Olympique Marsilya",
+      "Fenerbahçe"
+    ],
+    "card": "totw",
+    "stats": {
+      "PAC": 90,
+      "SHO": 88,
+      "PAS": 82,
+      "DRI": 89,
+      "DEF": 46,
+      "PHY": 76
+    }
+  },
+  {
+    "id": "totw_vlahovic",
+    "name": "Dušan Vlahović",
+    "ovr": 86,
+    "pos": "ST",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "RS",
+    "age": 26,
+    "value": 32.0,
+    "prevClub": "Juventus",
+    "career": [
+      "Juventus",
+      "Beşiktaş"
+    ],
+    "card": "totw",
+    "stats": {
+      "PAC": 84,
+      "SHO": 89,
+      "PAS": 75,
+      "DRI": 82,
+      "DEF": 41,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "totw_guendouzi",
+    "name": "Mattéo Guendouzi",
+    "ovr": 86,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "FR",
+    "age": 27,
+    "value": 28.0,
+    "prevClub": "Lazio",
+    "career": [
+      "Lazio",
+      "Fenerbahçe"
+    ],
+    "card": "totw",
+    "stats": {
+      "PAC": 82,
+      "SHO": 77,
+      "PAS": 85,
+      "DRI": 86,
+      "DEF": 84,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "totw_baris",
+    "name": "Barış Alper Yılmaz",
+    "ovr": 85,
+    "pos": "RM",
+    "alt": [
+      "RW",
+      "LW"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 26,
+    "value": 25.0,
+    "prevClub": "Ankara Keçiörengücü",
+    "career": [
+      "Ankara Keçiörengücü",
+      "Galatasaray"
+    ],
+    "card": "totw",
+    "stats": {
+      "PAC": 93,
+      "SHO": 83,
+      "PAS": 80,
+      "DRI": 86,
+      "DEF": 68,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "totw_sara",
+    "name": "Gabriel Sara",
+    "ovr": 85,
+    "pos": "CM",
+    "alt": [
+      "CAM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 27,
+    "value": 22.0,
+    "prevClub": "Norwich City",
+    "career": [
+      "Norwich City",
+      "Galatasaray"
+    ],
+    "card": "totw",
+    "stats": {
+      "PAC": 80,
+      "SHO": 83,
+      "PAS": 88,
+      "DRI": 86,
+      "DEF": 76,
+      "PHY": 81
+    }
+  },
+  {
+    "id": "totw_orban",
+    "name": "Gift Orban",
+    "ovr": 84,
+    "pos": "ST",
+    "alt": [],
+    "club": "AMD",
+    "league": "TUR_1",
+    "nation": "NG",
+    "age": 24,
+    "value": 15.0,
+    "prevClub": "Olympique Lyon",
+    "career": [
+      "Olympique Lyon",
+      "Amed SK"
+    ],
+    "card": "totw",
+    "stats": {
+      "PAC": 92,
+      "SHO": 85,
+      "PAS": 74,
+      "DRI": 84,
+      "DEF": 44,
+      "PHY": 81
+    }
+  },
+  {
+    "id": "totw_moukoko",
+    "name": "Youssoufa Moukoko",
+    "ovr": 84,
+    "pos": "ST",
+    "alt": [],
+    "club": "COR",
+    "league": "TUR_1",
+    "nation": "DE",
+    "age": 22,
+    "value": 14.0,
+    "prevClub": "Borussia Dortmund",
+    "career": [
+      "Borussia Dortmund",
+      "Çorum FK"
+    ],
+    "card": "totw",
+    "stats": {
+      "PAC": 90,
+      "SHO": 85,
+      "PAS": 76,
+      "DRI": 87,
+      "DEF": 44,
+      "PHY": 77
+    }
+  },
+  {
+    "id": "hero_hagi",
+    "name": "Gheorghe Hagi",
+    "ovr": 91,
+    "pos": "CAM",
+    "alt": [
+      "CM",
+      "RW"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "RO",
+    "age": 61,
+    "value": 0.0,
+    "prevClub": "FC Barcelona",
+    "career": [
+      "FC Barcelona",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 84,
+      "SHO": 92,
+      "PAS": 94,
+      "DRI": 93,
+      "DEF": 48,
+      "PHY": 76
+    }
+  },
+  {
+    "id": "hero_alex",
+    "name": "Alex de Souza",
+    "ovr": 90,
+    "pos": "CAM",
+    "alt": [
+      "ST",
+      "CM"
+    ],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 49,
+    "value": 0.0,
+    "prevClub": "Cruzeiro",
+    "career": [
+      "Cruzeiro",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 91,
+      "PAS": 93,
+      "DRI": 91,
+      "DEF": 45,
+      "PHY": 74
+    }
+  },
+  {
+    "id": "hero_drogba",
+    "name": "Didier Drogba",
+    "ovr": 90,
+    "pos": "ST",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "CI",
+    "age": 48,
+    "value": 0.0,
+    "prevClub": "Shanghai Shenhua",
+    "career": [
+      "Shanghai Shenhua",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 92,
+      "PAS": 78,
+      "DRI": 84,
+      "DEF": 50,
+      "PHY": 93
+    }
+  },
+  {
+    "id": "hero_rcarlos",
+    "name": "Roberto Carlos",
+    "ovr": 90,
+    "pos": "LB",
+    "alt": [
+      "LM"
+    ],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 53,
+    "value": 0.0,
+    "prevClub": "Real Madrid",
+    "career": [
+      "Real Madrid",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 93,
+      "SHO": 86,
+      "PAS": 86,
+      "DRI": 84,
+      "DEF": 84,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_sneijder",
+    "name": "Wesley Sneijder",
+    "ovr": 89,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "NL",
+    "age": 42,
+    "value": 0.0,
+    "prevClub": "Inter Milan",
+    "career": [
+      "Inter Milan",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 80,
+      "SHO": 89,
+      "PAS": 92,
+      "DRI": 88,
+      "DEF": 54,
+      "PHY": 72
+    }
+  },
+  {
+    "id": "hero_sergen",
+    "name": "Sergen Yalçın",
+    "ovr": 88,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 54,
+    "value": 0.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "Beşiktaş Altyapı",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 78,
+      "SHO": 88,
+      "PAS": 92,
+      "DRI": 90,
+      "DEF": 44,
+      "PHY": 72
+    }
+  },
+  {
+    "id": "hero_quaresma",
+    "name": "Ricardo Quaresma",
+    "ovr": 88,
+    "pos": "RW",
+    "alt": [
+      "RM",
+      "LW"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "PT",
+    "age": 43,
+    "value": 0.0,
+    "prevClub": "Inter Milan",
+    "career": [
+      "Inter Milan",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 89,
+      "SHO": 84,
+      "PAS": 87,
+      "DRI": 93,
+      "DEF": 42,
+      "PHY": 70
+    }
+  },
+  {
+    "id": "hero_muslera",
+    "name": "Fernando Muslera",
+    "ovr": 88,
+    "pos": "GK",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "UY",
+    "age": 40,
+    "value": 0.0,
+    "prevClub": "Lazio",
+    "career": [
+      "Lazio",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 88,
+      "SHO": 87,
+      "PAS": 83,
+      "DRI": 90,
+      "DEF": 56,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_gokdeniz",
+    "name": "Gökdeniz Karadeniz",
+    "ovr": 87,
+    "pos": "LM",
+    "alt": [
+      "LW",
+      "RM"
+    ],
+    "club": "TS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 46,
+    "value": 0.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "Trabzonspor Altyapı",
+      "Trabzonspor"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 89,
+      "SHO": 84,
+      "PAS": 85,
+      "DRI": 88,
+      "DEF": 58,
+      "PHY": 76
+    }
+  },
+  {
+    "id": "tots_mbappe",
+    "name": "Kylian Mbappé",
+    "ovr": 97,
+    "pos": "ST",
+    "alt": [
+      "LW"
+    ],
+    "club": "ESP_RMA",
+    "league": "ESP_1",
+    "nation": "FR",
+    "age": 27,
+    "value": 180.0,
+    "prevClub": "Paris Saint-Germain",
+    "career": [
+      "AS Monaco",
+      "Paris Saint-Germain",
+      "Real Madrid"
+    ],
+    "card": "tots",
+    "stats": {
+      "PAC": 99,
+      "SHO": 96,
+      "PAS": 89,
+      "DRI": 97,
+      "DEF": 45,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "tots_haaland",
+    "name": "Erling Haaland",
+    "ovr": 97,
+    "pos": "ST",
+    "alt": [],
+    "club": "ENG_MCI",
+    "league": "ENG_1",
+    "nation": "NO",
+    "age": 26,
+    "value": 180.0,
+    "prevClub": "Borussia Dortmund",
+    "career": [
+      "Molde",
+      "RB Salzburg",
+      "Borussia Dortmund",
+      "Manchester City"
+    ],
+    "card": "tots",
+    "stats": {
+      "PAC": 96,
+      "SHO": 98,
+      "PAS": 78,
+      "DRI": 89,
+      "DEF": 55,
+      "PHY": 96
+    }
+  },
+  {
+    "id": "tots_vinicius",
+    "name": "Vinícius Júnior",
+    "ovr": 96,
+    "pos": "LW",
+    "alt": [
+      "ST"
+    ],
+    "club": "ESP_RMA",
+    "league": "ESP_1",
+    "nation": "BR",
+    "age": 26,
+    "value": 180.0,
+    "prevClub": "Flamengo",
+    "career": [
+      "Flamengo",
+      "Real Madrid"
+    ],
+    "card": "tots",
+    "stats": {
+      "PAC": 99,
+      "SHO": 93,
+      "PAS": 89,
+      "DRI": 98,
+      "DEF": 40,
+      "PHY": 79
+    }
+  },
+  {
+    "id": "tots_yamal",
+    "name": "Lamine Yamal",
+    "ovr": 96,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "ESP_BAR",
+    "league": "ESP_1",
+    "nation": "ES",
+    "age": 19,
+    "value": 180.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "FC Barcelona"
+    ],
+    "card": "tots",
+    "stats": {
+      "PAC": 96,
+      "SHO": 92,
+      "PAS": 95,
+      "DRI": 98,
+      "DEF": 44,
+      "PHY": 76
+    }
+  },
+  {
+    "id": "tots_bellingham",
+    "name": "Jude Bellingham",
+    "ovr": 96,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "ESP_RMA",
+    "league": "ESP_1",
+    "nation": "ENG",
+    "age": 23,
+    "value": 180.0,
+    "prevClub": "Borussia Dortmund",
+    "career": [
+      "Birmingham City",
+      "Borussia Dortmund",
+      "Real Madrid"
+    ],
+    "card": "tots",
+    "stats": {
+      "PAC": 90,
+      "SHO": 94,
+      "PAS": 93,
+      "DRI": 95,
+      "DEF": 86,
+      "PHY": 92
+    }
+  },
+  {
+    "id": "tots_rodri",
+    "name": "Rodri",
+    "ovr": 96,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "ENG_MCI",
+    "league": "ENG_1",
+    "nation": "ES",
+    "age": 30,
+    "value": 110.0,
+    "prevClub": "Atlético Madrid",
+    "career": [
+      "Villarreal",
+      "Atlético Madrid",
+      "Manchester City"
+    ],
+    "card": "tots",
+    "stats": {
+      "PAC": 82,
+      "SHO": 88,
+      "PAS": 95,
+      "DRI": 91,
+      "DEF": 95,
+      "PHY": 93
+    }
+  },
+  {
+    "id": "tots_kane",
+    "name": "Harry Kane",
+    "ovr": 95,
+    "pos": "ST",
+    "alt": [],
+    "club": "GER_FCB",
+    "league": "GER_1",
+    "nation": "ENG",
+    "age": 33,
+    "value": 80.0,
+    "prevClub": "Tottenham",
+    "career": [
+      "Tottenham",
+      "Bayern München"
+    ],
+    "card": "tots",
+    "stats": {
+      "PAC": 84,
+      "SHO": 98,
+      "PAS": 92,
+      "DRI": 90,
+      "DEF": 56,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "tots_saka",
+    "name": "Bukayo Saka",
+    "ovr": 95,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "ENG_ARS",
+    "league": "ENG_1",
+    "nation": "ENG",
+    "age": 25,
+    "value": 150.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "Arsenal"
+    ],
+    "card": "tots",
+    "stats": {
+      "PAC": 94,
+      "SHO": 92,
+      "PAS": 93,
+      "DRI": 96,
+      "DEF": 68,
+      "PHY": 84
+    }
+  },
+  {
+    "id": "tots_lautaro",
+    "name": "Lautaro Martínez",
+    "ovr": 95,
+    "pos": "ST",
+    "alt": [],
+    "club": "ITA_INT",
+    "league": "ITA_1",
+    "nation": "AR",
+    "age": 29,
+    "value": 100.0,
+    "prevClub": "Racing Club",
+    "career": [
+      "Racing Club",
+      "Inter"
+    ],
+    "card": "tots",
+    "stats": {
+      "PAC": 91,
+      "SHO": 95,
+      "PAS": 85,
+      "DRI": 93,
+      "DEF": 58,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "tots_vandijk",
+    "name": "Virgil van Dijk",
+    "ovr": 95,
+    "pos": "CB",
+    "alt": [],
+    "club": "ENG_LIV",
+    "league": "ENG_1",
+    "nation": "NL",
+    "age": 35,
+    "value": 30.0,
+    "prevClub": "Southampton",
+    "career": [
+      "Celtic",
+      "Southampton",
+      "Liverpool"
+    ],
+    "card": "tots",
+    "stats": {
+      "PAC": 86,
+      "SHO": 70,
+      "PAS": 84,
+      "DRI": 82,
+      "DEF": 96,
+      "PHY": 95
+    }
+  },
+  {
+    "id": "hero_hazard",
+    "name": "Eden Hazard",
+    "ovr": 91,
+    "pos": "LW",
+    "alt": [
+      "CAM",
+      "LM"
+    ],
+    "club": "ENG_CHE",
+    "league": "ENG_1",
+    "nation": "BE",
+    "age": 35,
+    "value": 0.0,
+    "prevClub": "Lille",
+    "career": [
+      "Lille",
+      "Chelsea",
+      "Real Madrid"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 92,
+      "SHO": 88,
+      "PAS": 90,
+      "DRI": 95,
+      "DEF": 42,
+      "PHY": 74
+    }
+  },
+  {
+    "id": "hero_toure",
+    "name": "Yaya Touré",
+    "ovr": 91,
+    "pos": "CM",
+    "alt": [
+      "CDM",
+      "CAM"
+    ],
+    "club": "ENG_MCI",
+    "league": "ENG_1",
+    "nation": "CI",
+    "age": 43,
+    "value": 0.0,
+    "prevClub": "FC Barcelona",
+    "career": [
+      "AS Monaco",
+      "FC Barcelona",
+      "Manchester City"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 84,
+      "SHO": 89,
+      "PAS": 90,
+      "DRI": 87,
+      "DEF": 86,
+      "PHY": 93
+    }
+  },
+  {
+    "id": "hero_forlan",
+    "name": "Diego Forlán",
+    "ovr": 90,
+    "pos": "ST",
+    "alt": [
+      "CAM"
+    ],
+    "club": "ESP_ATM",
+    "league": "ESP_1",
+    "nation": "UY",
+    "age": 47,
+    "value": 0.0,
+    "prevClub": "Villarreal",
+    "career": [
+      "Manchester United",
+      "Villarreal",
+      "Atlético Madrid"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 88,
+      "SHO": 93,
+      "PAS": 86,
+      "DRI": 88,
+      "DEF": 48,
+      "PHY": 82
+    }
+  },
+  {
+    "id": "hero_lucio",
+    "name": "Lúcio",
+    "ovr": 91,
+    "pos": "CB",
+    "alt": [],
+    "club": "ITA_INT",
+    "league": "ITA_1",
+    "nation": "BR",
+    "age": 48,
+    "value": 0.0,
+    "prevClub": "Bayern München",
+    "career": [
+      "Bayer Leverkusen",
+      "Bayern München",
+      "Inter"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 85,
+      "SHO": 68,
+      "PAS": 76,
+      "DRI": 77,
+      "DEF": 92,
+      "PHY": 92
+    }
+  },
+  {
+    "id": "hero_ginola",
+    "name": "David Ginola",
+    "ovr": 90,
+    "pos": "LM",
+    "alt": [
+      "LW",
+      "ST"
+    ],
+    "club": "FRA_PSG",
+    "league": "FRA_1",
+    "nation": "FR",
+    "age": 59,
+    "value": 0.0,
+    "prevClub": "Brest",
+    "career": [
+      "Paris Saint-Germain",
+      "Newcastle United",
+      "Tottenham"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 90,
+      "SHO": 89,
+      "PAS": 88,
+      "DRI": 92,
+      "DEF": 45,
+      "PHY": 84
+    }
+  }
+]

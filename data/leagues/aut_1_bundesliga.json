@@ -1,0 +1,4109 @@
+{
+  "league": {
+    "id": "AUT_1",
+    "name": "Österreichische Bundesliga",
+    "country": "AUT",
+    "tier": 1,
+    "uefaSpots": {
+      "ucl": 1,
+      "uel": 2,
+      "uecl": 2
+    }
+  },
+  "clubs": [
+    {
+      "code": "AUT_RBS",
+      "name": "FC Red Bull Salzburg",
+      "short": "RBS",
+      "league": "AUT_1",
+      "country": "AUT",
+      "primary": "#E4002B",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 48.0,
+      "budget": 42.0,
+      "players": [
+        {
+          "id": "aut_rbs_fruchtl",
+          "name": "Christian Früchtl",
+          "ovr": 76,
+          "pos": "GK",
+          "alt": [],
+          "nation": "DE",
+          "age": 26,
+          "value": 7.1,
+          "prevClub": "Austria Wien",
+          "career": [
+            "Austria Wien",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 74,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 48,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_rbs_zawieschitzky",
+          "name": "Christian Zawieschitzky",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 19,
+          "value": 2.2,
+          "prevClub": "FC Liefering",
+          "career": [
+            "FC Liefering",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 70,
+            "PAS": 64,
+            "DRI": 74,
+            "DEF": 47,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "aut_rbs_lainer",
+          "name": "Stefan Lainer",
+          "ovr": 75,
+          "pos": "RB",
+          "alt": [],
+          "nation": "AT",
+          "age": 34,
+          "value": 1.6,
+          "prevClub": "Borussia Mönchengladbach",
+          "career": [
+            "Borussia Mönchengladbach",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 58,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_rbs_morgalla",
+          "name": "Leandro Morgalla",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "DE",
+          "age": 22,
+          "value": 7.8,
+          "prevClub": "1860 München",
+          "career": [
+            "1860 München",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 49,
+            "PAS": 62,
+            "DRI": 65,
+            "DEF": 76,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "aut_rbs_kratzig",
+          "name": "Frans Krätzig",
+          "ovr": 75,
+          "pos": "LB",
+          "alt": [
+            "CM"
+          ],
+          "nation": "DE",
+          "age": 23,
+          "value": 7.8,
+          "prevClub": "Bayern München",
+          "career": [
+            "Bayern München",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 59,
+            "PAS": 71,
+            "DRI": 75,
+            "DEF": 73,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "aut_rbs_drexler",
+          "name": "Tim Drexler",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 21,
+          "value": 6.8,
+          "prevClub": "TSG Hoffenheim",
+          "career": [
+            "TSG Hoffenheim",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 44,
+            "PAS": 65,
+            "DRI": 60,
+            "DEF": 75,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "aut_rbs_mellberg",
+          "name": "John Mellberg",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "SE",
+          "age": 20,
+          "value": 5.4,
+          "prevClub": "IF Brommapojkarna",
+          "career": [
+            "IF Brommapojkarna",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 47,
+            "PAS": 60,
+            "DRI": 63,
+            "DEF": 74,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "aut_rbs_veratschnig",
+          "name": "Nikolas Veratschnig",
+          "ovr": 74,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "AT",
+          "age": 23,
+          "value": 6.0,
+          "prevClub": "Wolfsberger AC",
+          "career": [
+            "Wolfsberger AC",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 55,
+            "PAS": 73,
+            "DRI": 71,
+            "DEF": 72,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_rbs_kjaergaard",
+          "name": "Maurits Kjærgaard",
+          "ovr": 78,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DK",
+          "age": 23,
+          "value": 16.8,
+          "prevClub": "Lyngby Boldklub",
+          "career": [
+            "Lyngby Boldklub",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 71,
+            "PAS": 80,
+            "DRI": 78,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "aut_rbs_tohumcu",
+          "name": "Umut Tohumcu",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DE",
+          "age": 22,
+          "value": 10.2,
+          "prevClub": "TSG Hoffenheim",
+          "career": [
+            "TSG Hoffenheim",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 72,
+            "PAS": 75,
+            "DRI": 79,
+            "DEF": 67,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_rbs_diabate",
+          "name": "Soumaïla Diabaté",
+          "ovr": 74,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ML",
+          "age": 22,
+          "value": 6.0,
+          "prevClub": "FC Liefering",
+          "career": [
+            "FC Liefering",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 63,
+            "PAS": 72,
+            "DRI": 72,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "aut_rbs_kitano",
+          "name": "Sota Kitano",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "ST"
+          ],
+          "nation": "JP",
+          "age": 22,
+          "value": 6.7,
+          "prevClub": "Cerezo Osaka",
+          "career": [
+            "Cerezo Osaka",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 71,
+            "PAS": 77,
+            "DRI": 76,
+            "DEF": 53,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "aut_rbs_lindstrom",
+          "name": "Jesper Lindstrøm",
+          "ovr": 78,
+          "pos": "CAM",
+          "alt": [
+            "RW",
+            "LW"
+          ],
+          "nation": "DK",
+          "age": 26,
+          "value": 16.5,
+          "prevClub": "SSC Napoli",
+          "career": [
+            "SSC Napoli",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 78,
+            "PAS": 78,
+            "DRI": 83,
+            "DEF": 54,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "aut_rbs_konate",
+          "name": "Karim Konaté",
+          "ovr": 78,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CI",
+          "age": 22,
+          "value": 18.8,
+          "prevClub": "ASEC Mimosas",
+          "career": [
+            "ASEC Mimosas",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 86,
+            "SHO": 78,
+            "PAS": 71,
+            "DRI": 75,
+            "DEF": 46,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "aut_rbs_vertessen",
+          "name": "Yorbe Vertessen",
+          "ovr": 76,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "BE",
+          "age": 25,
+          "value": 10.0,
+          "prevClub": "Union Berlin",
+          "career": [
+            "Union Berlin",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 86,
+            "SHO": 72,
+            "PAS": 75,
+            "DRI": 79,
+            "DEF": 50,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "aut_rbs_tabakovic",
+          "name": "Haris Tabaković",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BA",
+          "age": 32,
+          "value": 3.3,
+          "prevClub": "TSG Hoffenheim",
+          "career": [
+            "TSG Hoffenheim",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 79,
+            "PAS": 64,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_rbs_baidoo",
+          "name": "Edmund Baidoo",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "GH",
+          "age": 20,
+          "value": 7.6,
+          "prevClub": "Sogndal",
+          "career": [
+            "Sogndal",
+            "FC Red Bull Salzburg"
+          ],
+          "stats": {
+            "PAC": 87,
+            "SHO": 69,
+            "PAS": 74,
+            "DRI": 76,
+            "DEF": 49,
+            "PHY": 64
+          }
+        }
+      ]
+    },
+    {
+      "code": "AUT_STU",
+      "name": "SK Sturm Graz",
+      "short": "STU",
+      "league": "AUT_1",
+      "country": "AUT",
+      "primary": "#000000",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 34.0,
+      "budget": 22.0,
+      "players": [
+        {
+          "id": "aut_stu_khudyakov",
+          "name": "Daniil Khudyakov",
+          "ovr": 75,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RU",
+          "age": 22,
+          "value": 6.2,
+          "prevClub": "Lokomotiv Moskva",
+          "career": [
+            "Lokomotiv Moskva",
+            "SK Sturm Graz"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 75,
+            "PAS": 69,
+            "DRI": 79,
+            "DEF": 50,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_stu_stejskal",
+          "name": "Adam Stejskal",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CZ",
+          "age": 24,
+          "value": 2.4,
+          "prevClub": "WSG Tirol",
+          "career": [
+            "WSG Tirol",
+            "SK Sturm Graz"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 68,
+            "PAS": 68,
+            "DRI": 72,
+            "DEF": 46,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "aut_stu_geyrhofer",
+          "name": "Niklas Geyrhofer",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "AT",
+          "age": 26,
+          "value": 5.2,
+          "prevClub": "Sturm Graz Youth",
+          "career": [
+            "Sturm Graz Youth",
+            "SK Sturm Graz"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 48,
+            "PAS": 61,
+            "DRI": 64,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_stu_quarshie",
+          "name": "Joshua Quarshie",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 22,
+          "value": 6.0,
+          "prevClub": "TSG Hoffenheim",
+          "career": [
+            "TSG Hoffenheim",
+            "SK Sturm Graz"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 48,
+            "PAS": 61,
+            "DRI": 64,
+            "DEF": 75,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_stu_vallci",
+          "name": "Albert Vallci",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "AT",
+          "age": 31,
+          "value": 2.2,
+          "prevClub": "FC St. Gallen",
+          "career": [
+            "FC St. Gallen",
+            "SK Sturm Graz"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 47,
+            "PAS": 62,
+            "DRI": 63,
+            "DEF": 75,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "aut_stu_soglo",
+          "name": "Emran Soglo",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ENG",
+          "age": 21,
+          "value": 5.4,
+          "prevClub": "Olympique Marseille",
+          "career": [
+            "Olympique Marseille",
+            "SK Sturm Graz"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 57,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "aut_stu_malic",
+          "name": "Arjan Malić",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "BA",
+          "age": 21,
+          "value": 5.4,
+          "prevClub": "SV Ried",
+          "career": [
+            "SV Ried",
+            "SK Sturm Graz"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 57,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 71,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "aut_stu_koller",
+          "name": "Paul Koller",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 24,
+          "value": 4.8,
+          "prevClub": "SCR Altach",
+          "career": [
+            "SCR Altach",
+            "SK Sturm Graz"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 74,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "aut_stu_kiteishvili",
+          "name": "Otar Kiteishvili",
+          "ovr": 79,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "GE",
+          "age": 30,
+          "value": 16.1,
+          "prevClub": "Dinamo Tbilisi",
+          "career": [
+            "Dinamo Tbilisi",
+            "SK Sturm Graz"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 77,
+            "PAS": 81,
+            "DRI": 82,
+            "DEF": 57,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "aut_stu_stankovic",
+          "name": "Jon Gorenc Stanković",
+          "ovr": 77,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "SI",
+          "age": 30,
+          "value": 8.8,
+          "prevClub": "Huddersfield Town",
+          "career": [
+            "Huddersfield Town",
+            "SK Sturm Graz"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 66,
+            "PAS": 75,
+            "DRI": 75,
+            "DEF": 77,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "aut_stu_rozga",
+          "name": "Filip Rózga",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "PL",
+          "age": 20,
+          "value": 7.6,
+          "prevClub": "Cracovia",
+          "career": [
+            "Cracovia",
+            "SK Sturm Graz"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 74,
+            "PAS": 74,
+            "DRI": 79,
+            "DEF": 50,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "aut_stu_heil",
+          "name": "Jürgen Heil",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "RM"
+          ],
+          "nation": "AT",
+          "age": 29,
+          "value": 3.2,
+          "prevClub": "TSV Hartberg",
+          "career": [
+            "TSV Hartberg",
+            "SK Sturm Graz"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 68,
+            "PAS": 73,
+            "DRI": 75,
+            "DEF": 65,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "aut_stu_diakite",
+          "name": "Oumar Diakité",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "CI",
+          "age": 22,
+          "value": 11.4,
+          "prevClub": "Stade de Reims",
+          "career": [
+            "Stade de Reims",
+            "SK Sturm Graz"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 76,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 44,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "aut_stu_weiper",
+          "name": "Nelson Weiper",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DE",
+          "age": 21,
+          "value": 9.8,
+          "prevClub": "Mainz 05",
+          "career": [
+            "Mainz 05",
+            "SK Sturm Graz"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 79,
+            "PAS": 64,
+            "DRI": 76,
+            "DEF": 39,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "aut_stu_jatta",
+          "name": "Seedy Jatta",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "NO",
+          "age": 23,
+          "value": 6.7,
+          "prevClub": "Vålerenga",
+          "career": [
+            "Vålerenga",
+            "SK Sturm Graz"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 78,
+            "PAS": 63,
+            "DRI": 75,
+            "DEF": 38,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "aut_stu_wlodarczyk",
+          "name": "Szymon Włodarczyk",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "PL",
+          "age": 23,
+          "value": 5.4,
+          "prevClub": "Salernitana",
+          "career": [
+            "Salernitana",
+            "SK Sturm Graz"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 76,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 38,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "AUT_RAP",
+      "name": "SK Rapid Wien",
+      "short": "RAP",
+      "league": "AUT_1",
+      "country": "AUT",
+      "primary": "#00854A",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 22.0,
+      "budget": 14.0,
+      "players": [
+        {
+          "id": "aut_rap_hedl",
+          "name": "Niklas Hedl",
+          "ovr": 76,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 25,
+          "value": 7.1,
+          "prevClub": "Rapid Wien Youth",
+          "career": [
+            "Rapid Wien Youth",
+            "SK Rapid Wien"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 75,
+            "PAS": 71,
+            "DRI": 79,
+            "DEF": 48,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_rap_gartler",
+          "name": "Paul Gartler",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 29,
+          "value": 1.3,
+          "prevClub": "Kapfenberger SV",
+          "career": [
+            "Kapfenberger SV",
+            "SK Rapid Wien"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 69,
+            "PAS": 65,
+            "DRI": 73,
+            "DEF": 44,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "aut_rap_yao",
+          "name": "Serge-Philippe Raux-Yao",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 27,
+          "value": 8.9,
+          "prevClub": "Rodez AF",
+          "career": [
+            "Rodez AF",
+            "SK Rapid Wien"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 48,
+            "PAS": 65,
+            "DRI": 64,
+            "DEF": 77,
+            "PHY": 81
+          }
+        },
+        {
+          "id": "aut_rap_cvetkovic",
+          "name": "Nenad Cvetković",
+          "ovr": 75,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RS",
+          "age": 30,
+          "value": 5.2,
+          "prevClub": "FC Ashdod",
+          "career": [
+            "FC Ashdod",
+            "SK Rapid Wien"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 47,
+            "PAS": 64,
+            "DRI": 63,
+            "DEF": 76,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "aut_rap_bolla",
+          "name": "Bendegúz Bolla",
+          "ovr": 75,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "HU",
+          "age": 27,
+          "value": 6.8,
+          "prevClub": "Wolverhampton Wanderers",
+          "career": [
+            "Wolverhampton Wanderers",
+            "SK Rapid Wien"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 60,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 73,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "aut_rap_auer",
+          "name": "Jonas Auer",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "AT",
+          "age": 26,
+          "value": 5.2,
+          "prevClub": "Viktoria Žižkov",
+          "career": [
+            "Viktoria Žižkov",
+            "SK Rapid Wien"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 57,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "aut_rap_scholler",
+          "name": "Jakob Schöller",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 21,
+          "value": 5.4,
+          "prevClub": "Admira Wacker",
+          "career": [
+            "Admira Wacker",
+            "SK Rapid Wien"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 46,
+            "PAS": 61,
+            "DRI": 62,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_rap_horn",
+          "name": "Jannes Horn",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "DE",
+          "age": 29,
+          "value": 2.6,
+          "prevClub": "1. FC Nürnberg",
+          "career": [
+            "1. FC Nürnberg",
+            "SK Rapid Wien"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "aut_rap_seidl",
+          "name": "Matthias Seidl",
+          "ovr": 77,
+          "pos": "CAM",
+          "alt": [
+            "LM"
+          ],
+          "nation": "AT",
+          "age": 25,
+          "value": 12.9,
+          "prevClub": "Blau-Weiß Linz",
+          "career": [
+            "Blau-Weiß Linz",
+            "SK Rapid Wien"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 75,
+            "PAS": 79,
+            "DRI": 80,
+            "DEF": 55,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "aut_rap_schaub",
+          "name": "Louis Schaub",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "RM"
+          ],
+          "nation": "AT",
+          "age": 31,
+          "value": 3.3,
+          "prevClub": "Hannover 96",
+          "career": [
+            "Hannover 96",
+            "SK Rapid Wien"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 72,
+            "PAS": 78,
+            "DRI": 77,
+            "DEF": 54,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "aut_rap_ndzie",
+          "name": "Martin Ndzie",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "CM",
+          "age": 23,
+          "value": 4.8,
+          "prevClub": "FC Ashdod",
+          "career": [
+            "FC Ashdod",
+            "SK Rapid Wien"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 62,
+            "PAS": 71,
+            "DRI": 71,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_rap_demir",
+          "name": "Yusuf Demir",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "AT",
+          "age": 23,
+          "value": 5.4,
+          "prevClub": "Galatasaray",
+          "career": [
+            "Galatasaray",
+            "SK Rapid Wien"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 46,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "aut_rap_tilio",
+          "name": "Marco Tilio",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "AU",
+          "age": 25,
+          "value": 4.7,
+          "prevClub": "Celtic",
+          "career": [
+            "Celtic",
+            "SK Rapid Wien"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 69,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 47,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "aut_rap_kara",
+          "name": "Ercan Kara",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AT",
+          "age": 30,
+          "value": 3.6,
+          "prevClub": "Samsunspor",
+          "career": [
+            "Samsunspor",
+            "SK Rapid Wien"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 74,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 40,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "aut_rap_wurmbrand",
+          "name": "Nikolaus Wurmbrand",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "AT",
+          "age": 20,
+          "value": 6.0,
+          "prevClub": "Rapid Wien Youth",
+          "career": [
+            "Rapid Wien Youth",
+            "SK Rapid Wien"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 76,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 38,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "AUT_LAS",
+      "name": "LASK",
+      "short": "LAS",
+      "league": "AUT_1",
+      "country": "AUT",
+      "primary": "#000000",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 24.0,
+      "budget": 13.0,
+      "players": [
+        {
+          "id": "aut_las_jungwirth",
+          "name": "Lukas Jungwirth",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 22,
+          "value": 3.1,
+          "prevClub": "Admira Wacker",
+          "career": [
+            "Admira Wacker",
+            "LASK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 68,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 48,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "aut_las_schutzenauer",
+          "name": "Tobias Schützenauer",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 29,
+          "value": 1.3,
+          "prevClub": "SCR Altach",
+          "career": [
+            "SCR Altach",
+            "LASK"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 67,
+            "PAS": 67,
+            "DRI": 71,
+            "DEF": 44,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "aut_las_mbuyamba",
+          "name": "Xavier Mbuyamba",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NL",
+          "age": 24,
+          "value": 6.0,
+          "prevClub": "FC Volendam",
+          "career": [
+            "FC Volendam",
+            "LASK"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 64,
+            "DRI": 61,
+            "DEF": 75,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "aut_las_bello",
+          "name": "George Bello",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [],
+          "nation": "US",
+          "age": 24,
+          "value": 6.0,
+          "prevClub": "Arminia Bielefeld",
+          "career": [
+            "Arminia Bielefeld",
+            "LASK"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 58,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 72,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "aut_las_elfadli",
+          "name": "Daniel Elfadli",
+          "ovr": 75,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "DE",
+          "age": 29,
+          "value": 5.2,
+          "prevClub": "Hamburger SV",
+          "career": [
+            "Hamburger SV",
+            "LASK"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 64,
+            "PAS": 73,
+            "DRI": 73,
+            "DEF": 75,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "aut_las_flecker",
+          "name": "Florian Flecker",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "AT",
+          "age": 31,
+          "value": 1.8,
+          "prevClub": "TSV Hartberg",
+          "career": [
+            "TSV Hartberg",
+            "LASK"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 56,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "aut_las_jorgensen",
+          "name": "Kasper Jørgensen",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [],
+          "nation": "DK",
+          "age": 27,
+          "value": 4.2,
+          "prevClub": "Aalborg BK",
+          "career": [
+            "Aalborg BK",
+            "LASK"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 57,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "aut_las_bogarde",
+          "name": "Melayro Bogarde",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "NL",
+          "age": 24,
+          "value": 4.8,
+          "prevClub": "TSG Hoffenheim",
+          "career": [
+            "TSG Hoffenheim",
+            "LASK"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 59,
+            "PAS": 74,
+            "DRI": 68,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_las_ljubicic",
+          "name": "Robert Ljubičić",
+          "ovr": 76,
+          "pos": "CM",
+          "alt": [
+            "LB"
+          ],
+          "nation": "HR",
+          "age": 27,
+          "value": 8.9,
+          "prevClub": "AEK Athens",
+          "career": [
+            "AEK Athens",
+            "LASK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 77,
+            "DRI": 77,
+            "DEF": 69,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "aut_las_horvath",
+          "name": "Sascha Horvath",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "AT",
+          "age": 30,
+          "value": 5.2,
+          "prevClub": "TSV Hartberg",
+          "career": [
+            "TSV Hartberg",
+            "LASK"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 67,
+            "PAS": 78,
+            "DRI": 74,
+            "DEF": 70,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_las_schopf",
+          "name": "Alessandro Schöpf",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "AT",
+          "age": 32,
+          "value": 1.8,
+          "prevClub": "Wolfsberger AC",
+          "career": [
+            "Wolfsberger AC",
+            "LASK"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 66,
+            "PAS": 75,
+            "DRI": 73,
+            "DEF": 67,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "aut_las_danek",
+          "name": "Kryštof Daněk",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "CZ",
+          "age": 23,
+          "value": 6.7,
+          "prevClub": "Sparta Praha",
+          "career": [
+            "Sparta Praha",
+            "LASK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 74,
+            "PAS": 74,
+            "DRI": 79,
+            "DEF": 50,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "aut_las_lang",
+          "name": "Christoph Lang",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "ST"
+          ],
+          "nation": "AT",
+          "age": 24,
+          "value": 4.3,
+          "prevClub": "Rapid Wien",
+          "career": [
+            "Rapid Wien",
+            "LASK"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 69,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 51,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "aut_las_usor",
+          "name": "Moses Usor",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "NG",
+          "age": 24,
+          "value": 6.7,
+          "prevClub": "Slavia Praha",
+          "career": [
+            "Slavia Praha",
+            "LASK"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 78,
+            "DEF": 47,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "aut_las_kalajdzic",
+          "name": "Saša Kalajdžić",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AT",
+          "age": 29,
+          "value": 7.6,
+          "prevClub": "Wolverhampton Wanderers",
+          "career": [
+            "Wolverhampton Wanderers",
+            "LASK"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 79,
+            "PAS": 66,
+            "DRI": 76,
+            "DEF": 41,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "aut_las_adeniran",
+          "name": "Samuel Adeniran",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "US",
+          "age": 28,
+          "value": 2.9,
+          "prevClub": "Philadelphia Union",
+          "career": [
+            "Philadelphia Union",
+            "LASK"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 72,
+            "PAS": 65,
+            "DRI": 69,
+            "DEF": 40,
+            "PHY": 76
+          }
+        }
+      ]
+    },
+    {
+      "code": "AUT_FAK",
+      "name": "FK Austria Wien",
+      "short": "FAK",
+      "league": "AUT_1",
+      "country": "AUT",
+      "primary": "#512D6D",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 13.0,
+      "budget": 8.5,
+      "players": [
+        {
+          "id": "aut_fak_radlinger",
+          "name": "Samuel Şahin-Radlinger",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 34,
+          "value": 0.8,
+          "prevClub": "SV Ried",
+          "career": [
+            "SV Ried",
+            "FK Austria Wien"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 44,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_fak_dragovic",
+          "name": "Aleksandar Dragović",
+          "ovr": 76,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 35,
+          "value": 2.1,
+          "prevClub": "Crvena Zvezda",
+          "career": [
+            "Crvena Zvezda",
+            "FK Austria Wien"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 49,
+            "PAS": 64,
+            "DRI": 65,
+            "DEF": 77,
+            "PHY": 80
+          }
+        },
+        {
+          "id": "aut_fak_buhari",
+          "name": "Ibrahim Buhari",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "NG",
+          "age": 25,
+          "value": 4.2,
+          "prevClub": "IF Elfsborg",
+          "career": [
+            "IF Elfsborg",
+            "FK Austria Wien"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 63,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "aut_fak_galvao",
+          "name": "Lucas Galvão",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "BR",
+          "age": 35,
+          "value": 0.8,
+          "prevClub": "Atromitos",
+          "career": [
+            "Atromitos",
+            "FK Austria Wien"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 42,
+            "PAS": 63,
+            "DRI": 58,
+            "DEF": 73,
+            "PHY": 79
+          }
+        },
+        {
+          "id": "aut_fak_ranftl",
+          "name": "Reinhold Ranftl",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "AT",
+          "age": 34,
+          "value": 1.0,
+          "prevClub": "Schalke 04",
+          "career": [
+            "Schalke 04",
+            "FK Austria Wien"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 71,
+            "DRI": 71,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_fak_vinlof",
+          "name": "Matteo Pérez Vinlöf",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "SE",
+          "age": 20,
+          "value": 5.4,
+          "prevClub": "Bayern München",
+          "career": [
+            "Bayern München",
+            "FK Austria Wien"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 58,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 71,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "aut_fak_fischer",
+          "name": "Manfred Fischer",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "AT",
+          "age": 31,
+          "value": 2.2,
+          "prevClub": "SCR Altach",
+          "career": [
+            "SCR Altach",
+            "FK Austria Wien"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 69,
+            "PAS": 74,
+            "DRI": 76,
+            "DEF": 66,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_fak_barry",
+          "name": "Abubakr Barry",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "IL",
+          "age": 26,
+          "value": 4.2,
+          "prevClub": "Bnei Yehuda",
+          "career": [
+            "Bnei Yehuda",
+            "FK Austria Wien"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 64,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "aut_fak_muller",
+          "name": "Valentino Müller",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AT",
+          "age": 27,
+          "value": 3.4,
+          "prevClub": "WSG Tirol",
+          "career": [
+            "WSG Tirol",
+            "FK Austria Wien"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 59,
+            "PAS": 72,
+            "DRI": 68,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "aut_fak_fitz",
+          "name": "Dominik Fitz",
+          "ovr": 76,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "AT",
+          "age": 27,
+          "value": 10.0,
+          "prevClub": "Austria Wien Youth",
+          "career": [
+            "Austria Wien Youth",
+            "FK Austria Wien"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 75,
+            "PAS": 77,
+            "DRI": 80,
+            "DEF": 53,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "aut_fak_eggestein",
+          "name": "Johannes Eggestein",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "DE",
+          "age": 28,
+          "value": 4.5,
+          "prevClub": "FC St. Pauli",
+          "career": [
+            "FC St. Pauli",
+            "FK Austria Wien"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 77,
+            "PAS": 64,
+            "DRI": 74,
+            "DEF": 39,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_fak_hettwer",
+          "name": "Julian Hettwer",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "DE",
+          "age": 23,
+          "value": 5.4,
+          "prevClub": "Borussia Dortmund II",
+          "career": [
+            "Borussia Dortmund II",
+            "FK Austria Wien"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 70,
+            "PAS": 71,
+            "DRI": 77,
+            "DEF": 46,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "aut_fak_malone",
+          "name": "Maurice Malone",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "DE",
+          "age": 26,
+          "value": 4.7,
+          "prevClub": "FC Basel",
+          "career": [
+            "FC Basel",
+            "FK Austria Wien"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 75,
+            "PAS": 64,
+            "DRI": 72,
+            "DEF": 39,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "aut_fak_gruber",
+          "name": "Andreas Gruber",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "AT",
+          "age": 31,
+          "value": 2.0,
+          "prevClub": "LASK",
+          "career": [
+            "LASK",
+            "FK Austria Wien"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 69,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 47,
+            "PHY": 67
+          }
+        }
+      ]
+    },
+    {
+      "code": "AUT_WAC",
+      "name": "Wolfsberger AC",
+      "short": "WAC",
+      "league": "AUT_1",
+      "country": "AUT",
+      "primary": "#000000",
+      "secondary": "#1E90FF",
+      "uefaCoeff": 10.5,
+      "budget": 6.5,
+      "players": [
+        {
+          "id": "aut_wac_gutlbauer",
+          "name": "Lukas Gütlbauer",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 26,
+          "value": 2.7,
+          "prevClub": "SV Ried",
+          "career": [
+            "SV Ried",
+            "Wolfsberger AC"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 71,
+            "PAS": 67,
+            "DRI": 75,
+            "DEF": 46,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "aut_wac_wimmer",
+          "name": "Nicolas Wimmer",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 31,
+          "value": 1.8,
+          "prevClub": "Austria Klagenfurt",
+          "career": [
+            "Austria Klagenfurt",
+            "Wolfsberger AC"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 45,
+            "PAS": 62,
+            "DRI": 61,
+            "DEF": 74,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "aut_wac_piesinger",
+          "name": "Simon Piesinger",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "AT",
+          "age": 34,
+          "value": 0.8,
+          "prevClub": "Randers FC",
+          "career": [
+            "Randers FC",
+            "Wolfsberger AC"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 43,
+            "PAS": 62,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "aut_wac_behounek",
+          "name": "Raffael Behounek",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 29,
+          "value": 2.6,
+          "prevClub": "WSG Tirol",
+          "career": [
+            "WSG Tirol",
+            "Wolfsberger AC"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 46,
+            "PAS": 59,
+            "DRI": 62,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_wac_wohlmuth",
+          "name": "Fabian Wohlmuth",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "AT",
+          "age": 24,
+          "value": 3.0,
+          "prevClub": "SV Ried",
+          "career": [
+            "SV Ried",
+            "Wolfsberger AC"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 53,
+            "PAS": 69,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "aut_wac_renner",
+          "name": "René Renner",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "AT",
+          "age": 33,
+          "value": 1.4,
+          "prevClub": "LASK",
+          "career": [
+            "LASK",
+            "Wolfsberger AC"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 57,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "aut_wac_matic",
+          "name": "Boris Matić",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "RS",
+          "age": 22,
+          "value": 3.0,
+          "prevClub": "Crvena Zvezda",
+          "career": [
+            "Crvena Zvezda",
+            "Wolfsberger AC"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 55,
+            "PAS": 67,
+            "DRI": 71,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "aut_wac_mamageishvili",
+          "name": "Otar Mamageishvili",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "GE",
+          "age": 23,
+          "value": 3.8,
+          "prevClub": "Iberia 1999",
+          "career": [
+            "Iberia 1999",
+            "Wolfsberger AC"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 64,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "aut_wac_sulzner",
+          "name": "Marco Sulzner",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AT",
+          "age": 23,
+          "value": 3.0,
+          "prevClub": "LASK",
+          "career": [
+            "LASK",
+            "Wolfsberger AC"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 59,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "aut_wac_avdijaj",
+          "name": "Donis Avdijaj",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "XK",
+          "age": 30,
+          "value": 4.5,
+          "prevClub": "TSV Hartberg",
+          "career": [
+            "TSV Hartberg",
+            "Wolfsberger AC"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 70,
+            "PAS": 78,
+            "DRI": 75,
+            "DEF": 54,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "aut_wac_vrioni",
+          "name": "Giacomo Vrioni",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AL",
+          "age": 28,
+          "value": 3.6,
+          "prevClub": "CF Montréal",
+          "career": [
+            "CF Montréal",
+            "Wolfsberger AC"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 74,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 40,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "aut_wac_pink",
+          "name": "Markus Pink",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AT",
+          "age": 35,
+          "value": 0.7,
+          "prevClub": "SV Sandhausen",
+          "career": [
+            "SV Sandhausen",
+            "Wolfsberger AC"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 71,
+            "PAS": 64,
+            "DRI": 68,
+            "DEF": 39,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_wac_kojzek",
+          "name": "Erik Kojzek",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AT",
+          "age": 20,
+          "value": 3.8,
+          "prevClub": "WAC Youth",
+          "career": [
+            "WAC Youth",
+            "Wolfsberger AC"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 71,
+            "PAS": 64,
+            "DRI": 68,
+            "DEF": 39,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "AUT_HAR",
+      "name": "TSV Hartberg",
+      "short": "HAR",
+      "league": "AUT_1",
+      "country": "AUT",
+      "primary": "#005BAC",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 7.5,
+      "budget": 4.5,
+      "players": [
+        {
+          "id": "aut_har_maric",
+          "name": "Luka Marić",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 24,
+          "value": 1.9,
+          "prevClub": "Sturm Graz",
+          "career": [
+            "Sturm Graz",
+            "TSV Hartberg"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 66,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 45,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "aut_har_komposch",
+          "name": "Paul Komposch",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 25,
+          "value": 3.4,
+          "prevClub": "Sturm Graz",
+          "career": [
+            "Sturm Graz",
+            "TSV Hartberg"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 45,
+            "PAS": 60,
+            "DRI": 61,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_har_pfeifer",
+          "name": "Manuel Pfeifer",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "AT",
+          "age": 27,
+          "value": 3.4,
+          "prevClub": "SV Lafnitz",
+          "career": [
+            "SV Lafnitz",
+            "TSV Hartberg"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "aut_har_spendlhofer",
+          "name": "Lukas Spendlhofer",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 33,
+          "value": 1.1,
+          "prevClub": "Bruk-Bet Termalica",
+          "career": [
+            "Bruk-Bet Termalica",
+            "TSV Hartberg"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 44,
+            "PAS": 59,
+            "DRI": 60,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_har_wilfinger",
+          "name": "Fabian Wilfinger",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "AT",
+          "age": 23,
+          "value": 2.4,
+          "prevClub": "Hartberg Youth",
+          "career": [
+            "Hartberg Youth",
+            "TSV Hartberg"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 42,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "aut_har_kainz",
+          "name": "Tobias Kainz",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AT",
+          "age": 34,
+          "value": 0.6,
+          "prevClub": "Kapfenberger SV",
+          "career": [
+            "Kapfenberger SV",
+            "TSV Hartberg"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 60,
+            "PAS": 69,
+            "DRI": 69,
+            "DEF": 71,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_har_markus",
+          "name": "Benjamin Markuš",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "SI",
+          "age": 25,
+          "value": 3.4,
+          "prevClub": "NK Domžale",
+          "career": [
+            "NK Domžale",
+            "TSV Hartberg"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 58,
+            "PAS": 73,
+            "DRI": 67,
+            "DEF": 72,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_har_diarra",
+          "name": "Youba Diarra",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "ML",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "Cádiz CF",
+          "career": [
+            "Cádiz CF",
+            "TSV Hartberg"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 65,
+            "PAS": 72,
+            "DRI": 72,
+            "DEF": 64,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "aut_har_drew",
+          "name": "Jed Drew",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "AU",
+          "age": 23,
+          "value": 3.4,
+          "prevClub": "Macarthur FC",
+          "career": [
+            "Macarthur FC",
+            "TSV Hartberg"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 66,
+            "PAS": 71,
+            "DRI": 73,
+            "DEF": 46,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "aut_har_radulovic",
+          "name": "Andrija Radulović",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ME",
+          "age": 24,
+          "value": 4.3,
+          "prevClub": "Vojvodina",
+          "career": [
+            "Vojvodina",
+            "TSV Hartberg"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 67,
+            "PAS": 72,
+            "DRI": 74,
+            "DEF": 47,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "aut_har_fridrikas",
+          "name": "Lukas Fridrikas",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "AT",
+          "age": 28,
+          "value": 2.2,
+          "prevClub": "SCR Altach",
+          "career": [
+            "SCR Altach",
+            "TSV Hartberg"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 71,
+            "PAS": 64,
+            "DRI": 68,
+            "DEF": 39,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_har_gattermayer",
+          "name": "Angelo Gattermayer",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "AT",
+          "age": 24,
+          "value": 2.7,
+          "prevClub": "Waldhof Mannheim",
+          "career": [
+            "Waldhof Mannheim",
+            "TSV Hartberg"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 65,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 45,
+            "PHY": 62
+          }
+        }
+      ]
+    },
+    {
+      "code": "AUT_GAK",
+      "name": "Grazer AK",
+      "short": "GAK",
+      "league": "AUT_1",
+      "country": "AUT",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 6.5,
+      "budget": 4.0,
+      "players": [
+        {
+          "id": "aut_gak_stankovic",
+          "name": "Cican Stanković",
+          "ovr": 73,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 34,
+          "value": 0.8,
+          "prevClub": "AEK Athens",
+          "career": [
+            "AEK Athens",
+            "Grazer AK"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 73,
+            "PAS": 67,
+            "DRI": 77,
+            "DEF": 44,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_gak_meierhofer",
+          "name": "Jakob Meierhofer",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 29,
+          "value": 1.3,
+          "prevClub": "SV Lafnitz",
+          "career": [
+            "SV Lafnitz",
+            "Grazer AK"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 66,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 44,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "aut_gak_pines",
+          "name": "Donovan Pines",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "US",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "Barnsley",
+          "career": [
+            "Barnsley",
+            "Grazer AK"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 41,
+            "PAS": 62,
+            "DRI": 57,
+            "DEF": 72,
+            "PHY": 78
+          }
+        },
+        {
+          "id": "aut_gak_sollbauer",
+          "name": "Michael Sollbauer",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 36,
+          "value": 0.5,
+          "prevClub": "SV Ried",
+          "career": [
+            "SV Ried",
+            "Grazer AK"
+          ],
+          "stats": {
+            "PAC": 58,
+            "SHO": 41,
+            "PAS": 60,
+            "DRI": 57,
+            "DEF": 71,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "aut_gak_klassen",
+          "name": "Leon Klassen",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "RU",
+          "age": 26,
+          "value": 2.6,
+          "prevClub": "Lyngby Boldklub",
+          "career": [
+            "Lyngby Boldklub",
+            "Grazer AK"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 56,
+            "PAS": 66,
+            "DRI": 72,
+            "DEF": 69,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "aut_gak_owusu",
+          "name": "Beres Owusu",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 23,
+          "value": 2.4,
+          "prevClub": "AS Saint-Étienne",
+          "career": [
+            "AS Saint-Étienne",
+            "Grazer AK"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 41,
+            "PAS": 60,
+            "DRI": 57,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_gak_michorl",
+          "name": "Peter Michorl",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "AT",
+          "age": 31,
+          "value": 1.4,
+          "prevClub": "Atromitos",
+          "career": [
+            "Atromitos",
+            "Grazer AK"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 73,
+            "DRI": 73,
+            "DEF": 65,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "aut_gak_koch",
+          "name": "Tobias Koch",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AT",
+          "age": 25,
+          "value": 2.6,
+          "prevClub": "Austria Klagenfurt",
+          "career": [
+            "Austria Klagenfurt",
+            "Grazer AK"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 58,
+            "PAS": 71,
+            "DRI": 67,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "aut_gak_cvetko",
+          "name": "Christopher Cvetko",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "LM"
+          ],
+          "nation": "AT",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "Austria Klagenfurt",
+          "career": [
+            "Austria Klagenfurt",
+            "Grazer AK"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 63,
+            "PAS": 74,
+            "DRI": 70,
+            "DEF": 66,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "aut_gak_lichtenberger",
+          "name": "Christian Lichtenberger",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "AT",
+          "age": 30,
+          "value": 2.2,
+          "prevClub": "SV Lafnitz",
+          "career": [
+            "SV Lafnitz",
+            "Grazer AK"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 70,
+            "PAS": 72,
+            "DRI": 75,
+            "DEF": 48,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "aut_gak_maderner",
+          "name": "Daniel Maderner",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AT",
+          "age": 31,
+          "value": 1.3,
+          "prevClub": "Waasland-Beveren",
+          "career": [
+            "Waasland-Beveren",
+            "Grazer AK"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 72,
+            "PAS": 63,
+            "DRI": 69,
+            "DEF": 38,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_gak_hofleitner",
+          "name": "Alexander Hofleitner",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AT",
+          "age": 26,
+          "value": 2.4,
+          "prevClub": "Kapfenberger SV",
+          "career": [
+            "Kapfenberger SV",
+            "Grazer AK"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 70,
+            "PAS": 63,
+            "DRI": 67,
+            "DEF": 38,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "AUT_ALT",
+      "name": "SCR Altach",
+      "short": "ALT",
+      "league": "AUT_1",
+      "country": "AUT",
+      "primary": "#000000",
+      "secondary": "#FFED00",
+      "uefaCoeff": 6.0,
+      "budget": 3.8,
+      "players": [
+        {
+          "id": "aut_alt_stojanovic",
+          "name": "Dejan Stojanović",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 33,
+          "value": 0.9,
+          "prevClub": "Jahn Regensburg",
+          "career": [
+            "Jahn Regensburg",
+            "SCR Altach"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 67,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 43,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "aut_alt_zech",
+          "name": "Benedikt Zech",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 36,
+          "value": 0.6,
+          "prevClub": "Pogoń Szczecin",
+          "career": [
+            "Pogoń Szczecin",
+            "SCR Altach"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 43,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 72,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "aut_alt_gugganig",
+          "name": "Lukas Gugganig",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "AT",
+          "age": 31,
+          "value": 0.9,
+          "prevClub": "VfL Osnabrück",
+          "career": [
+            "VfL Osnabrück",
+            "SCR Altach"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 42,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 71,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_alt_lukacevic",
+          "name": "Leonardo Lukačević",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "AT",
+          "age": 27,
+          "value": 2.1,
+          "prevClub": "Admira Wacker",
+          "career": [
+            "Admira Wacker",
+            "SCR Altach"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "aut_alt_ingolitsch",
+          "name": "Sandro Ingolitsch",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [],
+          "nation": "AT",
+          "age": 29,
+          "value": 1.6,
+          "prevClub": "Sturm Graz",
+          "career": [
+            "Sturm Graz",
+            "SCR Altach"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "aut_alt_jager",
+          "name": "Lukas Jäger",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "AT",
+          "age": 32,
+          "value": 0.9,
+          "prevClub": "Sturm Graz",
+          "career": [
+            "Sturm Graz",
+            "SCR Altach"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 58,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_alt_bahre",
+          "name": "Mike-Steven Bähre",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DE",
+          "age": 31,
+          "value": 1.1,
+          "prevClub": "SV Meppen",
+          "career": [
+            "SV Meppen",
+            "SCR Altach"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 67,
+            "PAS": 70,
+            "DRI": 74,
+            "DEF": 62,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "aut_alt_demaku",
+          "name": "Vesel Demaku",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AT",
+          "age": 26,
+          "value": 2.6,
+          "prevClub": "Sturm Graz",
+          "career": [
+            "Sturm Graz",
+            "SCR Altach"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 59,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "aut_alt_gebauer",
+          "name": "Christian Gebauer",
+          "ovr": 70,
+          "pos": "RM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "AT",
+          "age": 32,
+          "value": 0.9,
+          "prevClub": "Arminia Bielefeld",
+          "career": [
+            "Arminia Bielefeld",
+            "SCR Altach"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 67,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 43,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "aut_alt_mustapha",
+          "name": "Marlon Mustapha",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AT",
+          "age": 25,
+          "value": 2.9,
+          "prevClub": "Como 1907",
+          "career": [
+            "Como 1907",
+            "SCR Altach"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 72,
+            "PAS": 63,
+            "DRI": 69,
+            "DEF": 38,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "aut_alt_santos",
+          "name": "Gustavo Santos",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BR",
+          "age": 30,
+          "value": 2.9,
+          "prevClub": "Dornbirn",
+          "career": [
+            "Dornbirn",
+            "SCR Altach"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 76,
+            "PAS": 61,
+            "DRI": 73,
+            "DEF": 36,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "aut_alt_gorgon",
+          "name": "Alexander Gorgon",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "AT",
+          "age": 38,
+          "value": 0.7,
+          "prevClub": "Pogoń Szczecin",
+          "career": [
+            "Pogoń Szczecin",
+            "SCR Altach"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 68,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 50,
+            "PHY": 65
+          }
+        }
+      ]
+    },
+    {
+      "code": "AUT_WSG",
+      "name": "WSG Tirol",
+      "short": "WSG",
+      "league": "AUT_1",
+      "country": "AUT",
+      "primary": "#008D36",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 5.8,
+      "budget": 3.5,
+      "players": [
+        {
+          "id": "aut_wsg_eckmayr",
+          "name": "Alexander Eckmayr",
+          "ovr": 69,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 27,
+          "value": 1.3,
+          "prevClub": "St. Pölten",
+          "career": [
+            "St. Pölten",
+            "WSG Tirol"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 69,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 44,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "aut_wsg_okungbowa",
+          "name": "Osarenren Okungbowa",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 32,
+          "value": 0.9,
+          "prevClub": "Kickers Offenbach",
+          "career": [
+            "Kickers Offenbach",
+            "WSG Tirol"
+          ],
+          "stats": {
+            "PAC": 57,
+            "SHO": 40,
+            "PAS": 61,
+            "DRI": 56,
+            "DEF": 71,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "aut_wsg_lawrence",
+          "name": "Jamie Lawrence",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 24,
+          "value": 3.0,
+          "prevClub": "Bayern München II",
+          "career": [
+            "Bayern München II",
+            "WSG Tirol"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 42,
+            "PAS": 61,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "aut_wsg_gugganig",
+          "name": "David Gugganig",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 29,
+          "value": 1.6,
+          "prevClub": "Wolfsberger AC",
+          "career": [
+            "Wolfsberger AC",
+            "WSG Tirol"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 43,
+            "PAS": 58,
+            "DRI": 59,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_wsg_sulzbacher",
+          "name": "Lukas Sulzbacher",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "AT",
+          "age": 26,
+          "value": 2.1,
+          "prevClub": "Rapid Wien",
+          "career": [
+            "Rapid Wien",
+            "WSG Tirol"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "aut_wsg_czyborra",
+          "name": "Lennart Czyborra",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "DE",
+          "age": 27,
+          "value": 2.6,
+          "prevClub": "Genoa",
+          "career": [
+            "Genoa",
+            "WSG Tirol"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 53,
+            "PAS": 69,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "aut_wsg_taferner",
+          "name": "Matthäus Taferner",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "AT",
+          "age": 25,
+          "value": 3.4,
+          "prevClub": "Wolfsberger AC",
+          "career": [
+            "Wolfsberger AC",
+            "WSG Tirol"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 66,
+            "PAS": 73,
+            "DRI": 73,
+            "DEF": 65,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "aut_wsg_ustundag",
+          "name": "Cem Üstündag",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "AT",
+          "age": 25,
+          "value": 2.1,
+          "prevClub": "WSG Tirol Youth",
+          "career": [
+            "WSG Tirol Youth",
+            "WSG Tirol"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 64,
+            "PAS": 71,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "aut_wsg_blume",
+          "name": "Brror Blume",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "DK",
+          "age": 34,
+          "value": 0.5,
+          "prevClub": "AGF",
+          "career": [
+            "AGF",
+            "WSG Tirol"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 66,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 61,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "aut_wsg_butler",
+          "name": "Quincy Butler",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "US",
+          "age": 25,
+          "value": 2.4,
+          "prevClub": "TSG Hoffenheim II",
+          "career": [
+            "TSG Hoffenheim II",
+            "WSG Tirol"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 68,
+            "PAS": 67,
+            "DRI": 75,
+            "DEF": 42,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "aut_wsg_hinterseer",
+          "name": "Lukas Hinterseer",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AT",
+          "age": 35,
+          "value": 0.6,
+          "prevClub": "Hansa Rostock",
+          "career": [
+            "Hansa Rostock",
+            "WSG Tirol"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 62,
+            "DRI": 68,
+            "DEF": 37,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "aut_wsg_anselm",
+          "name": "Tobias Anselm",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "AT",
+          "age": 26,
+          "value": 2.9,
+          "prevClub": "LASK",
+          "career": [
+            "LASK",
+            "WSG Tirol"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 62,
+            "DRI": 70,
+            "DEF": 37,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "AUT_RIE",
+      "name": "SV Ried",
+      "short": "RIE",
+      "league": "AUT_1",
+      "country": "AUT",
+      "primary": "#006633",
+      "secondary": "#000000",
+      "uefaCoeff": 5.5,
+      "budget": 3.5,
+      "players": [
+        {
+          "id": "aut_rie_leitner",
+          "name": "Andreas Leitner",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 32,
+          "value": 0.9,
+          "prevClub": "Petrolul Ploiești",
+          "career": [
+            "Petrolul Ploiești",
+            "SV Ried"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 71,
+            "PAS": 65,
+            "DRI": 75,
+            "DEF": 43,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "aut_rie_havenaar",
+          "name": "Nikki Havenaar",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "JP",
+          "age": 31,
+          "value": 0.9,
+          "prevClub": "FC Thun",
+          "career": [
+            "FC Thun",
+            "SV Ried"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 43,
+            "PAS": 58,
+            "DRI": 59,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_rie_steurer",
+          "name": "Oliver Steurer",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "DE",
+          "age": 31,
+          "value": 0.9,
+          "prevClub": "Waldhof Mannheim",
+          "career": [
+            "Waldhof Mannheim",
+            "SV Ried"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 43,
+            "PAS": 58,
+            "DRI": 59,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_rie_pomer",
+          "name": "Philipp Pomer",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "AT",
+          "age": 29,
+          "value": 1.6,
+          "prevClub": "Blau-Weiß Linz",
+          "career": [
+            "Blau-Weiß Linz",
+            "SV Ried"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "aut_rie_gragger",
+          "name": "Matthias Gragger",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 25,
+          "value": 1.7,
+          "prevClub": "LASK",
+          "career": [
+            "LASK",
+            "SV Ried"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 39,
+            "PAS": 60,
+            "DRI": 55,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_rie_mayer",
+          "name": "Jonas Mayer",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "AT",
+          "age": 22,
+          "value": 2.4,
+          "prevClub": "SV Ried Youth",
+          "career": [
+            "SV Ried Youth",
+            "SV Ried"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 64,
+            "PAS": 71,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "aut_rie_marinsek",
+          "name": "Nik Marinšek",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "SI",
+          "age": 27,
+          "value": 2.9,
+          "prevClub": "NK Aluminij",
+          "career": [
+            "NK Aluminij",
+            "SV Ried"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 68,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 50,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "aut_rie_bajic",
+          "name": "Ante Bajic",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "AT",
+          "age": 31,
+          "value": 1.3,
+          "prevClub": "Rapid Wien",
+          "career": [
+            "Rapid Wien",
+            "SV Ried"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 70,
+            "PAS": 67,
+            "DRI": 77,
+            "DEF": 42,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "aut_rie_grosse",
+          "name": "Mark Grosse",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "ST"
+          ],
+          "nation": "AT",
+          "age": 27,
+          "value": 2.9,
+          "prevClub": "SV Lafnitz",
+          "career": [
+            "SV Lafnitz",
+            "SV Ried"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 67,
+            "PAS": 75,
+            "DRI": 72,
+            "DEF": 51,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "aut_rie_eza",
+          "name": "Wilfried Eza",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "CI",
+          "age": 29,
+          "value": 2.2,
+          "prevClub": "Ararat-Armenia",
+          "career": [
+            "Ararat-Armenia",
+            "SV Ried"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 75,
+            "PAS": 60,
+            "DRI": 72,
+            "DEF": 35,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "aut_rie_sane",
+          "name": "Saliou Sané",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DE",
+          "age": 34,
+          "value": 0.4,
+          "prevClub": "Würzburger Kickers",
+          "career": [
+            "Würzburger Kickers",
+            "SV Ried"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 70,
+            "PAS": 61,
+            "DRI": 67,
+            "DEF": 36,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "aut_rie_wyk",
+          "name": "Antonio Van Wyk",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "ZA",
+          "age": 24,
+          "value": 2.7,
+          "prevClub": "Stellenbosch FC",
+          "career": [
+            "Stellenbosch FC",
+            "SV Ried"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 67,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 43,
+            "PHY": 62
+          }
+        }
+      ]
+    },
+    {
+      "code": "AUT_ALU",
+      "name": "SC Austria Lustenau",
+      "short": "ALU",
+      "league": "AUT_1",
+      "country": "AUT",
+      "primary": "#008240",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 5.2,
+      "budget": 3.2,
+      "players": [
+        {
+          "id": "aut_alu_schierl",
+          "name": "Domenik Schierl",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "AT",
+          "age": 32,
+          "value": 0.7,
+          "prevClub": "SC Wiener Neustadt",
+          "career": [
+            "SC Wiener Neustadt",
+            "SC Austria Lustenau"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 67,
+            "PAS": 67,
+            "DRI": 71,
+            "DEF": 42,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "aut_alu_maak",
+          "name": "Matthias Maak",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 34,
+          "value": 0.4,
+          "prevClub": "SCR Altach",
+          "career": [
+            "SCR Altach",
+            "SC Austria Lustenau"
+          ],
+          "stats": {
+            "PAC": 58,
+            "SHO": 41,
+            "PAS": 58,
+            "DRI": 57,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_alu_matzler",
+          "name": "Leo Mätzler",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "AT",
+          "age": 24,
+          "value": 2.4,
+          "prevClub": "SCR Altach",
+          "career": [
+            "SCR Altach",
+            "SC Austria Lustenau"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 44,
+            "PAS": 57,
+            "DRI": 60,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "aut_alu_gmeiner",
+          "name": "Fabian Gmeiner",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "AT",
+          "age": 29,
+          "value": 1.6,
+          "prevClub": "NEC Nijmegen",
+          "career": [
+            "NEC Nijmegen",
+            "SC Austria Lustenau"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 55,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "aut_alu_berger",
+          "name": "Tobias Berger",
+          "ovr": 69,
+          "pos": "LB",
+          "alt": [],
+          "nation": "AT",
+          "age": 25,
+          "value": 1.7,
+          "prevClub": "FC Liefering",
+          "career": [
+            "FC Liefering",
+            "SC Austria Lustenau"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 51,
+            "PAS": 67,
+            "DRI": 67,
+            "DEF": 67,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "aut_alu_grabher",
+          "name": "Pius Grabher",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AT",
+          "age": 33,
+          "value": 0.9,
+          "prevClub": "SV Ried",
+          "career": [
+            "SV Ried",
+            "SC Austria Lustenau"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 57,
+            "PAS": 70,
+            "DRI": 66,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "aut_alu_delaye",
+          "name": "Sacha Delaye",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 24,
+          "value": 2.4,
+          "prevClub": "Montpellier HSC",
+          "career": [
+            "Montpellier HSC",
+            "SC Austria Lustenau"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 66,
+            "PAS": 69,
+            "DRI": 73,
+            "DEF": 61,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "aut_alu_gorzel",
+          "name": "Nico Gorzel",
+          "ovr": 69,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "AT",
+          "age": 28,
+          "value": 1.3,
+          "prevClub": "Erzgebirge Aue",
+          "career": [
+            "Erzgebirge Aue",
+            "SC Austria Lustenau"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 58,
+            "PAS": 67,
+            "DRI": 67,
+            "DEF": 69,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "aut_alu_ivanov",
+          "name": "Stanislav Ivanov",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "BG",
+          "age": 27,
+          "value": 2.4,
+          "prevClub": "Arda Kardzhali",
+          "career": [
+            "Arda Kardzhali",
+            "SC Austria Lustenau"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 68,
+            "PAS": 67,
+            "DRI": 75,
+            "DEF": 42,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "aut_alu_cisse",
+          "name": "Namory Cissé",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "AT",
+          "age": 23,
+          "value": 2.7,
+          "prevClub": "Fortuna Sittard",
+          "career": [
+            "Fortuna Sittard",
+            "SC Austria Lustenau"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 61,
+            "DRI": 69,
+            "DEF": 36,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "aut_alu_ibertsberger",
+          "name": "Lukas Ibertsberger",
+          "ovr": 69,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "AT",
+          "age": 23,
+          "value": 1.9,
+          "prevClub": "Blau-Weiß Linz",
+          "career": [
+            "Blau-Weiß Linz",
+            "SC Austria Lustenau"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 68,
+            "DEF": 67,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "aut_alu_tepecik",
+          "name": "Enes Tepecik",
+          "ovr": 69,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "AT",
+          "age": 22,
+          "value": 2.2,
+          "prevClub": "Rapid Wien",
+          "career": [
+            "Rapid Wien",
+            "SC Austria Lustenau"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 66,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 48,
+            "PHY": 61
+          }
+        }
+      ]
+    }
+  ]
+}

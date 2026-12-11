@@ -1,0 +1,5352 @@
+{
+  "league": {
+    "id": "ROU_1",
+    "name": "SuperLiga României",
+    "country": "ROU",
+    "tier": 1,
+    "uefaSpots": {
+      "ucl": 1,
+      "uel": 1,
+      "uecl": 2
+    }
+  },
+  "clubs": [
+    {
+      "code": "ROU_FCSB",
+      "name": "FCSB",
+      "short": "FCSB",
+      "league": "ROU_1",
+      "country": "ROU",
+      "primary": "#E30613",
+      "secondary": "#004A99",
+      "uefaCoeff": 25.5,
+      "budget": 18.0,
+      "players": [
+        {
+          "id": "rou_fcsb_stefan_tarnovanu",
+          "name": "Ștefan Târnovanu",
+          "ovr": 76,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RO",
+          "age": 26,
+          "value": 6.3,
+          "prevClub": "Politehnica Iași",
+          "career": [
+            "Politehnica Iași",
+            "FCSB"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 71,
+            "PAS": 72,
+            "DRI": 76,
+            "DEF": 40,
+            "PHY": 76
+          }
+        },
+        {
+          "id": "rou_fcsb_joyskim_dawa",
+          "name": "Joyskim Dawa",
+          "ovr": 74,
+          "pos": "CB",
+          "alt": [],
+          "nation": "CM",
+          "age": 30,
+          "value": 3.2,
+          "prevClub": "FC Botoșani",
+          "career": [
+            "FC Botoșani",
+            "FCSB"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 49,
+            "PAS": 64,
+            "DRI": 60,
+            "DEF": 75,
+            "PHY": 77
+          }
+        },
+        {
+          "id": "rou_fcsb_andre_duarte",
+          "name": "André Duarte",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PT",
+          "age": 29,
+          "value": 2.5,
+          "prevClub": "NK Osijek",
+          "career": [
+            "NK Osijek",
+            "FCSB"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 51,
+            "PAS": 60,
+            "DRI": 61,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "rou_fcsb_risto_radunovic",
+          "name": "Risto Radunović",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [],
+          "nation": "ME",
+          "age": 34,
+          "value": 1.3,
+          "prevClub": "Astra Giurgiu",
+          "career": [
+            "Astra Giurgiu",
+            "FCSB"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 59,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "rou_fcsb_valentin_cretu",
+          "name": "Valentin Crețu",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [],
+          "nation": "RO",
+          "age": 37,
+          "value": 0.6,
+          "prevClub": "Gaz Metan Mediaș",
+          "career": [
+            "Gaz Metan Mediaș",
+            "FCSB"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 56,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_fcsb_ronny_labonne",
+          "name": "Ronny Labonne",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "FR",
+          "age": 29,
+          "value": 1.5,
+          "prevClub": "Nîmes Olympique",
+          "career": [
+            "Nîmes Olympique",
+            "FCSB"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 58,
+            "PAS": 66,
+            "DRI": 71,
+            "DEF": 68,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_fcsb_eddy_gnahore",
+          "name": "Eddy Gnahoré",
+          "ovr": 73,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "FR",
+          "age": 33,
+          "value": 1.7,
+          "prevClub": "Dinamo București",
+          "career": [
+            "Dinamo București",
+            "FCSB"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 62,
+            "PAS": 71,
+            "DRI": 69,
+            "DEF": 72,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "rou_fcsb_juri_cisotti",
+          "name": "Juri Cisotti",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "IT",
+          "age": 33,
+          "value": 2.1,
+          "prevClub": "Oțelul Galați",
+          "career": [
+            "Oțelul Galați",
+            "FCSB"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 70,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 66,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_fcsb_darius_olaru",
+          "name": "Darius Olaru",
+          "ovr": 78,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RO",
+          "age": 28,
+          "value": 7.6,
+          "prevClub": "Gaz Metan Mediaș",
+          "career": [
+            "Gaz Metan Mediaș",
+            "FCSB"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 75,
+            "PAS": 80,
+            "DRI": 81,
+            "DEF": 55,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_fcsb_florin_tanase",
+          "name": "Florin Tănase",
+          "ovr": 75,
+          "pos": "CAM",
+          "alt": [
+            "ST",
+            "LW"
+          ],
+          "nation": "RO",
+          "age": 31,
+          "value": 2.6,
+          "prevClub": "Al-Okhdood",
+          "career": [
+            "Al-Okhdood",
+            "FCSB"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 72,
+            "PAS": 77,
+            "DRI": 78,
+            "DEF": 51,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_fcsb_octavian_popescu",
+          "name": "Octavian Popescu",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "RO",
+          "age": 23,
+          "value": 3.6,
+          "prevClub": "Universitatea Craiova Youth",
+          "career": [
+            "Universitatea Craiova Youth",
+            "FCSB"
+          ],
+          "stats": {
+            "PAC": 84,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 46,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "rou_fcsb_dennis_politic",
+          "name": "Dennis Politic",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "RO",
+          "age": 26,
+          "value": 3.2,
+          "prevClub": "Dinamo București",
+          "career": [
+            "Dinamo București",
+            "FCSB"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 69,
+            "PAS": 71,
+            "DRI": 76,
+            "DEF": 44,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "rou_fcsb_david_miculescu",
+          "name": "David Miculescu",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "RO",
+          "age": 25,
+          "value": 3.2,
+          "prevClub": "UTA Arad",
+          "career": [
+            "UTA Arad",
+            "FCSB"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 69,
+            "PAS": 71,
+            "DRI": 76,
+            "DEF": 43,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "rou_fcsb_meriton_korenica",
+          "name": "Meriton Korenica",
+          "ovr": 74,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "XK",
+          "age": 29,
+          "value": 3.2,
+          "prevClub": "CFR Cluj",
+          "career": [
+            "CFR Cluj",
+            "FCSB"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 70,
+            "PAS": 72,
+            "DRI": 77,
+            "DEF": 45,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_fcsb_daniel_birligea",
+          "name": "Daniel Bîrligea",
+          "ovr": 76,
+          "pos": "ST",
+          "alt": [],
+          "nation": "RO",
+          "age": 26,
+          "value": 6.3,
+          "prevClub": "CFR Cluj",
+          "career": [
+            "CFR Cluj",
+            "FCSB"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 78,
+            "PAS": 66,
+            "DRI": 75,
+            "DEF": 41,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "rou_fcsb_denis_dragus",
+          "name": "Denis Drăguș",
+          "ovr": 75,
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "nation": "RO",
+          "age": 27,
+          "value": 5.0,
+          "prevClub": "Trabzonspor",
+          "career": [
+            "Trabzonspor",
+            "FCSB"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 77,
+            "PAS": 66,
+            "DRI": 76,
+            "DEF": 42,
+            "PHY": 73
+          }
+        }
+      ]
+    },
+    {
+      "code": "ROU_UCV",
+      "name": "Universitatea Craiova",
+      "short": "UCV",
+      "league": "ROU_1",
+      "country": "ROU",
+      "primary": "#005CA9",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 18.5,
+      "budget": 15.0,
+      "players": [
+        {
+          "id": "rou_ucv_razvan_sava",
+          "name": "Răzvan Sava",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RO",
+          "age": 24,
+          "value": 4.6,
+          "prevClub": "Udinese",
+          "career": [
+            "Udinese",
+            "Universitatea Craiova"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 71,
+            "DRI": 74,
+            "DEF": 38,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "rou_ucv_laurentiu_popescu",
+          "name": "Laurențiu Popescu",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RO",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "Pandurii Târgu Jiu",
+          "career": [
+            "Pandurii Târgu Jiu",
+            "Universitatea Craiova"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 69,
+            "PAS": 65,
+            "DRI": 74,
+            "DEF": 46,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_ucv_adrian_rus",
+          "name": "Adrian Rus",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RO",
+          "age": 30,
+          "value": 2.5,
+          "prevClub": "Pisa",
+          "career": [
+            "Pisa",
+            "Universitatea Craiova"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 51,
+            "PAS": 60,
+            "DRI": 61,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "rou_ucv_oleksandr_romanchuk",
+          "name": "Oleksandr Romanchuk",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "UA",
+          "age": 26,
+          "value": 2.4,
+          "prevClub": "Kryvbas Kryvyi Rih",
+          "career": [
+            "Kryvbas Kryvyi Rih",
+            "Universitatea Craiova"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 48,
+            "PAS": 61,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "rou_ucv_vladimir_screciu",
+          "name": "Vladimir Screciu",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "RO",
+          "age": 26,
+          "value": 3.2,
+          "prevClub": "Genk",
+          "career": [
+            "Genk",
+            "Universitatea Craiova"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 50,
+            "PAS": 61,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "rou_ucv_nicusor_bancu",
+          "name": "Nicușor Bancu",
+          "ovr": 74,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "RO",
+          "age": 34,
+          "value": 1.3,
+          "prevClub": "Olt Slatina",
+          "career": [
+            "Olt Slatina",
+            "Universitatea Craiova"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 59,
+            "PAS": 70,
+            "DRI": 72,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "rou_ucv_carlos_mora",
+          "name": "Carlos Mora",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "RW"
+          ],
+          "nation": "US",
+          "age": 25,
+          "value": 2.4,
+          "prevClub": "LD Alajuelense",
+          "career": [
+            "LD Alajuelense",
+            "Universitatea Craiova"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 59,
+            "PAS": 67,
+            "DRI": 72,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_ucv_tudor_baluta",
+          "name": "Tudor Băluță",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "RO",
+          "age": 27,
+          "value": 2.4,
+          "prevClub": "Śląsk Wrocław",
+          "career": [
+            "Śląsk Wrocław",
+            "Universitatea Craiova"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 61,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "rou_ucv_anzor_mekvabishvili",
+          "name": "Anzor Mekvabishvili",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "GE",
+          "age": 25,
+          "value": 4.0,
+          "prevClub": "Dinamo Tbilisi",
+          "career": [
+            "Dinamo Tbilisi",
+            "Universitatea Craiova"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 66,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 68,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_ucv_alexandru_cicaldau",
+          "name": "Alexandru Cicâldău",
+          "ovr": 75,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "RO",
+          "age": 29,
+          "value": 4.1,
+          "prevClub": "Galatasaray",
+          "career": [
+            "Galatasaray",
+            "Universitatea Craiova"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 71,
+            "PAS": 76,
+            "DRI": 75,
+            "DEF": 67,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "rou_ucv_alexandru_cretu",
+          "name": "Alexandru Crețu",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "RO",
+          "age": 34,
+          "value": 0.6,
+          "prevClub": "Al-Wehda",
+          "career": [
+            "Al-Wehda",
+            "Universitatea Craiova"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 65,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_ucv_stefan_baiaram",
+          "name": "Ștefan Baiaram",
+          "ovr": 74,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "RO",
+          "age": 23,
+          "value": 4.6,
+          "prevClub": "Universitatea Craiova II",
+          "career": [
+            "Universitatea Craiova II",
+            "Universitatea Craiova"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 70,
+            "PAS": 72,
+            "DRI": 77,
+            "DEF": 44,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_ucv_heriberto_tavares",
+          "name": "Heriberto Tavares",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "PT",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "Estoril",
+          "career": [
+            "Estoril",
+            "Universitatea Craiova"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 44,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "rou_ucv_simon_elisor",
+          "name": "Simon Elisor",
+          "ovr": 74,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FR",
+          "age": 27,
+          "value": 4.0,
+          "prevClub": "FC Metz",
+          "career": [
+            "FC Metz",
+            "Universitatea Craiova"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 76,
+            "PAS": 63,
+            "DRI": 71,
+            "DEF": 37,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "rou_ucv_assad_al_hamlawi",
+          "name": "Assad Al-Hamlawi",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SE",
+          "age": 26,
+          "value": 3.2,
+          "prevClub": "Śląsk Wrocław",
+          "career": [
+            "Śląsk Wrocław",
+            "Universitatea Craiova"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 75,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 39,
+            "PHY": 72
+          }
+        }
+      ]
+    },
+    {
+      "code": "ROU_RAP",
+      "name": "Rapid București",
+      "short": "RAP",
+      "league": "ROU_1",
+      "country": "ROU",
+      "primary": "#7A1C32",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 13.0,
+      "budget": 15.0,
+      "players": [
+        {
+          "id": "rou_rap_marian_aioani",
+          "name": "Marian Aioani",
+          "ovr": 74,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RO",
+          "age": 27,
+          "value": 4.0,
+          "prevClub": "Farul Constanța",
+          "career": [
+            "Farul Constanța",
+            "Rapid București"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 69,
+            "PAS": 71,
+            "DRI": 74,
+            "DEF": 38,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "rou_rap_alexandru_pascanu",
+          "name": "Alexandru Pașcanu",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RO",
+          "age": 28,
+          "value": 2.5,
+          "prevClub": "Ponferradina",
+          "career": [
+            "Ponferradina",
+            "Rapid București"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 49,
+            "PAS": 62,
+            "DRI": 60,
+            "DEF": 74,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "rou_rap_denis_ciobotariu",
+          "name": "Denis Ciobotariu",
+          "ovr": 73,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "RO",
+          "age": 28,
+          "value": 2.5,
+          "prevClub": "Sepsi OSK",
+          "career": [
+            "Sepsi OSK",
+            "Rapid București"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 51,
+            "PAS": 60,
+            "DRI": 61,
+            "DEF": 74,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "rou_rap_leonardo_bolgado",
+          "name": "Leonardo Bolgado",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BR",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "CFR Cluj",
+          "career": [
+            "CFR Cluj",
+            "Rapid București"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 47,
+            "PAS": 62,
+            "DRI": 58,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "rou_rap_cristian_manea",
+          "name": "Cristian Manea",
+          "ovr": 73,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "RO",
+          "age": 29,
+          "value": 2.5,
+          "prevClub": "CFR Cluj",
+          "career": [
+            "CFR Cluj",
+            "Rapid București"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 58,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_rap_andrei_borza",
+          "name": "Andrei Borza",
+          "ovr": 73,
+          "pos": "LB",
+          "alt": [],
+          "nation": "RO",
+          "age": 21,
+          "value": 4.1,
+          "prevClub": "Farul Constanța",
+          "career": [
+            "Farul Constanța",
+            "Rapid București"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 58,
+            "PAS": 69,
+            "DRI": 71,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_rap_jakub_hromada",
+          "name": "Jakub Hromada",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "SK",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "Slavia Praha",
+          "career": [
+            "Slavia Praha",
+            "Rapid București"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 59,
+            "PAS": 71,
+            "DRI": 67,
+            "DEF": 71,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "rou_rap_tobias_christensen",
+          "name": "Tobias Christensen",
+          "ovr": 74,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "NO",
+          "age": 26,
+          "value": 4.0,
+          "prevClub": "Fehérvár FC",
+          "career": [
+            "Fehérvár FC",
+            "Rapid București"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 68,
+            "PAS": 75,
+            "DRI": 74,
+            "DEF": 67,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "rou_rap_constantin_grameni",
+          "name": "Constantin Grameni",
+          "ovr": 73,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "RO",
+          "age": 24,
+          "value": 3.6,
+          "prevClub": "Farul Constanța",
+          "career": [
+            "Farul Constanța",
+            "Rapid București"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 69,
+            "PAS": 74,
+            "DRI": 73,
+            "DEF": 65,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "rou_rap_catalin_vulturar",
+          "name": "Cătălin Vulturar",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RO",
+          "age": 22,
+          "value": 1.7,
+          "prevClub": "Lecce",
+          "career": [
+            "Lecce",
+            "Rapid București"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 60,
+            "PAS": 67,
+            "DRI": 67,
+            "DEF": 69,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "rou_rap_claudiu_petrila",
+          "name": "Claudiu Petrila",
+          "ovr": 76,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "RO",
+          "age": 26,
+          "value": 6.3,
+          "prevClub": "CFR Cluj",
+          "career": [
+            "CFR Cluj",
+            "Rapid București"
+          ],
+          "stats": {
+            "PAC": 86,
+            "SHO": 74,
+            "PAS": 72,
+            "DRI": 79,
+            "DEF": 50,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_rap_alex_dobre",
+          "name": "Alex Dobre",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "RO",
+          "age": 28,
+          "value": 2.5,
+          "prevClub": "Famalicão",
+          "career": [
+            "Famalicão",
+            "Rapid București"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 71,
+            "PAS": 69,
+            "DRI": 76,
+            "DEF": 47,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "rou_rap_rares_pop",
+          "name": "Rareș Pop",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "RO",
+          "age": 21,
+          "value": 2.4,
+          "prevClub": "UTA Arad",
+          "career": [
+            "UTA Arad",
+            "Rapid București"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 68,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 44,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "rou_rap_antoine_baroan",
+          "name": "Antoine Baroan",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FR",
+          "age": 26,
+          "value": 3.2,
+          "prevClub": "FC Winterthur",
+          "career": [
+            "FC Winterthur",
+            "Rapid București"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 75,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 39,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_rap_elvir_koljic",
+          "name": "Elvir Koljić",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BA",
+          "age": 31,
+          "value": 1.3,
+          "prevClub": "Universitatea Craiova",
+          "career": [
+            "Universitatea Craiova",
+            "Rapid București"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 74,
+            "PAS": 62,
+            "DRI": 72,
+            "DEF": 38,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "ROU_CFR",
+      "name": "CFR Cluj",
+      "short": "CFR",
+      "league": "ROU_1",
+      "country": "ROU",
+      "primary": "#6E1329",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 20.5,
+      "budget": 13.5,
+      "players": [
+        {
+          "id": "rou_cfr_octavian_valceanu",
+          "name": "Octavian Vâlceanu",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RO",
+          "age": 30,
+          "value": 1.2,
+          "prevClub": "FC Voluntari",
+          "career": [
+            "FC Voluntari",
+            "CFR Cluj"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 42,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_cfr_anton_kresic",
+          "name": "Anton Krešić",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "HR",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "HNK Rijeka",
+          "career": [
+            "HNK Rijeka",
+            "CFR Cluj"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 47,
+            "PAS": 62,
+            "DRI": 58,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "rou_cfr_iva_gelashvili",
+          "name": "Iva Gelashvili",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "GE",
+          "age": 25,
+          "value": 1.9,
+          "prevClub": "Spezia",
+          "career": [
+            "Spezia",
+            "CFR Cluj"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 49,
+            "PAS": 58,
+            "DRI": 59,
+            "DEF": 72,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_cfr_renato_pantalon",
+          "name": "Renato Pantalon",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "HR",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "Estrela da Amadora",
+          "career": [
+            "Estrela da Amadora",
+            "CFR Cluj"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 45,
+            "PAS": 60,
+            "DRI": 56,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "rou_cfr_mario_camora",
+          "name": "Mario Camora",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "RO",
+          "age": 40,
+          "value": 0.6,
+          "prevClub": "Naval",
+          "career": [
+            "Naval",
+            "CFR Cluj"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 67,
+            "DEF": 68,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_cfr_christopher_braun",
+          "name": "Christopher Braun",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "DE",
+          "age": 35,
+          "value": 0.8,
+          "prevClub": "Rapid București",
+          "career": [
+            "Rapid București",
+            "CFR Cluj"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 59,
+            "PAS": 67,
+            "DRI": 72,
+            "DEF": 69,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_cfr_simao_rocha",
+          "name": "Simão Rocha",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [],
+          "nation": "PT",
+          "age": 26,
+          "value": 2.4,
+          "prevClub": "Paços de Ferreira",
+          "career": [
+            "Paços de Ferreira",
+            "CFR Cluj"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 56,
+            "PAS": 69,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_cfr_ovidiu_perianu",
+          "name": "Ovidiu Perianu",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RO",
+          "age": 24,
+          "value": 1.7,
+          "prevClub": "FCSB",
+          "career": [
+            "FCSB",
+            "CFR Cluj"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 58,
+            "PAS": 68,
+            "DRI": 66,
+            "DEF": 69,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_cfr_ervin_omic",
+          "name": "Ervin Omić",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "AT",
+          "age": 23,
+          "value": 2.2,
+          "prevClub": "Wolfsberger AC",
+          "career": [
+            "Wolfsberger AC",
+            "CFR Cluj"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 59,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "rou_cfr_alin_fica",
+          "name": "Alin Fică",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "RO",
+          "age": 25,
+          "value": 2.4,
+          "prevClub": "Rapid București",
+          "career": [
+            "Rapid București",
+            "CFR Cluj"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 66,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_cfr_adi_nalic",
+          "name": "Adi Nalić",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "BA",
+          "age": 29,
+          "value": 2.0,
+          "prevClub": "Almere City",
+          "career": [
+            "Almere City",
+            "CFR Cluj"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 74,
+            "DRI": 75,
+            "DEF": 51,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "rou_cfr_andrei_cordea",
+          "name": "Andrei Cordea",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "RO",
+          "age": 27,
+          "value": 3.2,
+          "prevClub": "Al-Tai",
+          "career": [
+            "Al-Tai",
+            "CFR Cluj"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 46,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "rou_cfr_alexandru_paun",
+          "name": "Alexandru Păun",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "RO",
+          "age": 31,
+          "value": 1.3,
+          "prevClub": "Hapoel Be'er Sheva",
+          "career": [
+            "Hapoel Be'er Sheva",
+            "CFR Cluj"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 44,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "rou_cfr_dejan_drazic",
+          "name": "Dejan Dražić",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "RS",
+          "age": 31,
+          "value": 1.3,
+          "prevClub": "Ethnikos Achna",
+          "career": [
+            "Ethnikos Achna",
+            "CFR Cluj"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 68,
+            "PAS": 70,
+            "DRI": 75,
+            "DEF": 43,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "rou_cfr_billel_omrani",
+          "name": "Billel Omrani",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "DZ",
+          "age": 33,
+          "value": 1.0,
+          "prevClub": "Politehnica Iași",
+          "career": [
+            "Politehnica Iași",
+            "CFR Cluj"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 35,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "ROU_DIN",
+      "name": "Dinamo București",
+      "short": "DIN",
+      "league": "ROU_1",
+      "country": "ROU",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 10.5,
+      "budget": 12.0,
+      "players": [
+        {
+          "id": "rou_din_alaa_bellaarouch",
+          "name": "Alaa Bellaarouch",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "MA",
+          "age": 24,
+          "value": 2.8,
+          "prevClub": "Strasbourg",
+          "career": [
+            "Strasbourg",
+            "Dinamo București"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 68,
+            "DRI": 72,
+            "DEF": 40,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_din_devis_epassy",
+          "name": "Devis Epassy",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CM",
+          "age": 33,
+          "value": 1.0,
+          "prevClub": "Karmiotissa",
+          "career": [
+            "Karmiotissa",
+            "Dinamo București"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 68,
+            "PAS": 64,
+            "DRI": 73,
+            "DEF": 46,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_din_martin_pascual",
+          "name": "Martín Pascual",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "ES",
+          "age": 27,
+          "value": 1.9,
+          "prevClub": "Atlético Madrid B",
+          "career": [
+            "Atlético Madrid B",
+            "Dinamo București"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 48,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "rou_din_raul_oprut",
+          "name": "Raul Opruț",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [],
+          "nation": "RO",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "KV Kortrijk",
+          "career": [
+            "KV Kortrijk",
+            "Dinamo București"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 55,
+            "PAS": 69,
+            "DRI": 68,
+            "DEF": 69,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_din_maxime_sivis",
+          "name": "Maxime Sivis",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "FR",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "Guingamp",
+          "career": [
+            "Guingamp",
+            "Dinamo București"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 56,
+            "PAS": 69,
+            "DRI": 69,
+            "DEF": 69,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_din_jordan_ikoko",
+          "name": "Jordan Ikoko",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [],
+          "nation": "CD",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "Pafos FC",
+          "career": [
+            "Pafos FC",
+            "Dinamo București"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 56,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_din_charalambos_kyriakou",
+          "name": "Charalambos Kyriakou",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "GR",
+          "age": 31,
+          "value": 1.3,
+          "prevClub": "Apollon Limassol",
+          "career": [
+            "Apollon Limassol",
+            "Dinamo București"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 60,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "rou_din_catalin_cirjan",
+          "name": "Cătălin Cîrjan",
+          "ovr": 74,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RO",
+          "age": 24,
+          "value": 4.6,
+          "prevClub": "Arsenal Youth",
+          "career": [
+            "Arsenal Youth",
+            "Dinamo București"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 71,
+            "PAS": 76,
+            "DRI": 77,
+            "DEF": 50,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "rou_din_matthias_verreth",
+          "name": "Matthias Verreth",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [],
+          "nation": "BE",
+          "age": 28,
+          "value": 1.5,
+          "prevClub": "Brescia",
+          "career": [
+            "Brescia",
+            "Dinamo București"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 66,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_din_georgi_milanov",
+          "name": "Georgi Milanov",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "BG",
+          "age": 34,
+          "value": 0.6,
+          "prevClub": "Al-Dhafra",
+          "career": [
+            "Al-Dhafra",
+            "Dinamo București"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 65,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_din_alexandru_musi",
+          "name": "Alexandru Musi",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "RO",
+          "age": 22,
+          "value": 2.8,
+          "prevClub": "FCSB",
+          "career": [
+            "FCSB",
+            "Dinamo București"
+          ],
+          "stats": {
+            "PAC": 83,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 45,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "rou_din_adrian_mazilu",
+          "name": "Adrian Mazilu",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [],
+          "nation": "RO",
+          "age": 21,
+          "value": 3.1,
+          "prevClub": "Brighton & Hove Albion",
+          "career": [
+            "Brighton & Hove Albion",
+            "Dinamo București"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 68,
+            "PAS": 70,
+            "DRI": 75,
+            "DEF": 42,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "rou_din_alberto_soro",
+          "name": "Alberto Soro",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 27,
+          "value": 2.4,
+          "prevClub": "Granada",
+          "career": [
+            "Granada",
+            "Dinamo București"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 68,
+            "PAS": 70,
+            "DRI": 75,
+            "DEF": 43,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "rou_din_george_puscas",
+          "name": "George Pușcaș",
+          "ovr": 73,
+          "pos": "ST",
+          "alt": [],
+          "nation": "RO",
+          "age": 30,
+          "value": 2.5,
+          "prevClub": "Bodrum FK",
+          "career": [
+            "Bodrum FK",
+            "Dinamo București"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 75,
+            "PAS": 63,
+            "DRI": 73,
+            "DEF": 39,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_din_stipe_perica",
+          "name": "Stipe Perica",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "HR",
+          "age": 31,
+          "value": 1.0,
+          "prevClub": "HNK Rijeka",
+          "career": [
+            "HNK Rijeka",
+            "Dinamo București"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 73,
+            "PAS": 62,
+            "DRI": 72,
+            "DEF": 38,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "ROU_UCL",
+      "name": "Universitatea Cluj",
+      "short": "UCLJ",
+      "league": "ROU_1",
+      "country": "ROU",
+      "primary": "#000000",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 10.0,
+      "budget": 11.5,
+      "players": [
+        {
+          "id": "rou_ucl_stefan_lefter",
+          "name": "Ștefan Lefter",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RO",
+          "age": 22,
+          "value": 2.2,
+          "prevClub": "Corvinul Hunedoara",
+          "career": [
+            "Corvinul Hunedoara",
+            "Universitatea Cluj"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 68,
+            "PAS": 64,
+            "DRI": 73,
+            "DEF": 46,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_ucl_iulian_cristea",
+          "name": "Iulian Cristea",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RO",
+          "age": 32,
+          "value": 1.3,
+          "prevClub": "Rapid București",
+          "career": [
+            "Rapid București",
+            "Universitatea Cluj"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 49,
+            "PAS": 60,
+            "DRI": 59,
+            "DEF": 73,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "rou_ucl_elio_capradossi",
+          "name": "Elio Capradossi",
+          "ovr": 72,
+          "pos": "CB",
+          "alt": [],
+          "nation": "IT",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "Cittadella",
+          "career": [
+            "Cittadella",
+            "Universitatea Cluj"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 46,
+            "PAS": 63,
+            "DRI": 58,
+            "DEF": 73,
+            "PHY": 75
+          }
+        },
+        {
+          "id": "rou_ucl_dino_mikanovic",
+          "name": "Dino Mikanović",
+          "ovr": 72,
+          "pos": "RB",
+          "alt": [],
+          "nation": "HR",
+          "age": 32,
+          "value": 1.3,
+          "prevClub": "Hajduk Split",
+          "career": [
+            "Hajduk Split",
+            "Universitatea Cluj"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 57,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_ucl_alexandru_chipciu",
+          "name": "Alexandru Chipciu",
+          "ovr": 72,
+          "pos": "LB",
+          "alt": [
+            "RB",
+            "LM"
+          ],
+          "nation": "RO",
+          "age": 37,
+          "value": 0.8,
+          "prevClub": "CFR Cluj",
+          "career": [
+            "CFR Cluj",
+            "Universitatea Cluj"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 57,
+            "PAS": 68,
+            "DRI": 70,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_ucl_gabriel_simion",
+          "name": "Gabriel Simion",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RO",
+          "age": 28,
+          "value": 1.5,
+          "prevClub": "FCSB",
+          "career": [
+            "FCSB",
+            "Universitatea Cluj"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 61,
+            "PAS": 68,
+            "DRI": 68,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_ucl_ovidiu_bic",
+          "name": "Ovidiu Bic",
+          "ovr": 72,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "RO",
+          "age": 32,
+          "value": 1.3,
+          "prevClub": "Universitatea Craiova",
+          "career": [
+            "Universitatea Craiova",
+            "Universitatea Cluj"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 66,
+            "PAS": 73,
+            "DRI": 72,
+            "DEF": 65,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_ucl_nicolae_stanciu",
+          "name": "Nicolae Stanciu",
+          "ovr": 76,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RO",
+          "age": 33,
+          "value": 3.3,
+          "prevClub": "Damac FC",
+          "career": [
+            "Damac FC",
+            "Universitatea Cluj"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 78,
+            "DRI": 79,
+            "DEF": 52,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_ucl_dan_nistor",
+          "name": "Dan Nistor",
+          "ovr": 73,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RO",
+          "age": 38,
+          "value": 1.0,
+          "prevClub": "Universitatea Craiova",
+          "career": [
+            "Universitatea Craiova",
+            "Universitatea Cluj"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 72,
+            "PAS": 75,
+            "DRI": 76,
+            "DEF": 53,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "rou_ucl_marius_stefanescu",
+          "name": "Marius Ștefănescu",
+          "ovr": 73,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "RO",
+          "age": 28,
+          "value": 2.5,
+          "prevClub": "FCSB",
+          "career": [
+            "FCSB",
+            "Universitatea Cluj"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 45,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "rou_ucl_issouf_macalou",
+          "name": "Issouf Macalou",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "CI",
+          "age": 27,
+          "value": 1.9,
+          "prevClub": "Sochaux",
+          "career": [
+            "Sochaux",
+            "Universitatea Cluj"
+          ],
+          "stats": {
+            "PAC": 78,
+            "SHO": 67,
+            "PAS": 69,
+            "DRI": 74,
+            "DEF": 42,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "rou_ucl_jovo_lukic",
+          "name": "Jovo Lukić",
+          "ovr": 72,
+          "pos": "ST",
+          "alt": [],
+          "nation": "BA",
+          "age": 28,
+          "value": 2.0,
+          "prevClub": "Universitatea Craiova",
+          "career": [
+            "Universitatea Craiova",
+            "Universitatea Cluj"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 74,
+            "PAS": 61,
+            "DRI": 69,
+            "DEF": 35,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_ucl_atanas_trica",
+          "name": "Atanas Trică",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "RO",
+          "age": 22,
+          "value": 1.3,
+          "prevClub": "CSM Slatina",
+          "career": [
+            "CSM Slatina",
+            "Universitatea Cluj"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 58,
+            "DRI": 66,
+            "DEF": 32,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "ROU_FAR",
+      "name": "Farul Constanța",
+      "short": "FAR",
+      "league": "ROU_1",
+      "country": "ROU",
+      "primary": "#003366",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 11.5,
+      "budget": 9.5,
+      "players": [
+        {
+          "id": "rou_far_alexandru_buzbuchi",
+          "name": "Alexandru Buzbuchi",
+          "ovr": 71,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RO",
+          "age": 33,
+          "value": 1.0,
+          "prevClub": "Gaz Metan Mediaș",
+          "career": [
+            "Gaz Metan Mediaș",
+            "Farul Constanța"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 66,
+            "DRI": 72,
+            "DEF": 42,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_far_bogdan_tiru",
+          "name": "Bogdan Țîru",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RO",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "Warta Poznań",
+          "career": [
+            "Warta Poznań",
+            "Farul Constanța"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 47,
+            "PAS": 60,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "rou_far_gustavo_marins",
+          "name": "Gustavo Marins",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BR",
+          "age": 24,
+          "value": 2.2,
+          "prevClub": "Grêmio B",
+          "career": [
+            "Grêmio B",
+            "Farul Constanța"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 47,
+            "PAS": 60,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "rou_far_cristian_ganea",
+          "name": "Cristian Ganea",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "RO",
+          "age": 34,
+          "value": 0.6,
+          "prevClub": "FCSB",
+          "career": [
+            "FCSB",
+            "Farul Constanța"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 67,
+            "DEF": 68,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_far_dan_sirbu",
+          "name": "Dan Sîrbu",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "RO",
+          "age": 23,
+          "value": 1.7,
+          "prevClub": "Farul Academy",
+          "career": [
+            "Farul Academy",
+            "Farul Constanța"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 54,
+            "PAS": 67,
+            "DRI": 67,
+            "DEF": 67,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_far_victor_dican",
+          "name": "Victor Dican",
+          "ovr": 72,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "RO",
+          "age": 26,
+          "value": 2.4,
+          "prevClub": "FC Botoșani",
+          "career": [
+            "FC Botoșani",
+            "Farul Constanța"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 60,
+            "PAS": 70,
+            "DRI": 68,
+            "DEF": 71,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "rou_far_ionut_vina",
+          "name": "Ionuț Vînă",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "RO",
+          "age": 31,
+          "value": 1.0,
+          "prevClub": "Universitatea Craiova",
+          "career": [
+            "Universitatea Craiova",
+            "Farul Constanța"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 64,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 65,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_far_eduard_radaslavescu",
+          "name": "Eduard Radaslavescu",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RO",
+          "age": 22,
+          "value": 2.2,
+          "prevClub": "FCSB",
+          "career": [
+            "FCSB",
+            "Farul Constanța"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 69,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 49,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "rou_far_alexandru_isfan",
+          "name": "Alexandru Ișfan",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "RO",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "Universitatea Craiova",
+          "career": [
+            "Universitatea Craiova",
+            "Farul Constanța"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 66,
+            "PAS": 68,
+            "DRI": 73,
+            "DEF": 41,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "rou_far_narek_grigoryan",
+          "name": "Narek Grigoryan",
+          "ovr": 72,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "AM",
+          "age": 25,
+          "value": 2.4,
+          "prevClub": "Urartu",
+          "career": [
+            "Urartu",
+            "Farul Constanța"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 70,
+            "PAS": 68,
+            "DRI": 75,
+            "DEF": 46,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "rou_far_razvan_tanasa",
+          "name": "Răzvan Tănasă",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [],
+          "nation": "RO",
+          "age": 23,
+          "value": 1.7,
+          "prevClub": "Oțelul Galați",
+          "career": [
+            "Oțelul Galați",
+            "Farul Constanța"
+          ],
+          "stats": {
+            "PAC": 82,
+            "SHO": 68,
+            "PAS": 66,
+            "DRI": 73,
+            "DEF": 44,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "rou_far_gabriel_iancu",
+          "name": "Gabriel Iancu",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "RO",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "Hermannstadt",
+          "career": [
+            "Hermannstadt",
+            "Farul Constanța"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 73,
+            "PAS": 61,
+            "DRI": 71,
+            "DEF": 37,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_far_jakub_vojtus",
+          "name": "Jakub Vojtuš",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SK",
+          "age": 33,
+          "value": 0.8,
+          "prevClub": "Unirea Slobozia",
+          "career": [
+            "Unirea Slobozia",
+            "Farul Constanța"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 72,
+            "PAS": 59,
+            "DRI": 68,
+            "DEF": 34,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "ROU_SEP",
+      "name": "Sepsi OSK",
+      "short": "SEP",
+      "league": "ROU_1",
+      "country": "ROU",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 9.5,
+      "budget": 8.5,
+      "players": [
+        {
+          "id": "rou_sep_david_lazar",
+          "name": "David Lazar",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RO",
+          "age": 35,
+          "value": 0.5,
+          "prevClub": "Gloria Buzău",
+          "career": [
+            "Gloria Buzău",
+            "Sepsi OSK"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 65,
+            "PAS": 66,
+            "DRI": 70,
+            "DEF": 40,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_sep_lindsay_rose",
+          "name": "Lindsay Rose",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "FR",
+          "age": 34,
+          "value": 0.6,
+          "prevClub": "Aris Thessaloniki",
+          "career": [
+            "Aris Thessaloniki",
+            "Sepsi OSK"
+          ],
+          "stats": {
+            "PAC": 58,
+            "SHO": 46,
+            "PAS": 61,
+            "DRI": 57,
+            "DEF": 72,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "rou_sep_alin_dobrosavlevici",
+          "name": "Alin Dobrosavlevici",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RO",
+          "age": 32,
+          "value": 0.6,
+          "prevClub": "Gloria Buzău",
+          "career": [
+            "Gloria Buzău",
+            "Sepsi OSK"
+          ],
+          "stats": {
+            "PAC": 55,
+            "SHO": 43,
+            "PAS": 60,
+            "DRI": 55,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_sep_bogdan_vatajelu",
+          "name": "Bogdan Vătăjelu",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "RO",
+          "age": 33,
+          "value": 1.0,
+          "prevClub": "Universitatea Cluj",
+          "career": [
+            "Universitatea Cluj",
+            "Sepsi OSK"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 58,
+            "PAS": 66,
+            "DRI": 71,
+            "DEF": 68,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_sep_bogdan_otelita",
+          "name": "Bogdan Oteliță",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [],
+          "nation": "RO",
+          "age": 24,
+          "value": 1.7,
+          "prevClub": "Gloria Buzău",
+          "career": [
+            "Gloria Buzău",
+            "Sepsi OSK"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 66,
+            "DEF": 67,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_sep_nicolae_paun",
+          "name": "Nicolae Păun",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RO",
+          "age": 27,
+          "value": 1.9,
+          "prevClub": "Viitorul Pandurii",
+          "career": [
+            "Viitorul Pandurii",
+            "Sepsi OSK"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 59,
+            "PAS": 69,
+            "DRI": 67,
+            "DEF": 70,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "rou_sep_joeri_de_kamps",
+          "name": "Joeri de Kamps",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [],
+          "nation": "NL",
+          "age": 34,
+          "value": 0.6,
+          "prevClub": "Volos FC",
+          "career": [
+            "Volos FC",
+            "Sepsi OSK"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 61,
+            "PAS": 68,
+            "DRI": 68,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_sep_cosmin_matei",
+          "name": "Cosmin Matei",
+          "ovr": 72,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RO",
+          "age": 35,
+          "value": 0.8,
+          "prevClub": "Dinamo București",
+          "career": [
+            "Dinamo București",
+            "Sepsi OSK"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 70,
+            "PAS": 74,
+            "DRI": 75,
+            "DEF": 50,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "rou_sep_dani_iglesias",
+          "name": "Dani Iglesias",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "ES",
+          "age": 31,
+          "value": 0.8,
+          "prevClub": "Steaua București",
+          "career": [
+            "Steaua București",
+            "Sepsi OSK"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 64,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 63,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_sep_funsho_bamgboye",
+          "name": "Funsho Bamgboye",
+          "ovr": 71,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "NG",
+          "age": 27,
+          "value": 1.9,
+          "prevClub": "Hatayspor",
+          "career": [
+            "Hatayspor",
+            "Sepsi OSK"
+          ],
+          "stats": {
+            "PAC": 81,
+            "SHO": 69,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 45,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "rou_sep_dimitri_oberlin",
+          "name": "Dimitri Oberlin",
+          "ovr": 71,
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "CH",
+          "age": 29,
+          "value": 1.5,
+          "prevClub": "Adanaspor",
+          "career": [
+            "Adanaspor",
+            "Sepsi OSK"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 69,
+            "PAS": 67,
+            "DRI": 74,
+            "DEF": 45,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "rou_sep_nacho_heras",
+          "name": "Nacho Heras",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ES",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "Steaua București",
+          "career": [
+            "Steaua București",
+            "Sepsi OSK"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 72,
+            "PAS": 59,
+            "DRI": 68,
+            "DEF": 34,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "ROU_COR",
+      "name": "Corvinul Hunedoara",
+      "short": "COR",
+      "league": "ROU_1",
+      "country": "ROU",
+      "primary": "#005CA9",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 8.5,
+      "budget": 7.5,
+      "players": [
+        {
+          "id": "rou_cor_codrut_sandu",
+          "name": "Codruț Sandu",
+          "ovr": 68,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RO",
+          "age": 20,
+          "value": 1.2,
+          "prevClub": "Rapid București Youth",
+          "career": [
+            "Rapid București Youth",
+            "Corvinul Hunedoara"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 63,
+            "DRI": 69,
+            "DEF": 42,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_cor_mihajlo_ivancevic",
+          "name": "Mihajlo Ivančević",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RS",
+          "age": 27,
+          "value": 1.5,
+          "prevClub": "OB Odense",
+          "career": [
+            "OB Odense",
+            "Corvinul Hunedoara"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 44,
+            "PAS": 61,
+            "DRI": 56,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "rou_cor_florin_ilie",
+          "name": "Florin Ilie",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RO",
+          "age": 34,
+          "value": 0.4,
+          "prevClub": "Politehnica Iași",
+          "career": [
+            "Politehnica Iași",
+            "Corvinul Hunedoara"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 47,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_cor_antoniu_manolache",
+          "name": "Antoniu Manolache",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "RO",
+          "age": 26,
+          "value": 1.2,
+          "prevClub": "Gloria Bistrița",
+          "career": [
+            "Gloria Bistrița",
+            "Corvinul Hunedoara"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 46,
+            "PAS": 57,
+            "DRI": 56,
+            "DEF": 70,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "rou_cor_flavius_iacob",
+          "name": "Flavius Iacob",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "RO",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "CFR Cluj",
+          "career": [
+            "CFR Cluj",
+            "Corvinul Hunedoara"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 57,
+            "PAS": 65,
+            "DRI": 70,
+            "DEF": 67,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "rou_cor_alexandru_neacsa",
+          "name": "Alexandru Neacșa",
+          "ovr": 69,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "RO",
+          "age": 35,
+          "value": 0.4,
+          "prevClub": "Hermannstadt",
+          "career": [
+            "Hermannstadt",
+            "Corvinul Hunedoara"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 55,
+            "PAS": 65,
+            "DRI": 68,
+            "DEF": 66,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "rou_cor_denis_hrezdac",
+          "name": "Denis Hrezdac",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RO",
+          "age": 25,
+          "value": 1.5,
+          "prevClub": "UTA Arad",
+          "career": [
+            "UTA Arad",
+            "Corvinul Hunedoara"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 58,
+            "PAS": 68,
+            "DRI": 66,
+            "DEF": 69,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_cor_andrej_fabry",
+          "name": "Andrej Fábry",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "SK",
+          "age": 29,
+          "value": 1.5,
+          "prevClub": "UTA Arad",
+          "career": [
+            "UTA Arad",
+            "Corvinul Hunedoara"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 69,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 50,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "rou_cor_ronaldo_deaconu",
+          "name": "Ronaldo Deaconu",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "RO",
+          "age": 29,
+          "value": 1.5,
+          "prevClub": "Nyíregyháza",
+          "career": [
+            "Nyíregyháza",
+            "Corvinul Hunedoara"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 69,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 49,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "rou_cor_roger_junio",
+          "name": "Roger Junio",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "BR",
+          "age": 30,
+          "value": 1.5,
+          "prevClub": "Universitatea Cluj",
+          "career": [
+            "Universitatea Cluj",
+            "Corvinul Hunedoara"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 63,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_cor_emmanuel_yeboah",
+          "name": "Emmanuel Yeboah",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "nation": "GH",
+          "age": 23,
+          "value": 1.7,
+          "prevClub": "Brøndby IF",
+          "career": [
+            "Brøndby IF",
+            "Corvinul Hunedoara"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 67,
+            "PAS": 67,
+            "DRI": 73,
+            "DEF": 42,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "rou_cor_sergio_ribeiro",
+          "name": "Sérgio Ribeiro",
+          "ovr": 69,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "PT",
+          "age": 30,
+          "value": 0.9,
+          "prevClub": "U Cluj",
+          "career": [
+            "U Cluj",
+            "Corvinul Hunedoara"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 66,
+            "PAS": 66,
+            "DRI": 72,
+            "DEF": 42,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "rou_cor_mario_bratu",
+          "name": "Mario Bratu",
+          "ovr": 68,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "RO",
+          "age": 24,
+          "value": 1.1,
+          "prevClub": "Petrolul Ploiești",
+          "career": [
+            "Petrolul Ploiești",
+            "Corvinul Hunedoara"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 70,
+            "PAS": 58,
+            "DRI": 68,
+            "DEF": 34,
+            "PHY": 67
+          }
+        }
+      ]
+    },
+    {
+      "code": "ROU_PET",
+      "name": "Petrolul Ploiești",
+      "short": "PET",
+      "league": "ROU_1",
+      "country": "ROU",
+      "primary": "#FFD100",
+      "secondary": "#004A99",
+      "uefaCoeff": 8.5,
+      "budget": 8.0,
+      "players": [
+        {
+          "id": "rou_pet_lukas_zima",
+          "name": "Lukáš Zima",
+          "ovr": 72,
+          "pos": "GK",
+          "alt": [],
+          "nation": "CZ",
+          "age": 32,
+          "value": 1.3,
+          "prevClub": "VVV-Venlo",
+          "career": [
+            "VVV-Venlo",
+            "Petrolul Ploiești"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 67,
+            "PAS": 68,
+            "DRI": 72,
+            "DEF": 40,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_pet_paul_papp",
+          "name": "Paul Papp",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RO",
+          "age": 37,
+          "value": 0.6,
+          "prevClub": "Universitatea Craiova",
+          "career": [
+            "Universitatea Craiova",
+            "Petrolul Ploiești"
+          ],
+          "stats": {
+            "PAC": 58,
+            "SHO": 46,
+            "PAS": 61,
+            "DRI": 57,
+            "DEF": 72,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "rou_pet_cristian_ignat",
+          "name": "Cristian Ignat",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RO",
+          "age": 23,
+          "value": 1.7,
+          "prevClub": "Rapid București",
+          "career": [
+            "Rapid București",
+            "Petrolul Ploiești"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 46,
+            "PAS": 59,
+            "DRI": 57,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_pet_ricardinho",
+          "name": "Ricardinho",
+          "ovr": 71,
+          "pos": "RB",
+          "alt": [],
+          "nation": "PT",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "FC Voluntari",
+          "career": [
+            "FC Voluntari",
+            "Petrolul Ploiești"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 54,
+            "PAS": 68,
+            "DRI": 67,
+            "DEF": 68,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_pet_andres_dumitrescu",
+          "name": "Andres Dumitrescu",
+          "ovr": 71,
+          "pos": "LB",
+          "alt": [],
+          "nation": "RO",
+          "age": 25,
+          "value": 1.9,
+          "prevClub": "Slavia Praha",
+          "career": [
+            "Slavia Praha",
+            "Petrolul Ploiești"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 56,
+            "PAS": 67,
+            "DRI": 69,
+            "DEF": 68,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_pet_kilian_ludewig",
+          "name": "Kilian Ludewig",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "DE",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "RB Salzburg",
+          "career": [
+            "RB Salzburg",
+            "Petrolul Ploiești"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 56,
+            "PAS": 66,
+            "DRI": 69,
+            "DEF": 67,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_pet_alejandro_bran",
+          "name": "Alejandro Bran",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "US",
+          "age": 25,
+          "value": 1.5,
+          "prevClub": "Minnesota United",
+          "career": [
+            "Minnesota United",
+            "Petrolul Ploiești"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 64,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 63,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_pet_sergiu_hanca",
+          "name": "Sergiu Hanca",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "RM"
+          ],
+          "nation": "RO",
+          "age": 34,
+          "value": 0.6,
+          "prevClub": "Universitatea Craiova",
+          "career": [
+            "Universitatea Craiova",
+            "Petrolul Ploiești"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 65,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_pet_gheorghe_grozav",
+          "name": "Gheorghe Grozav",
+          "ovr": 73,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "RO",
+          "age": 36,
+          "value": 1.0,
+          "prevClub": "MTK Budapest",
+          "career": [
+            "MTK Budapest",
+            "Petrolul Ploiești"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 70,
+            "PAS": 70,
+            "DRI": 76,
+            "DEF": 45,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "rou_pet_rodrigo_martins",
+          "name": "Rodrigo Martins",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "PT",
+          "age": 28,
+          "value": 1.2,
+          "prevClub": "Estoril",
+          "career": [
+            "Estoril",
+            "Petrolul Ploiești"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 66,
+            "PAS": 68,
+            "DRI": 73,
+            "DEF": 41,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "rou_pet_dan_nlundulu",
+          "name": "Dan Nlundulu",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "ENG",
+          "age": 27,
+          "value": 1.9,
+          "prevClub": "Bolton Wanderers",
+          "career": [
+            "Bolton Wanderers",
+            "Petrolul Ploiești"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 73,
+            "PAS": 61,
+            "DRI": 70,
+            "DEF": 36,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_pet_david_paraschiv",
+          "name": "David Paraschiv",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "RO",
+          "age": 20,
+          "value": 1.5,
+          "prevClub": "Petrolul Academy",
+          "career": [
+            "Petrolul Academy",
+            "Petrolul Ploiești"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 71,
+            "PAS": 58,
+            "DRI": 66,
+            "DEF": 32,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "ROU_UTA",
+      "name": "UTA Arad",
+      "short": "UTA",
+      "league": "ROU_1",
+      "country": "ROU",
+      "primary": "#E30613",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 7.5,
+      "budget": 7.0,
+      "players": [
+        {
+          "id": "rou_uta_andrei_gorcea",
+          "name": "Andrei Gorcea",
+          "ovr": 69,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RO",
+          "age": 25,
+          "value": 1.2,
+          "prevClub": "Universitatea Cluj",
+          "career": [
+            "Universitatea Cluj",
+            "UTA Arad"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 64,
+            "PAS": 66,
+            "DRI": 69,
+            "DEF": 38,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_uta_alexandru_benga",
+          "name": "Alexandru Benga",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RO",
+          "age": 37,
+          "value": 0.4,
+          "prevClub": "Chindia Târgoviște",
+          "career": [
+            "Chindia Târgoviște",
+            "UTA Arad"
+          ],
+          "stats": {
+            "PAC": 57,
+            "SHO": 45,
+            "PAS": 58,
+            "DRI": 56,
+            "DEF": 70,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "rou_uta_dmytro_pospelov",
+          "name": "Dmytro Pospelov",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "UA",
+          "age": 35,
+          "value": 0.5,
+          "prevClub": "Unirea Slobozia",
+          "career": [
+            "Unirea Slobozia",
+            "UTA Arad"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 48,
+            "PAS": 57,
+            "DRI": 58,
+            "DEF": 71,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "rou_uta_andrea_padula",
+          "name": "Andrea Padula",
+          "ovr": 69,
+          "pos": "LB",
+          "alt": [],
+          "nation": "IT",
+          "age": 30,
+          "value": 0.9,
+          "prevClub": "FCU Craiova",
+          "career": [
+            "FCU Craiova",
+            "UTA Arad"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 53,
+            "PAS": 66,
+            "DRI": 66,
+            "DEF": 66,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_uta_din_alomerovic",
+          "name": "Din Alomerović",
+          "ovr": 69,
+          "pos": "LB",
+          "alt": [
+            "CB"
+          ],
+          "nation": "MK",
+          "age": 29,
+          "value": 0.9,
+          "prevClub": "Rabotnički",
+          "career": [
+            "Rabotnički",
+            "UTA Arad"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 56,
+            "PAS": 64,
+            "DRI": 69,
+            "DEF": 66,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "rou_uta_richard_odada",
+          "name": "Richard Odada",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "GH",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "Dundee United",
+          "career": [
+            "Dundee United",
+            "UTA Arad"
+          ],
+          "stats": {
+            "PAC": 64,
+            "SHO": 57,
+            "PAS": 69,
+            "DRI": 65,
+            "DEF": 69,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "rou_uta_sota_mino",
+          "name": "Sota Mino",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "JP",
+          "age": 32,
+          "value": 0.8,
+          "prevClub": "Hermannstadt",
+          "career": [
+            "Hermannstadt",
+            "UTA Arad"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 59,
+            "PAS": 68,
+            "DRI": 66,
+            "DEF": 69,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_uta_razvan_oaida",
+          "name": "Răzvan Oaidă",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [],
+          "nation": "RO",
+          "age": 28,
+          "value": 1.2,
+          "prevClub": "Rapid București",
+          "career": [
+            "Rapid București",
+            "UTA Arad"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 64,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 63,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_uta_alin_roman",
+          "name": "Alin Roman",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RO",
+          "age": 32,
+          "value": 1.0,
+          "prevClub": "Politehnica Iași",
+          "career": [
+            "Politehnica Iași",
+            "UTA Arad"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 69,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 49,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "rou_uta_jayson_papeau",
+          "name": "Jayson Papeau",
+          "ovr": 72,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "FR",
+          "age": 30,
+          "value": 2.0,
+          "prevClub": "Al-Markhiya",
+          "career": [
+            "Al-Markhiya",
+            "UTA Arad"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 69,
+            "PAS": 69,
+            "DRI": 75,
+            "DEF": 45,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "rou_uta_alexi_pitu",
+          "name": "Alexi Pitu",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "RO",
+          "age": 24,
+          "value": 1.7,
+          "prevClub": "Bordeaux",
+          "career": [
+            "Bordeaux",
+            "UTA Arad"
+          ],
+          "stats": {
+            "PAC": 80,
+            "SHO": 68,
+            "PAS": 66,
+            "DRI": 73,
+            "DEF": 44,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "rou_uta_omar_el_sawy",
+          "name": "Omar El Sawy",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "RO",
+          "age": 22,
+          "value": 1.7,
+          "prevClub": "Rapid București",
+          "career": [
+            "Rapid București",
+            "UTA Arad"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 66,
+            "PAS": 68,
+            "DRI": 73,
+            "DEF": 41,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "rou_uta_hakim_abdallah",
+          "name": "Hakim Abdallah",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FR",
+          "age": 28,
+          "value": 1.5,
+          "prevClub": "Dinamo București",
+          "career": [
+            "Dinamo București",
+            "UTA Arad"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 73,
+            "PAS": 60,
+            "DRI": 69,
+            "DEF": 35,
+            "PHY": 71
+          }
+        }
+      ]
+    },
+    {
+      "code": "ROU_OTE",
+      "name": "Oțelul Galați",
+      "short": "OTE",
+      "league": "ROU_1",
+      "country": "ROU",
+      "primary": "#D71920",
+      "secondary": "#003366",
+      "uefaCoeff": 7.5,
+      "budget": 6.5,
+      "players": [
+        {
+          "id": "rou_ote_cosmin_dur_bozoanca",
+          "name": "Cosmin Dur-Bozoancă",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RO",
+          "age": 28,
+          "value": 1.2,
+          "prevClub": "Farul Constanța",
+          "career": [
+            "Farul Constanța",
+            "Oțelul Galați"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 66,
+            "PAS": 64,
+            "DRI": 71,
+            "DEF": 44,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_ote_paul_iacob",
+          "name": "Paul Iacob",
+          "ovr": 71,
+          "pos": "CB",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "RO",
+          "age": 30,
+          "value": 1.5,
+          "prevClub": "Rapid București",
+          "career": [
+            "Rapid București",
+            "Oțelul Galați"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 48,
+            "PAS": 59,
+            "DRI": 58,
+            "DEF": 72,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "rou_ote_dominick_zator",
+          "name": "Dominick Zator",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "CA",
+          "age": 32,
+          "value": 0.8,
+          "prevClub": "Korona Kielce",
+          "career": [
+            "Korona Kielce",
+            "Oțelul Galați"
+          ],
+          "stats": {
+            "PAC": 57,
+            "SHO": 45,
+            "PAS": 60,
+            "DRI": 56,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "rou_ote_ne_lopes",
+          "name": "Né Lopes",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "PT",
+          "age": 26,
+          "value": 1.2,
+          "prevClub": "Torreense",
+          "career": [
+            "Torreense",
+            "Oțelul Galați"
+          ],
+          "stats": {
+            "PAC": 60,
+            "SHO": 44,
+            "PAS": 59,
+            "DRI": 55,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_ote_miguel_silva",
+          "name": "Miguel Silva",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "PT",
+          "age": 31,
+          "value": 0.8,
+          "prevClub": "Marítimo",
+          "career": [
+            "Marítimo",
+            "Oțelul Galați"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 56,
+            "PAS": 66,
+            "DRI": 69,
+            "DEF": 67,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_ote_milen_zhelev",
+          "name": "Milen Zhelev",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [],
+          "nation": "BG",
+          "age": 33,
+          "value": 0.8,
+          "prevClub": "Arda Kardzhali",
+          "career": [
+            "Arda Kardzhali",
+            "Oțelul Galați"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 66,
+            "DEF": 67,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_ote_rafael_brito",
+          "name": "Rafael Brito",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PT",
+          "age": 24,
+          "value": 1.7,
+          "prevClub": "Casa Pia",
+          "career": [
+            "Casa Pia",
+            "Oțelul Galați"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 58,
+            "PAS": 68,
+            "DRI": 66,
+            "DEF": 69,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_ote_andrei_ciobanu",
+          "name": "Andrei Ciobanu",
+          "ovr": 69,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "RO",
+          "age": 28,
+          "value": 0.9,
+          "prevClub": "FC Voluntari",
+          "career": [
+            "FC Voluntari",
+            "Oțelul Galați"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 65,
+            "PAS": 70,
+            "DRI": 69,
+            "DEF": 61,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_ote_pedro_nuno",
+          "name": "Pedro Nuno",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "PT",
+          "age": 31,
+          "value": 1.0,
+          "prevClub": "Sabail FK",
+          "career": [
+            "Sabail FK",
+            "Oțelul Galați"
+          ],
+          "stats": {
+            "PAC": 72,
+            "SHO": 69,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 49,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "rou_ote_andrezinho",
+          "name": "Andrezinho",
+          "ovr": 69,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "PT",
+          "age": 29,
+          "value": 0.9,
+          "prevClub": "Santa Clara",
+          "career": [
+            "Santa Clara",
+            "Oțelul Galați"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 65,
+            "PAS": 67,
+            "DRI": 72,
+            "DEF": 40,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "rou_ote_patrick_fernandes",
+          "name": "Patrick Fernandes",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "PT",
+          "age": 33,
+          "value": 0.8,
+          "prevClub": "Marítimo",
+          "career": [
+            "Marítimo",
+            "Oțelul Galați"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 72,
+            "PAS": 60,
+            "DRI": 70,
+            "DEF": 36,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_ote_ze_turbo",
+          "name": "Zé Turbo",
+          "ovr": 70,
+          "pos": "ST",
+          "alt": [],
+          "nation": "PT",
+          "age": 30,
+          "value": 1.2,
+          "prevClub": "Pari NN",
+          "career": [
+            "Pari NN",
+            "Oțelul Galați"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 72,
+            "PAS": 59,
+            "DRI": 67,
+            "DEF": 33,
+            "PHY": 70
+          }
+        }
+      ]
+    },
+    {
+      "code": "ROU_ARG",
+      "name": "FC Argeș",
+      "short": "ARG",
+      "league": "ROU_1",
+      "country": "ROU",
+      "primary": "#582C83",
+      "secondary": "#FFFFFF",
+      "uefaCoeff": 7.0,
+      "budget": 6.5,
+      "players": [
+        {
+          "id": "rou_arg_catalin_cabuz",
+          "name": "Cătălin Căbuz",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RO",
+          "age": 30,
+          "value": 1.2,
+          "prevClub": "Hermannstadt",
+          "career": [
+            "Hermannstadt",
+            "FC Argeș"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 63,
+            "DRI": 72,
+            "DEF": 46,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_arg_guilherme_garutti",
+          "name": "Guilherme Garutti",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BR",
+          "age": 32,
+          "value": 0.6,
+          "prevClub": "Petrolul Ploiești",
+          "career": [
+            "Petrolul Ploiești",
+            "FC Argeș"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 47,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_arg_mario_tudose",
+          "name": "Mario Tudose",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RO",
+          "age": 21,
+          "value": 1.5,
+          "prevClub": "Benfica Youth",
+          "career": [
+            "Benfica Youth",
+            "FC Argeș"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 44,
+            "PAS": 59,
+            "DRI": 55,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_arg_leard_sadriu",
+          "name": "Leard Sadriu",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "XK",
+          "age": 25,
+          "value": 1.2,
+          "prevClub": "NS Mura",
+          "career": [
+            "NS Mura",
+            "FC Argeș"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 47,
+            "PAS": 56,
+            "DRI": 57,
+            "DEF": 70,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_arg_costinel_tofan",
+          "name": "Costinel Tofan",
+          "ovr": 69,
+          "pos": "RB",
+          "alt": [],
+          "nation": "RO",
+          "age": 30,
+          "value": 0.9,
+          "prevClub": "Sepsi OSK",
+          "career": [
+            "Sepsi OSK",
+            "FC Argeș"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 55,
+            "PAS": 65,
+            "DRI": 68,
+            "DEF": 66,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "rou_arg_florin_borta",
+          "name": "Florin Borța",
+          "ovr": 68,
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "nation": "RO",
+          "age": 27,
+          "value": 0.9,
+          "prevClub": "Universitatea Craiova",
+          "career": [
+            "Universitatea Craiova",
+            "FC Argeș"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 53,
+            "PAS": 64,
+            "DRI": 66,
+            "DEF": 65,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "rou_arg_vadim_rata",
+          "name": "Vadim Rață",
+          "ovr": 71,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "RO",
+          "age": 33,
+          "value": 1.0,
+          "prevClub": "FC Voluntari",
+          "career": [
+            "FC Voluntari",
+            "FC Argeș"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 65,
+            "PAS": 72,
+            "DRI": 71,
+            "DEF": 64,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_arg_rober_sierra",
+          "name": "Rober Sierra",
+          "ovr": 69,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "ES",
+          "age": 30,
+          "value": 0.9,
+          "prevClub": "Steaua București",
+          "career": [
+            "Steaua București",
+            "FC Argeș"
+          ],
+          "stats": {
+            "PAC": 65,
+            "SHO": 59,
+            "PAS": 66,
+            "DRI": 66,
+            "DEF": 68,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_arg_silviu_balaure",
+          "name": "Silviu Balaure",
+          "ovr": 71,
+          "pos": "RM",
+          "alt": [
+            "RW"
+          ],
+          "nation": "RO",
+          "age": 30,
+          "value": 1.5,
+          "prevClub": "Hermannstadt",
+          "career": [
+            "Hermannstadt",
+            "FC Argeș"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 67,
+            "PAS": 69,
+            "DRI": 74,
+            "DEF": 42,
+            "PHY": 64
+          }
+        },
+        {
+          "id": "rou_arg_claudiu_micovschi",
+          "name": "Claudiu Micovschi",
+          "ovr": 70,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "RO",
+          "age": 27,
+          "value": 1.5,
+          "prevClub": "Rapid București",
+          "career": [
+            "Rapid București",
+            "FC Argeș"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 66,
+            "PAS": 68,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "rou_arg_gabriel_charpentier",
+          "name": "Gabriel Charpentier",
+          "ovr": 71,
+          "pos": "ST",
+          "alt": [],
+          "nation": "FR",
+          "age": 27,
+          "value": 1.9,
+          "prevClub": "Parma",
+          "career": [
+            "Parma",
+            "FC Argeș"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 73,
+            "PAS": 61,
+            "DRI": 70,
+            "DEF": 36,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_arg_robert_moldoveanu",
+          "name": "Robert Moldoveanu",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [
+            "RW"
+          ],
+          "nation": "RO",
+          "age": 27,
+          "value": 1.2,
+          "prevClub": "Petrolul Ploiești",
+          "career": [
+            "Petrolul Ploiești",
+            "FC Argeș"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 71,
+            "PAS": 58,
+            "DRI": 66,
+            "DEF": 32,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "ROU_BOT",
+      "name": "FC Botoșani",
+      "short": "BOT",
+      "league": "ROU_1",
+      "country": "ROU",
+      "primary": "#E30613",
+      "secondary": "#004A99",
+      "uefaCoeff": 7.0,
+      "budget": 6.0,
+      "players": [
+        {
+          "id": "rou_bot_giannis_anestis",
+          "name": "Giannis Anestis",
+          "ovr": 70,
+          "pos": "GK",
+          "alt": [],
+          "nation": "GR",
+          "age": 35,
+          "value": 0.5,
+          "prevClub": "Karmiotissa",
+          "career": [
+            "Karmiotissa",
+            "FC Botoșani"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 42,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_bot_andrei_miron",
+          "name": "Andrei Miron",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RO",
+          "age": 32,
+          "value": 0.8,
+          "prevClub": "Universitatea Cluj",
+          "career": [
+            "Universitatea Cluj",
+            "FC Botoșani"
+          ],
+          "stats": {
+            "PAC": 56,
+            "SHO": 44,
+            "PAS": 61,
+            "DRI": 56,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "rou_bot_rijad_sadiku",
+          "name": "Rijad Sadiku",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [],
+          "nation": "BA",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "Mladost Lučani",
+          "career": [
+            "Mladost Lučani",
+            "FC Botoșani"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 47,
+            "PAS": 58,
+            "DRI": 57,
+            "DEF": 71,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_bot_alexandru_tiganasu",
+          "name": "Alexandru Țigănașu",
+          "ovr": 68,
+          "pos": "LB",
+          "alt": [],
+          "nation": "RO",
+          "age": 36,
+          "value": 0.3,
+          "prevClub": "Politehnica Iași",
+          "career": [
+            "Politehnica Iași",
+            "FC Botoșani"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 54,
+            "PAS": 64,
+            "DRI": 67,
+            "DEF": 65,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "rou_bot_brian_bayeye",
+          "name": "Brian Bayeye",
+          "ovr": 70,
+          "pos": "RB",
+          "alt": [
+            "RM"
+          ],
+          "nation": "CD",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "Torino",
+          "career": [
+            "Torino",
+            "FC Botoșani"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 53,
+            "PAS": 67,
+            "DRI": 66,
+            "DEF": 67,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_bot_charles_petro",
+          "name": "Charles Petro",
+          "ovr": 69,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "GH",
+          "age": 25,
+          "value": 1.2,
+          "prevClub": "Sheriff Tiraspol",
+          "career": [
+            "Sheriff Tiraspol",
+            "FC Botoșani"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 55,
+            "PAS": 68,
+            "DRI": 64,
+            "DEF": 68,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_bot_lucas_de_vega",
+          "name": "Lucas de Vega",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "BR",
+          "age": 26,
+          "value": 1.5,
+          "prevClub": "Panevėžys",
+          "career": [
+            "Panevėžys",
+            "FC Botoșani"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 64,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 63,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_bot_hervin_ongenda",
+          "name": "Hervin Ongenda",
+          "ovr": 71,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "FR",
+          "age": 31,
+          "value": 1.0,
+          "prevClub": "Apollon Limassol",
+          "career": [
+            "Apollon Limassol",
+            "FC Botoșani"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 70,
+            "PAS": 73,
+            "DRI": 74,
+            "DEF": 51,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "rou_bot_eduard_florescu",
+          "name": "Eduard Florescu",
+          "ovr": 70,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "RO",
+          "age": 29,
+          "value": 1.2,
+          "prevClub": "Yelimay",
+          "career": [
+            "Yelimay",
+            "FC Botoșani"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 68,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 48,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "rou_bot_sebastian_mailat",
+          "name": "Sebastian Mailat",
+          "ovr": 71,
+          "pos": "LW",
+          "alt": [
+            "LM"
+          ],
+          "nation": "RO",
+          "age": 29,
+          "value": 1.5,
+          "prevClub": "Suwon Bluewings",
+          "career": [
+            "Suwon Bluewings",
+            "FC Botoșani"
+          ],
+          "stats": {
+            "PAC": 79,
+            "SHO": 68,
+            "PAS": 68,
+            "DRI": 74,
+            "DEF": 44,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "rou_bot_zoran_mitrov",
+          "name": "Zoran Mitrov",
+          "ovr": 70,
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "nation": "RO",
+          "age": 24,
+          "value": 1.7,
+          "prevClub": "Petrolul Ploiești",
+          "career": [
+            "Petrolul Ploiești",
+            "FC Botoșani"
+          ],
+          "stats": {
+            "PAC": 76,
+            "SHO": 66,
+            "PAS": 68,
+            "DRI": 73,
+            "DEF": 40,
+            "PHY": 63
+          }
+        },
+        {
+          "id": "rou_bot_andrei_dumiter",
+          "name": "Andrei Dumiter",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "RO",
+          "age": 27,
+          "value": 1.2,
+          "prevClub": "FC Voluntari",
+          "career": [
+            "FC Voluntari",
+            "FC Botoșani"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 71,
+            "PAS": 59,
+            "DRI": 69,
+            "DEF": 35,
+            "PHY": 68
+          }
+        }
+      ]
+    },
+    {
+      "code": "ROU_VOL",
+      "name": "FC Voluntari",
+      "short": "VOL",
+      "league": "ROU_1",
+      "country": "ROU",
+      "primary": "#7A1C32",
+      "secondary": "#003366",
+      "uefaCoeff": 7.0,
+      "budget": 6.0,
+      "players": [
+        {
+          "id": "rou_vol_metod_jurhar",
+          "name": "Metod Jurhar",
+          "ovr": 68,
+          "pos": "GK",
+          "alt": [],
+          "nation": "SI",
+          "age": 29,
+          "value": 0.8,
+          "prevClub": "NK Koper",
+          "career": [
+            "NK Koper",
+            "FC Voluntari"
+          ],
+          "stats": {
+            "PAC": 66,
+            "SHO": 64,
+            "PAS": 63,
+            "DRI": 69,
+            "DEF": 42,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_vol_denis_harut",
+          "name": "Denis Haruț",
+          "ovr": 70,
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "nation": "RO",
+          "age": 27,
+          "value": 1.5,
+          "prevClub": "Sepsi OSK",
+          "career": [
+            "Sepsi OSK",
+            "FC Voluntari"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 45,
+            "PAS": 60,
+            "DRI": 56,
+            "DEF": 71,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "rou_vol_sava_arangel_cestic",
+          "name": "Sava-Arangel Čestić",
+          "ovr": 69,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RS",
+          "age": 25,
+          "value": 1.2,
+          "prevClub": "Heracles Almelo",
+          "career": [
+            "Heracles Almelo",
+            "FC Voluntari"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 43,
+            "PAS": 60,
+            "DRI": 55,
+            "DEF": 70,
+            "PHY": 72
+          }
+        },
+        {
+          "id": "rou_vol_daniel_dumbravanu",
+          "name": "Daniel Dumbrăvanu",
+          "ovr": 68,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RO",
+          "age": 25,
+          "value": 0.9,
+          "prevClub": "Lucchese",
+          "career": [
+            "Lucchese",
+            "FC Voluntari"
+          ],
+          "stats": {
+            "PAC": 59,
+            "SHO": 43,
+            "PAS": 58,
+            "DRI": 54,
+            "DEF": 69,
+            "PHY": 71
+          }
+        },
+        {
+          "id": "rou_vol_david_kiki",
+          "name": "David Kiki",
+          "ovr": 70,
+          "pos": "LB",
+          "alt": [],
+          "nation": "FR",
+          "age": 33,
+          "value": 0.8,
+          "prevClub": "FCSB",
+          "career": [
+            "FCSB",
+            "FC Voluntari"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 54,
+            "PAS": 67,
+            "DRI": 67,
+            "DEF": 67,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_vol_lovro_cvek",
+          "name": "Lovro Cvek",
+          "ovr": 71,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "HR",
+          "age": 31,
+          "value": 1.0,
+          "prevClub": "Ordabasy",
+          "career": [
+            "Ordabasy",
+            "FC Voluntari"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 57,
+            "PAS": 70,
+            "DRI": 66,
+            "DEF": 70,
+            "PHY": 74
+          }
+        },
+        {
+          "id": "rou_vol_godfried_roemeratoe",
+          "name": "Godfried Roemeratoe",
+          "ovr": 70,
+          "pos": "CDM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "NL",
+          "age": 27,
+          "value": 1.5,
+          "prevClub": "RKC Waalwijk",
+          "career": [
+            "RKC Waalwijk",
+            "FC Voluntari"
+          ],
+          "stats": {
+            "PAC": 63,
+            "SHO": 56,
+            "PAS": 69,
+            "DRI": 65,
+            "DEF": 69,
+            "PHY": 73
+          }
+        },
+        {
+          "id": "rou_vol_ion_gheorghe",
+          "name": "Ion Gheorghe",
+          "ovr": 70,
+          "pos": "CM",
+          "alt": [
+            "CAM"
+          ],
+          "nation": "RO",
+          "age": 27,
+          "value": 1.5,
+          "prevClub": "Gloria Buzău",
+          "career": [
+            "Gloria Buzău",
+            "FC Voluntari"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 64,
+            "PAS": 71,
+            "DRI": 70,
+            "DEF": 63,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_vol_george_merloi",
+          "name": "George Merloi",
+          "ovr": 69,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "RO",
+          "age": 27,
+          "value": 1.2,
+          "prevClub": "FC Argeș",
+          "career": [
+            "FC Argeș",
+            "FC Voluntari"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 66,
+            "PAS": 66,
+            "DRI": 72,
+            "DEF": 41,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "rou_vol_marvin_schieb",
+          "name": "Marvin Schieb",
+          "ovr": 67,
+          "pos": "RW",
+          "alt": [],
+          "nation": "RO",
+          "age": 30,
+          "value": 0.6,
+          "prevClub": "Csíkszereda",
+          "career": [
+            "Csíkszereda",
+            "FC Voluntari"
+          ],
+          "stats": {
+            "PAC": 74,
+            "SHO": 64,
+            "PAS": 64,
+            "DRI": 70,
+            "DEF": 39,
+            "PHY": 59
+          }
+        },
+        {
+          "id": "rou_vol_adi_chica_rosa",
+          "name": "Adi Chică-Roșă",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "RO",
+          "age": 27,
+          "value": 1.2,
+          "prevClub": "FC Botoșani",
+          "career": [
+            "FC Botoșani",
+            "FC Voluntari"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 71,
+            "PAS": 58,
+            "DRI": 66,
+            "DEF": 32,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_vol_matko_babic",
+          "name": "Matko Babić",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "HR",
+          "age": 28,
+          "value": 0.9,
+          "prevClub": "AEL Limassol",
+          "career": [
+            "AEL Limassol",
+            "FC Voluntari"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 71,
+            "PAS": 58,
+            "DRI": 66,
+            "DEF": 32,
+            "PHY": 69
+          }
+        }
+      ]
+    },
+    {
+      "code": "ROU_CSI",
+      "name": "FK Csíkszereda",
+      "short": "CSI",
+      "league": "ROU_1",
+      "country": "ROU",
+      "primary": "#DA291C",
+      "secondary": "#000000",
+      "uefaCoeff": 6.5,
+      "budget": 5.5,
+      "players": [
+        {
+          "id": "rou_csi_eduard_pap",
+          "name": "Eduard Pap",
+          "ovr": 69,
+          "pos": "GK",
+          "alt": [],
+          "nation": "RO",
+          "age": 32,
+          "value": 0.6,
+          "prevClub": "Oțelul Galați",
+          "career": [
+            "Oțelul Galați",
+            "FK Csíkszereda"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 65,
+            "PAS": 63,
+            "DRI": 70,
+            "DEF": 44,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_csi_janos_hegedus",
+          "name": "János Hegedűs",
+          "ovr": 68,
+          "pos": "CB",
+          "alt": [],
+          "nation": "HU",
+          "age": 30,
+          "value": 0.8,
+          "prevClub": "Paksi FC",
+          "career": [
+            "Paksi FC",
+            "FK Csíkszereda"
+          ],
+          "stats": {
+            "PAC": 61,
+            "SHO": 46,
+            "PAS": 55,
+            "DRI": 56,
+            "DEF": 69,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_csi_raul_palmes",
+          "name": "Raul Palmeș",
+          "ovr": 67,
+          "pos": "CB",
+          "alt": [],
+          "nation": "RO",
+          "age": 30,
+          "value": 0.6,
+          "prevClub": "Concordia Chiajna",
+          "career": [
+            "Concordia Chiajna",
+            "FK Csíkszereda"
+          ],
+          "stats": {
+            "PAC": 56,
+            "SHO": 41,
+            "PAS": 58,
+            "DRI": 53,
+            "DEF": 68,
+            "PHY": 70
+          }
+        },
+        {
+          "id": "rou_csi_razvan_trif",
+          "name": "Răzvan Trif",
+          "ovr": 68,
+          "pos": "LB",
+          "alt": [],
+          "nation": "RO",
+          "age": 29,
+          "value": 0.8,
+          "prevClub": "UTA Arad",
+          "career": [
+            "UTA Arad",
+            "FK Csíkszereda"
+          ],
+          "stats": {
+            "PAC": 73,
+            "SHO": 54,
+            "PAS": 64,
+            "DRI": 67,
+            "DEF": 65,
+            "PHY": 65
+          }
+        },
+        {
+          "id": "rou_csi_lorand_paszka",
+          "name": "Lóránd Pászka",
+          "ovr": 69,
+          "pos": "LB",
+          "alt": [
+            "LM"
+          ],
+          "nation": "RO",
+          "age": 31,
+          "value": 0.6,
+          "prevClub": "Ferencváros",
+          "career": [
+            "Ferencváros",
+            "FK Csíkszereda"
+          ],
+          "stats": {
+            "PAC": 71,
+            "SHO": 52,
+            "PAS": 66,
+            "DRI": 65,
+            "DEF": 66,
+            "PHY": 67
+          }
+        },
+        {
+          "id": "rou_csi_attila_csuros",
+          "name": "Attila Csürös",
+          "ovr": 67,
+          "pos": "CDM",
+          "alt": [
+            "CB"
+          ],
+          "nation": "RO",
+          "age": 31,
+          "value": 0.4,
+          "prevClub": "Csíkszereda Academy",
+          "career": [
+            "Csíkszereda Academy",
+            "FK Csíkszereda"
+          ],
+          "stats": {
+            "PAC": 62,
+            "SHO": 56,
+            "PAS": 65,
+            "DRI": 63,
+            "DEF": 66,
+            "PHY": 69
+          }
+        },
+        {
+          "id": "rou_csi_szilard_veres",
+          "name": "Szilárd Vereș",
+          "ovr": 68,
+          "pos": "CM",
+          "alt": [
+            "CDM"
+          ],
+          "nation": "RO",
+          "age": 30,
+          "value": 0.8,
+          "prevClub": "Mioveni",
+          "career": [
+            "Mioveni",
+            "FK Csíkszereda"
+          ],
+          "stats": {
+            "PAC": 67,
+            "SHO": 64,
+            "PAS": 69,
+            "DRI": 68,
+            "DEF": 60,
+            "PHY": 66
+          }
+        },
+        {
+          "id": "rou_csi_matyas_tajti",
+          "name": "Mátyás Tajti",
+          "ovr": 70,
+          "pos": "CAM",
+          "alt": [
+            "CM"
+          ],
+          "nation": "HU",
+          "age": 28,
+          "value": 1.2,
+          "prevClub": "Újpest FC",
+          "career": [
+            "Újpest FC",
+            "FK Csíkszereda"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 67,
+            "PAS": 72,
+            "DRI": 73,
+            "DEF": 47,
+            "PHY": 62
+          }
+        },
+        {
+          "id": "rou_csi_soufiane_jebari",
+          "name": "Soufiane Jebari",
+          "ovr": 69,
+          "pos": "CAM",
+          "alt": [
+            "LW"
+          ],
+          "nation": "ES",
+          "age": 31,
+          "value": 0.6,
+          "prevClub": "UTA Arad",
+          "career": [
+            "UTA Arad",
+            "FK Csíkszereda"
+          ],
+          "stats": {
+            "PAC": 68,
+            "SHO": 66,
+            "PAS": 71,
+            "DRI": 72,
+            "DEF": 45,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "rou_csi_albert_stahl",
+          "name": "Albert Stahl",
+          "ovr": 68,
+          "pos": "RW",
+          "alt": [
+            "RM"
+          ],
+          "nation": "RO",
+          "age": 27,
+          "value": 0.9,
+          "prevClub": "UTA Arad",
+          "career": [
+            "UTA Arad",
+            "FK Csíkszereda"
+          ],
+          "stats": {
+            "PAC": 75,
+            "SHO": 64,
+            "PAS": 66,
+            "DRI": 71,
+            "DEF": 39,
+            "PHY": 61
+          }
+        },
+        {
+          "id": "rou_csi_szabolcs_szalay",
+          "name": "Szabolcs Szalay",
+          "ovr": 68,
+          "pos": "LW",
+          "alt": [
+            "RW"
+          ],
+          "nation": "HU",
+          "age": 24,
+          "value": 1.1,
+          "prevClub": "Zalaegerszegi TE",
+          "career": [
+            "Zalaegerszegi TE",
+            "FK Csíkszereda"
+          ],
+          "stats": {
+            "PAC": 77,
+            "SHO": 65,
+            "PAS": 65,
+            "DRI": 71,
+            "DEF": 41,
+            "PHY": 60
+          }
+        },
+        {
+          "id": "rou_csi_marton_eppel",
+          "name": "Márton Eppel",
+          "ovr": 69,
+          "pos": "ST",
+          "alt": [],
+          "nation": "HU",
+          "age": 35,
+          "value": 0.4,
+          "prevClub": "Warta Poznań",
+          "career": [
+            "Warta Poznań",
+            "FK Csíkszereda"
+          ],
+          "stats": {
+            "PAC": 69,
+            "SHO": 71,
+            "PAS": 59,
+            "DRI": 69,
+            "DEF": 35,
+            "PHY": 68
+          }
+        },
+        {
+          "id": "rou_csi_nino_kukovec",
+          "name": "Nino Kukovec",
+          "ovr": 68,
+          "pos": "ST",
+          "alt": [],
+          "nation": "SI",
+          "age": 25,
+          "value": 0.9,
+          "prevClub": "NK Radomlje",
+          "career": [
+            "NK Radomlje",
+            "FK Csíkszereda"
+          ],
+          "stats": {
+            "PAC": 70,
+            "SHO": 70,
+            "PAS": 57,
+            "DRI": 66,
+            "DEF": 32,
+            "PHY": 68
+          }
+        }
+      ]
+    }
+  ]
+}
