@@ -1030,5 +1030,4739 @@
       "DEF": 45,
       "PHY": 84
     }
+  },
+  {
+    "id": "hero_1011_fb_alex_de_souza",
+    "name": "Alex de Souza (2010-11 FB)",
+    "ovr": 91,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 34,
+    "value": 0.0,
+    "prevClub": "Cruzeiro",
+    "career": [
+      "Cruzeiro",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 84,
+      "SHO": 90,
+      "PAS": 94,
+      "DRI": 93,
+      "DEF": 55,
+      "PHY": 77
+    }
+  },
+  {
+    "id": "hero_1011_fb_emre_belozoglu",
+    "name": "Emre Belözoğlu (2010-11 FB)",
+    "ovr": 88,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Newcastle United",
+    "career": [
+      "Newcastle United",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 84,
+      "PAS": 91,
+      "DRI": 88,
+      "DEF": 78,
+      "PHY": 81
+    }
+  },
+  {
+    "id": "hero_1011_fb_cristian_baroni",
+    "name": "Cristian Baroni (2010-11 FB)",
+    "ovr": 87,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "Corinthians",
+    "career": [
+      "Corinthians",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 83,
+      "SHO": 81,
+      "PAS": 85,
+      "DRI": 85,
+      "DEF": 81,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1011_fb_mehmet_topuz",
+    "name": "Mehmet Topuz (2010-11 FB)",
+    "ovr": 86,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "Kayserispor",
+    "career": [
+      "Kayserispor",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 82,
+      "SHO": 80,
+      "PAS": 84,
+      "DRI": 84,
+      "DEF": 80,
+      "PHY": 85
+    }
+  },
+  {
+    "id": "hero_1011_fb_volkan_demirel",
+    "name": "Volkan Demirel (2010-11 FB)",
+    "ovr": 87,
+    "pos": "GK",
+    "alt": [],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "Kartalspor",
+    "career": [
+      "Kartalspor",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 86,
+      "PAS": 82,
+      "DRI": 89,
+      "DEF": 55,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1011_fb_diego_lugano",
+    "name": "Diego Lugano (2010-11 FB)",
+    "ovr": 88,
+    "pos": "CB",
+    "alt": [],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "UY",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "São Paulo",
+    "career": [
+      "São Paulo",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 77,
+      "SHO": 58,
+      "PAS": 74,
+      "DRI": 72,
+      "DEF": 89,
+      "PHY": 91
+    }
+  },
+  {
+    "id": "hero_1011_fb_bekir_irtegun",
+    "name": "Bekir İrtegün (2010-11 FB)",
+    "ovr": 86,
+    "pos": "CB",
+    "alt": [],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 27,
+    "value": 0.0,
+    "prevClub": "Gaziantepspor",
+    "career": [
+      "Gaziantepspor",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 78,
+      "SHO": 56,
+      "PAS": 74,
+      "DRI": 73,
+      "DEF": 87,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_1011_fb_gokhan_gonul",
+    "name": "Gökhan Gönül (2010-11 FB)",
+    "ovr": 88,
+    "pos": "RB",
+    "alt": [],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 26,
+    "value": 0.0,
+    "prevClub": "Hacettepe",
+    "career": [
+      "Hacettepe",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 90,
+      "SHO": 70,
+      "PAS": 83,
+      "DRI": 84,
+      "DEF": 85,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_1011_fb_andre_santos",
+    "name": "André Santos (2010-11 FB)",
+    "ovr": 87,
+    "pos": "LB",
+    "alt": [],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "Corinthians",
+    "career": [
+      "Corinthians",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 88,
+      "SHO": 75,
+      "PAS": 85,
+      "DRI": 85,
+      "DEF": 82,
+      "PHY": 83
+    }
+  },
+  {
+    "id": "hero_1011_fb_miroslav_stoch",
+    "name": "Miroslav Stoch (2010-11 FB)",
+    "ovr": 87,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "SK",
+    "age": 22,
+    "value": 0.0,
+    "prevClub": "Chelsea",
+    "career": [
+      "Chelsea",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 92,
+      "SHO": 83,
+      "PAS": 82,
+      "DRI": 89,
+      "DEF": 47,
+      "PHY": 73
+    }
+  },
+  {
+    "id": "hero_1011_fb_semih_senturk",
+    "name": "Semih Şentürk (2010-11 FB)",
+    "ovr": 87,
+    "pos": "ST",
+    "alt": [],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "Fenerbahçe Altyapı",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 83,
+      "SHO": 90,
+      "PAS": 77,
+      "DRI": 85,
+      "DEF": 43,
+      "PHY": 81
+    }
+  },
+  {
+    "id": "hero_1112_gs_fernando_muslera",
+    "name": "Fernando Muslera (2011-12 GS)",
+    "ovr": 90,
+    "pos": "GK",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "UY",
+    "age": 26,
+    "value": 0.0,
+    "prevClub": "Lazio",
+    "career": [
+      "Lazio",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 90,
+      "SHO": 89,
+      "PAS": 85,
+      "DRI": 92,
+      "DEF": 55,
+      "PHY": 89
+    }
+  },
+  {
+    "id": "hero_1112_gs_selcuk_inan",
+    "name": "Selçuk İnan (2011-12 GS)",
+    "ovr": 90,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 27,
+    "value": 0.0,
+    "prevClub": "Trabzonspor",
+    "career": [
+      "Trabzonspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 81,
+      "SHO": 86,
+      "PAS": 93,
+      "DRI": 90,
+      "DEF": 80,
+      "PHY": 83
+    }
+  },
+  {
+    "id": "hero_1112_gs_felipe_melo",
+    "name": "Felipe Melo (2011-12 GS)",
+    "ovr": 90,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "Juventus",
+    "career": [
+      "Juventus",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 83,
+      "SHO": 76,
+      "PAS": 85,
+      "DRI": 85,
+      "DEF": 91,
+      "PHY": 92
+    }
+  },
+  {
+    "id": "hero_1112_gs_johan_elmander",
+    "name": "Johan Elmander (2011-12 GS)",
+    "ovr": 87,
+    "pos": "ST",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "SE",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Bolton Wanderers",
+    "career": [
+      "Bolton Wanderers",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 81,
+      "SHO": 89,
+      "PAS": 75,
+      "DRI": 80,
+      "DEF": 47,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "hero_1112_gs_albert_riera",
+    "name": "Albert Riera (2011-12 GS)",
+    "ovr": 87,
+    "pos": "LW",
+    "alt": [
+      "LM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "ES",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "Olympiacos",
+    "career": [
+      "Olympiacos",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 86,
+      "SHO": 84,
+      "PAS": 88,
+      "DRI": 88,
+      "DEF": 55,
+      "PHY": 77
+    }
+  },
+  {
+    "id": "hero_1112_gs_necati_ates",
+    "name": "Necati Ateş (2011-12 GS)",
+    "ovr": 86,
+    "pos": "ST",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 32,
+    "value": 0.0,
+    "prevClub": "Antalyaspor",
+    "career": [
+      "Antalyaspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 82,
+      "SHO": 89,
+      "PAS": 76,
+      "DRI": 84,
+      "DEF": 42,
+      "PHY": 80
+    }
+  },
+  {
+    "id": "hero_1112_gs_semih_kaya",
+    "name": "Semih Kaya (2011-12 GS)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 21,
+    "value": 0.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "Galatasaray Altyapı",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 57,
+      "PAS": 75,
+      "DRI": 74,
+      "DEF": 88,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_1112_gs_tomas_ujfalusi",
+    "name": "Tomáš Ujfaluši (2011-12 GS)",
+    "ovr": 88,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "CZ",
+    "age": 34,
+    "value": 0.0,
+    "prevClub": "Atlético Madrid",
+    "career": [
+      "Atlético Madrid",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 77,
+      "SHO": 58,
+      "PAS": 74,
+      "DRI": 72,
+      "DEF": 89,
+      "PHY": 91
+    }
+  },
+  {
+    "id": "hero_1112_gs_dany_nounkeu",
+    "name": "Dany Nounkeu (2011-12 GS)",
+    "ovr": 86,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "CM",
+    "age": 26,
+    "value": 0.0,
+    "prevClub": "Gaziantepspor",
+    "career": [
+      "Gaziantepspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 83,
+      "SHO": 54,
+      "PAS": 74,
+      "DRI": 75,
+      "DEF": 86,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_1112_gs_sabri_sarioglu",
+    "name": "Sabri Sarıoğlu (2011-12 GS)",
+    "ovr": 86,
+    "pos": "RB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "Galatasaray Altyapı",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 88,
+      "SHO": 68,
+      "PAS": 81,
+      "DRI": 82,
+      "DEF": 83,
+      "PHY": 85
+    }
+  },
+  {
+    "id": "hero_1112_gs_emmanuel_eboue",
+    "name": "Emmanuel Eboué (2011-12 GS)",
+    "ovr": 87,
+    "pos": "RB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "CI",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "Arsenal",
+    "career": [
+      "Arsenal",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 89,
+      "SHO": 69,
+      "PAS": 82,
+      "DRI": 83,
+      "DEF": 84,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1213_gs_burak_yilmaz",
+    "name": "Burak Yılmaz (2012-13 GS)",
+    "ovr": 90,
+    "pos": "ST",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "Trabzonspor",
+    "career": [
+      "Trabzonspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 93,
+      "SHO": 91,
+      "PAS": 78,
+      "DRI": 87,
+      "DEF": 46,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1213_gs_wesley_sneijder",
+    "name": "Wesley Sneijder (2012-13 GS)",
+    "ovr": 91,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "NL",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "Inter Milan",
+    "career": [
+      "Inter Milan",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 84,
+      "SHO": 90,
+      "PAS": 94,
+      "DRI": 93,
+      "DEF": 55,
+      "PHY": 77
+    }
+  },
+  {
+    "id": "hero_1213_gs_didier_drogba",
+    "name": "Didier Drogba (2012-13 GS)",
+    "ovr": 91,
+    "pos": "ST",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "CI",
+    "age": 35,
+    "value": 0.0,
+    "prevClub": "Shanghai Shenhua",
+    "career": [
+      "Shanghai Shenhua",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 85,
+      "SHO": 93,
+      "PAS": 79,
+      "DRI": 84,
+      "DEF": 51,
+      "PHY": 94
+    }
+  },
+  {
+    "id": "hero_1213_gs_hamit_altintop",
+    "name": "Hamit Altıntop (2012-13 GS)",
+    "ovr": 87,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Real Madrid",
+    "career": [
+      "Real Madrid",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 83,
+      "SHO": 81,
+      "PAS": 85,
+      "DRI": 85,
+      "DEF": 81,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1213_gs_selcuk_inan",
+    "name": "Selçuk İnan (2012-13 GS)",
+    "ovr": 87,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "Trabzonspor",
+    "career": [
+      "Trabzonspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 78,
+      "SHO": 83,
+      "PAS": 90,
+      "DRI": 87,
+      "DEF": 77,
+      "PHY": 80
+    }
+  },
+  {
+    "id": "hero_1213_gs_felipe_melo",
+    "name": "Felipe Melo (2012-13 GS)",
+    "ovr": 87,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "Juventus",
+    "career": [
+      "Juventus",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 80,
+      "SHO": 73,
+      "PAS": 82,
+      "DRI": 82,
+      "DEF": 88,
+      "PHY": 89
+    }
+  },
+  {
+    "id": "hero_1213_gs_nordin_amrabat",
+    "name": "Nordin Amrabat (2012-13 GS)",
+    "ovr": 86,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "MA",
+    "age": 26,
+    "value": 0.0,
+    "prevClub": "Kayserispor",
+    "career": [
+      "Kayserispor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 90,
+      "SHO": 83,
+      "PAS": 80,
+      "DRI": 86,
+      "DEF": 60,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1213_gs_fernando_muslera",
+    "name": "Fernando Muslera (2012-13 GS)",
+    "ovr": 87,
+    "pos": "GK",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "UY",
+    "age": 27,
+    "value": 0.0,
+    "prevClub": "Lazio",
+    "career": [
+      "Lazio",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 86,
+      "PAS": 82,
+      "DRI": 89,
+      "DEF": 55,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1213_gs_semih_kaya",
+    "name": "Semih Kaya (2012-13 GS)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 22,
+    "value": 0.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "Galatasaray Altyapı",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 57,
+      "PAS": 75,
+      "DRI": 74,
+      "DEF": 88,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_1213_gs_umut_bulut",
+    "name": "Umut Bulut (2012-13 GS)",
+    "ovr": 86,
+    "pos": "ST",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "Toulouse",
+    "career": [
+      "Toulouse",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 84,
+      "SHO": 85,
+      "PAS": 74,
+      "DRI": 80,
+      "DEF": 52,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_1314_fb_emmanuel_emenike",
+    "name": "Emmanuel Emenike (2013-14 FB)",
+    "ovr": 89,
+    "pos": "ST",
+    "alt": [],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "NG",
+    "age": 27,
+    "value": 0.0,
+    "prevClub": "Spartak Moskova",
+    "career": [
+      "Spartak Moskova",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 92,
+      "SHO": 90,
+      "PAS": 75,
+      "DRI": 85,
+      "DEF": 45,
+      "PHY": 92
+    }
+  },
+  {
+    "id": "hero_1314_fb_moussa_sow",
+    "name": "Moussa Sow (2013-14 FB)",
+    "ovr": 90,
+    "pos": "ST",
+    "alt": [],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "SN",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "LOSC Lille",
+    "career": [
+      "LOSC Lille",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 90,
+      "SHO": 91,
+      "PAS": 81,
+      "DRI": 89,
+      "DEF": 48,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "hero_1314_fb_dirk_kuyt",
+    "name": "Dirk Kuyt (2013-14 FB)",
+    "ovr": 90,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "NL",
+    "age": 34,
+    "value": 0.0,
+    "prevClub": "Liverpool",
+    "career": [
+      "Liverpool",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 88,
+      "SHO": 88,
+      "PAS": 87,
+      "DRI": 88,
+      "DEF": 70,
+      "PHY": 91
+    }
+  },
+  {
+    "id": "hero_1314_fb_raul_meireles",
+    "name": "Raul Meireles (2013-14 FB)",
+    "ovr": 87,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "PT",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Chelsea",
+    "career": [
+      "Chelsea",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 83,
+      "SHO": 81,
+      "PAS": 85,
+      "DRI": 85,
+      "DEF": 81,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1314_fb_emre_belozoglu",
+    "name": "Emre Belözoğlu (2013-14 FB)",
+    "ovr": 88,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 34,
+    "value": 0.0,
+    "prevClub": "Newcastle United",
+    "career": [
+      "Newcastle United",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 84,
+      "PAS": 91,
+      "DRI": 88,
+      "DEF": 78,
+      "PHY": 81
+    }
+  },
+  {
+    "id": "hero_1314_fb_mehmet_topal",
+    "name": "Mehmet Topal (2013-14 FB)",
+    "ovr": 87,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "Valencia",
+    "career": [
+      "Valencia",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 80,
+      "SHO": 73,
+      "PAS": 82,
+      "DRI": 82,
+      "DEF": 88,
+      "PHY": 89
+    }
+  },
+  {
+    "id": "hero_1314_fb_alper_potuk",
+    "name": "Alper Potuk (2013-14 FB)",
+    "ovr": 86,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 23,
+    "value": 0.0,
+    "prevClub": "Eskişehirspor",
+    "career": [
+      "Eskişehirspor",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 85,
+      "SHO": 82,
+      "PAS": 86,
+      "DRI": 88,
+      "DEF": 52,
+      "PHY": 72
+    }
+  },
+  {
+    "id": "hero_1314_fb_volkan_demirel",
+    "name": "Volkan Demirel (2013-14 FB)",
+    "ovr": 87,
+    "pos": "GK",
+    "alt": [],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 33,
+    "value": 0.0,
+    "prevClub": "Kartalspor",
+    "career": [
+      "Kartalspor",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 86,
+      "PAS": 82,
+      "DRI": 89,
+      "DEF": 55,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1314_fb_bruno_alves",
+    "name": "Bruno Alves (2013-14 FB)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "PT",
+    "age": 33,
+    "value": 0.0,
+    "prevClub": "Zenit",
+    "career": [
+      "Zenit",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 76,
+      "SHO": 57,
+      "PAS": 73,
+      "DRI": 71,
+      "DEF": 88,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "hero_1314_fb_joseph_yobo",
+    "name": "Joseph Yobo (2013-14 FB)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "NG",
+    "age": 34,
+    "value": 0.0,
+    "prevClub": "Everton",
+    "career": [
+      "Everton",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 57,
+      "PAS": 75,
+      "DRI": 74,
+      "DEF": 88,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_1314_fb_caner_erkin",
+    "name": "Caner Erkin (2013-14 FB)",
+    "ovr": 87,
+    "pos": "LB",
+    "alt": [],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 26,
+    "value": 0.0,
+    "prevClub": "CSKA Moskova",
+    "career": [
+      "CSKA Moskova",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 88,
+      "SHO": 75,
+      "PAS": 85,
+      "DRI": 85,
+      "DEF": 82,
+      "PHY": 83
+    }
+  },
+  {
+    "id": "hero_1314_fb_gokhan_gonul",
+    "name": "Gökhan Gönül (2013-14 FB)",
+    "ovr": 88,
+    "pos": "RB",
+    "alt": [],
+    "club": "FB",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "Hacettepe",
+    "career": [
+      "Hacettepe",
+      "Fenerbahçe"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 90,
+      "SHO": 70,
+      "PAS": 83,
+      "DRI": 84,
+      "DEF": 85,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_1415_gs_wesley_sneijder",
+    "name": "Wesley Sneijder (2014-15 GS)",
+    "ovr": 91,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "NL",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Inter Milan",
+    "career": [
+      "Inter Milan",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 84,
+      "SHO": 90,
+      "PAS": 94,
+      "DRI": 93,
+      "DEF": 55,
+      "PHY": 77
+    }
+  },
+  {
+    "id": "hero_1415_gs_burak_yilmaz",
+    "name": "Burak Yılmaz (2014-15 GS)",
+    "ovr": 90,
+    "pos": "ST",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "Trabzonspor",
+    "career": [
+      "Trabzonspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 93,
+      "SHO": 91,
+      "PAS": 78,
+      "DRI": 87,
+      "DEF": 46,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1415_gs_selcuk_inan",
+    "name": "Selçuk İnan (2014-15 GS)",
+    "ovr": 90,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "Trabzonspor",
+    "career": [
+      "Trabzonspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 81,
+      "SHO": 86,
+      "PAS": 93,
+      "DRI": 90,
+      "DEF": 80,
+      "PHY": 83
+    }
+  },
+  {
+    "id": "hero_1415_gs_olcan_adin",
+    "name": "Olcan Adın (2014-15 GS)",
+    "ovr": 86,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "Trabzonspor",
+    "career": [
+      "Trabzonspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 85,
+      "SHO": 83,
+      "PAS": 87,
+      "DRI": 87,
+      "DEF": 54,
+      "PHY": 76
+    }
+  },
+  {
+    "id": "hero_1415_gs_yasin_oztekin",
+    "name": "Yasin Öztekin (2014-15 GS)",
+    "ovr": 86,
+    "pos": "LW",
+    "alt": [
+      "LM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "Kayseri Erciyesspor",
+    "career": [
+      "Kayseri Erciyesspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 91,
+      "SHO": 82,
+      "PAS": 81,
+      "DRI": 88,
+      "DEF": 46,
+      "PHY": 72
+    }
+  },
+  {
+    "id": "hero_1415_gs_umut_bulut",
+    "name": "Umut Bulut (2014-15 GS)",
+    "ovr": 86,
+    "pos": "ST",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 32,
+    "value": 0.0,
+    "prevClub": "Toulouse",
+    "career": [
+      "Toulouse",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 84,
+      "SHO": 85,
+      "PAS": 74,
+      "DRI": 80,
+      "DEF": 52,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_1415_gs_fernando_muslera",
+    "name": "Fernando Muslera (2014-15 GS)",
+    "ovr": 87,
+    "pos": "GK",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "UY",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "Lazio",
+    "career": [
+      "Lazio",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 86,
+      "PAS": 82,
+      "DRI": 89,
+      "DEF": 55,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1415_gs_alex_telles",
+    "name": "Alex Telles (2014-15 GS)",
+    "ovr": 87,
+    "pos": "LB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 23,
+    "value": 0.0,
+    "prevClub": "Grêmio",
+    "career": [
+      "Grêmio",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 88,
+      "SHO": 75,
+      "PAS": 85,
+      "DRI": 85,
+      "DEF": 82,
+      "PHY": 83
+    }
+  },
+  {
+    "id": "hero_1415_gs_aurelien_chedjou",
+    "name": "Aurélien Chedjou (2014-15 GS)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "CM",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "LOSC Lille",
+    "career": [
+      "LOSC Lille",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 57,
+      "PAS": 75,
+      "DRI": 74,
+      "DEF": 88,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_1415_gs_semih_kaya",
+    "name": "Semih Kaya (2014-15 GS)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 24,
+    "value": 0.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "Galatasaray Altyapı",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 57,
+      "PAS": 75,
+      "DRI": 74,
+      "DEF": 88,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_1415_gs_hakan_balta",
+    "name": "Hakan Balta (2014-15 GS)",
+    "ovr": 86,
+    "pos": "LB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 32,
+    "value": 0.0,
+    "prevClub": "Manisaspor",
+    "career": [
+      "Manisaspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 83,
+      "SHO": 64,
+      "PAS": 79,
+      "DRI": 79,
+      "DEF": 86,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1516_bjk_mario_gomez",
+    "name": "Mario Gómez (2015-16 BJK)",
+    "ovr": 90,
+    "pos": "ST",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "DE",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Fiorentina",
+    "career": [
+      "Fiorentina",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 84,
+      "SHO": 92,
+      "PAS": 78,
+      "DRI": 83,
+      "DEF": 50,
+      "PHY": 93
+    }
+  },
+  {
+    "id": "hero_1516_bjk_ricardo_quaresma",
+    "name": "Ricardo Quaresma (2015-16 BJK)",
+    "ovr": 90,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "PT",
+    "age": 33,
+    "value": 0.0,
+    "prevClub": "FC Porto",
+    "career": [
+      "FC Porto",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 91,
+      "SHO": 87,
+      "PAS": 91,
+      "DRI": 94,
+      "DEF": 48,
+      "PHY": 74
+    }
+  },
+  {
+    "id": "hero_1516_bjk_jose_sosa",
+    "name": "José Sosa (2015-16 BJK)",
+    "ovr": 88,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "AR",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Metalist Kharkiv",
+    "career": [
+      "Metalist Kharkiv",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 81,
+      "SHO": 87,
+      "PAS": 91,
+      "DRI": 90,
+      "DEF": 52,
+      "PHY": 74
+    }
+  },
+  {
+    "id": "hero_1516_bjk_oguzhan_ozyakup",
+    "name": "Oğuzhan Özyakup (2015-16 BJK)",
+    "ovr": 87,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 24,
+    "value": 0.0,
+    "prevClub": "Arsenal",
+    "career": [
+      "Arsenal",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 78,
+      "SHO": 83,
+      "PAS": 90,
+      "DRI": 87,
+      "DEF": 77,
+      "PHY": 80
+    }
+  },
+  {
+    "id": "hero_1516_bjk_olcay_sahan",
+    "name": "Olcay Şahan (2015-16 BJK)",
+    "ovr": 86,
+    "pos": "LW",
+    "alt": [
+      "LM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "1. FC Kaiserslautern",
+    "career": [
+      "1. FC Kaiserslautern",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 84,
+      "SHO": 84,
+      "PAS": 83,
+      "DRI": 84,
+      "DEF": 66,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_1516_bjk_atiba_hutchinson",
+    "name": "Atiba Hutchinson (2015-16 BJK)",
+    "ovr": 88,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "CA",
+    "age": 33,
+    "value": 0.0,
+    "prevClub": "PSV Eindhoven",
+    "career": [
+      "PSV Eindhoven",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 81,
+      "SHO": 74,
+      "PAS": 83,
+      "DRI": 83,
+      "DEF": 89,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "hero_1516_bjk_gokhan_tore",
+    "name": "Gökhan Töre (2015-16 BJK)",
+    "ovr": 87,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 24,
+    "value": 0.0,
+    "prevClub": "Rubin Kazan",
+    "career": [
+      "Rubin Kazan",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 91,
+      "SHO": 84,
+      "PAS": 81,
+      "DRI": 87,
+      "DEF": 61,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_1516_bjk_cenk_tosun",
+    "name": "Cenk Tosun (2015-16 BJK)",
+    "ovr": 87,
+    "pos": "ST",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 25,
+    "value": 0.0,
+    "prevClub": "Gaziantepspor",
+    "career": [
+      "Gaziantepspor",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 88,
+      "PAS": 78,
+      "DRI": 86,
+      "DEF": 45,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_1516_bjk_marcelo",
+    "name": "Marcelo (2015-16 BJK)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "Hannover 96",
+    "career": [
+      "Hannover 96",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 57,
+      "PAS": 75,
+      "DRI": 74,
+      "DEF": 88,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_1516_bjk_andreas_beck",
+    "name": "Andreas Beck (2015-16 BJK)",
+    "ovr": 86,
+    "pos": "RB",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "DE",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "TSG Hoffenheim",
+    "career": [
+      "TSG Hoffenheim",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 83,
+      "SHO": 64,
+      "PAS": 79,
+      "DRI": 79,
+      "DEF": 86,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1516_bjk_tolga_zengin",
+    "name": "Tolga Zengin (2015-16 BJK)",
+    "ovr": 86,
+    "pos": "GK",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 33,
+    "value": 0.0,
+    "prevClub": "Trabzonspor",
+    "career": [
+      "Trabzonspor",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 86,
+      "SHO": 85,
+      "PAS": 81,
+      "DRI": 88,
+      "DEF": 55,
+      "PHY": 85
+    }
+  },
+  {
+    "id": "hero_1617_bjk_cenk_tosun",
+    "name": "Cenk Tosun (2016-17 BJK)",
+    "ovr": 90,
+    "pos": "ST",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 26,
+    "value": 0.0,
+    "prevClub": "Gaziantepspor",
+    "career": [
+      "Gaziantepspor",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 90,
+      "SHO": 91,
+      "PAS": 81,
+      "DRI": 89,
+      "DEF": 48,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "hero_1617_bjk_anderson_talisca",
+    "name": "Anderson Talisca (2016-17 BJK)",
+    "ovr": 90,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 23,
+    "value": 0.0,
+    "prevClub": "Benfica",
+    "career": [
+      "Benfica",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 86,
+      "SHO": 92,
+      "PAS": 90,
+      "DRI": 90,
+      "DEF": 56,
+      "PHY": 82
+    }
+  },
+  {
+    "id": "hero_1617_bjk_ricardo_quaresma",
+    "name": "Ricardo Quaresma (2016-17 BJK)",
+    "ovr": 90,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "PT",
+    "age": 34,
+    "value": 0.0,
+    "prevClub": "FC Porto",
+    "career": [
+      "FC Porto",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 91,
+      "SHO": 87,
+      "PAS": 91,
+      "DRI": 94,
+      "DEF": 48,
+      "PHY": 74
+    }
+  },
+  {
+    "id": "hero_1617_bjk_vincent_aboubakar",
+    "name": "Vincent Aboubakar (2016-17 BJK)",
+    "ovr": 88,
+    "pos": "ST",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "CM",
+    "age": 25,
+    "value": 0.0,
+    "prevClub": "FC Porto",
+    "career": [
+      "FC Porto",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 91,
+      "SHO": 89,
+      "PAS": 74,
+      "DRI": 84,
+      "DEF": 44,
+      "PHY": 91
+    }
+  },
+  {
+    "id": "hero_1617_bjk_ryan_babel",
+    "name": "Ryan Babel (2016-17 BJK)",
+    "ovr": 87,
+    "pos": "LW",
+    "alt": [
+      "LM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "NL",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Deportivo La Coruña",
+    "career": [
+      "Deportivo La Coruña",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 91,
+      "SHO": 84,
+      "PAS": 81,
+      "DRI": 87,
+      "DEF": 61,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_1617_bjk_atiba_hutchinson",
+    "name": "Atiba Hutchinson (2016-17 BJK)",
+    "ovr": 88,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "CA",
+    "age": 34,
+    "value": 0.0,
+    "prevClub": "PSV Eindhoven",
+    "career": [
+      "PSV Eindhoven",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 81,
+      "SHO": 74,
+      "PAS": 83,
+      "DRI": 83,
+      "DEF": 89,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "hero_1617_bjk_oguzhan_ozyakup",
+    "name": "Oğuzhan Özyakup (2016-17 BJK)",
+    "ovr": 87,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 25,
+    "value": 0.0,
+    "prevClub": "Arsenal",
+    "career": [
+      "Arsenal",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 78,
+      "SHO": 83,
+      "PAS": 90,
+      "DRI": 87,
+      "DEF": 77,
+      "PHY": 80
+    }
+  },
+  {
+    "id": "hero_1617_bjk_gokhan_inler",
+    "name": "Gökhan İnler (2016-17 BJK)",
+    "ovr": 86,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "CH",
+    "age": 33,
+    "value": 0.0,
+    "prevClub": "Leicester City",
+    "career": [
+      "Leicester City",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 77,
+      "SHO": 82,
+      "PAS": 89,
+      "DRI": 86,
+      "DEF": 76,
+      "PHY": 79
+    }
+  },
+  {
+    "id": "hero_1617_bjk_tolgay_arslan",
+    "name": "Tolgay Arslan (2016-17 BJK)",
+    "ovr": 86,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 27,
+    "value": 0.0,
+    "prevClub": "Hamburger SV",
+    "career": [
+      "Hamburger SV",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 82,
+      "SHO": 80,
+      "PAS": 84,
+      "DRI": 84,
+      "DEF": 80,
+      "PHY": 85
+    }
+  },
+  {
+    "id": "hero_1617_bjk_fabri",
+    "name": "Fabri (2016-17 BJK)",
+    "ovr": 87,
+    "pos": "GK",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "ES",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "Deportivo La Coruña",
+    "career": [
+      "Deportivo La Coruña",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 86,
+      "PAS": 82,
+      "DRI": 89,
+      "DEF": 55,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1617_bjk_marcelo",
+    "name": "Marcelo (2016-17 BJK)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "Hannover 96",
+    "career": [
+      "Hannover 96",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 57,
+      "PAS": 75,
+      "DRI": 74,
+      "DEF": 88,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_1617_bjk_adriano",
+    "name": "Adriano (2016-17 BJK)",
+    "ovr": 88,
+    "pos": "LB",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 33,
+    "value": 0.0,
+    "prevClub": "FC Barcelona",
+    "career": [
+      "FC Barcelona",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 89,
+      "SHO": 76,
+      "PAS": 86,
+      "DRI": 86,
+      "DEF": 83,
+      "PHY": 84
+    }
+  },
+  {
+    "id": "hero_1617_bjk_caner_erkin",
+    "name": "Caner Erkin (2016-17 BJK)",
+    "ovr": 87,
+    "pos": "LB",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "CSKA Moskova",
+    "career": [
+      "CSKA Moskova",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 88,
+      "SHO": 75,
+      "PAS": 85,
+      "DRI": 85,
+      "DEF": 82,
+      "PHY": 83
+    }
+  },
+  {
+    "id": "hero_1617_bjk_dusko_tosic",
+    "name": "Duško Tošić (2016-17 BJK)",
+    "ovr": 86,
+    "pos": "CB",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "RS",
+    "age": 32,
+    "value": 0.0,
+    "prevClub": "Gençlerbirliği",
+    "career": [
+      "Gençlerbirliği",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 75,
+      "SHO": 56,
+      "PAS": 72,
+      "DRI": 70,
+      "DEF": 87,
+      "PHY": 89
+    }
+  },
+  {
+    "id": "hero_1718_gs_bafetimbi_gomis",
+    "name": "Bafétimbi Gomis (2017-18 GS)",
+    "ovr": 90,
+    "pos": "ST",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "FR",
+    "age": 33,
+    "value": 0.0,
+    "prevClub": "Swansea City",
+    "career": [
+      "Swansea City",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 93,
+      "SHO": 91,
+      "PAS": 76,
+      "DRI": 86,
+      "DEF": 46,
+      "PHY": 93
+    }
+  },
+  {
+    "id": "hero_1718_gs_younes_belhanda",
+    "name": "Younès Belhanda (2017-18 GS)",
+    "ovr": 86,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "MA",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "Dynamo Kyiv",
+    "career": [
+      "Dynamo Kyiv",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 85,
+      "SHO": 82,
+      "PAS": 86,
+      "DRI": 88,
+      "DEF": 52,
+      "PHY": 72
+    }
+  },
+  {
+    "id": "hero_1718_gs_sofiane_feghouli",
+    "name": "Sofiane Feghouli (2017-18 GS)",
+    "ovr": 87,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "DZ",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "West Ham United",
+    "career": [
+      "West Ham United",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 86,
+      "SHO": 84,
+      "PAS": 88,
+      "DRI": 88,
+      "DEF": 55,
+      "PHY": 77
+    }
+  },
+  {
+    "id": "hero_1718_gs_fernando",
+    "name": "Fernando (2017-18 GS)",
+    "ovr": 87,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Manchester City",
+    "career": [
+      "Manchester City",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 80,
+      "SHO": 73,
+      "PAS": 82,
+      "DRI": 82,
+      "DEF": 88,
+      "PHY": 89
+    }
+  },
+  {
+    "id": "hero_1718_gs_garry_rodrigues",
+    "name": "Garry Rodrigues (2017-18 GS)",
+    "ovr": 87,
+    "pos": "LW",
+    "alt": [
+      "LM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "CV",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "PAOK",
+    "career": [
+      "PAOK",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 92,
+      "SHO": 83,
+      "PAS": 82,
+      "DRI": 89,
+      "DEF": 47,
+      "PHY": 73
+    }
+  },
+  {
+    "id": "hero_1718_gs_fernando_muslera",
+    "name": "Fernando Muslera (2017-18 GS)",
+    "ovr": 87,
+    "pos": "GK",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "UY",
+    "age": 32,
+    "value": 0.0,
+    "prevClub": "Lazio",
+    "career": [
+      "Lazio",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 86,
+      "PAS": 82,
+      "DRI": 89,
+      "DEF": 55,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1718_gs_serdar_aziz",
+    "name": "Serdar Aziz (2017-18 GS)",
+    "ovr": 86,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "Bursaspor",
+    "career": [
+      "Bursaspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 75,
+      "SHO": 56,
+      "PAS": 72,
+      "DRI": 70,
+      "DEF": 87,
+      "PHY": 89
+    }
+  },
+  {
+    "id": "hero_1718_gs_maicon",
+    "name": "Maicon (2017-18 GS)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "São Paulo",
+    "career": [
+      "São Paulo",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 76,
+      "SHO": 57,
+      "PAS": 73,
+      "DRI": 71,
+      "DEF": 88,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "hero_1718_gs_martin_linnes",
+    "name": "Martin Linnes (2017-18 GS)",
+    "ovr": 86,
+    "pos": "RB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "NO",
+    "age": 27,
+    "value": 0.0,
+    "prevClub": "Molde",
+    "career": [
+      "Molde",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 88,
+      "SHO": 68,
+      "PAS": 81,
+      "DRI": 82,
+      "DEF": 83,
+      "PHY": 85
+    }
+  },
+  {
+    "id": "hero_1718_gs_yuto_nagatomo",
+    "name": "Yuto Nagatomo (2017-18 GS)",
+    "ovr": 87,
+    "pos": "LB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "JP",
+    "age": 32,
+    "value": 0.0,
+    "prevClub": "Inter Milan",
+    "career": [
+      "Inter Milan",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 89,
+      "SHO": 69,
+      "PAS": 82,
+      "DRI": 83,
+      "DEF": 84,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1718_gs_badou_ndiaye",
+    "name": "Badou Ndiaye (2017-18 GS)",
+    "ovr": 87,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "SN",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "Osmanlıspor",
+    "career": [
+      "Osmanlıspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 83,
+      "SHO": 81,
+      "PAS": 85,
+      "DRI": 85,
+      "DEF": 81,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1819_gs_mbaye_diagne",
+    "name": "Mbaye Diagne (2018-19 GS)",
+    "ovr": 89,
+    "pos": "ST",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "SN",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "Kasımpaşa",
+    "career": [
+      "Kasımpaşa",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 83,
+      "SHO": 91,
+      "PAS": 77,
+      "DRI": 82,
+      "DEF": 49,
+      "PHY": 92
+    }
+  },
+  {
+    "id": "hero_1819_gs_sofiane_feghouli",
+    "name": "Sofiane Feghouli (2018-19 GS)",
+    "ovr": 90,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "DZ",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "West Ham United",
+    "career": [
+      "West Ham United",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 89,
+      "SHO": 87,
+      "PAS": 91,
+      "DRI": 91,
+      "DEF": 58,
+      "PHY": 80
+    }
+  },
+  {
+    "id": "hero_1819_gs_younes_belhanda",
+    "name": "Younès Belhanda (2018-19 GS)",
+    "ovr": 89,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "MA",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "Dynamo Kyiv",
+    "career": [
+      "Dynamo Kyiv",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 88,
+      "SHO": 85,
+      "PAS": 89,
+      "DRI": 91,
+      "DEF": 55,
+      "PHY": 75
+    }
+  },
+  {
+    "id": "hero_1819_gs_henry_onyekuru",
+    "name": "Henry Onyekuru (2018-19 GS)",
+    "ovr": 87,
+    "pos": "LW",
+    "alt": [
+      "LM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "NG",
+    "age": 22,
+    "value": 0.0,
+    "prevClub": "Everton",
+    "career": [
+      "Everton",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 92,
+      "SHO": 83,
+      "PAS": 82,
+      "DRI": 89,
+      "DEF": 47,
+      "PHY": 73
+    }
+  },
+  {
+    "id": "hero_1819_gs_eren_derdiyok",
+    "name": "Eren Derdiyok (2018-19 GS)",
+    "ovr": 86,
+    "pos": "ST",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "CH",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Kasımpaşa",
+    "career": [
+      "Kasımpaşa",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 80,
+      "SHO": 88,
+      "PAS": 74,
+      "DRI": 79,
+      "DEF": 46,
+      "PHY": 89
+    }
+  },
+  {
+    "id": "hero_1819_gs_emre_akbaba",
+    "name": "Emre Akbaba (2018-19 GS)",
+    "ovr": 86,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 27,
+    "value": 0.0,
+    "prevClub": "Alanyaspor",
+    "career": [
+      "Alanyaspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 82,
+      "SHO": 88,
+      "PAS": 86,
+      "DRI": 86,
+      "DEF": 52,
+      "PHY": 78
+    }
+  },
+  {
+    "id": "hero_1819_gs_fernando_muslera",
+    "name": "Fernando Muslera (2018-19 GS)",
+    "ovr": 87,
+    "pos": "GK",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "UY",
+    "age": 33,
+    "value": 0.0,
+    "prevClub": "Lazio",
+    "career": [
+      "Lazio",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 86,
+      "PAS": 82,
+      "DRI": 89,
+      "DEF": 55,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1819_gs_marcao",
+    "name": "Marcão (2018-19 GS)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 23,
+    "value": 0.0,
+    "prevClub": "Chaves",
+    "career": [
+      "Chaves",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 57,
+      "PAS": 75,
+      "DRI": 74,
+      "DEF": 88,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_1819_gs_ozan_kabak",
+    "name": "Ozan Kabak (2018-19 GS)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 19,
+    "value": 0.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "Galatasaray Altyapı",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 84,
+      "SHO": 55,
+      "PAS": 75,
+      "DRI": 76,
+      "DEF": 87,
+      "PHY": 89
+    }
+  },
+  {
+    "id": "hero_1819_gs_mariano",
+    "name": "Mariano (2018-19 GS)",
+    "ovr": 87,
+    "pos": "RB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 33,
+    "value": 0.0,
+    "prevClub": "Sevilla",
+    "career": [
+      "Sevilla",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 88,
+      "SHO": 75,
+      "PAS": 85,
+      "DRI": 85,
+      "DEF": 82,
+      "PHY": 83
+    }
+  },
+  {
+    "id": "hero_1819_gs_yuto_nagatomo",
+    "name": "Yuto Nagatomo (2018-19 GS)",
+    "ovr": 87,
+    "pos": "LB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "JP",
+    "age": 33,
+    "value": 0.0,
+    "prevClub": "Inter Milan",
+    "career": [
+      "Inter Milan",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 89,
+      "SHO": 69,
+      "PAS": 82,
+      "DRI": 83,
+      "DEF": 84,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1819_gs_badou_ndiaye",
+    "name": "Badou Ndiaye (2018-19 GS)",
+    "ovr": 87,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "SN",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "Osmanlıspor",
+    "career": [
+      "Osmanlıspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 83,
+      "SHO": 81,
+      "PAS": 85,
+      "DRI": 85,
+      "DEF": 81,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1920_ibfk_edin_visca",
+    "name": "Edin Višća (2019-20 İBFK)",
+    "ovr": 90,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "IBFK",
+    "league": "TUR_1",
+    "nation": "BA",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "Željezničar",
+    "career": [
+      "Željezničar",
+      "İstanbul Başakşehir"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 95,
+      "SHO": 86,
+      "PAS": 85,
+      "DRI": 92,
+      "DEF": 50,
+      "PHY": 76
+    }
+  },
+  {
+    "id": "hero_1920_ibfk_irfan_can_kahveci",
+    "name": "İrfan Can Kahveci (2019-20 İBFK)",
+    "ovr": 89,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "IBFK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 25,
+    "value": 0.0,
+    "prevClub": "Gençlerbirliği",
+    "career": [
+      "Gençlerbirliği",
+      "İstanbul Başakşehir"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 82,
+      "SHO": 88,
+      "PAS": 92,
+      "DRI": 91,
+      "DEF": 53,
+      "PHY": 75
+    }
+  },
+  {
+    "id": "hero_1920_ibfk_enzo_crivelli",
+    "name": "Enzo Crivelli (2019-20 İBFK)",
+    "ovr": 89,
+    "pos": "ST",
+    "alt": [],
+    "club": "IBFK",
+    "league": "TUR_1",
+    "nation": "FR",
+    "age": 25,
+    "value": 0.0,
+    "prevClub": "SM Caen",
+    "career": [
+      "SM Caen",
+      "İstanbul Başakşehir"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 83,
+      "SHO": 91,
+      "PAS": 77,
+      "DRI": 82,
+      "DEF": 49,
+      "PHY": 92
+    }
+  },
+  {
+    "id": "hero_1920_ibfk_demba_ba",
+    "name": "Demba Ba (2019-20 İBFK)",
+    "ovr": 87,
+    "pos": "ST",
+    "alt": [],
+    "club": "IBFK",
+    "league": "TUR_1",
+    "nation": "SN",
+    "age": 35,
+    "value": 0.0,
+    "prevClub": "Shanghai Shenhua",
+    "career": [
+      "Shanghai Shenhua",
+      "İstanbul Başakşehir"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 88,
+      "PAS": 78,
+      "DRI": 86,
+      "DEF": 45,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_1920_ibfk_deniz_turuc",
+    "name": "Deniz Türüç (2019-20 İBFK)",
+    "ovr": 86,
+    "pos": "LW",
+    "alt": [
+      "LM"
+    ],
+    "club": "IBFK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 27,
+    "value": 0.0,
+    "prevClub": "Kayserispor",
+    "career": [
+      "Kayserispor",
+      "İstanbul Başakşehir"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 85,
+      "SHO": 83,
+      "PAS": 87,
+      "DRI": 87,
+      "DEF": 54,
+      "PHY": 76
+    }
+  },
+  {
+    "id": "hero_1920_ibfk_nacer_chadli",
+    "name": "Nacer Chadli (2019-20 İBFK)",
+    "ovr": 87,
+    "pos": "LW",
+    "alt": [
+      "LM"
+    ],
+    "club": "IBFK",
+    "league": "TUR_1",
+    "nation": "BE",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "AS Monaco",
+    "career": [
+      "AS Monaco",
+      "İstanbul Başakşehir"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 91,
+      "SHO": 84,
+      "PAS": 81,
+      "DRI": 87,
+      "DEF": 61,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_1920_ibfk_mehmet_topal",
+    "name": "Mehmet Topal (2019-20 İBFK)",
+    "ovr": 87,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "IBFK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 34,
+    "value": 0.0,
+    "prevClub": "Valencia",
+    "career": [
+      "Valencia",
+      "İstanbul Başakşehir"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 80,
+      "SHO": 73,
+      "PAS": 82,
+      "DRI": 82,
+      "DEF": 88,
+      "PHY": 89
+    }
+  },
+  {
+    "id": "hero_1920_ibfk_mahmut_tekdemir",
+    "name": "Mahmut Tekdemir (2019-20 İBFK)",
+    "ovr": 86,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "IBFK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 32,
+    "value": 0.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "İstanbul Başakşehir Altyapı",
+      "İstanbul Başakşehir"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 72,
+      "PAS": 81,
+      "DRI": 81,
+      "DEF": 87,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_1920_ibfk_mert_gunok",
+    "name": "Mert Günok (2019-20 İBFK)",
+    "ovr": 87,
+    "pos": "GK",
+    "alt": [],
+    "club": "IBFK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Bursaspor",
+    "career": [
+      "Bursaspor",
+      "İstanbul Başakşehir"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 86,
+      "PAS": 82,
+      "DRI": 89,
+      "DEF": 55,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1920_ibfk_gael_clichy",
+    "name": "Gaël Clichy (2019-20 İBFK)",
+    "ovr": 87,
+    "pos": "LB",
+    "alt": [],
+    "club": "IBFK",
+    "league": "TUR_1",
+    "nation": "FR",
+    "age": 35,
+    "value": 0.0,
+    "prevClub": "Manchester City",
+    "career": [
+      "Manchester City",
+      "İstanbul Başakşehir"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 89,
+      "SHO": 69,
+      "PAS": 82,
+      "DRI": 83,
+      "DEF": 84,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1920_ibfk_junior_caicara",
+    "name": "Júnior Caiçara (2019-20 İBFK)",
+    "ovr": 87,
+    "pos": "RB",
+    "alt": [],
+    "club": "IBFK",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Schalke 04",
+    "career": [
+      "Schalke 04",
+      "İstanbul Başakşehir"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 89,
+      "SHO": 69,
+      "PAS": 82,
+      "DRI": 83,
+      "DEF": 84,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_1920_ibfk_alexandru_epureanu",
+    "name": "Alexandru Epureanu (2019-20 İBFK)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "IBFK",
+    "league": "TUR_1",
+    "nation": "MD",
+    "age": 34,
+    "value": 0.0,
+    "prevClub": "Dynamo Moskova",
+    "career": [
+      "Dynamo Moskova",
+      "İstanbul Başakşehir"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 57,
+      "PAS": 75,
+      "DRI": 74,
+      "DEF": 88,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_1920_ibfk_martin_skrtel",
+    "name": "Martin Škrtel (2019-20 İBFK)",
+    "ovr": 88,
+    "pos": "CB",
+    "alt": [],
+    "club": "IBFK",
+    "league": "TUR_1",
+    "nation": "SK",
+    "age": 36,
+    "value": 0.0,
+    "prevClub": "Atalanta",
+    "career": [
+      "Atalanta",
+      "İstanbul Başakşehir"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 77,
+      "SHO": 58,
+      "PAS": 74,
+      "DRI": 72,
+      "DEF": 89,
+      "PHY": 91
+    }
+  },
+  {
+    "id": "hero_2021_bjk_cyle_larin",
+    "name": "Cyle Larin (2020-21 BJK)",
+    "ovr": 89,
+    "pos": "ST",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "CA",
+    "age": 26,
+    "value": 0.0,
+    "prevClub": "Orlando City",
+    "career": [
+      "Orlando City",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 85,
+      "SHO": 92,
+      "PAS": 79,
+      "DRI": 87,
+      "DEF": 45,
+      "PHY": 83
+    }
+  },
+  {
+    "id": "hero_2021_bjk_rachid_ghezzal",
+    "name": "Rachid Ghezzal (2020-21 BJK)",
+    "ovr": 90,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "DZ",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "Leicester City",
+    "career": [
+      "Leicester City",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 91,
+      "SHO": 87,
+      "PAS": 91,
+      "DRI": 94,
+      "DEF": 48,
+      "PHY": 74
+    }
+  },
+  {
+    "id": "hero_2021_bjk_vincent_aboubakar",
+    "name": "Vincent Aboubakar (2020-21 BJK)",
+    "ovr": 88,
+    "pos": "ST",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "CM",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "FC Porto",
+    "career": [
+      "FC Porto",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 91,
+      "SHO": 89,
+      "PAS": 74,
+      "DRI": 84,
+      "DEF": 44,
+      "PHY": 91
+    }
+  },
+  {
+    "id": "hero_2021_bjk_miralem_pjanic",
+    "name": "Miralem Pjanić (2020-21 BJK)",
+    "ovr": 88,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "BA",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "FC Barcelona",
+    "career": [
+      "FC Barcelona",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 84,
+      "PAS": 91,
+      "DRI": 88,
+      "DEF": 78,
+      "PHY": 81
+    }
+  },
+  {
+    "id": "hero_2021_bjk_atiba_hutchinson",
+    "name": "Atiba Hutchinson (2020-21 BJK)",
+    "ovr": 88,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "CA",
+    "age": 38,
+    "value": 0.0,
+    "prevClub": "PSV Eindhoven",
+    "career": [
+      "PSV Eindhoven",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 81,
+      "SHO": 74,
+      "PAS": 83,
+      "DRI": 83,
+      "DEF": 89,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "hero_2021_bjk_necip_uysal",
+    "name": "Necip Uysal (2020-21 BJK)",
+    "ovr": 86,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "Beşiktaş Altyapı",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 72,
+      "PAS": 81,
+      "DRI": 81,
+      "DEF": 87,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_2021_bjk_ersin_destanoglu",
+    "name": "Ersin Destanoğlu (2020-21 BJK)",
+    "ovr": 86,
+    "pos": "GK",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 20,
+    "value": 0.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "Beşiktaş Altyapı",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 86,
+      "SHO": 85,
+      "PAS": 81,
+      "DRI": 88,
+      "DEF": 55,
+      "PHY": 85
+    }
+  },
+  {
+    "id": "hero_2021_bjk_domagoj_vida",
+    "name": "Domagoj Vida (2020-21 BJK)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "HR",
+    "age": 32,
+    "value": 0.0,
+    "prevClub": "Dynamo Kyiv",
+    "career": [
+      "Dynamo Kyiv",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 84,
+      "SHO": 55,
+      "PAS": 75,
+      "DRI": 76,
+      "DEF": 87,
+      "PHY": 89
+    }
+  },
+  {
+    "id": "hero_2021_bjk_welinton",
+    "name": "Welinton (2020-21 BJK)",
+    "ovr": 86,
+    "pos": "CB",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 32,
+    "value": 0.0,
+    "prevClub": "Alanyaspor",
+    "career": [
+      "Alanyaspor",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 78,
+      "SHO": 56,
+      "PAS": 74,
+      "DRI": 73,
+      "DEF": 87,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_2021_bjk_valentin_rosier",
+    "name": "Valentin Rosier (2020-21 BJK)",
+    "ovr": 87,
+    "pos": "RB",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "FR",
+    "age": 25,
+    "value": 0.0,
+    "prevClub": "Sporting CP",
+    "career": [
+      "Sporting CP",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 89,
+      "SHO": 69,
+      "PAS": 82,
+      "DRI": 83,
+      "DEF": 84,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_2021_bjk_ridvan_yilmaz",
+    "name": "Rıdvan Yılmaz (2020-21 BJK)",
+    "ovr": 86,
+    "pos": "LB",
+    "alt": [],
+    "club": "BJK",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 20,
+    "value": 0.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "Beşiktaş Altyapı",
+      "Beşiktaş"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 74,
+      "PAS": 84,
+      "DRI": 84,
+      "DEF": 81,
+      "PHY": 82
+    }
+  },
+  {
+    "id": "hero_2122_ts_anastasios_bakasetas",
+    "name": "Anastasios Bakasetas (2021-22 TS)",
+    "ovr": 90,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "TS",
+    "league": "TUR_1",
+    "nation": "GR",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "Alanyaspor",
+    "career": [
+      "Alanyaspor",
+      "Trabzonspor"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 86,
+      "SHO": 92,
+      "PAS": 90,
+      "DRI": 90,
+      "DEF": 56,
+      "PHY": 82
+    }
+  },
+  {
+    "id": "hero_2122_ts_andreas_cornelius",
+    "name": "Andreas Cornelius (2021-22 TS)",
+    "ovr": 89,
+    "pos": "ST",
+    "alt": [],
+    "club": "TS",
+    "league": "TUR_1",
+    "nation": "DK",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "Parma",
+    "career": [
+      "Parma",
+      "Trabzonspor"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 83,
+      "SHO": 91,
+      "PAS": 77,
+      "DRI": 82,
+      "DEF": 49,
+      "PHY": 92
+    }
+  },
+  {
+    "id": "hero_2122_ts_ugurcan_cakir",
+    "name": "Uğurcan Çakır (2021-22 TS)",
+    "ovr": 90,
+    "pos": "GK",
+    "alt": [],
+    "club": "TS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 26,
+    "value": 0.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "Trabzonspor Altyapı",
+      "Trabzonspor"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 90,
+      "SHO": 89,
+      "PAS": 85,
+      "DRI": 92,
+      "DEF": 55,
+      "PHY": 89
+    }
+  },
+  {
+    "id": "hero_2122_ts_edin_visca",
+    "name": "Edin Višća (2021-22 TS)",
+    "ovr": 87,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "TS",
+    "league": "TUR_1",
+    "nation": "BA",
+    "age": 32,
+    "value": 0.0,
+    "prevClub": "Željezničar",
+    "career": [
+      "Željezničar",
+      "Trabzonspor"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 92,
+      "SHO": 83,
+      "PAS": 82,
+      "DRI": 89,
+      "DEF": 47,
+      "PHY": 73
+    }
+  },
+  {
+    "id": "hero_2122_ts_marek_hamsik",
+    "name": "Marek Hamšík (2021-22 TS)",
+    "ovr": 88,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "TS",
+    "league": "TUR_1",
+    "nation": "SK",
+    "age": 35,
+    "value": 0.0,
+    "prevClub": "IFK Göteborg",
+    "career": [
+      "IFK Göteborg",
+      "Trabzonspor"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 84,
+      "PAS": 91,
+      "DRI": 88,
+      "DEF": 78,
+      "PHY": 81
+    }
+  },
+  {
+    "id": "hero_2122_ts_abdulkadir_omur",
+    "name": "Abdülkadir Ömür (2021-22 TS)",
+    "ovr": 86,
+    "pos": "LW",
+    "alt": [
+      "LM"
+    ],
+    "club": "TS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 23,
+    "value": 0.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "Trabzonspor Altyapı",
+      "Trabzonspor"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 85,
+      "SHO": 82,
+      "PAS": 86,
+      "DRI": 88,
+      "DEF": 52,
+      "PHY": 72
+    }
+  },
+  {
+    "id": "hero_2122_ts_anthony_nwakaeme",
+    "name": "Anthony Nwakaeme (2021-22 TS)",
+    "ovr": 88,
+    "pos": "LW",
+    "alt": [
+      "LM"
+    ],
+    "club": "TS",
+    "league": "TUR_1",
+    "nation": "NG",
+    "age": 33,
+    "value": 0.0,
+    "prevClub": "Hapoel Be'er Sheva",
+    "career": [
+      "Hapoel Be'er Sheva",
+      "Trabzonspor"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 89,
+      "SHO": 85,
+      "PAS": 89,
+      "DRI": 92,
+      "DEF": 46,
+      "PHY": 72
+    }
+  },
+  {
+    "id": "hero_2122_ts_djaniny",
+    "name": "Djaniny (2021-22 TS)",
+    "ovr": 86,
+    "pos": "ST",
+    "alt": [],
+    "club": "TS",
+    "league": "TUR_1",
+    "nation": "CV",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Al-Ahli",
+    "career": [
+      "Al-Ahli",
+      "Trabzonspor"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 89,
+      "SHO": 87,
+      "PAS": 74,
+      "DRI": 83,
+      "DEF": 42,
+      "PHY": 82
+    }
+  },
+  {
+    "id": "hero_2122_ts_manolis_siopis",
+    "name": "Manolis Siopis (2021-22 TS)",
+    "ovr": 86,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "TS",
+    "league": "TUR_1",
+    "nation": "GR",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "Alanyaspor",
+    "career": [
+      "Alanyaspor",
+      "Trabzonspor"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 72,
+      "PAS": 81,
+      "DRI": 81,
+      "DEF": 87,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_2122_ts_berat_ozdemir",
+    "name": "Berat Özdemir (2021-22 TS)",
+    "ovr": 86,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "TS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 24,
+    "value": 0.0,
+    "prevClub": "Gençlerbirliği",
+    "career": [
+      "Gençlerbirliği",
+      "Trabzonspor"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 72,
+      "PAS": 81,
+      "DRI": 81,
+      "DEF": 87,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_2122_ts_marc_bartra",
+    "name": "Marc Bartra (2021-22 TS)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "TS",
+    "league": "TUR_1",
+    "nation": "ES",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Real Betis",
+    "career": [
+      "Real Betis",
+      "Trabzonspor"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 57,
+      "PAS": 75,
+      "DRI": 74,
+      "DEF": 88,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_2122_ts_vitor_hugo",
+    "name": "Vitor Hugo (2021-22 TS)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "TS",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Fiorentina",
+    "career": [
+      "Fiorentina",
+      "Trabzonspor"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 76,
+      "SHO": 57,
+      "PAS": 73,
+      "DRI": 71,
+      "DEF": 88,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "hero_2122_ts_bruno_peres",
+    "name": "Bruno Peres (2021-22 TS)",
+    "ovr": 86,
+    "pos": "RB",
+    "alt": [],
+    "club": "TS",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 32,
+    "value": 0.0,
+    "prevClub": "AS Roma",
+    "career": [
+      "AS Roma",
+      "Trabzonspor"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 74,
+      "PAS": 84,
+      "DRI": 84,
+      "DEF": 81,
+      "PHY": 82
+    }
+  },
+  {
+    "id": "hero_2223_gs_mauro_icardi",
+    "name": "Mauro Icardi (2022-23 GS)",
+    "ovr": 90,
+    "pos": "ST",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "AR",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "Paris Saint-Germain",
+    "career": [
+      "Paris Saint-Germain",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 86,
+      "SHO": 93,
+      "PAS": 80,
+      "DRI": 88,
+      "DEF": 46,
+      "PHY": 84
+    }
+  },
+  {
+    "id": "hero_2223_gs_kerem_akturkoglu",
+    "name": "Kerem Aktürkoğlu (2022-23 GS)",
+    "ovr": 89,
+    "pos": "LW",
+    "alt": [
+      "LM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 25,
+    "value": 0.0,
+    "prevClub": "24 Erzincanspor",
+    "career": [
+      "24 Erzincanspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 94,
+      "SHO": 85,
+      "PAS": 84,
+      "DRI": 91,
+      "DEF": 49,
+      "PHY": 75
+    }
+  },
+  {
+    "id": "hero_2223_gs_dries_mertens",
+    "name": "Dries Mertens (2022-23 GS)",
+    "ovr": 90,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "BE",
+    "age": 36,
+    "value": 0.0,
+    "prevClub": "Napoli",
+    "career": [
+      "Napoli",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 83,
+      "SHO": 89,
+      "PAS": 93,
+      "DRI": 92,
+      "DEF": 54,
+      "PHY": 76
+    }
+  },
+  {
+    "id": "hero_2223_gs_lucas_torreira",
+    "name": "Lucas Torreira (2022-23 GS)",
+    "ovr": 88,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "UY",
+    "age": 27,
+    "value": 0.0,
+    "prevClub": "Arsenal",
+    "career": [
+      "Arsenal",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 81,
+      "SHO": 74,
+      "PAS": 83,
+      "DRI": 83,
+      "DEF": 89,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "hero_2223_gs_sergio_oliveira",
+    "name": "Sérgio Oliveira (2022-23 GS)",
+    "ovr": 87,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "PT",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "FC Porto",
+    "career": [
+      "FC Porto",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 78,
+      "SHO": 83,
+      "PAS": 90,
+      "DRI": 87,
+      "DEF": 77,
+      "PHY": 80
+    }
+  },
+  {
+    "id": "hero_2223_gs_yunus_akgun",
+    "name": "Yunus Akgün (2022-23 GS)",
+    "ovr": 86,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 23,
+    "value": 0.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "Galatasaray Altyapı",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 91,
+      "SHO": 82,
+      "PAS": 81,
+      "DRI": 88,
+      "DEF": 46,
+      "PHY": 72
+    }
+  },
+  {
+    "id": "hero_2223_gs_juan_mata",
+    "name": "Juan Mata (2022-23 GS)",
+    "ovr": 87,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "ES",
+    "age": 35,
+    "value": 0.0,
+    "prevClub": "Manchester United",
+    "career": [
+      "Manchester United",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 80,
+      "SHO": 86,
+      "PAS": 90,
+      "DRI": 89,
+      "DEF": 51,
+      "PHY": 73
+    }
+  },
+  {
+    "id": "hero_2223_gs_bafetimbi_gomis",
+    "name": "Bafétimbi Gomis (2022-23 GS)",
+    "ovr": 87,
+    "pos": "ST",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "FR",
+    "age": 38,
+    "value": 0.0,
+    "prevClub": "Swansea City",
+    "career": [
+      "Swansea City",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 90,
+      "SHO": 88,
+      "PAS": 73,
+      "DRI": 83,
+      "DEF": 43,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "hero_2223_gs_fernando_muslera",
+    "name": "Fernando Muslera (2022-23 GS)",
+    "ovr": 87,
+    "pos": "GK",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "UY",
+    "age": 37,
+    "value": 0.0,
+    "prevClub": "Lazio",
+    "career": [
+      "Lazio",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 86,
+      "PAS": 82,
+      "DRI": 89,
+      "DEF": 55,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_2223_gs_abdulkerim_bardakci",
+    "name": "Abdülkerim Bardakcı (2022-23 GS)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "Konyaspor",
+    "career": [
+      "Konyaspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 57,
+      "PAS": 75,
+      "DRI": 74,
+      "DEF": 88,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_2223_gs_victor_nelsson",
+    "name": "Victor Nelsson (2022-23 GS)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "DK",
+    "age": 25,
+    "value": 0.0,
+    "prevClub": "FC København",
+    "career": [
+      "FC København",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 57,
+      "PAS": 75,
+      "DRI": 74,
+      "DEF": 88,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_2223_gs_sacha_boey",
+    "name": "Sacha Boey (2022-23 GS)",
+    "ovr": 88,
+    "pos": "RB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "FR",
+    "age": 23,
+    "value": 0.0,
+    "prevClub": "Stade Rennais",
+    "career": [
+      "Stade Rennais",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 90,
+      "SHO": 70,
+      "PAS": 83,
+      "DRI": 84,
+      "DEF": 85,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_2324_gs_mauro_icardi",
+    "name": "Mauro Icardi (2023-24 GS)",
+    "ovr": 90,
+    "pos": "ST",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "AR",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Paris Saint-Germain",
+    "career": [
+      "Paris Saint-Germain",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 86,
+      "SHO": 93,
+      "PAS": 80,
+      "DRI": 88,
+      "DEF": 46,
+      "PHY": 84
+    }
+  },
+  {
+    "id": "hero_2324_gs_dries_mertens",
+    "name": "Dries Mertens (2023-24 GS)",
+    "ovr": 90,
+    "pos": "CAM",
+    "alt": [
+      "CM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "BE",
+    "age": 37,
+    "value": 0.0,
+    "prevClub": "Napoli",
+    "career": [
+      "Napoli",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 83,
+      "SHO": 89,
+      "PAS": 93,
+      "DRI": 92,
+      "DEF": 54,
+      "PHY": 76
+    }
+  },
+  {
+    "id": "hero_2324_gs_kerem_akturkoglu",
+    "name": "Kerem Aktürkoğlu (2023-24 GS)",
+    "ovr": 89,
+    "pos": "LW",
+    "alt": [
+      "LM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 26,
+    "value": 0.0,
+    "prevClub": "24 Erzincanspor",
+    "career": [
+      "24 Erzincanspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 94,
+      "SHO": 85,
+      "PAS": 84,
+      "DRI": 91,
+      "DEF": 49,
+      "PHY": 75
+    }
+  },
+  {
+    "id": "hero_2324_gs_baris_alper_yilmaz",
+    "name": "Barış Alper Yılmaz (2023-24 GS)",
+    "ovr": 89,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 24,
+    "value": 0.0,
+    "prevClub": "Ankara Keçiörengücü",
+    "career": [
+      "Ankara Keçiörengücü",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 93,
+      "SHO": 86,
+      "PAS": 83,
+      "DRI": 89,
+      "DEF": 63,
+      "PHY": 89
+    }
+  },
+  {
+    "id": "hero_2324_gs_lucas_torreira",
+    "name": "Lucas Torreira (2023-24 GS)",
+    "ovr": 88,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "UY",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "Arsenal",
+    "career": [
+      "Arsenal",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 81,
+      "SHO": 74,
+      "PAS": 83,
+      "DRI": 83,
+      "DEF": 89,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "hero_2324_gs_hakim_ziyech",
+    "name": "Hakim Ziyech (2023-24 GS)",
+    "ovr": 87,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "MA",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Chelsea",
+    "career": [
+      "Chelsea",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 88,
+      "SHO": 84,
+      "PAS": 88,
+      "DRI": 91,
+      "DEF": 45,
+      "PHY": 71
+    }
+  },
+  {
+    "id": "hero_2324_gs_tete",
+    "name": "Tetê (2023-24 GS)",
+    "ovr": 86,
+    "pos": "LW",
+    "alt": [
+      "LM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 24,
+    "value": 0.0,
+    "prevClub": "Shakhtar Donetsk",
+    "career": [
+      "Shakhtar Donetsk",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 91,
+      "SHO": 82,
+      "PAS": 81,
+      "DRI": 88,
+      "DEF": 46,
+      "PHY": 72
+    }
+  },
+  {
+    "id": "hero_2324_gs_kaan_ayhan",
+    "name": "Kaan Ayhan (2023-24 GS)",
+    "ovr": 86,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "Sassuolo",
+    "career": [
+      "Sassuolo",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 78,
+      "SHO": 56,
+      "PAS": 74,
+      "DRI": 73,
+      "DEF": 87,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_2324_gs_fernando_muslera",
+    "name": "Fernando Muslera (2023-24 GS)",
+    "ovr": 87,
+    "pos": "GK",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "UY",
+    "age": 38,
+    "value": 0.0,
+    "prevClub": "Lazio",
+    "career": [
+      "Lazio",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 86,
+      "PAS": 82,
+      "DRI": 89,
+      "DEF": 55,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_2324_gs_davinson_sanchez",
+    "name": "Davinson Sánchez (2023-24 GS)",
+    "ovr": 88,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "CO",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "Tottenham",
+    "career": [
+      "Tottenham",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 85,
+      "SHO": 56,
+      "PAS": 76,
+      "DRI": 77,
+      "DEF": 88,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "hero_2324_gs_abdulkerim_bardakci",
+    "name": "Abdülkerim Bardakcı (2023-24 GS)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 30,
+    "value": 0.0,
+    "prevClub": "Konyaspor",
+    "career": [
+      "Konyaspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 57,
+      "PAS": 75,
+      "DRI": 74,
+      "DEF": 88,
+      "PHY": 88
+    }
+  },
+  {
+    "id": "hero_2324_gs_angelino",
+    "name": "Angeliño (2023-24 GS)",
+    "ovr": 86,
+    "pos": "LB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "ES",
+    "age": 27,
+    "value": 0.0,
+    "prevClub": "RB Leipzig",
+    "career": [
+      "RB Leipzig",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 74,
+      "PAS": 84,
+      "DRI": 84,
+      "DEF": 81,
+      "PHY": 82
+    }
+  },
+  {
+    "id": "hero_2425_gs_victor_osimhen",
+    "name": "Victor Osimhen (2024-25 GS)",
+    "ovr": 91,
+    "pos": "ST",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "NG",
+    "age": 27,
+    "value": 0.0,
+    "prevClub": "Napoli",
+    "career": [
+      "Napoli",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 94,
+      "SHO": 92,
+      "PAS": 77,
+      "DRI": 87,
+      "DEF": 47,
+      "PHY": 94
+    }
+  },
+  {
+    "id": "hero_2425_gs_baris_alper_yilmaz",
+    "name": "Barış Alper Yılmaz (2024-25 GS)",
+    "ovr": 89,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 25,
+    "value": 0.0,
+    "prevClub": "Ankara Keçiörengücü",
+    "career": [
+      "Ankara Keçiörengücü",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 93,
+      "SHO": 86,
+      "PAS": 83,
+      "DRI": 89,
+      "DEF": 63,
+      "PHY": 89
+    }
+  },
+  {
+    "id": "hero_2425_gs_yunus_akgun",
+    "name": "Yunus Akgün (2024-25 GS)",
+    "ovr": 89,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 25,
+    "value": 0.0,
+    "prevClub": "Altyapı",
+    "career": [
+      "Galatasaray Altyapı",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 94,
+      "SHO": 85,
+      "PAS": 84,
+      "DRI": 91,
+      "DEF": 49,
+      "PHY": 75
+    }
+  },
+  {
+    "id": "hero_2425_gs_gabriel_sara",
+    "name": "Gabriel Sara (2024-25 GS)",
+    "ovr": 87,
+    "pos": "CM",
+    "alt": [
+      "CDM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "BR",
+    "age": 26,
+    "value": 0.0,
+    "prevClub": "Norwich City",
+    "career": [
+      "Norwich City",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 78,
+      "SHO": 83,
+      "PAS": 90,
+      "DRI": 87,
+      "DEF": 77,
+      "PHY": 80
+    }
+  },
+  {
+    "id": "hero_2425_gs_lucas_torreira",
+    "name": "Lucas Torreira (2024-25 GS)",
+    "ovr": 88,
+    "pos": "CDM",
+    "alt": [
+      "CM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "UY",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "Arsenal",
+    "career": [
+      "Arsenal",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 81,
+      "SHO": 74,
+      "PAS": 83,
+      "DRI": 83,
+      "DEF": 89,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "hero_2425_gs_roland_sallai",
+    "name": "Roland Sallai (2024-25 GS)",
+    "ovr": 86,
+    "pos": "RW",
+    "alt": [
+      "RM"
+    ],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "HU",
+    "age": 28,
+    "value": 0.0,
+    "prevClub": "SC Freiburg",
+    "career": [
+      "SC Freiburg",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 84,
+      "SHO": 84,
+      "PAS": 83,
+      "DRI": 84,
+      "DEF": 66,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_2425_gs_kaan_ayhan",
+    "name": "Kaan Ayhan (2024-25 GS)",
+    "ovr": 86,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Sassuolo",
+    "career": [
+      "Sassuolo",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 78,
+      "SHO": 56,
+      "PAS": 74,
+      "DRI": 73,
+      "DEF": 87,
+      "PHY": 87
+    }
+  },
+  {
+    "id": "hero_2425_gs_ismail_jakobs",
+    "name": "İsmail Jakobs (2024-25 GS)",
+    "ovr": 86,
+    "pos": "LB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "SN",
+    "age": 26,
+    "value": 0.0,
+    "prevClub": "AS Monaco",
+    "career": [
+      "AS Monaco",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 88,
+      "SHO": 68,
+      "PAS": 81,
+      "DRI": 82,
+      "DEF": 83,
+      "PHY": 85
+    }
+  },
+  {
+    "id": "hero_2425_gs_eren_elmali",
+    "name": "Eren Elmalı (2024-25 GS)",
+    "ovr": 86,
+    "pos": "LB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 25,
+    "value": 0.0,
+    "prevClub": "Trabzonspor",
+    "career": [
+      "Trabzonspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 88,
+      "SHO": 68,
+      "PAS": 81,
+      "DRI": 82,
+      "DEF": 83,
+      "PHY": 85
+    }
+  },
+  {
+    "id": "hero_2425_gs_fernando_muslera",
+    "name": "Fernando Muslera (2024-25 GS)",
+    "ovr": 87,
+    "pos": "GK",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "UY",
+    "age": 39,
+    "value": 0.0,
+    "prevClub": "Lazio",
+    "career": [
+      "Lazio",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 87,
+      "SHO": 86,
+      "PAS": 82,
+      "DRI": 89,
+      "DEF": 55,
+      "PHY": 86
+    }
+  },
+  {
+    "id": "hero_2425_gs_davinson_sanchez",
+    "name": "Davinson Sánchez (2024-25 GS)",
+    "ovr": 88,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "CO",
+    "age": 29,
+    "value": 0.0,
+    "prevClub": "Tottenham",
+    "career": [
+      "Tottenham",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 85,
+      "SHO": 56,
+      "PAS": 76,
+      "DRI": 77,
+      "DEF": 88,
+      "PHY": 90
+    }
+  },
+  {
+    "id": "hero_2425_gs_abdulkerim_bardakci",
+    "name": "Abdülkerim Bardakcı (2024-25 GS)",
+    "ovr": 87,
+    "pos": "CB",
+    "alt": [],
+    "club": "GS",
+    "league": "TUR_1",
+    "nation": "TR",
+    "age": 31,
+    "value": 0.0,
+    "prevClub": "Konyaspor",
+    "career": [
+      "Konyaspor",
+      "Galatasaray"
+    ],
+    "card": "hero",
+    "stats": {
+      "PAC": 79,
+      "SHO": 57,
+      "PAS": 75,
+      "DRI": 74,
+      "DEF": 88,
+      "PHY": 88
+    }
   }
 ]
